@@ -61,7 +61,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [DOT Lettings: Upcoming Highway Construction Bids Across State DOTs](datasets/upcoming-us-dot-construction-lettings-556d79272f4f/) | 229 | weekly | 2026-11-23T07:04:45.492471Z |
 | [Yacht Charter Fleet Listings and Prices](datasets/yacht-charter-fleet-sample-55a14b2e14c3/) | 270 | On demand | 2026-11-10T11:15:01.714669Z |
 | [Portugal2030 Grant Notices](datasets/portugal2030-grants-59ddd491d0c8/) | 1,521 | weekly | 2026-11-23T09:09:38.115256Z |
-| [NCAA Division I Men's Basketball Advanced Stats](datasets/ncaa-division-i-men-s-basketball-advanced-stats-2026-27-5a06355b5589/) | 5,110 | daily | 2026-11-28T10:01:11.292862Z |
+| [Bart Torvik data: NCAA D1 men's basketball team stats dataset, refreshed daily](datasets/ncaa-division-i-men-s-basketball-advanced-stats-2026-27-5a06355b5589/) | 5,110 | daily | 2026-11-28T10:01:11.292862Z |
 | [Streaming Subscription Prices by Country: Official Plans](datasets/streaming-subscription-prices-by-country-5b733a529030/) | 7,088 | weekly | 2026-11-25T08:37:16.343605Z |
 | [AI Company Job Postings Data](datasets/ai-company-job-postings-5bae5dc811a8/) | 5,832 | weekly | 2026-11-23T07:01:49.315850Z |
 | [Low\-Code Release Radar: n8n, Appsmith and Budibase Releases](datasets/low-code-release-radar-5bde4a6e1482/) | 3 | daily | 2026-11-28T08:01:05.333518Z |

@@ -1,8 +1,8 @@
-# NCAA Division I Men's Basketball Advanced Stats
+# Bart Torvik data: NCAA D1 men's basketball team stats dataset, refreshed daily
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-NCAA Division I men's basketball advanced stats with team records, adjusted efficiencies, tempo, Barthag, four factors and three\-point metrics\.
+Every NCAA Division I men's basketball team's T\-Rank ratings, adjusted efficiency, tempo, four factors and three\-point rates, saved daily from barttorvik\.com\. Export to CSV, Excel or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/ncaa-division-i-men-s-basketball-advanced-stats-2026-27-5a06355b5589?action=get) — CSV or JSON · Email required
 
@@ -12,7 +12,7 @@ NCAA Division I men's basketball advanced stats with team records, adjusted effi
 
 ## The brief
 
-> I need this data: NCAA Division I men's basketball advanced stats with team records, adjusted efficiencies, tempo, Barthag, four factors and three\-point metrics\.
+> I need this data: Every NCAA Division I men's basketball team's T\-Rank ratings, adjusted efficiency, tempo, four factors and three\-point rates, saved daily from barttorvik\.com\. Export to CSV, Excel or Google Sheets\.
 
 Summary from the public dataset description.
 

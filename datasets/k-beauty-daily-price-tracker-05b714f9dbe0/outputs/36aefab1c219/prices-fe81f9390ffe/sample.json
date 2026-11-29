@@ -288,6 +288,22 @@
     "size": "30ml"
   },
   {
+    "advertised_discount_pct": 30,
+    "brand": "Round Lab",
+    "capture_date": "2026-11-29",
+    "capture_time": "2026-11-29T09:01:19+00:00",
+    "currency": "USD",
+    "current_price": 19.6,
+    "in_stock": true,
+    "list_price": 28,
+    "observation_key": "2026-11-29|YesStyle|round_lab_birch_juice_moisturizing_sunscreen_50ml",
+    "product": "Birch Juice Moisturizing Sunscreen",
+    "product_key": "round_lab_birch_juice_moisturizing_sunscreen_50ml",
+    "product_url": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582",
+    "retailer": "YesStyle",
+    "size": "50ml"
+  },
+  {
     "advertised_discount_pct": null,
     "brand": "Round Lab",
     "capture_date": "2026-11-21",
@@ -782,21 +798,5 @@
     "product_url": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582",
     "retailer": "YesStyle",
     "size": "50ml"
-  },
-  {
-    "advertised_discount_pct": 20,
-    "brand": "Anua",
-    "capture_date": "2026-11-26",
-    "capture_time": "2026-11-26T09:02:40+00:00",
-    "currency": "USD",
-    "current_price": 18.56,
-    "in_stock": true,
-    "list_price": 23.2,
-    "observation_key": "2026-11-26|YesStyle|anua_heartleaf_pore_control_cleansing_oil_200ml",
-    "product": "Heartleaf Pore Control Cleansing Oil",
-    "product_key": "anua_heartleaf_pore_control_cleansing_oil_200ml",
-    "product_url": "https://www.yesstyle.com/en/anua-heartleaf-pore-control-cleansing-oil-200ml/info.html/pid.1134490327",
-    "retailer": "YesStyle",
-    "size": "200ml"
   }
 ]

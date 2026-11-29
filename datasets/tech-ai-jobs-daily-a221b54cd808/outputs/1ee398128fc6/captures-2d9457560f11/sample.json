@@ -256,6 +256,14 @@
     "posting_count": 147
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/figma",
+    "capture_date": "2026-11-29T09:01:23.577043+00:00",
+    "company": "Figma",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 140
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/cloudflare",
     "capture_date": "2026-11-21T09:00:30.919470+00:00",
     "company": "Cloudflare",
@@ -304,6 +312,14 @@
     "posting_count": 89
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/anthropic",
+    "capture_date": "2026-11-29T09:01:23.577043+00:00",
+    "company": "Anthropic",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 634
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/brex",
     "capture_date": "2026-11-21T09:00:30.919470+00:00",
     "company": "Brex",
@@ -334,6 +350,14 @@
     "complete": true,
     "platform": "Ashby",
     "posting_count": 30
+  },
+  {
+    "board_url": "https://jobs.ashbyhq.com/cohere",
+    "capture_date": "2026-11-29T09:01:23.577043+00:00",
+    "company": "Cohere",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 121
   },
   {
     "board_url": "https://jobs.ashbyhq.com/notion",
@@ -374,29 +398,5 @@
     "complete": true,
     "platform": "Ashby",
     "posting_count": 123
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/supabase",
-    "capture_date": "2026-11-24T09:00:37.017012+00:00",
-    "company": "Supabase",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 81
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/databricks",
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Databricks",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 878
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/brex",
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Brex",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 266
   }
 ]

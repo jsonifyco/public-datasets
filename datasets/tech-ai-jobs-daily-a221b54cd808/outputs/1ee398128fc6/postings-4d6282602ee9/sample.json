@@ -617,6 +617,30 @@
     "workplace_type": "Remote"
   },
   {
+    "capture_date": "2026-11-29T09:01:23.577043+00:00",
+    "company": "Airbnb",
+    "department": [
+      "Sales"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8365363",
+    "job_title": "Account Executive (Hotels)",
+    "job_url": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
+    "last_updated_date": "2026-11-11T07:32:56-05:00",
+    "locations": [
+      "Barcelona, Spain"
+    ],
+    "locations_source": [
+      "Barcelona, Spain"
+    ],
+    "posted_date": "2026-11-10T04:49:33-05:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": "Hybrid"
+  },
+  {
     "capture_date": "2026-11-26T09:01:12.984166+00:00",
     "company": "Databricks",
     "department": [
@@ -1027,6 +1051,32 @@
     "workplace_type": null
   },
   {
+    "capture_date": "2026-11-29T09:01:23.577043+00:00",
+    "company": "Anthropic",
+    "department": [
+      "Communications"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5462557008",
+    "job_title": "Communications Manager, Claude Developer Platform",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5462557008",
+    "last_updated_date": "2026-11-03T11:31:20-05:00",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "Seattle, WA"
+    ],
+    "locations_source": [
+      "San Francisco, CA | New York City, NY | Seattle, WA"
+    ],
+    "posted_date": "2026-10-23T19:43:42-04:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
+  },
+  {
     "capture_date": "2026-11-26T09:01:12.984166+00:00",
     "company": "Datadog",
     "department": [
@@ -1231,57 +1281,6 @@
     "posted_date": "2025-04-14T21:41:35.324+00:00",
     "remote_flag": null,
     "team": "Applied AI Engineering",
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Reddit",
-    "department": [
-      "Community"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8275964",
-    "job_title": "Community Manager – French Speaking (12-Month Contract)",
-    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8275964",
-    "last_updated_date": "2026-11-23T11:30:54-05:00",
-    "locations": [
-      "Remote - Ireland"
-    ],
-    "locations_source": [
-      "Remote - Ireland"
-    ],
-    "posted_date": "2026-10-13T04:09:25-04:00",
-    "remote_flag": true,
-    "team": null,
-    "workplace_type": "Remote"
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Anthropic",
-    "department": [
-      "Applied AI"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "5017903008",
-    "job_title": "Technical Deployment Lead",
-    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5017903008",
-    "last_updated_date": "2026-10-13T19:38:22-04:00",
-    "locations": [
-      "Boston, MA",
-      "New York City, NY",
-      "San Francisco, CA",
-      "Seattle, WA"
-    ],
-    "locations_source": [
-      "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA"
-    ],
-    "posted_date": "2025-12-04T10:12:44-05:00",
-    "remote_flag": null,
-    "team": null,
     "workplace_type": null
   }
 ]

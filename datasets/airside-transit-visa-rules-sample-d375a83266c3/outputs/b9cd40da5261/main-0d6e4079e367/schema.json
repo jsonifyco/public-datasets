@@ -73,11 +73,11 @@
   },
   {
     "name": "new_value",
-    "type": "jsonb"
+    "type": "text"
   },
   {
     "name": "old_value",
-    "type": "jsonb"
+    "type": "text"
   },
   {
     "name": "passport_nationality",

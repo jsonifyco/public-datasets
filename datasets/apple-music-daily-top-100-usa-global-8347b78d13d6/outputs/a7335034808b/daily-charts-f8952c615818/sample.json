@@ -160,6 +160,16 @@
     "song_title": "Billie Jean"
   },
   {
+    "apple_music_song_id": "1818426110",
+    "apple_music_song_url": "https://music.apple.com/us/song/cowgirls-feat-ernest/1818426110",
+    "artist": "Morgan Wallen",
+    "chart": "USA",
+    "chart_date": "2026-11-29",
+    "position": 84,
+    "snapshot_key": "USA:2026-11-29:84",
+    "song_title": "Cowgirls (feat. ERNEST)"
+  },
+  {
     "apple_music_song_id": "1450330686",
     "apple_music_song_url": "https://music.apple.com/us/song/thank-u-next/1450330686",
     "artist": "Ariana Grande",
@@ -258,6 +268,16 @@
     "position": 35,
     "snapshot_key": "USA:2026-11-17:35",
     "song_title": "Don't We"
+  },
+  {
+    "apple_music_song_id": "6763091996",
+    "apple_music_song_url": "https://music.apple.com/us/song/i-cant-love-you-anymore/6763091996",
+    "artist": "Ella Langley , Morgan Wallen",
+    "chart": "USA",
+    "chart_date": "2026-11-29",
+    "position": 35,
+    "snapshot_key": "USA:2026-11-29:35",
+    "song_title": "I Can't Love You Anymore"
   },
   {
     "apple_music_song_id": "1534816484",
@@ -478,25 +498,5 @@
     "position": 79,
     "snapshot_key": "Global:2026-11-18:79",
     "song_title": "Broken Clocks"
-  },
-  {
-    "apple_music_song_id": "1529510489",
-    "apple_music_song_url": "https://music.apple.com/us/song/power-trip-feat-miguel/1529510489",
-    "artist": "J. Cole",
-    "chart": "Global",
-    "chart_date": "2026-11-20",
-    "position": 79,
-    "snapshot_key": "Global:2026-11-20:79",
-    "song_title": "Power Trip (feat. Miguel)"
-  },
-  {
-    "apple_music_song_id": "1817609507",
-    "apple_music_song_url": "https://music.apple.com/us/song/so-easy-to-fall-in-love/1817609507",
-    "artist": "Olivia Dean",
-    "chart": "Global",
-    "chart_date": "2026-11-26",
-    "position": 27,
-    "snapshot_key": "Global:2026-11-26:27",
-    "song_title": "So Easy (To Fall In Love)"
   }
 ]

@@ -8,7 +8,7 @@ eBay US sold listings for Pokémon cards, with displayed sold price, shipping, s
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-11-28T09:06:07.786638Z
+- Last published: 2026-11-29T09:05:36.598538Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-12,179 total rows · 50 sampled · Output revision 16
-Published: 2026-11-28T09:06:07.786638Z · Producing pipeline version: 3
+13,050 total rows · 50 sampled · Output revision 17
+Published: 2026-11-29T09:05:36.598538Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-11-28T09:06:07.786638Z · Producing pipeline version: 3
 | None | 2026\-11\-19T09:00:14\.653814\+00:00 | Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>)"\] |
 | None | 2026\-11\-25T09:01:00\.785634\+00:00 | Venusaur ex 151 SIR 198/165 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>)"\] |
 | None | 2026\-11\-28T09:01:18\.239502\+00:00 | Magikarp Paldea Evolved Illustration Rare 203/193 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/jtgAAeSwsIhq\-mOO/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/jtgAAeSwsIhq-mOO/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/jtgAAeSwsIhq\-mOO/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/jtgAAeSwsIhq-mOO/s-l1600.jpg>)"\] |
+| None | 2026\-11\-29T09:01:08\.431085\+00:00 | Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/vP4AAeSwGNdq87KI/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/vP4AAeSwGNdq87KI/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/vP4AAeSwGNdq87KI/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/vP4AAeSwGNdq87KI/s-l1600.jpg>)"\] |
 | None | 2026\-11\-26T09:01:31\.762013\+00:00 | Charizard ex 151 SIR 199/165 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/kj8AAeSwTklq\~gXC/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/kj8AAeSwTklq~gXC/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/kj8AAeSwTklq\~gXC/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/kj8AAeSwTklq~gXC/s-l1600.jpg>)"\] |
-| None | 2026\-11\-23T09:00:30\.057543\+00:00 | Espeon VMAX Fusion Strike Alt Art 270/264 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/oUkAAeSwWYhq15UZ/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/oUkAAeSwWYhq15UZ/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/oUkAAeSwWYhq15UZ/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/oUkAAeSwWYhq15UZ/s-l1600.jpg>)"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -58,8 +58,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-280 total rows · 50 sampled · Output revision 16
-Published: 2026-11-28T09:06:07.786638Z · Producing pipeline version: 3
+300 total rows · 50 sampled · Output revision 17
+Published: 2026-11-29T09:05:36.598538Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 

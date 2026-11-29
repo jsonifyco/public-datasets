@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 11
-- Last published: 2026-11-28T06:38:52.777090Z
+- Last published: 2026-11-29T06:25:25.021038Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-463 total rows · 50 sampled · Output revision 28
-Published: 2026-11-28T06:38:52.777090Z · Producing pipeline version: 11
+465 total rows · 50 sampled · Output revision 29
+Published: 2026-11-29T06:25:25.021038Z · Producing pipeline version: 11
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lisboa | Prazo identificado no documento | 236917277 | Pessoa singular | 30 dias, a contar do termo da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | 3787/26\.7T8VFX | 2026\-11\-23 | declaração de insolvência |
-| Porto | Prazo identificado no documento | 237352648; 221017291 | Pessoa singular | Trinta dias, findos os dos éditos de cinco dias contados da publicação deste edital, para contestar a ação \(arts\. 146\.º e 148\.º do CIRE\)\. | 2788/26\.0T8STS\-B | 2026\-11\-26 | Outro |
-| Porto | Prazo identificado no documento | 235087335 | Pessoa singular | 30 dias, contados a partir do termo da dilação; os prazos para reclamação de créditos começam a correr finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\) | 3736/26\.2T8STS | 2026\-11\-25 | declaração de insolvência |
-| Porto | Prazo não identificado no documento | 179624466; 182323730 | Pessoa singular | None | 6755/26\.5T8VNG | 2026\-11\-27 | Outro |
-| Porto | Prazo não identificado no documento | 504053728 | Empresa | None | 477/13\.4TBMCN | 2026\-11\-24 | encerramento |
+| Lisboa | Prazo identificado no documento | 223690791 | Pessoa singular | 30 dias, contados a partir do termo da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | 19003/26\.9T8SNT | 2026\-11\-23 | declaração de insolvência |
+| Lisboa | Prazo não identificado no documento | 171571835 | Pessoa singular | None | 302/23\.8T8LSB | 2026\-11\-23 | Outro |
+| Lisboa | Prazo não identificado no documento | 270596208 | Pessoa singular | None | 13557/26\.7T8LSB | 2026\-11\-24 | Outro |
+| Porto | Prazo identificado no documento | 274457296 | Pessoa singular | Trinta dias, a contar do termo dos éditos de cinco dias contados da publicação deste edital \(findos os éditos\), para os credores da massa insolvente contestarem, querendo, a apresentação de reclamação de créditos \(arts\. 146\.º e 148\.º do CIRE\)\. | 2951/26\.3T8STS\-B | 2026\-11\-24 | Outro |
+| Porto | Prazo não identificado no documento | 240090977 | Pessoa singular | None | 1404/23\.6T8VNG | 2026\-11\-25 | Outro |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-463 total rows · 50 sampled · Output revision 28
-Published: 2026-11-28T06:38:52.777090Z · Producing pipeline version: 11
+465 total rows · 50 sampled · Output revision 29
+Published: 2026-11-29T06:25:25.021038Z · Producing pipeline version: 11
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | claims\_deadline | court | debtor\_name | debtor\_nif | debtor\_type | district | insolvency\_administrator | notice\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias; os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \(acessível em [https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 1 | Paulo Alexandre Araújo Silva | 201794594 | individual | Porto | Paula Maria Ramos Peres Fernandes | declaração de insolvência |
-| Prazo de trinta dias, a contar após findos os cinco dias de éditos, contados da publicação deste edital, para os credores da massa insolvente contestarem \(arts\. 146\.º e 148\.º do CIRE\)\. | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 5 | Guestpage Unipessoal, Lda; Massa Insolvente Representada Pela Administradora de Insolvência Maria Isabel Ma | 514564130 | company | Porto | Maria Isabel Mantua Monteiro de Barros do Espírito Santo | other |
-| None | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 4 | Vitor Manuel Pereira Sobral | 189465565 | individual | Lisboa | Emanuel Freire Torres Gamelas | other |
-| 30 dias, contados após finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \(acessível em [https://tribunais\.org\.pt](<https://tribunais.org.pt>)\) | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 7 | Ana Raquel Lopes Guerra | 253106460 | individual | Porto | Luís Miguel Araújo Torres Rodrigues | declaração de insolvência |
-| None | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 2 | Álvaro Nuno Moura Agante | 204423465 | individual | Porto | António Pessoa Filho | other |
+| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 2 | Nelson Raúl Almeida Carvalho Costa | 244125783 | individual | Porto | Pedro Miguel Cancela Pidwell Silva | other |
+| None | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 1 | Cátia Sofia Simões Aires Cordeiro | 229461514 | individual | Lisboa | Ana Maria de Oliveira Silva | other |
+| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 4 | Pedro Manuel Pereira Pires | 186561377 | individual | Lisboa | Rúben Jardim de Freitas | other |
+| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 7 | Daniela Alexandra Rodrigues Ferreira | 225781468 | individual | Porto | Anabela Marreiros Gonçalves | encerramento |
+| 30 dias, a contar do fim da dilação de 5 dias, contando\-se a dilação a partir da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 1 | Sandra Cristina Freire Moreira | 192736655 | individual | Porto | Jorge Rui Gonçalves Soares | declaração de insolvência |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

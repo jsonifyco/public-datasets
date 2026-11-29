@@ -52,6 +52,14 @@
     "type": "double precision"
   },
   {
+    "name": "is_bundle",
+    "type": "boolean"
+  },
+  {
+    "name": "units_in_bundle",
+    "type": "integer"
+  },
+  {
     "name": "price_per_tb",
     "type": "double precision"
   },

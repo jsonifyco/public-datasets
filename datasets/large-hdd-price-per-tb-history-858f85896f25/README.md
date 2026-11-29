@@ -1,25 +1,25 @@
-# Newegg, Memory Express and B&amp;H data: 16TB\+ hard drive price per TB dataset, refreshed daily
+# Newegg, Memory Express and B&amp;H hard drive price\-per\-TB dataset
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Daily price per TB for 16TB to 30TB hard drives at Newegg\.ca, Memory Express, Newegg\.com and B&amp;H Photo: price, was price, seller, condition and stock, in CAD and USD\.
+Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H Photo, including listed price, previous price, seller, condition and stock status in CAD or USD\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/large-hdd-price-per-tb-history-858f85896f25?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-11-28T09:04:43.956403Z
+- Last published: 2026-11-29T09:04:37.731709Z
 
 ## The brief
 
-> I need this data: Daily price per TB for 16TB to 30TB hard drives at Newegg\.ca, Memory Express, Newegg\.com and B&amp;H Photo: price, was price, seller, condition and stock, in CAD and USD\.
+> I need this data: Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H Photo, including listed price, previous price, seller, condition and stock status in CAD or USD\.
 
 Summary from the public dataset description.
 
 ## Large HDD price history / prices
 
-340 total rows · 50 sampled · Output revision 2
-Published: 2026-11-28T09:04:43.956403Z · Producing pipeline version: 1
+519 total rows · 50 sampled · Output revision 3
+Published: 2026-11-29T09:04:37.731709Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5d1f9ae99878/prices-fe81f9390ffe/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-11-28T09:04:43.956403Z · Producing pipeline version: 1
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026\-11\-28T08:37:43\.586660\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
 | 2026\-11\-28T09:01:34\.414850\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
+| 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
+| 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
 | 2026\-11\-28T09:01:34\.414850\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
-| 2026\-11\-28T08:37:43\.586660\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
-| 2026\-11\-28T08:37:43\.586660\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM002G | Exos | 16 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -50,6 +50,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | sold\_by | text |
 | price | double precision |
 | was\_price | double precision |
+| is\_bundle | boolean |
+| units\_in\_bundle | integer |
 | price\_per\_tb | double precision |
 | in\_stock | boolean |
 | product\_url | text |

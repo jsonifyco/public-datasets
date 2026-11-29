@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S
 
 - Refresh: daily
 - Active pipeline version: 9
-- Last published: 2026-11-28T06:02:56.924146Z
+- Last published: 2026-11-29T06:01:45.248943Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-8,523 total rows · 50 sampled · Output revision 38
-Published: 2026-11-28T06:02:56.924146Z · Producing pipeline version: 9
+8,845 total rows · 50 sampled · Output revision 39
+Published: 2026-11-29T06:01:45.248943Z · Producing pipeline version: 9
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | gpu\_model | variant | instance | region | country | purchase\_model | commitment | price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| H100 | H100 80 GB | Serverless PRO | Global list \(region unspecified\) | Global | serverless | Not stated | 5\.89 |
-| H200 | Nvidia H200 | a3\-ultragpu\-8g | Provider list \(region unspecified\) | Global | spot | Interruptible, no fixed term | 50\.871161425 |
-| A100 | Nvidia A100 | a2\-ultragpu\-1g | Provider list \(region unspecified\) | Global | spot | Interruptible, no fixed term | 3\.036224795 |
-| H100 | NVIDIA H100 SXM 80 GB | Instances — 4x NVIDIA H100 SXM | Global list \(region unspecified\) | Global | on\_demand | No fixed term | 4\.69 |
-| H100 | H100 SXM | Standard\_ND96isr\_H100\_v5 | eastus | US | on\_demand | No fixed term | 98\.32 |
+| A100 | Nvidia A100 | a2\-ultragpu\-1g | Provider list \(region unspecified\) | Global | commitment | 3 years | 3\.499997559 |
+| A100 | Nvidia A100 | a2\-highgpu\-4g | Provider list \(region unspecified\) | Global | spot | Interruptible, no fixed term | 8\.37526 |
+| H200 | NVIDIA HGX H200 | NVIDIA HGX H200 | Global | Global | on\_demand | No fixed term | 5\.99 |
+| B200 | NVIDIA B200 SXM6 | NVIDIA B200 SXM6 | Global | Global | on\_demand | No fixed term | 6\.89 |
+| H100 | H100 SXM | Standard\_ND96isrf\_H100\_v5 | eastus | US | on\_demand | No fixed term | 98\.32 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

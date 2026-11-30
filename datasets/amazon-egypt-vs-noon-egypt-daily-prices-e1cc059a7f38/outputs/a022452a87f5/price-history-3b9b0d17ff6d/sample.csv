@@ -1,0 +1,11 @@
+brand,capture_date,discount_pct,fulfilled_by,in_stock,model_or_size,offer_status,price_egp,product_name,product_url,retailer,seller_name,was_price_egp
+Braun,2026-11-29,,Amazon,true,MQ5235 WH,ok,3890,Braun MultiQuick 5 Hand Blender,https://www.amazon.eg/dp/B0C9XNMLNP?language=en_AE,amazon_eg,Mody-Han,
+Samsung,2026-11-29,10.26,noon Express,true,"4G, 8 GB RAM / 256 GB, Gray",ok,16950,Galaxy A17,https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/,noon_eg,Dr.Mobile,18888
+Samsung,2026-11-29,,,,"4G, 4 GB RAM / 128 GB, Gray",,,Galaxy A16,https://www.amazon.eg/dp/B0DM1R9X2P?language=en_AE,amazon_eg,,
+Pampers,2026-11-29,3.06,Amazon,true,"Size 2, 60 diapers",ok,379.99,Pampers Baby Dry Taped Diapers,https://www.amazon.eg/dp/B08X68PNCQ?language=en_AE,amazon_eg,Amazon.eg,392
+Pampers,2026-11-29,21.03,,true,"Size 4, 58 diapers",,398,Pampers Premium Extra Care Taped Diapers,https://www.amazon.eg/dp/B0BF5DP9RN?language=en_AE,amazon_eg,Amazon.eg,504
+Samsung,2026-11-29,,Amazon,true,"4G, 4 GB RAM / 64 GB, Black",ok,9137.32,Galaxy A07s,https://www.amazon.eg/dp/B0HMPJSWWZ?language=en_AE,amazon_eg,Amazon.eg,
+Soundcore,2026-11-29,,Amazon,true,"R50i (standard), Black",,848,Soundcore R50i,https://www.amazon.eg/dp/B0C9MNT48D?language=en_AE,amazon_eg,D TECH STORE,
+Philips,2026-11-29,,noon Express,true,NA120/00,ok,5443,Philips Air Fryer,https://www.noon.com/egypt-en/philips-air-fryer-na120-00-uses-up-to-90-less-fat-1500w-4-2-liter-with-rapid-air-technology-black-large-4-2-l-1500-w-na120-00-black/N70113010V/p/,noon_eg,Future Trade,
+Philips,2026-11-29,,noon Express,true,NA120/00,,5443,Philips Air Fryer,https://www.noon.com/egypt-en/philips-air-fryer-na120-00-uses-up-to-90-less-fat-1500w-4-2-liter-with-rapid-air-technology-black-large-4-2-l-1500-w-na120-00-black/N70113010V/p/,noon_eg,Future Trade,
+Nescafé,2026-11-29,,Amazon,true,"47.5 g, single jar",ok,174,Nescafé Classic,https://www.amazon.eg/dp/B0BT1TZHVJ?language=en_AE,amazon_eg,M-B-B-M,

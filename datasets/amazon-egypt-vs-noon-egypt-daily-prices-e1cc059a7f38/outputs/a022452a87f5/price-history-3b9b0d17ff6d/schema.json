@@ -1,0 +1,54 @@
+[
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "discount_pct",
+    "type": "double precision"
+  },
+  {
+    "name": "fulfilled_by",
+    "type": "text"
+  },
+  {
+    "name": "in_stock",
+    "type": "boolean"
+  },
+  {
+    "name": "model_or_size",
+    "type": "text"
+  },
+  {
+    "name": "offer_status",
+    "type": "text"
+  },
+  {
+    "name": "price_egp",
+    "type": "double precision"
+  },
+  {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "seller_name",
+    "type": "text"
+  },
+  {
+    "name": "was_price_egp",
+    "type": "double precision"
+  }
+]

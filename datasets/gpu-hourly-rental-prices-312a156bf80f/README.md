@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S
 
 - Refresh: daily
 - Active pipeline version: 9
-- Last published: 2026-11-29T06:01:45.248943Z
+- Last published: 2026-11-30T06:02:24.901158Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-8,845 total rows · 50 sampled · Output revision 39
-Published: 2026-11-29T06:01:45.248943Z · Producing pipeline version: 9
+9,165 total rows · 50 sampled · Output revision 40
+Published: 2026-11-30T06:02:24.901158Z · Producing pipeline version: 9
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | gpu\_model | variant | instance | region | country | purchase\_model | commitment | price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A100 | Nvidia A100 | a2\-ultragpu\-1g | Provider list \(region unspecified\) | Global | commitment | 3 years | 3\.499997559 |
-| A100 | Nvidia A100 | a2\-highgpu\-4g | Provider list \(region unspecified\) | Global | spot | Interruptible, no fixed term | 8\.37526 |
-| H200 | NVIDIA HGX H200 | NVIDIA HGX H200 | Global | Global | on\_demand | No fixed term | 5\.99 |
-| B200 | NVIDIA B200 SXM6 | NVIDIA B200 SXM6 | Global | Global | on\_demand | No fixed term | 6\.89 |
-| H100 | H100 SXM | Standard\_ND96isrf\_H100\_v5 | eastus | US | on\_demand | No fixed term | 98\.32 |
+| H100 | H100 NVL | Standard\_NC40ads\_H100\_v5 | uksouth | UK | low\_priority | Interruptible, no fixed term | 1\.745 |
+| L40S | NVIDIA L40S | NVIDIA L40S | North America | Regional | on\_demand | No fixed term | 18 |
+| H100 | H100 | p5\.48xlarge | US West \(N\. California\) | US | capacity\_block | Not stated | 47\.757 |
+| H100 | Nvidia H100 | a3\-megagpu\-8g | Provider list \(region unspecified\) | Global | commitment | 3 years | 40\.650103355 |
+| H100 | NVIDIA HGX H100 | GPU cluster | Global | Global | on\_demand | No fixed term | 3\.99 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -1,0 +1,30 @@
+[
+  {
+    "change_type": "inconclusive check",
+    "count": 146
+  },
+  {
+    "change_type": "rent change",
+    "count": 24
+  },
+  {
+    "change_type": "new planning record",
+    "count": 375
+  },
+  {
+    "change_type": "unchanged",
+    "count": 43
+  },
+  {
+    "change_type": "advert no longer shown",
+    "count": 27
+  },
+  {
+    "change_type": "new advert",
+    "count": 230
+  },
+  {
+    "change_type": "blocked check",
+    "count": 0
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "evidence",
+    "type": "text"
+  },
+  {
+    "name": "new_rent_pcm",
+    "type": "double precision"
+  },
+  {
+    "name": "old_rent_pcm",
+    "type": "double precision"
+  },
+  {
+    "name": "postcode_district",
+    "type": "text"
+  },
+  {
+    "name": "record_id",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  }
+]

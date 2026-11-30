@@ -1,0 +1,10 @@
+[
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "count",
+    "type": "integer"
+  }
+]

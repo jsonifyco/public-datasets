@@ -1,0 +1,51 @@
+change_type,evidence,new_rent_pcm,old_rent_pcm,postcode_district,record_id,source,url
+new advert,New to the sampled adverts,12500,,W2,65594912,Zoopla,https://www.zoopla.co.uk/to-rent/details/65594912/
+new planning record,Validated 2026-11-12,,,N1,P2026/3016/OBS,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_3016_OBS
+inconclusive check,Current price or availability unconfirmed,,3150,SW2,95024253,Rightmove,https://www.rightmove.co.uk/properties/95024253
+new planning record,Validated 2026-11-18,,,SE5,26/AP/3399,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3399
+new advert,New to the sampled adverts,3100,,E3,95969331,Rightmove,https://www.rightmove.co.uk/properties/95969331
+new advert,New to the sampled adverts,2150,,NW5,95461674,Rightmove,https://www.rightmove.co.uk/properties/95461674
+new planning record,Validated 2026-11-19,,,N1,P2026/2984/AOD,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2984_AOD
+inconclusive check,Current price or availability unconfirmed,,900,N4,7851859,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_n4/7851859
+new planning record,Validated 2026-11-18,,,SE15,26/AP/3236,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3236
+new advert,New to the sampled adverts,1795,,N16,94235946,Rightmove,https://www.rightmove.co.uk/properties/94235946
+new advert,New to the sampled adverts,3500,,E14,41704633,Zoopla,https://www.zoopla.co.uk/to-rent/details/41704633/
+new advert,New to the sampled adverts,3800,,NW1,18497179,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_nw1/18497179
+new planning record,Validated 2026-11-25,,,N7,P2026/2845/FUL,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2845_FUL
+new planning record,Validated 2026-11-23,,,SE1,26/AP/3423,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3423
+new planning record,Validated 2026-11-25,,,N1,P2026/2617/TRE,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2617_TRE
+new planning record,Validated 2026-11-11,,,N1,P2026/2738/FUL,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2738_FUL
+new planning record,Validated 2026-11-10,,,N1,P2026/2609/FUL,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2609_FUL
+new planning record,Validated 2026-11-19,,,W12,P/2026/02976/TREE,Hammersmith & Fulham,https://property.lbhf.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P/2026/02976/TREE
+new advert,New to the sampled adverts,1600,,SE5,95947674,Rightmove,https://www.rightmove.co.uk/properties/95947674
+new advert,New to the sampled adverts,1250,,SE1,18507828,SpareRoom,https://www.spareroom.co.uk/flatshare/london/borough/18507828
+new planning record,Registered 2026-11-13,,,NW1,2026/4792/L,Camden,https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=690019
+new planning record,Registered 2026-11-19,,,NW1,2026/5080/T,Camden,https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=691523
+unchanged,Compared the lowest currently available asking rents on the same advert.,1213,1213,NW5,17762764,SpareRoom,https://www.spareroom.co.uk/flatshare/london/kentish_town/17762764
+new planning record,Registered 2026-11-24,,,NW1,2026/5190/L,Camden,https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=692047
+new planning record,Validated 2026-11-19,,,SW9,26/03431/NMC,Lambeth,https://planningdata.london.gov.uk/api-guest/applications/_source/Lambeth-26_03431_NMC
+unchanged,"£2,325 pcm £537 pw",2325,2325,E14,143500478,Rightmove,https://www.rightmove.co.uk/properties/143500478
+rent change,Compared the lowest currently available asking rents on the same advert.,800,820,E14,18489096,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_e14/18489096
+inconclusive check,Room price basis unconfirmed,,800,NW5,18490016,SpareRoom,https://www.spareroom.co.uk/flatshare/london/chalk_farm/18490016
+inconclusive check,"Same advert, but the available room or dwelling could not be matched to the November offer.",,3800,W2,18480411,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_w2/18480411
+new planning record,Validated 2026-11-11,,,W12,P/2026/02790/CLP,Hammersmith & Fulham,https://property.lbhf.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P/2026/02790/CLP
+new planning record,Validated 2026-11-10,,,SE1,26/AP/3301,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3301
+new planning record,Validated 2026-11-17,,,NW1,26/07780/TCA,Westminster,https://planningdata.london.gov.uk/api-guest/applications/_source/Westminster-26_07780_TCA
+new planning record,Validated 2026-11-19,,,W2,SNN26/00102,Westminster,https://planningdata.london.gov.uk/api-guest/applications/_source/Westminster-SNN26_00102
+new advert,New to the sampled adverts,910,,N16,18510174,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_n16/18510174
+new planning record,Validated 2026-11-25,,,N4,P2026/2836/TRE,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2836_TRE
+new planning record,Validated 2026-11-13,,,SE15,26/AP/3295,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3295
+rent change,"1/10 £1,900 pcm £438 pw Maltings Close, London, E3 Flat 1 1 We are proud to offer this delightful 1 bedroom, 1 bathroom flat in a great location. Available to move in from 29 November 2026. Property is offered unfurnished. Viewing highly recommended. Con... ** Property Reference: 3103890 ** Reduced yesterday by OpenRent, London Reduced yesterday Call 020 3322 3265 Local call rate Save",1900,2000,E3,95249586,Rightmove,https://www.rightmove.co.uk/properties/95249586
+new planning record,Validated 2026-11-26,,,SE15,26/AP/3473,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3473
+new advert,New to the sampled adverts,4990,,SW9,95975205,Rightmove,https://www.rightmove.co.uk/properties/95975205
+new planning record,Validated 2026-11-16,,,SE15,26/AP/3353,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3353
+inconclusive check,Available historical room or dwelling could not be identified,,931.67,E8,18207990,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_e8/18207990
+new planning record,Validated 2026-11-17,,,SE15,26/AP/3104,Southwark,https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3104
+new advert,New to the sampled adverts,900,,E3,18512459,SpareRoom,https://www.spareroom.co.uk/flatshare/london/london_e3/18512459
+new planning record,Registered 2026-11-19,,,NW1,2026/5104/T,Camden,https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=691639
+new planning record,Validated 2026-11-11,,,N7,P2026/2902/FUL,Islington,https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2902_FUL
+inconclusive check,Current price or availability unconfirmed,,3750,W2,93428025,Rightmove,https://www.rightmove.co.uk/properties/93428025
+new advert,New to the sampled adverts,4000,,SW4,93974892,Rightmove,https://www.rightmove.co.uk/properties/93974892
+new planning record,Registered 2026-11-27,,,NW1,2026/5240/P,Camden,https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=692379
+new advert,New to the sampled adverts,3300,,SW4,95977302,Rightmove,https://www.rightmove.co.uk/properties/95977302
+new advert,New to the sampled adverts,1750,,N4,74781601,Zoopla,https://www.zoopla.co.uk/to-rent/details/74781601/

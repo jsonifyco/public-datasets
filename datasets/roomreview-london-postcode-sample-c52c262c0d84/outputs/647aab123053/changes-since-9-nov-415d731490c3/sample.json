@@ -1,0 +1,502 @@
+[
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 12500,
+    "old_rent_pcm": null,
+    "postcode_district": "W2",
+    "record_id": "65594912",
+    "source": "Zoopla",
+    "url": "https://www.zoopla.co.uk/to-rent/details/65594912/"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-12",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N1",
+    "record_id": "P2026/3016/OBS",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_3016_OBS"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Current price or availability unconfirmed",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 3150,
+    "postcode_district": "SW2",
+    "record_id": "95024253",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95024253"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-18",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE5",
+    "record_id": "26/AP/3399",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3399"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 3100,
+    "old_rent_pcm": null,
+    "postcode_district": "E3",
+    "record_id": "95969331",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95969331"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 2150,
+    "old_rent_pcm": null,
+    "postcode_district": "NW5",
+    "record_id": "95461674",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95461674"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N1",
+    "record_id": "P2026/2984/AOD",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2984_AOD"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Current price or availability unconfirmed",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 900,
+    "postcode_district": "N4",
+    "record_id": "7851859",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_n4/7851859"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-18",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE15",
+    "record_id": "26/AP/3236",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3236"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 1795,
+    "old_rent_pcm": null,
+    "postcode_district": "N16",
+    "record_id": "94235946",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/94235946"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 3500,
+    "old_rent_pcm": null,
+    "postcode_district": "E14",
+    "record_id": "41704633",
+    "source": "Zoopla",
+    "url": "https://www.zoopla.co.uk/to-rent/details/41704633/"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 3800,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "18497179",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_nw1/18497179"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-25",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N7",
+    "record_id": "P2026/2845/FUL",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2845_FUL"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-23",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE1",
+    "record_id": "26/AP/3423",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3423"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-25",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N1",
+    "record_id": "P2026/2617/TRE",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2617_TRE"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-11",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N1",
+    "record_id": "P2026/2738/FUL",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2738_FUL"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-10",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N1",
+    "record_id": "P2026/2609/FUL",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2609_FUL"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "W12",
+    "record_id": "P/2026/02976/TREE",
+    "source": "Hammersmith & Fulham",
+    "url": "https://property.lbhf.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P/2026/02976/TREE"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 1600,
+    "old_rent_pcm": null,
+    "postcode_district": "SE5",
+    "record_id": "95947674",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95947674"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 1250,
+    "old_rent_pcm": null,
+    "postcode_district": "SE1",
+    "record_id": "18507828",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/borough/18507828"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Registered 2026-11-13",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "2026/4792/L",
+    "source": "Camden",
+    "url": "https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=690019"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Registered 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "2026/5080/T",
+    "source": "Camden",
+    "url": "https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=691523"
+  },
+  {
+    "change_type": "unchanged",
+    "evidence": "Compared the lowest currently available asking rents on the same advert.",
+    "new_rent_pcm": 1213,
+    "old_rent_pcm": 1213,
+    "postcode_district": "NW5",
+    "record_id": "17762764",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/kentish_town/17762764"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Registered 2026-11-24",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "2026/5190/L",
+    "source": "Camden",
+    "url": "https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=692047"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SW9",
+    "record_id": "26/03431/NMC",
+    "source": "Lambeth",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Lambeth-26_03431_NMC"
+  },
+  {
+    "change_type": "unchanged",
+    "evidence": "£2,325 pcm £537 pw",
+    "new_rent_pcm": 2325,
+    "old_rent_pcm": 2325,
+    "postcode_district": "E14",
+    "record_id": "143500478",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/143500478"
+  },
+  {
+    "change_type": "rent change",
+    "evidence": "Compared the lowest currently available asking rents on the same advert.",
+    "new_rent_pcm": 800,
+    "old_rent_pcm": 820,
+    "postcode_district": "E14",
+    "record_id": "18489096",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_e14/18489096"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Room price basis unconfirmed",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 800,
+    "postcode_district": "NW5",
+    "record_id": "18490016",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/chalk_farm/18490016"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Same advert, but the available room or dwelling could not be matched to the November offer.",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 3800,
+    "postcode_district": "W2",
+    "record_id": "18480411",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_w2/18480411"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-11",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "W12",
+    "record_id": "P/2026/02790/CLP",
+    "source": "Hammersmith & Fulham",
+    "url": "https://property.lbhf.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P/2026/02790/CLP"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-10",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE1",
+    "record_id": "26/AP/3301",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3301"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-17",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "26/07780/TCA",
+    "source": "Westminster",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Westminster-26_07780_TCA"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "W2",
+    "record_id": "SNN26/00102",
+    "source": "Westminster",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Westminster-SNN26_00102"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 910,
+    "old_rent_pcm": null,
+    "postcode_district": "N16",
+    "record_id": "18510174",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_n16/18510174"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-25",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N4",
+    "record_id": "P2026/2836/TRE",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2836_TRE"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-13",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE15",
+    "record_id": "26/AP/3295",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3295"
+  },
+  {
+    "change_type": "rent change",
+    "evidence": "1/10 £1,900 pcm £438 pw Maltings Close, London, E3 Flat 1 1 We are proud to offer this delightful 1 bedroom, 1 bathroom flat in a great location. Available to move in from 29 November 2026. Property is offered unfurnished. Viewing highly recommended. Con... ** Property Reference: 3103890 ** Reduced yesterday by OpenRent, London Reduced yesterday Call 020 3322 3265 Local call rate Save",
+    "new_rent_pcm": 1900,
+    "old_rent_pcm": 2000,
+    "postcode_district": "E3",
+    "record_id": "95249586",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95249586"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-26",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE15",
+    "record_id": "26/AP/3473",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3473"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 4990,
+    "old_rent_pcm": null,
+    "postcode_district": "SW9",
+    "record_id": "95975205",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95975205"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-16",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE15",
+    "record_id": "26/AP/3353",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3353"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Available historical room or dwelling could not be identified",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 931.67,
+    "postcode_district": "E8",
+    "record_id": "18207990",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_e8/18207990"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-17",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "SE15",
+    "record_id": "26/AP/3104",
+    "source": "Southwark",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Southwark-26_AP_3104"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 900,
+    "old_rent_pcm": null,
+    "postcode_district": "E3",
+    "record_id": "18512459",
+    "source": "SpareRoom",
+    "url": "https://www.spareroom.co.uk/flatshare/london/london_e3/18512459"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Registered 2026-11-19",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "2026/5104/T",
+    "source": "Camden",
+    "url": "https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=691639"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Validated 2026-11-11",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "N7",
+    "record_id": "P2026/2902/FUL",
+    "source": "Islington",
+    "url": "https://planningdata.london.gov.uk/api-guest/applications/_source/Islington-P2026_2902_FUL"
+  },
+  {
+    "change_type": "inconclusive check",
+    "evidence": "Current price or availability unconfirmed",
+    "new_rent_pcm": null,
+    "old_rent_pcm": 3750,
+    "postcode_district": "W2",
+    "record_id": "93428025",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/93428025"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 4000,
+    "old_rent_pcm": null,
+    "postcode_district": "SW4",
+    "record_id": "93974892",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/93974892"
+  },
+  {
+    "change_type": "new planning record",
+    "evidence": "Registered 2026-11-27",
+    "new_rent_pcm": null,
+    "old_rent_pcm": null,
+    "postcode_district": "NW1",
+    "record_id": "2026/5240/P",
+    "source": "Camden",
+    "url": "https://planningrecords.camden.gov.uk/NECSWS/Redirection/redirect.aspx?linkid=EXDC&PARAM0=692379"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 3300,
+    "old_rent_pcm": null,
+    "postcode_district": "SW4",
+    "record_id": "95977302",
+    "source": "Rightmove",
+    "url": "https://www.rightmove.co.uk/properties/95977302"
+  },
+  {
+    "change_type": "new advert",
+    "evidence": "New to the sampled adverts",
+    "new_rent_pcm": 1750,
+    "old_rent_pcm": null,
+    "postcode_district": "N4",
+    "record_id": "74781601",
+    "source": "Zoopla",
+    "url": "https://www.zoopla.co.uk/to-rent/details/74781601/"
+  }
+]

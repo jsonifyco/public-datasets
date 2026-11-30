@@ -8,7 +8,7 @@ SaaS pricing data for public plans from Notion, Slack, Zoom, Canva, HubSpot, Asa
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-23T08:06:07.277131Z
+- Last published: 2026-11-30T08:05:47.953306Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## SaaS Pricing History / prices
 
-144 total rows · 50 sampled · Output revision 3
-Published: 2026-11-23T08:06:07.277131Z · Producing pipeline version: 2
+206 total rows · 50 sampled · Output revision 4
+Published: 2026-11-30T08:05:47.953306Z · Producing pipeline version: 2
 
 [CSV sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.json) · [Schema](outputs/e71016acd6f7/prices-fe81f9390ffe/schema.json)
 
 | billing\_unit | captured\_at | headline\_limit | is\_contact\_sales | plan\_name | price\_annual\_billing\_usd\_per\_month | price\_monthly\_billing\_usd | pricing\_page\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| seat | 2026\-11\-30T08:01:05\.036703\+00:00 | 3,000 AI credits / month | False | Pro | 19 | 24 | [https://monday\.com/pricing](<https://monday.com/pricing>) |
 | Full seat | 2026\-11\-16T22:01:16\.418716\+00:00 | 3,000 AI credits/mo | False | Professional | 16 | 20 | [https://www\.figma\.com/pricing/](<https://www.figma.com/pricing/>) |
 | flat | 2026\-11\-23T08:00:21\.860942\+00:00 | Free for up to 2 users\. | False | Free | 0 | 0 | [https://www\.hubspot\.com/pricing/sales](<https://www.hubspot.com/pricing/sales>) |
 | per seat / month | 2026\-11\-16T22:01:16\.418716\+00:00 | None | False | Plus | 10 | 12 | [https://www\.notion\.com/pricing](<https://www.notion.com/pricing>) |
 | None | 2026\-11\-23T08:00:21\.860942\+00:00 | 25 videos | False | Starter | 0 | 0 | [https://www\.loom\.com/pricing](<https://www.loom.com/pricing>) |
-| per member | 2026\-11\-23T08:00:21\.860942\+00:00 | 50 AI credits/member/month | False | Business | 20 | 25 | [https://miro\.com/pricing/](<https://miro.com/pricing/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

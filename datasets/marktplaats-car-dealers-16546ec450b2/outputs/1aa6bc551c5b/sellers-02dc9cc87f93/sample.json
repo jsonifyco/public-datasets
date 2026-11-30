@@ -1,68 +1,8 @@
 [
   {
-    "active_listing_count": 8,
+    "active_listing_count": 33,
     "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:45.982179+00:00",
-    "location": "Dordrecht",
-    "member_since": "8 jaar",
-    "seller_name": "Autobedrijf S.A.E.",
-    "seller_profile_url": "https://www.marktplaats.nl/u/autobedrijf-s-a-e/26341241/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 3,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:42.568830+00:00",
-    "location": "Borne",
-    "member_since": "1 jaar",
-    "seller_name": "Ten Broeke Auto's",
-    "seller_profile_url": "https://www.marktplaats.nl/u/ten-broeke-auto-s/56866112/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 37,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:30.140018+00:00",
-    "location": "Veen",
-    "member_since": "21 jaar",
-    "seller_name": "MvB auto's",
-    "seller_profile_url": "https://www.marktplaats.nl/u/mvb-auto-s/1757740/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 8,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:18.046752+00:00",
-    "location": "Heerlen",
-    "member_since": "17 jaar",
-    "seller_name": "Autobedrijf John Koullen",
-    "seller_profile_url": "https://www.marktplaats.nl/u/autobedrijf-john-koullen/13833586/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 4,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:14.404251+00:00",
-    "location": "Langbroek",
-    "member_since": "1 jaar",
-    "seller_name": "Budget-Auto's",
-    "seller_profile_url": "https://www.marktplaats.nl/u/budget-auto-s/56135109/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 51,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:29.881379+00:00",
-    "location": "Schoonebeek",
-    "member_since": "17 jaar",
-    "seller_name": "Auto Hoff",
-    "seller_profile_url": "https://www.marktplaats.nl/u/auto-hoff/13122497/",
-    "seller_type": "business"
-  },
-  {
-    "active_listing_count": 36,
-    "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:50.075315+00:00",
+    "collected_at": "2026-11-30T07:02:07.344550+00:00",
     "location": "Doesburg",
     "member_since": "4 jaar",
     "seller_name": "Experience Store Doesburg",
@@ -70,33 +10,93 @@
     "seller_type": "business"
   },
   {
-    "active_listing_count": 62,
+    "active_listing_count": 33,
     "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:23.170311+00:00",
-    "location": "Abcoude",
-    "member_since": "3 jaar",
-    "seller_name": "MKF Automotive",
-    "seller_profile_url": "https://www.marktplaats.nl/u/mkf-automotive/49898123/",
+    "collected_at": "2026-11-30T07:02:14.508296+00:00",
+    "location": "Rijswijk",
+    "member_since": "21 jaar",
+    "seller_name": "Korteland Auto's",
+    "seller_profile_url": "https://www.marktplaats.nl/u/korteland-auto-s/98846/",
     "seller_type": "business"
   },
   {
-    "active_listing_count": 64,
+    "active_listing_count": 7,
     "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:44.418275+00:00",
-    "location": "Hartwerd",
-    "member_since": "12 jaar",
-    "seller_name": "Automobielbedrijf Jaarsma",
-    "seller_profile_url": "https://www.marktplaats.nl/u/automobielbedrijf-jaarsma/21238785/",
+    "collected_at": "2026-11-30T07:01:56.433132+00:00",
+    "location": "Etten-Leur",
+    "member_since": "20 jaar",
+    "seller_name": "Vosdonk Occasions",
+    "seller_profile_url": "https://www.marktplaats.nl/u/vosdonk-occasions/4749129/",
     "seller_type": "business"
   },
   {
-    "active_listing_count": 40,
+    "active_listing_count": 7,
     "category": "Auto's",
-    "collected_at": "2026-11-23T07:01:21.765700+00:00",
-    "location": "Heesch",
-    "member_since": "5 jaar",
-    "seller_name": "Autoservice Heesch",
-    "seller_profile_url": "https://www.marktplaats.nl/u/autoservice-heesch/43473396/",
+    "collected_at": "2026-11-30T07:01:55.905170+00:00",
+    "location": "Soesterberg",
+    "member_since": "6 jaar",
+    "seller_name": "AutoPalace Soesterberg",
+    "seller_profile_url": "https://www.marktplaats.nl/u/autopalace-soesterberg/39935006/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 26,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:03.993641+00:00",
+    "location": "Tull en 't Waal",
+    "member_since": "1 jaar",
+    "seller_name": "Van Waal Cars",
+    "seller_profile_url": "https://www.marktplaats.nl/u/van-waal-cars/56290400/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 10,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:09.089948+00:00",
+    "location": "Alteveer",
+    "member_since": "20 jaar",
+    "seller_name": "Kip Auto's",
+    "seller_profile_url": "https://www.marktplaats.nl/u/kip-auto-s/4151891/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 27,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:14.362403+00:00",
+    "location": "Dodewaard",
+    "member_since": "7 maanden",
+    "seller_name": "Auto Dodewaard",
+    "seller_profile_url": "https://www.marktplaats.nl/u/auto-dodewaard/59409211/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 4,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:19.161180+00:00",
+    "location": "Veldhoven",
+    "member_since": "21 jaar",
+    "seller_name": "Autobedrijf ACV",
+    "seller_profile_url": "https://www.marktplaats.nl/u/autobedrijf-acv/2541343/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 9,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:19.291354+00:00",
+    "location": "Dordrecht",
+    "member_since": "8 jaar",
+    "seller_name": "Autobedrijf S.A.E.",
+    "seller_profile_url": "https://www.marktplaats.nl/u/autobedrijf-s-a-e/26341241/",
+    "seller_type": "business"
+  },
+  {
+    "active_listing_count": 4,
+    "category": "Auto's",
+    "collected_at": "2026-11-30T07:02:12.085008+00:00",
+    "location": "Stoutenburg Noord",
+    "member_since": "4 jaar",
+    "seller_name": "Kelder",
+    "seller_profile_url": "https://www.marktplaats.nl/u/kelder/45294344/",
     "seller_type": "business"
   }
 ]

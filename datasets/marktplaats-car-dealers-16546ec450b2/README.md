@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Marktplaats car dealer dataset with seller profiles, locations, membership tenure and active listing counts\. The published dataset contains 50 rows\.
+Marktplaats car dealer dataset with seller profiles, locations, membership tenure and active listing counts\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/marktplaats-car-dealers-16546ec450b2?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-23T07:02:30.734293Z
+- Last published: 2026-11-30T07:02:56.393907Z
 
 ## The brief
 
-> I need this data: Marktplaats car dealer dataset with seller profiles, locations, membership tenure and active listing counts\. The published dataset contains 50 rows\.
+> I need this data: Marktplaats car dealer dataset with seller profiles, locations, membership tenure and active listing counts\.
 
 Summary from the public dataset description.
 
 ## Marktplaats car dealers / sellers
 
-50 total rows · 10 sampled · Output revision 3
-Published: 2026-11-23T07:02:30.734293Z · Producing pipeline version: 2
+50 total rows · 10 sampled · Output revision 4
+Published: 2026-11-30T07:02:56.393907Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.csv) · [JSON sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.json) · [Schema](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/schema.json)
 
 | active\_listing\_count | category | collected\_at | location | member\_since | seller\_name | seller\_profile\_url | seller\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8 | Auto's | 2026\-11\-23T07:01:45\.982179\+00:00 | Dordrecht | 8 jaar | Autobedrijf S\.A\.E\. | [https://www\.marktplaats\.nl/u/autobedrijf\-s\-a\-e/26341241/](<https://www.marktplaats.nl/u/autobedrijf-s-a-e/26341241/>) | business |
-| 3 | Auto's | 2026\-11\-23T07:01:42\.568830\+00:00 | Borne | 1 jaar | Ten Broeke Auto's | [https://www\.marktplaats\.nl/u/ten\-broeke\-auto\-s/56866112/](<https://www.marktplaats.nl/u/ten-broeke-auto-s/56866112/>) | business |
-| 37 | Auto's | 2026\-11\-23T07:01:30\.140018\+00:00 | Veen | 21 jaar | MvB auto's | [https://www\.marktplaats\.nl/u/mvb\-auto\-s/1757740/](<https://www.marktplaats.nl/u/mvb-auto-s/1757740/>) | business |
-| 8 | Auto's | 2026\-11\-23T07:01:18\.046752\+00:00 | Heerlen | 17 jaar | Autobedrijf John Koullen | [https://www\.marktplaats\.nl/u/autobedrijf\-john\-koullen/13833586/](<https://www.marktplaats.nl/u/autobedrijf-john-koullen/13833586/>) | business |
-| 4 | Auto's | 2026\-11\-23T07:01:14\.404251\+00:00 | Langbroek | 1 jaar | Budget\-Auto's | [https://www\.marktplaats\.nl/u/budget\-auto\-s/56135109/](<https://www.marktplaats.nl/u/budget-auto-s/56135109/>) | business |
+| 33 | Auto's | 2026\-11\-30T07:02:07\.344550\+00:00 | Doesburg | 4 jaar | Experience Store Doesburg | [https://www\.marktplaats\.nl/u/experience\-store\-doesburg/45728236/](<https://www.marktplaats.nl/u/experience-store-doesburg/45728236/>) | business |
+| 33 | Auto's | 2026\-11\-30T07:02:14\.508296\+00:00 | Rijswijk | 21 jaar | Korteland Auto's | [https://www\.marktplaats\.nl/u/korteland\-auto\-s/98846/](<https://www.marktplaats.nl/u/korteland-auto-s/98846/>) | business |
+| 7 | Auto's | 2026\-11\-30T07:01:56\.433132\+00:00 | Etten\-Leur | 20 jaar | Vosdonk Occasions | [https://www\.marktplaats\.nl/u/vosdonk\-occasions/4749129/](<https://www.marktplaats.nl/u/vosdonk-occasions/4749129/>) | business |
+| 7 | Auto's | 2026\-11\-30T07:01:55\.905170\+00:00 | Soesterberg | 6 jaar | AutoPalace Soesterberg | [https://www\.marktplaats\.nl/u/autopalace\-soesterberg/39935006/](<https://www.marktplaats.nl/u/autopalace-soesterberg/39935006/>) | business |
+| 26 | Auto's | 2026\-11\-30T07:02:03\.993641\+00:00 | Tull en 't Waal | 1 jaar | Van Waal Cars | [https://www\.marktplaats\.nl/u/van\-waal\-cars/56290400/](<https://www.marktplaats.nl/u/van-waal-cars/56290400/>) | business |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

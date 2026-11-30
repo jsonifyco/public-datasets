@@ -228,6 +228,18 @@
     "ticker": "VYLR"
   },
   {
+    "accession_number": "0001601046-26-000042",
+    "cik": "0001601046",
+    "company": "Keysight Technologies",
+    "filed_date": "2026-11-23",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000042/0001601046-26-000042-index.html",
+    "form": "8-K",
+    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers",
+    "items": "5.02",
+    "report_date": "2026-11-18",
+    "ticker": "KEYS"
+  },
+  {
     "accession_number": "0000899051-26-000162",
     "cik": "0000899051",
     "company": "Allstate",
@@ -264,6 +276,18 @@
     "ticker": "NWSA, NWS"
   },
   {
+    "accession_number": "0000815097-26-000117",
+    "cik": "0000815097",
+    "company": "Carnival Corporation",
+    "filed_date": "2026-11-27",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117-index.html",
+    "form": "8-K",
+    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
+    "items": "5.02, 9.01",
+    "report_date": "2026-11-24",
+    "ticker": "CCL"
+  },
+  {
     "accession_number": "0001690820-26-000066",
     "cik": "0001690820",
     "company": "Carvana",
@@ -274,6 +298,18 @@
     "items": "2.02, 9.01",
     "report_date": "2026-10-28",
     "ticker": "CVNA"
+  },
+  {
+    "accession_number": "0001285785-26-000158",
+    "cik": "0001285785",
+    "company": "Mosaic Company (The)",
+    "filed_date": "2026-11-24",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000158/0001285785-26-000158-index.html",
+    "form": "8-K",
+    "item_descriptions": "Regulation FD Disclosure; Financial Statements and Exhibits",
+    "items": "7.01, 9.01",
+    "report_date": "2026-11-24",
+    "ticker": "MOS"
   },
   {
     "accession_number": "0001140361-26-044139",
@@ -420,6 +456,18 @@
     "ticker": "SKYD"
   },
   {
+    "accession_number": "0001193125-26-471012",
+    "cik": "0001137774",
+    "company": "Prudential Financial",
+    "filed_date": "2026-11-23",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312526471012/0001193125-26-471012-index.html",
+    "form": "8-K",
+    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
+    "items": "5.02, 7.01, 9.01",
+    "report_date": "2026-11-20",
+    "ticker": "PRU"
+  },
+  {
     "accession_number": "0001171843-26-006957",
     "cik": "0001513761",
     "company": "Norwegian Cruise Line Holdings",
@@ -454,6 +502,18 @@
     "items": "5.02",
     "report_date": "2026-10-22",
     "ticker": "FISV"
+  },
+  {
+    "accession_number": "0001193125-26-475734",
+    "cik": "0000352915",
+    "company": "Universal Health Services",
+    "filed_date": "2026-11-24",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/352915/000119312526475734/0001193125-26-475734-index.html",
+    "form": "8-K",
+    "item_descriptions": "Other Events",
+    "items": "8.01",
+    "report_date": "2026-11-19",
+    "ticker": "UHS"
   },
   {
     "accession_number": "0000910521-26-000028",
@@ -538,65 +598,5 @@
     "items": "2.02, 5.02, 9.01",
     "report_date": "2026-10-27",
     "ticker": "MPWR"
-  },
-  {
-    "accession_number": "0001858681-26-000070",
-    "cik": "0001858681",
-    "company": "Apollo Global Management",
-    "filed_date": "2026-11-12",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000070/0001858681-26-000070-index.html",
-    "form": "8-K",
-    "item_descriptions": "Regulation FD Disclosure",
-    "items": "7.01",
-    "report_date": "2026-11-12",
-    "ticker": "APO"
-  },
-  {
-    "accession_number": "0000310764-26-000059",
-    "cik": "0000310764",
-    "company": "Stryker Corporation",
-    "filed_date": "2026-10-29",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/0000310764-26-000059-index.html",
-    "form": "8-K",
-    "item_descriptions": "Results of Operations and Financial Condition; Financial Statements and Exhibits",
-    "items": "2.02, 9.01",
-    "report_date": "2026-10-29",
-    "ticker": "SYK"
-  },
-  {
-    "accession_number": "0001193125-26-437814",
-    "cik": "0000313927",
-    "company": "Church & Dwight",
-    "filed_date": "2026-10-29",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526437814/0001193125-26-437814-index.html",
-    "form": "8-K",
-    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers",
-    "items": "5.02",
-    "report_date": "2026-10-27",
-    "ticker": "CHD"
-  },
-  {
-    "accession_number": "0001104659-26-125064",
-    "cik": "0001022671",
-    "company": "Steel Dynamics",
-    "filed_date": "2026-11-10",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926125064/0001104659-26-125064-index.html",
-    "form": "8-K",
-    "item_descriptions": "Other Events; Financial Statements and Exhibits",
-    "items": "8.01, 9.01",
-    "report_date": "2026-11-09",
-    "ticker": "STLD"
-  },
-  {
-    "accession_number": "0001628280-26-063770",
-    "cik": "0000713676",
-    "company": "PNC Financial Services",
-    "filed_date": "2026-09-29",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/713676/000162828026063770/0001628280-26-063770-index.html",
-    "form": "8-K",
-    "item_descriptions": "Other Events; Financial Statements and Exhibits",
-    "items": "8.01, 9.01",
-    "report_date": "2026-09-29",
-    "ticker": "PNC"
   }
 ]

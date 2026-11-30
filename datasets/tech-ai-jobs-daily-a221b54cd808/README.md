@@ -8,7 +8,7 @@ Explore job postings from public Greenhouse and Ashby careers boards\. Export to
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-11-29T09:02:13.039376Z
+- Last published: 2026-11-30T09:08:22.206272Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-73,327 total rows · 50 sampled · Output revision 11
-Published: 2026-11-29T09:02:13.039376Z · Producing pipeline version: 1
+80,034 total rows · 50 sampled · Output revision 12
+Published: 2026-11-30T09:08:22.206272Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
 | capture\_date | company | department | employment\_type | employment\_type\_source | first\_seen\_date | job\_id | job\_title |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026\-11\-27T09:01:11\.903526\+00:00 | Databricks | \["Professional Services Operations"\] | None | None | 2026\-11\-27 | 8960958002 | Deployment Strategist |
+| 2026\-11\-30T09:07:07\.438615\+00:00 | OpenAI | \["People"\] | \["Full\-time"\] | FullTime | 2026\-11\-30 | 10a7b54a\-4309\-4e01\-a20b\-e35a03b5462f | Recruiting Coordinator, Tokyo |
 | 2026\-11\-24T09:00:37\.017012\+00:00 | Databricks | \["Engineering \- Pipeline"\] | None | None | 2026\-11\-19 | 7642799002 | Staff Software Engineer \- Backend   |
+| 2026\-11\-30T09:07:07\.438615\+00:00 | Stripe | \["1141 AMER Delivery"\] | None | None | 2026\-11\-19 | 8203973 | Integration Engineer, Professional Services |
 | 2026\-11\-28T09:01:19\.408487\+00:00 | Databricks | \["Field Engineering \- Enablement"\] | None | None | 2026\-11\-19 | 8548502002 | Lead Technical Enablement Specialist, Field Capability &amp; Readiness |
-| 2026\-11\-22T09:00:33\.033946\+00:00 | Reddit | \["Data Science"\] | \["Full\-time", "Regular"\] | Full time; Regular | 2026\-11\-19 | 8072076 | Staff Data Scientist \- Ads Measurement, Signals, Privacy |
-| 2026\-11\-25T09:00:33\.410506\+00:00 | Databricks | \["Field Engineering \- Other"\] | None | None | 2026\-11\-19 | 8870159002 | Specialist Solutions Architect \- Data Engineering |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -56,8 +56,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-275 total rows · 50 sampled · Output revision 11
-Published: 2026-11-29T09:02:13.039376Z · Producing pipeline version: 1
+300 total rows · 50 sampled · Output revision 12
+Published: 2026-11-30T09:08:22.206272Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
@@ -66,8 +66,8 @@ Published: 2026-11-29T09:02:13.039376Z · Producing pipeline version: 1
 | [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Figma | True | Greenhouse | 143 |
 | [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-23T09:10:07\.650156\+00:00 | Discord | True | Greenhouse | 29 |
 | [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Vercel | True | Greenhouse | 86 |
+| [https://job\-boards\.greenhouse\.io/airbnb](<https://job-boards.greenhouse.io/airbnb>) | 2026\-11\-30T09:07:07\.438615\+00:00 | Airbnb | True | Greenhouse | 199 |
 | [https://job\-boards\.greenhouse\.io/scaleai](<https://job-boards.greenhouse.io/scaleai>) | 2026\-11\-25T09:00:33\.410506\+00:00 | Scale AI | True | Greenhouse | 157 |
-| [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-25T09:00:33\.410506\+00:00 | Discord | True | Greenhouse | 29 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

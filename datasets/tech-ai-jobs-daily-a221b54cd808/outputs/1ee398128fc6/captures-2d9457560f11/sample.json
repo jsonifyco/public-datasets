@@ -24,6 +24,14 @@
     "posting_count": 86
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/airbnb",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Airbnb",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 199
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/scaleai",
     "capture_date": "2026-11-25T09:00:33.410506+00:00",
     "company": "Scale AI",
@@ -46,6 +54,14 @@
     "complete": true,
     "platform": "Greenhouse",
     "posting_count": 55
+  },
+  {
+    "board_url": "https://jobs.ashbyhq.com/cohere",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Cohere",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 122
   },
   {
     "board_url": "https://jobs.ashbyhq.com/cohere",
@@ -153,6 +169,22 @@
   },
   {
     "board_url": "https://job-boards.greenhouse.io/scaleai",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Scale AI",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 158
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/duolingo",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Duolingo",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 54
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/scaleai",
     "capture_date": "2026-11-24T09:00:37.017012+00:00",
     "company": "Scale AI",
     "complete": true,
@@ -216,12 +248,28 @@
     "posting_count": 201
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/datadog",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Datadog",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 391
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/brex",
     "capture_date": "2026-11-19T16:31:15.157852+00:00",
     "company": "Brex",
     "complete": true,
     "platform": "Greenhouse",
     "posting_count": 261
+  },
+  {
+    "board_url": "https://jobs.ashbyhq.com/replit",
+    "capture_date": "2026-11-30T09:07:07.438615+00:00",
+    "company": "Replit",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 38
   },
   {
     "board_url": "https://job-boards.greenhouse.io/coinbase",
@@ -350,53 +398,5 @@
     "complete": true,
     "platform": "Ashby",
     "posting_count": 30
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/cohere",
-    "capture_date": "2026-11-29T09:01:23.577043+00:00",
-    "company": "Cohere",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 121
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/notion",
-    "capture_date": "2026-11-24T09:00:37.017012+00:00",
-    "company": "Notion",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 172
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/ramp",
-    "capture_date": "2026-11-23T09:10:07.650156+00:00",
-    "company": "Ramp",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 187
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/duolingo",
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Duolingo",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 54
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/cohere",
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Cohere",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 122
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/cohere",
-    "capture_date": "2026-11-25T09:00:33.410506+00:00",
-    "company": "Cohere",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 123
   }
 ]

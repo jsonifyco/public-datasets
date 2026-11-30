@@ -2,19 +2,53 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-2,362 Irish wine and spirits price observations from five retailers, collected 6–9 November 2026, with separate listed and promotional prices\.
+Irish wine and spirits catalogue prices with separate listed and promotional prices\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/irish-wine-and-spirits-prices-by-retailer-ece8b068e56b?action=get) — CSV or JSON · Email required
 
 - Refresh: On demand
 - Active pipeline version: 5
-- Last published: 2026-11-09T08:07:45.304456Z
+- Last published: 2026-11-30T11:23:07.632391Z
 
 ## The brief
 
-> I need this data: 2,362 Irish wine and spirits price observations from five retailers, collected 6–9 November 2026, with separate listed and promotional prices\.
+> I need this data: Irish wine and spirits catalogue prices with separate listed and promotional prices\.
 
 Summary from the public dataset description.
+
+## Clinks Irish drinks prices / prices
+
+473 total rows · 50 sampled · Output revision 1
+Published: 2026-11-30T11:23:07.632391Z · Producing pipeline version: 5
+
+[CSV sample](outputs/2691647d92db/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/2691647d92db/prices-fe81f9390ffe/sample.json) · [Schema](outputs/2691647d92db/prices-fe81f9390ffe/schema.json)
+
+| abv | brand | category | collected\_at | in\_stock | price\_eur | product\_name | product\_url |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13\.5 | Pepperbox | wine red | 2026\-11\-30T11:21:19\.035185\+00:00 | True | 15\.99 | Pepperbox Shiraz 75cl 13\.5% | [https://molloys\.ie/products/pepperbox\-shiraz\-75cl\-13\-5](<https://molloys.ie/products/pepperbox-shiraz-75cl-13-5>) |
+| 12\.5 | Wildflower | wine white | 2026\-11\-30T11:20:12\.786344\+00:00 | True | 14\.99 | Wildflower Sauvignon Blanc | [https://www\.obrienswine\.ie/products/wildflower\-sauvignon\-blanc](<https://www.obrienswine.ie/products/wildflower-sauvignon-blanc>) |
+| 11 | Mionetto | wine sparkling | 2026\-11\-30T11:20:46\.818688\+00:00 | True | 12\.5 | Mionetto Prosecco DOC Treviso 750ml | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/mionetto\-prosecco\-doc\-treviso\-750ml\-id\-100270760](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/mionetto-prosecco-doc-treviso-750ml-id-100270760>) |
+| 40 | Jameson | whiskey | 2026\-11\-30T11:21:20\.039965\+00:00 | True | 13\.4 | Jameson Irish Whiskey \(20 cl\) | [https://shop\.supervalu\.ie/sm/delivery/rsid/1733/product/jameson\-irish\-whiskey\-20\-cl\-id\-1012085000](<https://shop.supervalu.ie/sm/delivery/rsid/1733/product/jameson-irish-whiskey-20-cl-id-1012085000>) |
+| 13\.5 | Wildflower | wine red | 2026\-11\-30T11:20:12\.789579\+00:00 | True | 14\.99 | Wildflower Shiraz | [https://www\.obrienswine\.ie/products/wildflower\-syrah](<https://www.obrienswine.ie/products/wildflower-syrah>) |
+
+Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
+
+### Schema
+
+| Column | Type |
+| --- | --- |
+| abv | double precision |
+| brand | text |
+| category | text |
+| collected\_at | text |
+| in\_stock | boolean |
+| price\_eur | double precision |
+| product\_name | text |
+| product\_url | text |
+| promo\_price\_eur | double precision |
+| promo\_text | text |
+| retailer | text |
+| volume\_ml | double precision |
 
 ## Irish Wine and Spirits Prices by Retailer / prices
 

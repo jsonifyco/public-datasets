@@ -1,0 +1,86 @@
+[
+  {
+    "name": "cascais",
+    "type": "bigint"
+  },
+  {
+    "name": "detail_checks_attempted",
+    "type": "bigint"
+  },
+  {
+    "name": "detail_checks_unverified",
+    "type": "bigint"
+  },
+  {
+    "name": "lisboa",
+    "type": "bigint"
+  },
+  {
+    "name": "listings",
+    "type": "bigint"
+  },
+  {
+    "name": "new_to_sample",
+    "type": "bigint"
+  },
+  {
+    "name": "no_longer_shown",
+    "type": "bigint"
+  },
+  {
+    "name": "pages_requested",
+    "type": "bigint"
+  },
+  {
+    "name": "pages_verified",
+    "type": "bigint"
+  },
+  {
+    "name": "price_changes",
+    "type": "bigint"
+  },
+  {
+    "name": "price_cuts_shown",
+    "type": "bigint"
+  },
+  {
+    "name": "rate_limited_listing_checks",
+    "type": "bigint"
+  },
+  {
+    "name": "rate_limited_result_pages",
+    "type": "bigint"
+  },
+  {
+    "name": "result_card_only",
+    "type": "bigint"
+  },
+  {
+    "name": "sampling",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "unresolved_comparisons",
+    "type": "bigint"
+  },
+  {
+    "name": "unverified_result_urls",
+    "type": "text"
+  },
+  {
+    "name": "access_note",
+    "type": "text"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "note": "Idealista pages 1–3 per municipality; Sotheby's pages 1–4 per municipality; JLL national sale/resale pages 1–6 by descending price; Christie's first property result page filtered to sales.",
+    "topic": "Sampling"
+  },
+  {
+    "note": "New to sample does not prove a first listing date. No longer shown describes verified page or eligibility status and is not evidence of a sale. Unresolved comparisons are excluded from the no-longer-shown count.",
+    "topic": "Changes"
+  },
+  {
+    "note": "Live cards are identified separately if listing detail cannot be checked. Rate limits and page gaps are recorded in Coverage. Area basis differs across publishers.",
+    "topic": "Evidence"
+  },
+  {
+    "note": "Exact source and listing ID; no cross-agency property matching. No scheduled refresh.",
+    "topic": "Identity"
+  },
+  {
+    "note": "Baseline 7 November 2026; live observation dated 2026-11-30 in Lisbon time.",
+    "topic": "Dates"
+  },
+  {
+    "note": "Change equals current minus baseline asking price; percentage uses the baseline price. A directly verified change outside the sample can also appear as no longer shown. Compare asking prices, not completed transactions.",
+    "topic": "Price changes"
+  },
+  {
+    "note": "Public, logged-out residential sale listings individually asking at least EUR 1M in Lisboa and Cascais. The ranked-page sample is not exhaustive.",
+    "topic": "Scope"
+  }
+]

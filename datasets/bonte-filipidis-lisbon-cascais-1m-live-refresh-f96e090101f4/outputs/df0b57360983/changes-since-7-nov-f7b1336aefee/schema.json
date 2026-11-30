@@ -1,0 +1,58 @@
+[
+  {
+    "name": "baseline_date",
+    "type": "text"
+  },
+  {
+    "name": "change_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "change_pct",
+    "type": "double precision"
+  },
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "evidence",
+    "type": "text"
+  },
+  {
+    "name": "listing_id",
+    "type": "text"
+  },
+  {
+    "name": "municipality",
+    "type": "text"
+  },
+  {
+    "name": "new_asking_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "old_asking_price_eur",
+    "type": "integer"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "source_title",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  }
+]

@@ -1,0 +1,5 @@
+cascais,detail_checks_attempted,detail_checks_unverified,lisboa,listings,new_to_sample,no_longer_shown,pages_requested,pages_verified,price_changes,price_cuts_shown,rate_limited_listing_checks,rate_limited_result_pages,result_card_only,sampling,snapshot_date,source,source_url,unresolved_comparisons,unverified_result_urls,access_note
+90,211,0,90,180,31,31,6,6,12,5,,,0,3 result pages per municipality,2026-11-30,Idealista,https://www.idealista.pt,0,,HTTP 429 rate limiting occurred during the live refresh. All six result pages and all listing checks were ultimately verified. The exact number of affected pages or listings is unknown.
+43,77,0,29,72,7,3,8,8,2,0,0,0,0,4 result pages per municipality,2026-11-30,Sotheby's Portugal,https://www.sothebysrealtypt.com,0,,
+30,44,0,8,38,3,6,6,6,2,0,0,0,0,"6 national sale/resale pages, price descending",2026-11-30,JLL Portugal,https://properties.jll.pt,0,,
+4,12,0,4,8,8,4,1,1,0,0,0,0,0,"First properties results page, residential sale listings only",2026-11-30,Porta da Frente Christie's,https://www.portadafrente.com,0,,

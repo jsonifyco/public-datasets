@@ -7,8 +7,8 @@ Explore On3 college football NIL valuations and reported player deals, with play
 [Get the full dataset for free](https://www.jsonify.com/datasets/college-football-nil-valuations-and-deals-18d8ca344811?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 2
-- Last published: 2026-11-23T08:03:14.460107Z
+- Active pipeline version: 3
+- Last published: 2026-11-30T08:18:46.243959Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## College Football NIL Valuations and Deals / valuations
 
-200 total rows · 50 sampled · Output revision 4
-Published: 2026-11-23T08:03:14.460107Z · Producing pipeline version: 2
+300 total rows · 50 sampled · Output revision 5
+Published: 2026-11-30T08:18:46.243959Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/valuations-950174dc721f/sample.csv) · [JSON sample](outputs/760e3739ff27/valuations-950174dc721f/sample.json) · [Schema](outputs/760e3739ff27/valuations-950174dc721f/schema.json)
 
 | capture\_date | class | nil\_valuation\_usd | player | position | profile\_url | rank | school |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026\-11\-23 | RedShirt Junior | 2000000 | Nico Iamaleava | QB | [https://www\.on3\.com/rivals/nico\-iamaleava\-145284/nil/](<https://www.on3.com/rivals/nico-iamaleava-145284/nil/>) | 31 | UCLA |
+| 2026\-11\-30 | RedShirt Sophomore | 1000000 | Williams Nwaneri | EDGE | [https://www\.on3\.com/rivals/williams\-nwaneri\-147169/nil/](<https://www.on3.com/rivals/williams-nwaneri-147169/nil/>) | 91 | Nebraska |
 | 2026\-11\-22 | RedShirt Junior | 3000000 | Marcel Reed | QB | [https://www\.on3\.com/rivals/marcel\-reed\-82333/nil/](<https://www.on3.com/rivals/marcel-reed-82333/nil/>) | 15 | Texas A&amp;M |
 | 2026\-11\-23 | Senior | 1500000 | Trevor Goosby | OT | [https://www\.on3\.com/rivals/trevor\-goosby\-148200/nil/](<https://www.on3.com/rivals/trevor-goosby-148200/nil/>) | 62 | Texas |
 | 2026\-11\-22 | RedShirt Senior | 3000000 | Kevin Jennings | QB | [https://www\.on3\.com/rivals/kevin\-jennings\-149795/nil/](<https://www.on3.com/rivals/kevin-jennings-149795/nil/>) | 14 | SMU |
-| 2026\-11\-23 | RedShirt Senior | 1500000 | Ahmad Moten | DL | [https://www\.on3\.com/rivals/ahmad\-moten\-1882/nil/](<https://www.on3.com/rivals/ahmad-moten-1882/nil/>) | 53 | Miami |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## College Football NIL Valuations and Deals / deals
 
-195 total rows · 50 sampled · Output revision 4
-Published: 2026-11-23T08:03:14.460107Z · Producing pipeline version: 2
+295 total rows · 50 sampled · Output revision 5
+Published: 2026-11-30T08:18:46.243959Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/deals-146879387a6c/sample.csv) · [JSON sample](outputs/760e3739ff27/deals-146879387a6c/sample.json) · [Schema](outputs/760e3739ff27/deals-146879387a6c/schema.json)
 
 | brand | capture\_date | date\_basis | deal\_date | deal\_evidence | deal\_type | player | report\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Humann | 2026\-11\-30 | Report publication date | 2026\-10\-06 | Arch Manning and his mother, Ellen Manning \(Heidingsfelder\), starred in a new Humann commercial revealed Tuesday morning\. | Advertising campaign | Arch Manning | 2026\-10\-06 |
+| Dodge Ram Trucks | 2026\-11\-30 | Report publication date | 2026\-09\-12 | Colin Simmons signed an NIL deal with Dodge Ram Trucks, according to a release of a commercial on social media Saturday\. | Advertising campaign | Colin Simmons | 2026\-09\-12 |
 | Raising Cane's | 2026\-11\-23 | Report publication date | 2025\-06\-27 | Arch Manning and Garrett Nussmeier filmed a commercial as part of an NIL deal with Raising Cane's\. | Advertising campaign | Arch Manning | 2025\-06\-27 |
-| Rhoback | 2026\-11\-23 | Report publication date | 2024\-08\-20 | Ohio State safety Caleb Downs has become the latest name to ink a season\-long NIL partnership with Rhoback\. | Endorsement | Caleb Downs | 2024\-08\-20 |
-| Cheez\-It | 2026\-11\-23 | Report publication date | 2024\-12\-19 | South Carolina quarterback LaNorris Sellers and Illinois quarterback Luke Altmyer both inked NIL deals with Cheez\-It, the company announced\. Both players will take part in activations in the lead\-up to the Citrus Bowl | Advertising campaign | Luke Altmyer | 2024\-12\-19 |
-| Fiterman Sports | 2026\-11\-23 | Report publication date | 2026\-05\-20 | Texas RB Hollywood Smothers inks six\-figure NIL deal with Fiterman Sports | Endorsement | Hollywood Smothers | 2026\-05\-20 |
-| nail polish brand Sally Hansen | 2026\-11\-23 | Report publication date | 2025\-02\-10 | Alabama WR Ryan Williams inks NIL deal with nail polish brand Sally Hansen | Endorsement | Ryan Williams | 2025\-02\-10 |
+| Starbucks | 2026\-11\-30 | Report publication date | 2025\-09\-04 | Colorado QB Julian Lewis inks NIL deal with Starbucks | Endorsement | Julian Lewis | 2025\-09\-04 |
+| Beats by Dre | 2026\-11\-30 | Report publication date | 2025\-08\-19 | Beats by Dre announced that third class for 'Beats Elite' this morning, featuring some of the best players in the sport ahead of their upcoming seasons\. Alabama WR Ryan Williams, Ohio State S Caleb Downs, Michigan QB Bryce Underwood, Georgia RB Nate Frazie r, Texas LB Colin Simmons, Oregon QB Dante Moore, Florida QB DJ Lagway, Oklahoma QB John Mateer and South Carolina QB LaNorris Sellers are all part of this year's class\. | Advertising campaign | Caleb Downs | 2025\-08\-19 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -118,10 +118,14 @@ flowchart LR
 
 - 2026-11-22T09:34:31.671760Z: v1: Adds dated snapshots of On3 college football valuations and publicly reported player deals\. The workbook keeps estimated valuations and reported payments on separate sheets\.
 - 2026-11-22T10:43:56.252433Z: v2: Cleans athlete names and excludes recruit\-only deals\. Fills missing schools from public player profiles and normalizes explicitly reported USD payments\.
+- 2026-11-30T08:18:17.473866Z: v3: Read On3’s updated ranking layout while matching every printed rank to its player\.
 
 ## Recorded repairs
 
-No published records.
+- 2026-11-30T08:14:20.422303Z: no change
+- 2026-11-30T08:16:41.963953Z: no change
+- 2026-11-30T08:18:44.800513Z: repaired
+- 2026-11-30T08:19:24.302877Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/college-football-nil-valuations-and-deals-18d8ca344811?action=get) — CSV or JSON · Email required
 

@@ -8,7 +8,7 @@ Walmart\.com product\-page price observations for grocery and household staples,
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-11-29T09:03:01.568540Z
+- Last published: 2026-11-30T09:11:03.399363Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Walmart US staples price history / price\_history
 
-200 total rows · 50 sampled · Output revision 5
-Published: 2026-11-29T09:03:01.568540Z · Producing pipeline version: 1
+240 total rows · 50 sampled · Output revision 6
+Published: 2026-11-30T09:11:03.399363Z · Producing pipeline version: 1
 
 [CSV sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/schema.json)
 
 | brand | capture\_date | capture\_time | currency | current\_price | deal\_flag | fixed\_zip | fulfillment\_context |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Unbranded | 2026\-11\-28 | 2026\-11\-28T09:01:35\.283420Z | USD | 0\.2 | none shown | 95829 | \["Pickup, today at Sacramento Supercenter", "Delivery from store, today to Sacramento, 95829"\] |
+| Great Value | 2026\-11\-30 | 2026\-11\-30T09:09:54\.076046Z | USD | 1\.52 | none shown | 95829 | \["Pickup not available at Sacramento Gerber Rd Supercenter"\] |
 | Great Value | 2026\-11\-26 | 2026\-11\-26T08:19:43\.079564Z | USD | 0\.92 | none shown | 95829 | \["Pickup, tomorrow at Sacramento Supercenter", "Delivery from store, tomorrow to Sacramento, 95829"\] |
 | Quaker | 2026\-11\-26 | 2026\-11\-26T09:02:32\.523921Z | USD | 5\.5 | none shown | 95829 | \["Pickup, tomorrow at Sacramento Gerber Rd Supercenter", "Delivery from store, tomorrow to Sacramento, 95829"\] |
-| Clorox | 2026\-11\-28 | 2026\-11\-28T09:02:50\.516398Z | USD | 6\.26 | none shown | 95829 | \["Pickup, today at Sacramento Gerber Rd Supercenter", "Delivery from store, today to Sacramento, 95829", "Shipping, arrives by tomorrow to Sacramento, 95829"\] |
-| Great Value | 2026\-11\-26 | 2026\-11\-26T09:01:45\.497857Z | USD | 1\.52 | none shown | 95829 | \["Pickup not available at Sacramento Gerber Rd Supercenter"\] |
+| Charmin | 2026\-11\-30 | 2026\-11\-30T09:09:30\.277679Z | USD | 8\.76 | none shown | 95829 | \["Pickup not available at Sacramento Gerber Rd Supercenter"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Compare Google Shopping seller prices for 100 branded products across the UK, Germany and the US, with offer details and price trends\.
+Explore Google Shopping seller offers, product prices, and price trends across the United Kingdom, Germany, and the United States\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-11-28T03:00:31.881158Z
+- Last published: 2026-11-30T14:26:30.625483Z
 
 ## The brief
 
-> I need this data: Compare Google Shopping seller prices for 100 branded products across the UK, Germany and the US, with offer details and price trends\.
+> I need this data: Explore Google Shopping seller offers, product prices, and price trends across the United Kingdom, Germany, and the United States\.
 
 Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-24,841 total rows · 50 sampled · Output revision 9
-Published: 2026-11-28T03:00:31.881158Z · Producing pipeline version: 4
+30,663 total rows · 50 sampled · Output revision 10
+Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
@@ -60,18 +60,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-1,200 total rows · 50 sampled · Output revision 9
-Published: 2026-11-28T03:00:31.881158Z · Producing pipeline version: 4
+1,500 total rows · 50 sampled · Output revision 10
+Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
 | Category | Cheapest seller | Coverage status | Currency | GTIN | Lowest price change | Lowest price change % | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Toys | shop\.alex\-bikeshop\.de | partial | EUR | None | 44\.96 | 112\.43 | 42170 |
+| Coffee machines | None | not found | EUR | None | None | None | E950\-101 |
+| Tablets | None | found | USD | None | None | None | SM\-X510 |
 | Smartwatches | buybackworld store | partial | USD | None | 0 | 0 | 010\-02862\-10 |
 | Toys | Galeria | partial | EUR | None | \-12\.81 | \-22\.96 | 76427 |
-| Fragrance | parisgallery\.ae | found | EUR | 3614272865228 | 10\.41 | 11\.7 | None |
-| Tablets | None | found | GBP | None | None | None | A2993 |
-| Gaming | Microless\.com | partial | GBP | None | 0\.15 | 0\.06 | T300RS |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -108,18 +108,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-1,200 total rows · 50 sampled · Output revision 9
-Published: 2026-11-28T03:00:31.881158Z · Producing pipeline version: 4
+1,500 total rows · 50 sampled · Output revision 10
+Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
 | Category | Complete | Currency | GTIN | MPN | Market | Observed at | Offer count |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Beauty | True | USD | None | S9987/59 | United States | 2026\-11\-27T12:08:37\.625434\+00:00 | 0 |
+| Coffee machines | True | EUR | None | EC885\.M | Germany | 2026\-11\-30T08:06:45\.479910\+00:00 | 2 |
 | Coffee machines | True | USD | None | SES875BSS | United States | 2026\-11\-27T10:52:00\.914997\+00:00 | 3 |
 | Toys | False | GBP | None | 75377 | United Kingdom | 2026\-11\-28T00:16:55\.116131\+00:00 | 6 |
-| Coffee machines | True | USD | None | E950\-101 | United States | 2026\-11\-27T21:26:36\.346812\+00:00 | 0 |
-| Air fryers | False | EUR | None | AF300 | Germany | 2026\-11\-27T09:29:17\.848221\+00:00 | 6 |
+| Beauty | False | GBP | None | EH\-NA65 | United Kingdom | 2026\-11\-30T08:48:11\.010830\+00:00 | 0 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

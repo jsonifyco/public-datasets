@@ -13,7 +13,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [BLOXOME EU Building and Parcel Sample](datasets/bloxome-eu-building-and-parcel-sample-023cb9bef779/) | 400 | On demand | 2026-11-10T12:09:59.030747Z |
 | [Quiet Signal: Adaptive AI Radar](datasets/quiet-signal-adaptive-ai-radar-0350ad57cf5b/) | 13 | On demand | 2026-11-09T09:16:44.334767Z |
 | [Online Businesses for Sale](datasets/online-businesses-for-sale-058b5903d847/) | 214 | weekly | 2026-11-23T08:01:26.437325Z |
-| [Olive Young, YesStyle and Stylevana data: K\-beauty price dataset](datasets/k-beauty-daily-price-tracker-05b714f9dbe0/) | 169 | daily | 2026-11-29T09:08:49.673967Z |
+| [Olive Young, YesStyle and Stylevana data: K\-beauty price dataset](datasets/k-beauty-daily-price-tracker-05b714f9dbe0/) | 197 | daily | 2026-11-29T19:16:24.219512Z |
 | [Hacker News AI Story Tags](datasets/hacker-news-ai-067aaaf184ae/) | 30 | On demand | 2026-11-09T09:11:23.908539Z |
 | [Job Postings and Stated Salaries](datasets/job-postings-and-stated-salaries-09031248db8e/) | 454 | On demand | 2026-11-10T23:01:24.664973Z |
 | [Consumer AI Subscription Prices](datasets/consumer-ai-subscription-prices-0db1533e818f/) | 2,742 | On demand | 2026-11-09T06:36:42.884357Z |
@@ -25,7 +25,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Iberian Endurance Events](datasets/aurea77-iberian-endurance-events-15c76f799e90/) | 394 | On demand | 2026-11-11T20:40:20.829684Z |
 | [Marktplaats Car Dealers](datasets/marktplaats-car-dealers-16546ec450b2/) | 50 | weekly | 2026-11-23T07:02:30.734293Z |
 | [On3 college football NIL valuations and deals dataset](datasets/college-football-nil-valuations-and-deals-18d8ca344811/) | 395 | weekly | 2026-11-23T08:03:14.460107Z |
-| [Black Friday 2026: Google Shopping Prices by Seller](datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c/) | 27,241 | weekly | 2026-11-28T03:00:31.881158Z |
+| [Black Friday 2026: Google Shopping Prices by Seller](datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c/) | 27,241 | daily | 2026-11-28T03:00:31.881158Z |
 | [Companies Hiring at Scale in Poland \(50\+ Open Roles\)](datasets/companies-hiring-at-scale-in-poland-50-open-roles-1be11bee1c95/) | 96 | On demand | 2026-11-16T09:36:41.296141Z |
 | [Short\-Drama Shows Dataset](datasets/shows-1e20d1ec8107/) | 25,079 | On demand | 2026-11-02T11:11:52.020991Z |
 | [NFL player stats: 2026 advanced stats dataset \(EPA, CPOE, target share\)](datasets/nfl-2026-weekly-advanced-player-stats-1e767e6ecbc2/) | 1,118 | weekly | 2026-11-24T10:00:34.106723Z |
@@ -138,6 +138,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [US Data Centers: Virginia, Texas, Arizona, Georgia and Ohio](datasets/us-data-centers-five-state-sample-dfb1295a7834/) | 125 | weekly | 2026-11-23T09:20:50.205954Z |
 | [Calven Competitor Watch](datasets/calven-competitor-watch-dfd2d8d7f7fc/) | 27 | On demand | 2026-10-14T14:39:43.933603Z |
 | [Building Permit Data: Eight US Cities](datasets/us-building-permits-e1c447fbcc9c/) | 37,100 | weekly | 2026-11-26T06:26:10.662937Z |
+| [Amazon\.eg and Noon Egypt price comparison dataset](datasets/amazon-egypt-vs-noon-egypt-daily-prices-e1cc059a7f38/) | 88 | daily | 2026-11-29T22:21:12.187010Z |
 | [Agent Framework Releases](datasets/agent-framework-releases-e3721e6bea8a/) | 30 | On demand | 2026-10-14T12:00:31.586928Z |
 | [Texas insurance receiverships and insolvencies: TDI and TPCIGA data](datasets/texas-insurance-company-receiverships-e519ee9a85b0/) | 702 | weekly | 2026-11-23T08:02:58.683804Z |
 | [Leather Backpack Prices: Gusti Leder and Amazon](datasets/leather-backpack-prices-gusti-leder-shop-vs-amazon-de-fr-it-e57e10e2e1b5/) | 56 | On demand | 2026-11-09T08:13:10.547866Z |

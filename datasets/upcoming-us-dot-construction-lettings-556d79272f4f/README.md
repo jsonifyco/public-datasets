@@ -2,7 +2,7 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-A table of advertised highway construction contracts from state DOTs, with letting dates, project details, estimates where published, and links to notices\.
+DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/upcoming-us-dot-construction-lettings-556d79272f4f?action=get) — CSV or JSON · Email required
 
@@ -12,7 +12,7 @@ A table of advertised highway construction contracts from state DOTs, with letti
 
 ## The brief
 
-> I need this data: A table of advertised highway construction contracts from state DOTs, with letting dates, project details, estimates where published, and links to notices\.
+> I need this data: DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
 
 Summary from the public dataset description.
 

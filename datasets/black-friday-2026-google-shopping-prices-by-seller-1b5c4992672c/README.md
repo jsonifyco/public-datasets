@@ -6,7 +6,7 @@ Compare Google Shopping seller prices for 100 branded products across the UK, Ge
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c?action=get) — CSV or JSON · Email required
 
-- Refresh: weekly
+- Refresh: daily
 - Active pipeline version: 4
 - Last published: 2026-11-28T03:00:31.881158Z
 

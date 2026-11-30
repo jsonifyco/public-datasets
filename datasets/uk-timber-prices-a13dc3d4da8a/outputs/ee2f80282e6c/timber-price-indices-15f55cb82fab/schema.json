@@ -1,0 +1,50 @@
+[
+  {
+    "name": "base",
+    "type": "text"
+  },
+  {
+    "name": "frequency",
+    "type": "text"
+  },
+  {
+    "name": "geography",
+    "type": "text"
+  },
+  {
+    "name": "index_name",
+    "type": "text"
+  },
+  {
+    "name": "period",
+    "type": "text"
+  },
+  {
+    "name": "publisher",
+    "type": "text"
+  },
+  {
+    "name": "quality_rating",
+    "type": "text"
+  },
+  {
+    "name": "release_url",
+    "type": "text"
+  },
+  {
+    "name": "series_code",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "value",
+    "type": "double precision"
+  }
+]

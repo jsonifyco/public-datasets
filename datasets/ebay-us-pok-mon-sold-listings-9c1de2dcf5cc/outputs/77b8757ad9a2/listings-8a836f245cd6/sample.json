@@ -353,6 +353,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-11-30T09:01:12.087150+00:00",
+    "card": "Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/DCwAAeSwJUpq-w1s/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/DCwAAeSwJUpq-w1s/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/327459590032",
+    "listing_format": "buy it now",
+    "listing_title": "Pokémon Company Arceus VSTAR GG70/GG70 Crown Zenith Galarian Gallery Holo",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-11-30T09:01:12.087150+00:00|Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw|327459590032",
+    "search_query": "Arceus VSTAR GG70/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 16.03,
+    "shipping_text": "$16.03",
+    "sold_date": "2026-11-16",
+    "sold_price": 65.48
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-22T09:00:16.283481+00:00",
     "card": "Charizard Base Set Unlimited 4/102 | raw",
     "condition": "Pre-Owned",
@@ -1076,27 +1098,5 @@
     "shipping_text": "$11.99",
     "sold_date": "2026-11-18",
     "sold_price": 689.99
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-11-23T09:00:30.057543+00:00",
-    "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/ixsAAeSwGstq6q9z/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/ixsAAeSwGstq6q9z/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/206674182398",
-    "listing_format": "best offer accepted",
-    "listing_title": "Pokemon 2021 Fusion Strike Espeon VMAX 270/264 Secret Rare Alt Art Holo PSA 10",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-11-23T09:00:30.057543+00:00|Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10|206674182398",
-    "search_query": "Espeon VMAX 270/264 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.49,
-    "shipping_text": "$5.49",
-    "sold_date": "2026-11-07",
-    "sold_price": 620
   }
 ]

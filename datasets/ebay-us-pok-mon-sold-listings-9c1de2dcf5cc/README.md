@@ -8,7 +8,7 @@ eBay US sold listings for Pokémon cards, with displayed sold price, shipping, s
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-11-29T09:05:36.598538Z
+- Last published: 2026-11-30T09:12:55.211422Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-13,050 total rows · 50 sampled · Output revision 17
-Published: 2026-11-29T09:05:36.598538Z · Producing pipeline version: 3
+13,933 total rows · 50 sampled · Output revision 18
+Published: 2026-11-30T09:12:55.211422Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
@@ -58,8 +58,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-300 total rows · 50 sampled · Output revision 17
-Published: 2026-11-29T09:05:36.598538Z · Producing pipeline version: 3
+320 total rows · 50 sampled · Output revision 18
+Published: 2026-11-30T09:12:55.211422Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 

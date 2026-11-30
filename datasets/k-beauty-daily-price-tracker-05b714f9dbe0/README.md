@@ -8,7 +8,7 @@ K\-beauty product price observations from public product pages on Olive Young Gl
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-11-29T19:16:24.219512Z
+- Last published: 2026-11-30T09:19:38.018650Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## K\-beauty Daily Price History / prices
 
-197 total rows · 50 sampled · Output revision 12
-Published: 2026-11-29T19:16:24.219512Z · Producing pipeline version: 4
+237 total rows · 50 sampled · Output revision 13
+Published: 2026-11-30T09:19:38.018650Z · Producing pipeline version: 4
 
 [CSV sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.json) · [Schema](outputs/36aefab1c219/prices-fe81f9390ffe/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-11-29T19:16:24.219512Z · Producing pipeline version: 4
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14 | COSRX | 2026\-11\-22 | 2026\-11\-22T09:02:28\+00:00 | USD | 18\.8 | True | 22 |
 | 30 | Beauty of Joseon | 2026\-11\-22 | 2026\-11\-22T09:01:59\+00:00 | USD | 12\.6 | True | 18 |
+| None | Skin1004 | 2026\-11\-30 | 2026\-11\-30T09:15:21\+00:00 | USD | 15 | True | 22 |
+| 28 | Torriden | 2026\-11\-30 | 2026\-11\-30T09:14:29\+00:00 | USD | 18\.52 | True | 26 |
 | 50 | Beauty of Joseon | 2026\-11\-29 | 2026\-11\-29T19:13:28\+00:00 | USD | 9 | True | 18 |
-| None | Anua | 2026\-11\-21 | 2026\-11\-21T21:10:36\+00:00 | USD | 17 | True | 20 |
-| 30 | Beauty of Joseon | 2026\-11\-22 | 2026\-11\-22T09:02:02\+00:00 | USD | 11\.9 | True | 17 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

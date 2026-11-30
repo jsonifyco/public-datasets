@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
+A table of advertised highway construction contracts from state DOTs, with letting dates, project details, estimates where published, and links to notices\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/upcoming-us-dot-construction-lettings-556d79272f4f?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-23T07:04:45.492471Z
+- Last published: 2026-11-30T07:05:04.486014Z
 
 ## The brief
 
-> I need this data: DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
+> I need this data: A table of advertised highway construction contracts from state DOTs, with letting dates, project details, estimates where published, and links to notices\.
 
 Summary from the public dataset description.
 
 ## Upcoming DOT construction lettings / lettings
 
-229 total rows · 50 sampled · Output revision 5
-Published: 2026-11-23T07:04:45.492471Z · Producing pipeline version: 2
+235 total rows · 50 sampled · Output revision 6
+Published: 2026-11-30T07:05:04.486014Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.csv) · [JSON sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.json) · [Schema](outputs/c1a683da98b9/lettings-33ae7094861a/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-11-23T07:04:45.492471Z · Producing pipeline version: 2
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | None | 10171 | Gregory, Tripp | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | None | None | None | 2026\-11\-18 |
 | None | T1950 | POLK | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | 01 | None | None | 2026\-11\-18 |
-| None | 263095 | Shelby County | FINCHVILLE RD \(KY\-148\) \(MP 8\.697\) FROM BRASHEARS CREEK; EXTENDING EASTERLY TO MT EDEN RD \(MP 13\.870\), A DISTANCE OF 5\.17 MILES\. ASPHALT RESURFACING\. | None | None | None | 2026\-11\-23 |
+| None | 262259 | LOGAN COUNTY | FD05 071 0068 014\-016 : BOWLING GREEN ROAD \(US 68\) \(MP 14\.095\) BEGIN AT US 68X/US 79 EXTENDING EAST TO 37 FEET EAST OF CORNERSTONE PL/OAK HILL ROAD \(MP 15\.380\), A DISTANCE OF 1\.28 MILES\. PAVEMENT \(WITH ALTERNATES\)\. | None | None | None | 2026\-11\-23 |
+| 2026\-12\-15 | 22756 | Idaho &amp; Adams County | FY27 D2 BRIDGE REPAIRS | 2 | None | None | 2026\-11\-18 |
 | None | 9973 | Jackson | Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | None | None | None | 2026\-11\-18 |
-| 2026\-12\-09 | B\-45608\-A | Madison | SCOUR PROTECTION | Greenfield District | None | None | 2026\-11\-18 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

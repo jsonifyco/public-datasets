@@ -8,7 +8,7 @@ Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H P
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-11-29T09:04:37.731709Z
+- Last published: 2026-11-30T09:04:51.206600Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Large HDD price history / prices
 
-519 total rows · 50 sampled · Output revision 3
-Published: 2026-11-29T09:04:37.731709Z · Producing pipeline version: 2
+712 total rows · 50 sampled · Output revision 4
+Published: 2026-11-30T09:04:51.206600Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5d1f9ae99878/prices-fe81f9390ffe/schema.json)
 
 | capture\_time | retailer | country | currency | brand | model | product\_line | capacity\_tb |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026\-11\-28T08:37:43\.586660\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
+| 2026\-11\-30T09:01:18\.500693\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
 | 2026\-11\-28T09:01:34\.414850\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
 | 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
 | 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
-| 2026\-11\-28T09:01:34\.414850\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

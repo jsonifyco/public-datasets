@@ -8,7 +8,7 @@ Netflix, Disney\+, Max, Apple TV\+ and more: streaming plan prices by country fr
 
 - Refresh: weekly
 - Active pipeline version: 39
-- Last published: 2026-11-25T08:37:16.343605Z
+- Last published: 2026-11-30T20:48:40.076736Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Streaming subscription prices / prices
 
-7,088 total rows · 47 sampled · Output revision 40
-Published: 2026-11-25T08:37:16.343605Z · Producing pipeline version: 39
+7,111 total rows · 47 sampled · Output revision 41
+Published: 2026-11-30T20:48:40.076736Z · Producing pipeline version: 39
 
 [CSV sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.json) · [Schema](outputs/eb6e054729e9/prices-fe81f9390ffe/schema.json)
 
@@ -150,6 +150,9 @@ flowchart LR
 - 2026-11-23T13:47:31.353959Z: repaired
 - 2026-11-23T16:44:51.541677Z: no change
 - 2026-11-23T16:45:30.637503Z: repaired
+- 2026-11-30T09:45:55.034040Z: no change
+- 2026-11-30T09:46:09.141997Z: repaired
+- 2026-11-30T20:49:23.010604Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/streaming-subscription-prices-by-country-5b733a529030?action=get) — CSV or JSON · Email required
 

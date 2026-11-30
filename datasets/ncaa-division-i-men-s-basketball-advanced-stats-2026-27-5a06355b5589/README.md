@@ -8,7 +8,7 @@ NCAA Division I men's basketball team stats from Bart Torvik, including T\-Rank 
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-11-29T10:01:12.368559Z
+- Last published: 2026-11-30T10:01:23.103529Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## NCAA Division I Men's Basketball Advanced Stats 2026–27 / team\_captures
 
-5,475 total rows · 50 sampled · Output revision 15
-Published: 2026-11-29T10:01:12.368559Z · Producing pipeline version: 1
+5,840 total rows · 50 sampled · Output revision 16
+Published: 2026-11-30T10:01:23.103529Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.csv) · [JSON sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.json) · [Schema](outputs/3c02706620bf/team-captures-b62e049933b3/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-11-29T10:01:12.368559Z · Producing pipeline version: 1
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 107\.98036752839172 | 106\.2474821220303 | 69\.83531293476553 | 0\.45362104028085765 | 2026\-11\-21 | 2026\-11\-21T10:00:11\.249744\+00:00 | UAC | 55\.6 |
 | 114\.49907015604342 | 98\.77963065652322 | 69\.30122008370327 | 0\.1546918987568584 | 2026\-11\-27 | 2026\-11\-27T10:01:02\.627765\+00:00 | AE | 51\.7 |
+| 93\.90354429267866 | 115\.80079203651329 | 69\.51909085039209 | 0\.9176197715122041 | 2026\-11\-30 | 2026\-11\-30T10:01:07\.520637\+00:00 | SEC | 45\.8 |
 | 105\.19256583056404 | 109\.22031061595314 | 68\.01283959545437 | 0\.6063763811151638 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.869200\+00:00 | MVC | 46\.3 |
 | 111\.26740497010407 | 102\.64016261779446 | 70\.00356752742115 | 0\.28330402489380985 | 2026\-11\-26 | 2026\-11\-26T10:01:02\.939566\+00:00 | Metro | 52\.3 |
-| 103\.86578521327978 | 105\.25776202081352 | 66\.48732025070485 | 0\.538199371507846 | 2026\-11\-29 | 2026\-11\-29T10:01:03\.718074\+00:00 | B12 | 51\.9 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -7,8 +7,8 @@ Console price observations with condition, sale status, model\-matching details,
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 6
-- Last published: 2026-11-23T10:12:53.811498Z
+- Active pipeline version: 7
+- Last published: 2026-11-30T09:48:16.490150Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## European console resale prices / prices
 
-690 total rows · 50 sampled · Output revision 5
-Published: 2026-11-23T10:12:53.811498Z · Producing pipeline version: 6
+788 total rows · 50 sampled · Output revision 6
+Published: 2026-11-30T09:48:16.490150Z · Producing pipeline version: 7
 
 [CSV sample](outputs/100624b69213/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/100624b69213/prices-fe81f9390ffe/sample.json) · [Schema](outputs/100624b69213/prices-fe81f9390ffe/schema.json)
 
@@ -101,6 +101,7 @@ flowchart LR
 - 2026-11-09T13:46:54.327557Z: v4: Other markets can now update when Back Market Germany has no verified PS5 offer\. Germany is shown explicitly as unavailable, without a price or comparison eligibility\.
 - 2026-11-16T09:45:58.715209Z: v5: Mark missing PS5 prices from Back Market Spain, France, Italy, the Netherlands and Portugal explicitly unavailable, alongside Germany, so other markets can update\.
 - 2026-11-23T09:46:01.174735Z: v6: Restored Wallapop PS5 discovery and Amazon console buying options for each country, including prices that were previously missed\.
+- 2026-11-30T09:39:07.666905Z: v7: Dutch console searches prioritize advertised asking prices and verify them on the individual listing\.
 
 ## Recorded repairs
 
@@ -119,6 +120,9 @@ flowchart LR
 - 2026-11-23T09:49:20.838919Z: repaired
 - 2026-11-23T09:49:26.094597Z: repaired
 - 2026-11-23T10:23:17.692216Z: repaired
+- 2026-11-30T09:22:41.484164Z: no change
+- 2026-11-30T09:39:30.047596Z: repaired
+- 2026-11-30T09:48:49.155636Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 

@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Indian buyback notices, approval evidence, closing\-price observations and price\-only returns\. The published table contains 40 buyback notices\.
+Indian buyback notices, approval evidence, closing\-price observations and price\-only returns\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/indian-buybacks-and-share-price-returns-b5cc3468e4a1?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-11-23T08:24:23.317895Z
+- Last published: 2026-11-30T08:10:01.876826Z
 
 ## The brief
 
-> I need this data: Indian buyback notices, approval evidence, closing\-price observations and price\-only returns\. The published table contains 40 buyback notices\.
+> I need this data: Indian buyback notices, approval evidence, closing\-price observations and price\-only returns\.
 
 Summary from the public dataset description.
 
 ## Indian buybacks and share\-price returns / buybacks
 
-40 total rows · 10 sampled · Output revision 4
-Published: 2026-11-23T08:24:23.317895Z · Producing pipeline version: 4
+42 total rows · 10 sampled · Output revision 5
+Published: 2026-11-30T08:10:01.876826Z · Producing pipeline version: 4
 
 [CSV sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.csv) · [JSON sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.json) · [Schema](outputs/9c4054b2382e/buybacks-fa1bd4b88902/schema.json)
 
 | notice\_key | company\_name | nse\_symbol | isin | intimation\_date | meeting\_date | intimation\_filing\_url | notice\_description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JYOTHYLAB\|2026\-11\-04 | Jyothy Labs Limited | JYOTHYLAB | INE668F01031 | 2026\-10\-30 | 2026\-11\-04 | [https://nsearchives\.nseindia\.in/corporate/JYOTHYLAB\_30102026165029\_SE\_Intimation30102026\.pdf](<https://nsearchives.nseindia.in/corporate/JYOTHYLAB_30102026165029_SE_Intimation30102026.pdf>) | In continuation to our letter dated October 13, 2026 we wish to informyou that the Board of Directors of Jyothy Labs Limited \(the Company\), at its meeting scheduledto be held on Wednesday, November 4, 2026, may, in addition to the matters intimated earlier,also consider and approve a proposal for buyback of fully paid\-up equity shares of theCompany and the matters incidental thereto\. |
+| GESHIP\|2026\-08\-27 | The Great Eastern Shipping Company Limited | GESHIP | INE017A01032 | 2026\-08\-24 | 2026\-08\-27 | [https://nsearchives\.nseindia\.in/corporate/GESHIP\_24082026160830\_Boardintimation\.pdf](<https://nsearchives.nseindia.in/corporate/GESHIP_24082026160830_Boardintimation.pdf>) | To consider a proposal for buyback for equity shares |
 | BALMLAWRIE\|2026\-05\-15 | Balmer Lawrie &amp; Company Limited | BALMLAWRIE | INE164A01016 | 2026\-05\-05 | 2026\-05\-15 | [https://nsearchives\.nseindia\.in/corporate/BALMLAWRIE\_05052026202332\_SignedSE05052026\.pdf](<https://nsearchives.nseindia.in/corporate/BALMLAWRIE_05052026202332_SignedSE05052026.pdf>) | Intimation of Board Meeting inter\-alia, for:i\. Consideration of Audited Financial Results \(both Standalone and Consolidated\) for the Fourth Quarter and Financial Year ended on 31st March, 2026;ii\. Recommendation of Final Dividend, if any, on the Equity Shares of the Company for the Financial Year ended on 31st March, 2026;iii\. Analysis/Deliberation regarding Buy back of shares, Issue of Bonus Shares and Splitting of Shares in light of evaluation of Consolidated Guidelines on general principles and mechanism for Capital Restructuring of CPSEs issued by Ministry of Finance, Department of Investment &amp; Public Asset Management \(DIPAM\) |
-| TIPSMUSIC\|2026\-07\-22 | Tips Music Limited | TIPSMUSIC | INE716B01029 | 2026\-07\-17 | 2026\-07\-22 | [https://nsearchives\.nseindia\.in/corporate/TIPSINDLTD\_17072026174050\_TIPSMUSICBMIntimationP\.pdf](<https://nsearchives.nseindia.in/corporate/TIPSINDLTD_17072026174050_TIPSMUSICBMIntimationP.pdf>) | To consider buyback for equity shares |
-| JMA\|2026\-11\-12 | Jullundur Motor Agency \(Delhi\) Limited | JMA | INE412C01015 | 2026\-11\-06 | 2026\-11\-12 | [https://nsearchives\.nseindia\.in/corporate/JMA\_06112026162934\_JMA\_IntimationOfBM\_12112026\.pdf](<https://nsearchives.nseindia.in/corporate/JMA_06112026162934_JMA_IntimationOfBM_12112026.pdf>) | To consider buyback for equity shares |
-| RESPONIND\|2026\-08\-14 | Responsive Industries Limited | RESPONIND | INE688D01026 | 2026\-08\-08 | 2026\-08\-14 | [https://nsearchives\.nseindia\.in/corporate/RESPONIND\_08082026162925\_SE\_BMupdate\_07082026\_RIL\.pdf](<https://nsearchives.nseindia.in/corporate/RESPONIND_08082026162925_SE_BMupdate_07082026_RIL.pdf>) | To consider buyback for equity shares and other business matters |
+| GLOBAL\|2026\-09\-24 | Global Education Limited | GLOBAL | INE291W01011 | 2026\-09\-19 | 2026\-09\-24 | [https://nsearchives\.nseindia\.in/corporate/GLOBAL\_19092026160816\_GELIntimation\_of\_BM\.pdf](<https://nsearchives.nseindia.in/corporate/GLOBAL_19092026160816_GELIntimation_of_BM.pdf>) | To consider buyback for equity shares and other business matters |
+| GARFIBRES\|2026\-05\-08 | Garware Technical Fibres Limited | GARFIBRES | INE276A01018 | 2026\-05\-05 | 2026\-05\-08 | [https://nsearchives\.nseindia\.in/corporate/GARFIBRES\_05052026165337\_PriorIntimationOfBoardMeeting05052026\.pdf](<https://nsearchives.nseindia.in/corporate/GARFIBRES_05052026165337_PriorIntimationOfBoardMeeting05052026.pdf>) | The meeting of the Board of Directors of the Company is scheduled to be held on Friday, 08th May, 2026, inter alia, to consider and approve a proposal for buyback of the equity shares of the Company, having a face value of INR 10/\- each, and matters incidental and ancillary thereto\. |
+| SUKHJITS\|2026\-11\-20 | Sukhjit Starch &amp; Chemicals Limited | SUKHJITS | INE450E01011 | 2026\-11\-12 | 2026\-11\-20 | [https://nsearchives\.nseindia\.in/corporate/SUKHJIT1944\_12112026121157\_INTIMATION\_OF\_BOARD\_MEETING\_FOR\_BUYBACK\.pdf](<https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12112026121157_INTIMATION_OF_BOARD_MEETING_FOR_BUYBACK.pdf>) | Sukhjit Starch &amp; Chemicals Ltd\- has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 20/11/2026, inter alia, to consider and approve the proposal for Buyback of the equity shares of the Company having face value of Rs\. 5 each\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

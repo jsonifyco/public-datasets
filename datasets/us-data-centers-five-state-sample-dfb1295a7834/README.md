@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-125 US data center facility and campus listings from Datacenters\.com, with source\-linked locations and directory\-reported capacity and dates where available\.
+US data center facility and campus listings from Datacenters\.com, with source\-linked locations and directory\-reported capacity and dates where available\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-data-centers-five-state-sample-dfb1295a7834?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 11
-- Last published: 2026-11-23T09:20:50.205954Z
+- Last published: 2026-11-30T08:35:50.821641Z
 
 ## The brief
 
-> I need this data: 125 US data center facility and campus listings from Datacenters\.com, with source\-linked locations and directory\-reported capacity and dates where available\.
+> I need this data: US data center facility and campus listings from Datacenters\.com, with source\-linked locations and directory\-reported capacity and dates where available\.
 
 Summary from the public dataset description.
 
 ## US Data Centers • Five\-State Sample / facilities
 
-125 total rows · 50 sampled · Output revision 8
-Published: 2026-11-23T09:20:50.205954Z · Producing pipeline version: 11
+125 total rows · 50 sampled · Output revision 9
+Published: 2026-11-30T08:35:50.821641Z · Producing pipeline version: 11
 
 [CSV sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.csv) · [JSON sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.json) · [Schema](outputs/128b421e373a/facilities-3c5ca5554a2f/schema.json)
 
 | capacity\_scope | checked\_at | city | directory\_power\_capacity\_mw | facility\_name | opened\_or\_announced\_year | operator | power\_capacity\_mw |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| not shown: no supported total power capacity on the directory page | 2026\-11\-23T08:21:37\.715514\+00:00 | Columbus | None | COL3 Columbus Data Center | None | Cologix | None |
-| facility: The CIN5 data center has access to 14\.0 MW of power\. The page does not attribute that figure to the site's build\-to\-suit options\. | 2026\-11\-23T08:21:46\.131873\+00:00 | Lebanon | 14 | CIN5 Cincinnati North Cincinnati Data Center | None | CyrusOne | 14 |
-| facility: 24 MW is the available power at the Texas 1 Data Center, not a total for the Data Ranch campus\. | 2026\-11\-23T08:21:55\.921086\+00:00 | Austin | 24 | Texas 1 Data Center | None | Switch Data Centers | 24 |
-| campus: The three\-building IAD1 Sterling Data Center Campus has access to 47\.0 MW of power\. | 2026\-11\-23T08:22:30\.141951\+00:00 | Sterling | 47 | IAD1 Sterling Data Center Campus | None | Csquare | 47 |
-| planned total: The description presents 120 MW as the planned capacity of the new ASH1 facility, while the summary lists the same figure as available power\. | 2026\-11\-23T08:22:17\.268905\+00:00 | Ashburn | 120 | ASH1 Ashburn Data Center | None | Cologix | 120 |
+| source conflict: campus: The 10\.0 MW figure describes power access for the 351,000\-square\-foot Cleveland data center campus\. The power section reports more than 10 MW of utility power for the same site\. Source quotation: It has access to 10\.0 MW of power\. \| The Illuminating Company \(a FirstEnergy Company\) provides the Cleveland data center with more than 10 MWs of redundant, reliable and affordable power \(average annual costs per kWh of less than $0\.06\) from diverse substations\.\. Facility capacity withheld pending corroboration\. | 2026\-11\-30T08:18:10\.633424\+00:00 | Cleveland | 10 | Cleveland Data Center | None | H5 Data Centers | None |
+| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:17:54\.927349\+00:00 | Atlanta | None | Atlanta Data Center | None | DSM | None |
+| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:18:43\.960111\+00:00 | Ashburn | None | 20945 Loudoun County Pkwy | None | Amazon AWS | None |
+| facility: The Equinix AT1 Atlanta IBX Data Center has access to 4\.0 MW of power\. | 2026\-11\-30T08:17:50\.831118\+00:00 | Atlanta | 4 | AT1 Atlanta IBX Data Center | None | Equinix | 4 |
+| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:17:43\.105707\+00:00 | Phoenix | None | Phoenix 2 Data Center | None | Lumen | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

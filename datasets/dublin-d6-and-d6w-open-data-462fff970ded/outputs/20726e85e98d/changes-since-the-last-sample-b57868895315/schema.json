@@ -1,0 +1,38 @@
+[
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "worksheet",
+    "type": "text"
+  },
+  {
+    "name": "record_key",
+    "type": "text"
+  },
+  {
+    "name": "record_label",
+    "type": "text"
+  },
+  {
+    "name": "changed_fields",
+    "type": "text"
+  },
+  {
+    "name": "old_values",
+    "type": "text"
+  },
+  {
+    "name": "new_values",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "comparison_scope",
+    "type": "text"
+  }
+]

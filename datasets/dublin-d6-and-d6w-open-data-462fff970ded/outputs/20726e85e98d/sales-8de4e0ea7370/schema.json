@@ -105,7 +105,7 @@
   },
   {
     "name": "price_eur",
-    "type": "integer"
+    "type": "double precision"
   },
   {
     "name": "property_condition",

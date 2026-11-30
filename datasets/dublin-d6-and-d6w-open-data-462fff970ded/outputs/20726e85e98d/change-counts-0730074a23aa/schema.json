@@ -1,0 +1,14 @@
+[
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "record_count",
+    "type": "bigint"
+  },
+  {
+    "name": "scope",
+    "type": "text"
+  }
+]

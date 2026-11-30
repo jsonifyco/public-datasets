@@ -1,0 +1,22 @@
+[
+  {
+    "change_type": "Changed",
+    "record_count": 1,
+    "scope": "All seven worksheets; sales rotated out are separate."
+  },
+  {
+    "change_type": "New",
+    "record_count": 2885,
+    "scope": "All seven worksheets; sales rotated out are separate."
+  },
+  {
+    "change_type": "No longer present",
+    "record_count": 2808,
+    "scope": "All seven worksheets; sales rotated out are separate."
+  },
+  {
+    "change_type": "Rotated out of sale sample",
+    "record_count": 9,
+    "scope": "All seven worksheets; sales rotated out are separate."
+  }
+]

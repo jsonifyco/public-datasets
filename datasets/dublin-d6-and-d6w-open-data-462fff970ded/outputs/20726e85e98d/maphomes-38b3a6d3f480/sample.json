@@ -1,5 +1,23 @@
 [
   {
+    "address": "140 CORRIB RD, TERENURE, DUBLIN 6W",
+    "latitude": 53.31324217239778,
+    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
+    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
+    "longitude": -6.288391221230519,
+    "sale_id": "sale:5b304f2138526829",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "53 NORTHBROOK AVE, RANELAGH, DUBLIN 6",
+    "latitude": 53.3272294050072,
+    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
+    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
+    "longitude": -6.253101914012445,
+    "sale_id": "sale:5823c8e96a9a8e19",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
     "address": "1 COWPER RD, RATHMINES, DUBLIN 6",
     "latitude": 53.31540161033141,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
@@ -9,17 +27,26 @@
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
   {
-    "address": "109 HAROLDS CROSS COTTAGES, HAROLDS CROSS, DUBLIN 6",
-    "latitude": 53.32808243781118,
+    "address": "19 ATHLUMNEY VILLAS, RANELAGH, DUBLIN",
+    "latitude": 53.32932792610326,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
     "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.274927688333931,
-    "sale_id": "sale:cbf4ba6105e7235f",
+    "longitude": -6.261210006086901,
+    "sale_id": "sale:e0c7cd13d3cfef7e",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "104 SANDFORD RD, RANELAGH, DUBLIN 6",
+    "latitude": 53.32077270128209,
+    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
+    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
+    "longitude": -6.244702692214847,
+    "sale_id": "sale:ee2375a4b4ece2e2",
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
   {
     "address": "30 ANNESLEY PARK, RANELAGH, DUBLIN 6",
-    "latitude": 53.31959704392352,
+    "latitude": 53.319597043923515,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
     "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
     "longitude": -6.256261780535251,
@@ -27,26 +54,8 @@
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
   {
-    "address": "12 TUDOR RD, RATHMINES, DUBLIN 6",
-    "latitude": 53.31704342236232,
-    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
-    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.253159369613501,
-    "sale_id": "sale:e757ff9fd20eaad1",
-    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
-  },
-  {
-    "address": "29 TERENURE ROAD EAST, RATHGAR, DUBLIN 6",
-    "latitude": 53.31119533020577,
-    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
-    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.276112725494448,
-    "sale_id": "sale:bb7fdd84779d14c3",
-    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
-  },
-  {
     "address": "30 CHARLESTON AVE, RANELAGH, DUBLIN 6",
-    "latitude": 53.32309726745611,
+    "latitude": 53.323097267456106,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
     "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
     "longitude": -6.258177483522646,
@@ -54,20 +63,11 @@
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
   {
-    "address": "71 BRIGHTON SQ, RATHGAR, DUBLIN 6",
-    "latitude": 53.31434077046693,
-    "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
-    "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.280249113770252,
-    "sale_id": "sale:e946ea8692ae039a",
-    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
-  },
-  {
     "address": "8 BESSBOROUGH PARADE, DUBLIN 6, DUBLIN",
-    "latitude": 53.32786849005372,
+    "latitude": 53.327868490053724,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
     "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.262633497361564,
+    "longitude": -6.2626334973615645,
     "sale_id": "sale:b203572f4994e517",
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
@@ -81,12 +81,12 @@
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   },
   {
-    "address": "11 CHARLEVILLE RD, RATHMINES, DUBLIN 6",
-    "latitude": 53.32254390136822,
+    "address": "35 GREENMOUNT RD, TERENURE",
+    "latitude": 53.310203918982616,
     "licence": "PSRA reuse conditions (free reuse with attribution and restrictions; not CC BY)",
     "licence_url": "https://www.psr.ie/re-use-of-public-sector-information/",
-    "longitude": -6.268263266429948,
-    "sale_id": "sale:c3af0a6b3233c901",
+    "longitude": -6.280241702318695,
+    "sale_id": "sale:f5345db1e6d7364d",
     "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
   }
 ]

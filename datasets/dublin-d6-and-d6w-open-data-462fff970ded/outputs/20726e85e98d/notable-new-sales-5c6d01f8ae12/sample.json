@@ -1,0 +1,32 @@
+[
+  {
+    "address": "22 BANNAVILLE, DUBLIN 6, D06 A6Y5",
+    "price_eur": 1275000,
+    "sale_date": "2026-11-20",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "4 SANDFORD RD, RANELAGH, DUBLIN 6",
+    "price_eur": 1400000,
+    "sale_date": "2026-10-28",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "21 RATHGAR VILLAS, RATHGAR AVENUE, DUBLIN 6",
+    "price_eur": 1629955,
+    "sale_date": "2026-11-20",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "44 LEESON PARK, RANELAGH, DUBLIN 6",
+    "price_eur": 4600000,
+    "sale_date": "2026-11-17",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  },
+  {
+    "address": "38 KENILWORTH SQ WEST, RATHGAR, DUBLIN 6",
+    "price_eur": 1425000,
+    "sale_date": "2026-11-17",
+    "source_url": "https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-ALL.zip/$FILE/PPR-ALL.zip"
+  }
+]

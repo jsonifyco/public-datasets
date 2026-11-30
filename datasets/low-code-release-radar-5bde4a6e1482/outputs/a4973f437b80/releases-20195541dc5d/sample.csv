@@ -1,15 +1,12 @@
 checked_at,published_at,release_age_days,release_id,release_name,release_notes,release_url,repository,repository_url,source_url,tool,use_case,version
-2026-11-29T08:01:01.216136+00:00,2026-11-19T16:23:11Z,9,451605836,Release v2.7.2 🌈,"## 🔐 Security
-
-- The bundled Java runtime is now Eclipse Temurin 25.0.5.1. This fixes [CVE-2026-114938](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) (""Java4Shell"") in the Java runtime. All earlier Appsmith images include an affected Java version. Self-hosted instances should upgrade.",https://github.com/appsmithorg/appsmith/releases/tag/v2.7.2,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.7.2
-2026-11-29T08:01:01.165492+00:00,2026-11-27T08:18:25Z,1,460322893,n8n@2.49.8,"## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)
+2026-11-30T08:01:06.569314+00:00,2026-11-27T08:18:25Z,2,460322893,n8n@2.49.8,"## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)
 
 <!-- This is an auto-generated description by cubic. -->
 <a href=""https://cubic.dev/pr/n8n-io/n8n/pull/45445?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/45445?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F45445&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
 <!-- End of auto-generated description by cubic. -->
 
 ",https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.8,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@2.49.8
-2026-11-29T08:01:01.283708+00:00,2026-11-23T08:20:29Z,5,455146189,v4.1.0,"## What's Changed
+2026-11-30T08:01:06.617493+00:00,2026-11-23T08:20:29Z,6,455146189,v4.1.0,"## What's Changed
 * [#19942] Remove resources from projects without deleting them by @melohagan in https://github.com/Budibase/budibase/pull/20097
 * Preserve last visited workspace on the builder by @adrinr in https://github.com/Budibase/budibase/pull/20073
 * [#19946] Include custom OpenAPI specs in project exports by @melohagan in https://github.com/Budibase/budibase/pull/20086
@@ -20,3 +17,6 @@ checked_at,published_at,release_age_days,release_id,release_name,release_notes,r
 
 
 **Full Changelog**: https://github.com/Budibase/budibase/compare/v4.0.1...v4.1.0",https://github.com/Budibase/budibase/releases/tag/v4.1.0,Budibase/budibase,https://github.com/Budibase/budibase,https://api.github.com/repos/Budibase/budibase/releases/latest,Budibase,Low-code business apps and operational workflows,v4.1.0
+2026-11-30T08:01:06.718528+00:00,2026-11-19T16:23:11Z,10,451605836,Release v2.7.2 🌈,"## 🔐 Security
+
+- The bundled Java runtime is now Eclipse Temurin 25.0.5.1. This fixes [CVE-2026-114938](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) (""Java4Shell"") in the Java runtime. All earlier Appsmith images include an affected Java version. Self-hosted instances should upgrade.",https://github.com/appsmithorg/appsmith/releases/tag/v2.7.2,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.7.2

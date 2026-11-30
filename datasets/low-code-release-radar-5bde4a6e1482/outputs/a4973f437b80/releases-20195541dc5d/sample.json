@@ -1,23 +1,8 @@
 [
   {
-    "checked_at": "2026-11-29T08:01:01.216136+00:00",
-    "published_at": "2026-11-19T16:23:11Z",
-    "release_age_days": 9,
-    "release_id": "451605836",
-    "release_name": "Release v2.7.2 🌈",
-    "release_notes": "## 🔐 Security\r\n\r\n- The bundled Java runtime is now Eclipse Temurin 25.0.5.1. This fixes [CVE-2026-114938](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) (\"Java4Shell\") in the Java runtime. All earlier Appsmith images include an affected Java version. Self-hosted instances should upgrade.",
-    "release_url": "https://github.com/appsmithorg/appsmith/releases/tag/v2.7.2",
-    "repository": "appsmithorg/appsmith",
-    "repository_url": "https://github.com/appsmithorg/appsmith",
-    "source_url": "https://api.github.com/repos/appsmithorg/appsmith/releases/latest",
-    "tool": "Appsmith",
-    "use_case": "Internal tools, admin panels and database frontends",
-    "version": "v2.7.2"
-  },
-  {
-    "checked_at": "2026-11-29T08:01:01.165492+00:00",
+    "checked_at": "2026-11-30T08:01:06.569314+00:00",
     "published_at": "2026-11-27T08:18:25Z",
-    "release_age_days": 1,
+    "release_age_days": 2,
     "release_id": "460322893",
     "release_name": "n8n@2.49.8",
     "release_notes": "## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/45445?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/45445?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F45445&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a>\n<!-- End of auto-generated description by cubic. -->\n\n",
@@ -30,9 +15,9 @@
     "version": "n8n@2.49.8"
   },
   {
-    "checked_at": "2026-11-29T08:01:01.283708+00:00",
+    "checked_at": "2026-11-30T08:01:06.617493+00:00",
     "published_at": "2026-11-23T08:20:29Z",
-    "release_age_days": 5,
+    "release_age_days": 6,
     "release_id": "455146189",
     "release_name": "v4.1.0",
     "release_notes": "## What's Changed\n* [#19942] Remove resources from projects without deleting them by @melohagan in https://github.com/Budibase/budibase/pull/20097\n* Preserve last visited workspace on the builder by @adrinr in https://github.com/Budibase/budibase/pull/20073\n* [#19946] Include custom OpenAPI specs in project exports by @melohagan in https://github.com/Budibase/budibase/pull/20086\n* [20084] hide project assignment when no projects exist by @andz-bb in https://github.com/Budibase/budibase/pull/20100\n* Clear operation knowledge when duplicating an agent by @deanhannigan in https://github.com/Budibase/budibase/pull/20110\n* Merge Cloud changes back to master by @budibase-release-automation[bot] in https://github.com/Budibase/budibase/pull/20111\n* Merge Cloud changes back to master by @budibase-release-automation[bot] in https://github.com/Budibase/budibase/pull/20114\n\n\n**Full Changelog**: https://github.com/Budibase/budibase/compare/v4.0.1...v4.1.0",
@@ -43,5 +28,20 @@
     "tool": "Budibase",
     "use_case": "Low-code business apps and operational workflows",
     "version": "v4.1.0"
+  },
+  {
+    "checked_at": "2026-11-30T08:01:06.718528+00:00",
+    "published_at": "2026-11-19T16:23:11Z",
+    "release_age_days": 10,
+    "release_id": "451605836",
+    "release_name": "Release v2.7.2 🌈",
+    "release_notes": "## 🔐 Security\r\n\r\n- The bundled Java runtime is now Eclipse Temurin 25.0.5.1. This fixes [CVE-2026-114938](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) (\"Java4Shell\") in the Java runtime. All earlier Appsmith images include an affected Java version. Self-hosted instances should upgrade.",
+    "release_url": "https://github.com/appsmithorg/appsmith/releases/tag/v2.7.2",
+    "repository": "appsmithorg/appsmith",
+    "repository_url": "https://github.com/appsmithorg/appsmith",
+    "source_url": "https://api.github.com/repos/appsmithorg/appsmith/releases/latest",
+    "tool": "Appsmith",
+    "use_case": "Internal tools, admin panels and database frontends",
+    "version": "v2.7.2"
   }
 ]

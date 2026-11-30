@@ -340,6 +340,16 @@
     "song_title": "Boston"
   },
   {
+    "apple_music_song_id": "1657869492",
+    "apple_music_song_url": "https://music.apple.com/us/song/snooze/1657869492",
+    "artist": "SZA",
+    "chart": "USA",
+    "chart_date": "2026-11-30",
+    "position": 63,
+    "snapshot_key": "USA:2026-11-30:63",
+    "song_title": "Snooze"
+  },
+  {
     "apple_music_song_id": "6793862983",
     "apple_music_song_url": "https://music.apple.com/us/song/yes-tokyo-feat-super-dragon-sakurashimeji-one-n-only/6793862983",
     "artist": "EBiDAN Ebisu Gakuen Boys Club , chotokkyu , M!LK , GNJB",
@@ -358,6 +368,16 @@
     "position": 18,
     "snapshot_key": "Global:2026-11-26:18",
     "song_title": "musubi"
+  },
+  {
+    "apple_music_song_id": "1450330686",
+    "apple_music_song_url": "https://music.apple.com/us/song/thank-u-next/1450330686",
+    "artist": "Ariana Grande",
+    "chart": "Global",
+    "chart_date": "2026-11-30",
+    "position": 88,
+    "snapshot_key": "Global:2026-11-30:88",
+    "song_title": "thank u, next"
   },
   {
     "apple_music_song_id": "1529510489",
@@ -478,25 +498,5 @@
     "position": 53,
     "snapshot_key": "Global:2026-11-28:53",
     "song_title": "Feliz Navidad"
-  },
-  {
-    "apple_music_song_id": "669854831",
-    "apple_music_song_url": "https://music.apple.com/us/song/its-beginning-to-look-a-lot-like-christmas/669854831",
-    "artist": "Michael Bublé",
-    "chart": "Global",
-    "chart_date": "2026-11-24",
-    "position": 46,
-    "snapshot_key": "Global:2026-11-24:46",
-    "song_title": "It's Beginning To Look a Lot Like Christmas"
-  },
-  {
-    "apple_music_song_id": "1239976610",
-    "apple_music_song_url": "https://music.apple.com/us/song/broken-clocks/1239976610",
-    "artist": "SZA",
-    "chart": "Global",
-    "chart_date": "2026-11-18",
-    "position": 79,
-    "snapshot_key": "Global:2026-11-18:79",
-    "song_title": "Broken Clocks"
   }
 ]

@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Online businesses for sale: listing details include asking prices, revenue, profit, traffic, business type, and marketplace\. The published dataset contains 214 listing rows\.
+Online businesses for sale, with listing details such as asking prices, revenue, profit, traffic, business type, and marketplace\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/online-businesses-for-sale-058b5903d847?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-23T08:01:26.437325Z
+- Last published: 2026-11-30T08:01:19.034678Z
 
 ## The brief
 
-> I need this data: Online businesses for sale: listing details include asking prices, revenue, profit, traffic, business type, and marketplace\. The published dataset contains 214 listing rows\.
+> I need this data: Online businesses for sale, with listing details such as asking prices, revenue, profit, traffic, business type, and marketplace\.
 
 Summary from the public dataset description.
 
 ## Online businesses for sale / listings
 
-214 total rows · 50 sampled · Output revision 3
-Published: 2026-11-23T08:01:26.437325Z · Producing pipeline version: 1
+220 total rows · 50 sampled · Output revision 4
+Published: 2026-11-30T08:01:19.034678Z · Producing pipeline version: 1
 
 [CSV sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.json) · [Schema](outputs/519131a8bf0c/listings-8a836f245cd6/schema.json)
 
 | annual\_net\_profit\_usd | annual\_revenue\_usd | asking\_price\_usd | business\_type | captured\_at | displayed\_multiple | listed\_date | listing\_id |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 168 | 540 | None | Ecommerce | 2026\-11\-23T08:01:15\.631946\+00:00 | 6\.0x profit | None | 14898241 |
-| 2448 | 4620 | None | Ecommerce | 2026\-11\-23T08:01:15\.631946\+00:00 | 1\.4x profit | None | 14904051 |
-| 12600 | 20400 | None | Service | 2026\-11\-23T08:01:15\.631946\+00:00 | 0\.2x profit | None | 14883126 |
-| 4404 | 4668 | 21000 | SaaS | 2026\-11\-23T08:01:15\.631946\+00:00 | 6\.4x profit | None | 14807385 |
-| 87060 | 112273 | 208944 | Affiliate, Amazon Associates | 2026\-11\-23T08:01:15\.631946\+00:00 | 2\.4x annual SDE; 29x monthly SDE | 2026\-10\-29T10:00:00\.278Z | 97964 |
+| None | 7164 | 20092 | Ecommerce | 2026\-11\-30T08:01:08\.921820\+00:00 | None | None | 14960668 |
+| 368748 | 431648 | 884994 | Info Product, YouTube | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.4x annual SDE; 29x monthly SDE | 2026\-10\-30T13:00:00\.497Z | 98096 |
+| 111090 | 843750 | 299943 | Amazon FBA | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.7x annual SDE; 32x monthly SDE | 2026\-09\-28T10:00:00\.381Z | 97447 |
+| 139860 | 292417 | 405592 | eCommerce | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.9x annual SDE; 35x monthly SDE | 2026\-09\-29T13:00:00\.267Z | 97292 |
+| 931574 | 4476198 | 1863149 | Amazon FBA | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.0x annual SDE; 24x monthly SDE | 2025\-11\-27T17:00:01\.635Z | 87338 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

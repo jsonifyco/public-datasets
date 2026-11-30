@@ -8,6 +8,10 @@
     "type": "text"
   },
   {
+    "name": "event_key",
+    "type": "text"
+  },
+  {
     "name": "event_name",
     "type": "text"
   },
@@ -21,7 +25,7 @@
   },
   {
     "name": "expected_attendance",
-    "type": "bigint"
+    "type": "integer"
   },
   {
     "name": "first_seen_date",
@@ -61,10 +65,6 @@
   },
   {
     "name": "venue_name",
-    "type": "text"
-  },
-  {
-    "name": "event_key",
     "type": "text"
   }
 ]

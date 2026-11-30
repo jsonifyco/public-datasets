@@ -1,35 +1,35 @@
-# Trade Show Calendar: US Conference Database, Weekly
+# Trade Show Calendar: US Conference Database
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Upcoming US trade shows and conferences from 17 convention center calendars in one table, refreshed weekly\. Add the venues or show sites you follow\.
+A searchable calendar of US trade shows and conferences sourced from convention center event listings\. Find events, venues, dates, and source links\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-convention-center-b2b-events-c9c108704516?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-26T20:16:46.702259Z
+- Last published: 2026-11-30T09:18:47.259984Z
 
 ## The brief
 
-> I need this data: Upcoming US trade shows and conferences from 17 convention center calendars in one table, refreshed weekly\. Add the venues or show sites you follow\.
+> I need this data: A searchable calendar of US trade shows and conferences sourced from convention center event listings\. Find events, venues, dates, and source links\.
 
 Summary from the public dataset description.
 
 ## Upcoming US convention center events / upcoming\_events
 
-345 total rows · 50 sampled · Output revision 2
-Published: 2026-11-26T20:16:46.702259Z · Producing pipeline version: Unknown
+353 total rows · 50 sampled · Output revision 3
+Published: 2026-11-30T09:18:47.259984Z · Producing pipeline version: 2
 
 [CSV sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.csv) · [JSON sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.json) · [Schema](outputs/3b2851726f69/upcoming-events-54b6d8b38960/schema.json)
 
-| city | end\_date | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date | industry |
+| city | end\_date | event\_key | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tacoma | 2026\-12\-03 | Western Winter Sports Representative Association Winter Show | None | [https://wwsra\.com/](<https://wwsra.com/>) | None | 2026\-11\-26 | None |
-| Chicago | 2026\-12\-03 | Radiological Society of North America \- RSNA 2026 | None | [https://www\.rsna\.org](<https://www.rsna.org>) | 34308 | 2026\-11\-26 | None |
-| Raleigh | 2026\-12\-04 | 30th International Conference on Optical Fiber Sensors | Conference | [https://ofs30\.org/](<https://ofs30.org/>) | None | 2026\-11\-26 | None |
-| Tacoma | 2026\-12\-03 | Worldwide Buying Group Winter Show | None | None | None | 2026\-11\-26 | None |
-| Boston | 2026\-12\-04 | Materials Research Society Fall Meeting &amp; Exhibit 2026 | None | [http://www\.mrs\.org](<http://www.mrs.org>) | None | 2026\-11\-26 | None |
+| San Antonio | 2027\-10\-22 | 35:Henry B\. González Convention Center49:Prospanica Annual Conference and Career Expo 202710:2027\-10\-20 | Prospanica Annual Conference and Career Expo 2027 | Conference | None | None | 2026\-11\-26 |
+| Hartford | 2027\-04\-01 | 29:Connecticut Convention Center22:EANE Leadership Summit10:2027\-04\-01 | EANE Leadership Summit | Summit | [https://www\.eane\.org/leadership\-summit\-2027/](<https://www.eane.org/leadership-summit-2027/>) | None | 2026\-11\-26 |
+| Boston | 2027\-03\-20 | 47:Thomas M\. Menino Convention &amp; Exhibition Center60:National Science Teachers Association Annual Convention 202710:2027\-03\-18 | National Science Teachers Association Annual Convention 2027 | Convention | [http://www\.nsta\.org](<http://www.nsta.org>) | None | 2026\-11\-26 |
+| Boston | 2027\-09\-24 | 47:Thomas M\. Menino Convention &amp; Exhibition Center48:North American Spine Society Annual Meeting 202710:2027\-09\-22 | North American Spine Society Annual Meeting 2027 | None | [http://www\.spine\.org](<http://www.spine.org>) | None | 2026\-11\-26 |
+| Pittsburgh | 2027\-04\-15 | 35:David L\. Lawrence Convention Center72:The National Center for Employee Ownership \- NCEO Annual Conference 202710:2027\-04\-12 | The National Center for Employee Ownership \- NCEO Annual Conference 2027 | Conference | None | None | 2026\-11\-26 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,10 +39,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | city | text |
 | end\_date | text |
+| event\_key | text |
 | event\_name | text |
 | event\_type | text |
 | event\_website | text |
-| expected\_attendance | bigint |
+| expected\_attendance | integer |
 | first\_seen\_date | text |
 | industry | text |
 | last\_seen\_date | text |
@@ -53,7 +54,6 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | start\_date | text |
 | state | text |
 | venue\_name | text |
-| event\_key | text |
 
 ## How the pipeline works
 

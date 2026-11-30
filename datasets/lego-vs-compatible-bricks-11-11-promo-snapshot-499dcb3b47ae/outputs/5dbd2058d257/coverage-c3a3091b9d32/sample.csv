@@ -1,51 +1,51 @@
 brand,captured_at,country,listing_url,marketplace,note,observed_cards,page_number,qualified_offers,snapshot_date,status
+LEGO,2026-11-30T12:17:20.774831+00:00,RO,https://www.emag.ro/search/lego/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,2,60,2026-11-30,observed
+Playmobil,2026-11-30T12:17:20.777534+00:00,RO,https://www.emag.ro/search/playmobil/p6,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,6,58,2026-11-30,observed
 Mould King,2026-11-09T15:48:30.377461+00:00,BG,https://www.emag.bg/search/mould%20king/p6,eMAG,PipelinePrimitiveError; PipelinePrimitiveError; PipelinePrimitiveError: fetch_html failed: domain emag.bg in fetch backoff (recently blocked all backends); retry in 1584s,0,6,0,2026-11-09,unverified_access
 Pantasy,2026-11-09T15:48:30.376807+00:00,RO,https://www.emag.ro/search/pantasy/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,4,0,2026-11-09,no_qualified_rows
 LEGO,2026-11-09T15:48:30.374659+00:00,PL,https://allegro.pl/listing?string=klocki%20LEGO&p=1,Allegro,PipelinePrimitiveError,73,1,71,2026-11-09,observed
+Cobi,2026-11-30T12:17:20.776167+00:00,TR,https://www.trendyol.com/sr?q=Cobi&pi=4,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,4,0,2026-11-30,no_qualified_rows
+LEGO,2026-11-30T12:17:20.773611+00:00,BG,https://www.emag.bg/search/lego,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,1,68,2026-11-30,observed
+Cobi,2026-11-30T12:17:20.777245+00:00,RO,https://www.emag.ro/search/cobi/p6,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,6,36,2026-11-30,observed
+Lumibricks,2026-11-30T12:17:20.775156+00:00,BG,https://www.emag.bg/search/lumibricks/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,2,4,2026-11-30,observed
 LEGO,2026-11-11T10:05:38.927096+00:00,TR,https://www.trendyol.com/sr?q=LEGO&pi=8,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,8,36,2026-11-11,observed
 Cada,2026-11-11T10:05:38.926784+00:00,TR,https://www.trendyol.com/sr?q=Cada&pi=5,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,5,12,2026-11-11,observed
+Cada,2026-11-30T12:17:20.775008+00:00,RO,https://www.emag.ro/search/cada/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,70,2,67,2026-11-30,observed
 Playmobil,2026-11-09T15:48:30.376884+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=4,Trendyol,PipelinePrimitiveError,34,4,33,2026-11-09,observed
 Cada,2026-11-11T10:05:38.926121+00:00,RO,https://www.emag.ro/search/cada/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,70,2026-11-11,observed
+Mould King,2026-11-30T12:17:20.776340+00:00,TR,https://www.trendyol.com/sr?q=Mould%20King&pi=4,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,34,4,3,2026-11-30,observed
+Playmobil,2026-11-30T12:17:20.775385+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=2,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,2,34,2026-11-30,observed
+LEGO,2026-11-30T12:17:20.774816+00:00,PL,https://allegro.pl/listing?string=klocki%20LEGO&p=2,Allegro,PipelinePrimitiveError,32,2,14,2026-11-30,observed
 Mould King,2026-11-09T15:48:30.376685+00:00,BG,https://www.emag.bg/search/mould%20king/p4,eMAG,PipelinePrimitiveError,60,4,17,2026-11-09,observed
+Cada,2026-11-30T12:17:20.774094+00:00,RO,https://www.emag.ro/search/cada,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,1,72,2026-11-30,observed
 Playmobil,2026-11-11T10:05:38.926357+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=3,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,3,35,2026-11-11,observed
 Mega,2026-11-09T15:48:30.377510+00:00,BG,https://www.emag.bg/search/mega/p6,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,6,34,2026-11-09,observed
+Cada,2026-11-30T12:17:20.774000+00:00,BG,https://www.emag.bg/search/cada,eMAG,PipelinePrimitiveError,72,1,50,2026-11-30,observed
+Playmobil,2026-11-30T12:17:20.774742+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=1,Trendyol,ValueError,36,1,34,2026-11-30,observed
 Cobi,2026-11-09T15:48:30.376186+00:00,TR,https://www.trendyol.com/sr?q=Cobi&pi=3,Trendyol,PipelinePrimitiveError,36,3,0,2026-11-09,no_qualified_rows
 Playmobil,2026-11-09T15:48:30.375981+00:00,BG,https://www.emag.bg/search/playmobil/p2,eMAG,PipelinePrimitiveError; PipelinePrimitiveError; PipelinePrimitiveError: fetch_html failed: proxy: HTTPStatusError: Client error '410 Gone' for url 'https://www.emag.bg/search/playmobil/p2' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/410,0,2,0,2026-11-09,unverified_access
+Mega,2026-11-30T12:17:20.775832+00:00,BG,https://www.emag.bg/search/mega/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,18,2026-11-30,observed
+Pantasy,2026-11-30T12:17:20.775798+00:00,RO,https://www.emag.ro/search/pantasy/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,3,38,2026-11-30,observed
 Cada,2026-11-11T10:05:38.926157+00:00,TR,https://www.trendyol.com/sr?q=Cada&pi=3,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,3,14,2026-11-11,observed
+Mega,2026-11-30T12:17:20.775275+00:00,RO,https://www.emag.ro/search/mega/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,66,2,22,2026-11-30,observed
 Cobi,2026-11-09T15:48:30.376167+00:00,RO,https://www.emag.ro/search/cobi/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,28,2026-11-09,observed
 LEGO,2026-11-11T10:05:38.927079+00:00,RO,https://www.emag.ro/search/lego/p8,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,8,58,2026-11-11,observed
 Cada,2026-11-11T10:05:38.926504+00:00,TR,https://www.trendyol.com/sr?q=Cada&pi=4,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,4,14,2026-11-11,observed
 Cada,2026-11-09T15:48:30.376189+00:00,BG,https://www.emag.bg/search/cada/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,53,2026-11-09,observed
+LEGO,2026-11-30T12:17:20.777122+00:00,RO,https://www.emag.ro/search/lego/p6,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,6,58,2026-11-30,observed
+Cobi,2026-11-30T12:17:20.775573+00:00,TR,https://www.trendyol.com/sr?q=Cobi&pi=3,Trendyol,ValueError,36,3,0,2026-11-30,no_qualified_rows
+Pantasy,2026-11-30T12:17:20.776909+00:00,RO,https://www.emag.ro/search/pantasy/p5,eMAG,Listing snapshot; delivery is not a checkout guarantee.,66,5,0,2026-11-30,no_qualified_rows
 LEGO,2026-11-11T10:05:38.926010+00:00,PL,https://allegro.pl/listing?string=klocki%20LEGO&p=3,Allegro,PipelinePrimitiveError; PipelinePrimitiveError: Browser provider request failed: Every eligible browser provider failed initial navigation: bro: Bro initial navigation failed on the selected proxy route (no fallbacks configured): blocked:bot_detection; browserbase: Browserbase navigation returned ,0,3,0,2026-11-11,unverified_access
 LEGO,2026-11-11T10:05:38.927106+00:00,RO,https://www.emag.ro/search/lego/p9,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,9,71,2026-11-11,observed
+Cada,2026-11-30T12:17:20.774149+00:00,TR,https://www.trendyol.com/sr?q=Cada&pi=1,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,1,6,2026-11-30,observed
+Mould King,2026-11-30T12:17:20.775068+00:00,BG,https://www.emag.bg/search/mould%20king/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,2,27,2026-11-30,observed
 Lumibricks,2026-11-11T10:05:38.926566+00:00,BG,https://www.emag.bg/search/lumibricks/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,4,15,2026-11-11,observed
 Mega,2026-11-11T10:05:38.925416+00:00,PL,https://allegro.pl/listing?string=klocki%20Mega&p=1,Allegro,PipelinePrimitiveError,66,1,39,2026-11-11,observed
 Mega,2026-11-09T15:48:30.376431+00:00,RO,https://www.emag.ro/search/mega/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,20,2026-11-09,observed
 LEGO,2026-11-09T15:48:30.377684+00:00,BG,https://www.emag.bg/search/lego/p8,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,8,59,2026-11-09,observed
+Cobi,2026-11-30T12:17:20.775517+00:00,BG,https://www.emag.bg/search/cobi/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,51,2026-11-30,observed
 Cobi,2026-11-11T10:05:38.926114+00:00,TR,https://www.trendyol.com/sr?q=Cobi&pi=3,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,3,0,2026-11-11,no_qualified_rows
 Mould King,2026-11-09T15:48:30.375012+00:00,BG,https://www.emag.bg/search/mould%20king,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,1,43,2026-11-09,observed
+Playmobil,2026-11-30T12:17:20.775344+00:00,RO,https://www.emag.ro/search/playmobil/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,71,2,56,2026-11-30,observed
 Playmobil,2026-11-11T10:05:38.926627+00:00,RO,https://www.emag.ro/search/playmobil/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,4,60,2026-11-11,observed
 Mega,2026-11-09T15:48:30.376811+00:00,BG,https://www.emag.bg/search/mega/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,4,27,2026-11-09,observed
-LEGO,2026-11-09T15:48:30.378010+00:00,BG,https://www.emag.bg/search/lego/p12,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,12,60,2026-11-09,observed
-LEGO,2026-11-11T10:05:38.925640+00:00,TR,https://www.trendyol.com/sr?q=LEGO&pi=2,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,2,36,2026-11-11,observed
-LEGO,2026-11-09T15:48:30.377720+00:00,RO,https://www.emag.ro/search/lego/p8,eMAG,PipelinePrimitiveError,72,8,71,2026-11-09,observed
-Pantasy,2026-11-11T10:05:38.926279+00:00,RO,https://www.emag.ro/search/pantasy/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,39,2026-11-11,observed
-Lumibricks,2026-11-09T15:48:30.376761+00:00,BG,https://www.emag.bg/search/lumibricks/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,69,4,19,2026-11-09,observed
-Playmobil,2026-11-11T10:05:38.925454+00:00,BG,https://www.emag.bg/search/playmobil,eMAG,PipelinePrimitiveError; PipelinePrimitiveError; PipelinePrimitiveError: fetch_html failed: massive blocked/challenge HTML: captcha,0,1,0,2026-11-11,unverified_access
-Cobi,2026-11-09T15:48:30.375677+00:00,TR,https://www.trendyol.com/sr?q=Cobi&pi=2,Trendyol,PipelinePrimitiveError,36,2,0,2026-11-09,no_qualified_rows
-Cada,2026-11-09T15:48:30.375720+00:00,RO,https://www.emag.ro/search/cada/p2,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,2,72,2026-11-09,observed
-Playmobil,2026-11-09T15:48:30.376481+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=3,Trendyol,PipelinePrimitiveError,36,3,35,2026-11-09,observed
-Pantasy,2026-11-11T10:05:38.925321+00:00,BG,https://www.emag.bg/search/pantasy,eMAG,PipelinePrimitiveError,72,1,38,2026-11-11,observed
-LEGO,2026-11-09T15:48:30.378093+00:00,TR,https://www.trendyol.com/sr?q=LEGO&pi=12,Trendyol,Listing snapshot; delivery is not a checkout guarantee.,36,12,36,2026-11-09,observed
-LEGO,2026-11-11T10:05:38.927076+00:00,TR,https://www.trendyol.com/sr?q=LEGO&pi=7,Trendyol,ValueError; ValueError; PipelinePrimitiveError: fetch_html failed: browserbase unusable source response: Empty rendered page; no evidence of blocking or outage,0,7,0,2026-11-11,unverified_access
-Pantasy,2026-11-09T15:48:30.377161+00:00,BG,https://www.emag.bg/search/pantasy/p5,eMAG,Listing snapshot; delivery is not a checkout guarantee.,3,5,0,2026-11-09,no_qualified_rows
-Pantasy,2026-11-11T10:05:38.926596+00:00,RO,https://www.emag.ro/search/pantasy/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,4,13,2026-11-11,observed
-Cobi,2026-11-11T10:05:38.926070+00:00,BG,https://www.emag.bg/search/cobi/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,60,3,49,2026-11-11,observed
-Playmobil,2026-11-11T10:05:38.926325+00:00,RO,https://www.emag.ro/search/playmobil/p3,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,3,59,2026-11-11,observed
-Cada,2026-11-09T15:48:30.376618+00:00,RO,https://www.emag.ro/search/cada/p4,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,4,70,2026-11-09,observed
-Cada,2026-11-11T10:05:38.925730+00:00,PL,https://allegro.pl/listing?string=klocki%20Cada&p=2,Allegro,PipelinePrimitiveError,24,2,22,2026-11-11,observed
-LEGO,2026-11-09T15:48:30.374586+00:00,BG,https://www.emag.bg/search/lego,eMAG,Listing snapshot; delivery is not a checkout guarantee.,72,1,67,2026-11-09,observed
-Playmobil,2026-11-11T10:05:38.925989+00:00,TR,https://www.trendyol.com/sr?q=Playmobil&pi=2,Trendyol,ValueError,36,2,35,2026-11-11,observed
-Mould King,2026-11-11T10:05:38.926790+00:00,BG,https://www.emag.bg/search/mould%20king/p5,eMAG,PipelinePrimitiveError; PipelinePrimitiveError; PipelinePrimitiveError: fetch_html failed: massive blocked/challenge HTML: captcha,0,5,0,2026-11-11,unverified_access
-LEGO,2026-11-09T15:48:30.377786+00:00,BG,https://www.emag.bg/search/lego/p9,eMAG,PipelinePrimitiveError,72,9,59,2026-11-09,observed
-Mega,2026-11-09T15:48:30.375340+00:00,PL,https://allegro.pl/listing?string=klocki%20Mega&p=1,Allegro,Listing snapshot; delivery is not a checkout guarantee.,62,1,39,2026-11-09,observed

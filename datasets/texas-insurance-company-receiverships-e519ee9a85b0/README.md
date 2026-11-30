@@ -8,7 +8,7 @@ Texas Department of Insurance receivership listings and the Texas Property and C
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-11-23T08:02:58.683804Z
+- Last published: 2026-11-30T08:04:30.397276Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Texas Insurance Company Receiverships / receiverships
 
-702 total rows · 50 sampled · Output revision 4
-Published: 2026-11-23T08:02:58.683804Z · Producing pipeline version: 3
+702 total rows · 50 sampled · Output revision 5
+Published: 2026-11-30T08:04:30.397276Z · Producing pipeline version: 3
 
 [CSV sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.csv) · [JSON sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.json) · [Schema](outputs/d03bd13018e8/receiverships-dec6f28e2698/schema.json)
 
 | company\_name | date\_closed | date\_placed | date\_placed\_source\_url | directory\_date | domicile\_state | line\_of\_business | liquidation\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Group Health of El Paso | 1990\-02\-08 | 1981\-04\-10 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=6](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=6>) | None | TX | HMO | None |
-| Pacific American Ins\. Co\. | 1992\-10\-06 | 1984\-09\-25 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=11](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=11>) | None | DE | P&amp;C | None |
-| Guaranty Reserve Mutual Life Ins\. | 1941\-09\-20 | 1939\-11\-21 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=6](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=6>) | None | TX | LAH | None |
-| Galaxia Life Ins\. Co\. | 1996\-01\-22 | 1989\-08\-23 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=6](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=6>) | None | LA | LAH | None |
-| Trust Co\. of North America | 1958\-11\-05 | 1954\-06\-15 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=14](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=14>) | None | TX | None | None |
+| Southern Star Title Company, LLC | 2014\-03\-21 | 2009\-01\-08 | [https://www\.tdi\.texas\.gov/receiverships/documents/543ssfinalrpt\.pdf](<https://www.tdi.texas.gov/receiverships/documents/543ssfinalrpt.pdf>) | None | TX | Title Agent | 2009\-01\-08 |
+| George D\. Albright Agency | 1991\-04\-30 | 1985\-09\-23 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=6](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=6>) | None | TX | P&amp;C | None |
+| Kenilworth Ins\. Co\. | 1992\-03\-10 | 1982\-04\-26 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | IL | P&amp;C | None |
+| Southwest Union Life Ins\. | 1975\-10\-29 | 1974\-09\-06 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=13](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=13>) | None | TX | LAH | None |
+| State Fire and Casualty | 1976\-03\-19 | 1969\-07\-15 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=13](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=13>) | None | FL | P&amp;C | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

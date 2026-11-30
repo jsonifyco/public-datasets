@@ -1,25 +1,25 @@
-# Amazon\.eg and Noon Egypt price comparison dataset
+# Amazon\.eg and Noon Egypt data: daily price comparison dataset, refreshed daily
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Compare featured offer prices in Egyptian pounds on Amazon\.eg and Noon Egypt, with comparison price, discount, stock, seller and fulfilment details\.
+Daily prices in Egyptian pounds for the same products on Amazon\.eg and Noon Egypt: Samsung phones, earbuds, kitchen appliances, Pampers and Nescafé\. Price, was price, discount, stock, seller\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/amazon-egypt-vs-noon-egypt-daily-prices-e1cc059a7f38?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-11-29T22:21:12.187010Z
+- Last published: 2026-11-30T09:06:49.957349Z
 
 ## The brief
 
-> I need this data: Compare featured offer prices in Egyptian pounds on Amazon\.eg and Noon Egypt, with comparison price, discount, stock, seller and fulfilment details\.
+> I need this data: Daily prices in Egyptian pounds for the same products on Amazon\.eg and Noon Egypt: Samsung phones, earbuds, kitchen appliances, Pampers and Nescafé\. Price, was price, discount, stock, seller\.
 
 Summary from the public dataset description.
 
 ## Egypt Retail Price History / price\_history
 
-88 total rows · 10 sampled · Output revision 2
-Published: 2026-11-29T22:21:12.187010Z · Producing pipeline version: 2
+138 total rows · 50 sampled · Output revision 3
+Published: 2026-11-30T09:06:49.957349Z · Producing pipeline version: 2
 
 [CSV sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/a022452a87f5/price-history-3b9b0d17ff6d/schema.json)
 

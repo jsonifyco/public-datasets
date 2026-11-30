@@ -1,0 +1,46 @@
+[
+  {
+    "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "agency",
+    "type": "text"
+  },
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "document_type",
+    "type": "text"
+  },
+  {
+    "name": "publication_date",
+    "type": "text"
+  },
+  {
+    "name": "date",
+    "type": "text"
+  },
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "document_id",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "content_hash",
+    "type": "text"
+  },
+  {
+    "name": "change_basis",
+    "type": "text"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "agency",
+    "type": "text"
+  },
+  {
+    "name": "letting_date",
+    "type": "text"
+  },
+  {
+    "name": "contract_id",
+    "type": "text"
+  },
+  {
+    "name": "project_ids",
+    "type": "text"
+  },
+  {
+    "name": "county",
+    "type": "text"
+  },
+  {
+    "name": "project_description",
+    "type": "text"
+  },
+  {
+    "name": "bidder_name",
+    "type": "text"
+  },
+  {
+    "name": "bid_rank",
+    "type": "double precision"
+  },
+  {
+    "name": "bid_amount",
+    "type": "double precision"
+  },
+  {
+    "name": "is_low_bid",
+    "type": "boolean"
+  },
+  {
+    "name": "bidder_count",
+    "type": "double precision"
+  },
+  {
+    "name": "engineer_estimate",
+    "type": "double precision"
+  },
+  {
+    "name": "award_status",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_format",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  }
+]

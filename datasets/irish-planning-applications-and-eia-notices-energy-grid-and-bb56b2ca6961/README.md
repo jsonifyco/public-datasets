@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Ireland\-wide dataset of 199 planning application and EIA notice records covering energy, grid works and large developments\. Applicant names taken from council planning register pages remain subject to each council's terms and are not covered by CC BY 4\.0; see applicant\_licence\_note on each row\.
+Ireland\-wide planning application and EIA notice records covering energy, grid works and large developments\. Applicant names taken from council planning register pages remain subject to each council's terms and are not covered by CC BY 4\.0; see applicant\_licence\_note on each row\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/irish-planning-applications-and-eia-notices-energy-grid-and-bb56b2ca6961?action=get) — CSV or JSON · Email required
 
 - Refresh: On demand
 - Active pipeline version: 4
-- Last published: 2026-11-19T11:37:54.150703Z
+- Last published: 2026-11-30T11:25:00.439097Z
 
 ## The brief
 
-> I need this data: Ireland\-wide dataset of 199 planning application and EIA notice records covering energy, grid works and large developments\. Applicant names taken from council planning register pages remain subject to each council's terms and are not covered by CC BY 4\.0; see applicant\_licence\_note on each row\.
+> I need this data: Ireland\-wide planning application and EIA notice records covering energy, grid works and large developments\. Applicant names taken from council planning register pages remain subject to each council's terms and are not covered by CC BY 4\.0; see applicant\_licence\_note on each row\.
 
 Summary from the public dataset description.
 
 ## Irish Planning Applications and EIA Notices: Energy, Grid and Large Developments / main
 
-199 total rows · 50 sampled · Output revision 5
-Published: 2026-11-19T11:37:54.150703Z · Producing pipeline version: 4
+199 total rows · 50 sampled · Output revision 7
+Published: 2026-11-30T11:25:00.439097Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/41f1dd9a16cd/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/41f1dd9a16cd/main-0d6e4079e367/sample.json) · [Schema](outputs/41f1dd9a16cd/main-0d6e4079e367/schema.json)
 
 | applicant | applicant\_licence\_note | applicant\_source | authority | authority\_reference | captured\_date | decision | decision\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Boolyvannanan Renewable Ltd | EIA Portal \(open licence\) | EIA Portal | Carlow County Council | None | 2026\-11\-19 | None | None |
-| None | Not available: council page not accessible | None | Cork County Council | None | 2026\-11\-19 | None | None |
-| Darcoll Limited | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Clare County Council | None | 2026\-11\-19 | None | None |
-| Uisce Éireann | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Cavan County Council | None | 2026\-11\-19 | None | None |
-| None | Not available: council page not accessible | None | Cork County Council | None | 2026\-11\-19 | None | None |
+| Ard Services Limited | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Carlow County Council | None | 2026\-11\-30 | None | None |
+| \[Private individual: name redacted for public sample\] | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Waterford City and County Council | None | 2026\-11\-30 | None | None |
+| \[Private individual: name redacted for public sample\] | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Waterford City and County Council | None | 2026\-11\-30 | None | None |
+| Trionvora Limited | Galway open register \(open licence\) | Galway council open planning register \(CC BY 4\.0\) | Galway County Council | None | 2026\-11\-30 | None | None |
+| Delonera Limited | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Tipperary County Council | None | 2026\-11\-30 | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,6 +37,52 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| applicant | text |
+| applicant\_licence\_note | text |
+| applicant\_source | text |
+| authority | text |
+| authority\_reference | text |
+| captured\_date | text |
+| decision | text |
+| decision\_date | text |
+| decision\_due\_date | text |
+| description | text |
+| grant\_date | text |
+| location | text |
+| notes | text |
+| received\_date | text |
+| record\_type | text |
+| reference | text |
+| sector | text |
+| source | text |
+| source\_updated\_date | text |
+| status | text |
+| uploaded\_date | text |
+| url | text |
+
+## Irish Planning Applications and EIA Notices: Energy, Grid and Large Developments / Changes since 19 Nov
+
+50 total rows · 10 sampled · Output revision 7
+Published: 2026-11-30T11:25:00.439097Z · Producing pipeline version: Unknown
+
+[CSV sample](outputs/41f1dd9a16cd/changes-since-19-nov-95a82c018b35/sample.csv) · [JSON sample](outputs/41f1dd9a16cd/changes-since-19-nov-95a82c018b35/sample.json) · [Schema](outputs/41f1dd9a16cd/changes-since-19-nov-95a82c018b35/schema.json)
+
+| change\_since\_19\_nov | previous\_status | applicant | applicant\_licence\_note | applicant\_source | authority | authority\_reference | captured\_date |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| New | None | None | Not available: council page not accessible | None | Fingal County Council | None | 2026\-11\-30 |
+| New | None | None | Not available: council page not accessible | None | Fingal County Council | None | 2026\-11\-30 |
+| New | None | Neoen Renewables Ireland Limited | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Carlow County Council | None | 2026\-11\-30 |
+| New | None | Ard Services Limited | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Carlow County Council | None | 2026\-11\-30 |
+| New | None | MILLTOWN SPV 1 LTD\. | Council planning register page; public statutory record, open reuse licence not confirmed | Council planning register page | Donegal County Council | None | 2026\-11\-30 |
+
+Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
+
+### Schema
+
+| Column | Type |
+| --- | --- |
+| change\_since\_19\_nov | text |
+| previous\_status | text |
 | applicant | text |
 | applicant\_licence\_note | text |
 | applicant\_source | text |

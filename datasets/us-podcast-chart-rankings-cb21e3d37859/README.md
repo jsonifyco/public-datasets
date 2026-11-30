@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Podcast data for the top US shows on Apple Podcasts, Spotify and YouTube: rank, publisher, category, latest episode date and episode count, weekly\.
+Podcast chart data from Apple Podcasts, Spotify and YouTube, with rankings, publishers, categories, latest episode dates and episode counts where available\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-podcast-chart-rankings-cb21e3d37859?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-26T12:08:23.960052Z
+- Last published: 2026-11-30T09:37:25.862509Z
 
 ## The brief
 
-> I need this data: Podcast data for the top US shows on Apple Podcasts, Spotify and YouTube: rank, publisher, category, latest episode date and episode count, weekly\.
+> I need this data: Podcast chart data from Apple Podcasts, Spotify and YouTube, with rankings, publishers, categories, latest episode dates and episode counts where available\.
 
 Summary from the public dataset description.
 
 ## US Podcast Chart Ranking History / rankings
 
-400 total rows · 50 sampled · Output revision 1
-Published: 2026-11-26T12:08:23.960052Z · Producing pipeline version: 1
+800 total rows · 50 sampled · Output revision 2
+Published: 2026-11-30T09:37:25.862509Z · Producing pipeline version: 1
 
 [CSV sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.csv) · [JSON sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.json) · [Schema](outputs/38759da90c69/rankings-2b6d9737bd5e/schema.json)
 
 | chart\_name | episode\_count | first\_seen\_date | latest\_episode\_date | platform | primary\_category | publisher | rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | True Crime | None | 35 |
-| Top Podcasts \(US\) | 600 | 2026\-11\-26 | 2026\-11\-25 | Spotify | None | The Wall Street Journal | 102 |
-| Top Podcasts \(US\) | 501 | 2026\-11\-26 | 2026\-11\-23 | Spotify | None | None | 155 |
-| Top Shows \(US\) | 93 | 2026\-11\-26 | 2026\-11\-24 | Apple Podcasts | Comedy | The Ringer | 10 |
-| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Comedy | None | 53 |
+| Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | None | 74 |
+| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Comedy | None | 90 |
+| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Society And Culture | None | 82 |
+| Top Shows \(US\) | 5 | 2026\-11\-26 | 2026\-11\-24 | Apple Podcasts | Society &amp; Culture | New York Times Opinion | 44 |
+| Top Podcasts \(US\) | 303 | 2026\-11\-26 | 2026\-11\-28 | Spotify | None | None | 170 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

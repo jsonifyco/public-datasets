@@ -8,7 +8,7 @@ AI company job postings from public job boards, including title, team, location,
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-11-23T07:01:49.315850Z
+- Last published: 2026-11-30T07:02:25.799941Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## AI company job postings / jobs
 
-5,832 total rows · 50 sampled · Output revision 11
-Published: 2026-11-23T07:01:49.315850Z · Producing pipeline version: 4
+5,982 total rows · 50 sampled · Output revision 12
+Published: 2026-11-30T07:02:25.799941Z · Producing pipeline version: 4
 
 [CSV sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.csv) · [JSON sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.json) · [Schema](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/schema.json)
 
 | first\_seen\_date | company | ats | board | posting\_id | title | department | team |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-23 | OpenAI | ashby | openai | 6785d983\-8831\-46d0\-9c81\-443f83664948 | Research Engineer / Research Scientist, Health | Research | Post\-training |
-| 2026\-11\-23 | xAI | greenhouse | xai | 5090998007 | Infrastructure Security Engineer | Information Security | None |
-| 2026\-11\-23 | OpenAI | ashby | openai | d1906ab2\-b829\-4a13\-b1f2\-f4af97d699fa | Research Engineer/Research Scientist\-Post Training, Proactivity | Research | Post\-training |
-| 2026\-11\-23 | Anthropic | greenhouse | anthropic | 5484035008 | Applied AI Architect, Beneficial Deployments \(Non\-Profits\) | Applied AI | None |
-| 2026\-11\-23 | OpenAI | ashby | openai | e47f0627\-6aef\-49b0\-beea\-f46cb6cc07ad | Deployment Lead \(DL\), FDE \- Seoul | Forward Deployed Engineering | Forward Deployed Engineering |
+| 2026\-11\-30 | OpenAI | ashby | openai | f5a29cef\-1699\-4619\-ab8f\-06b7038038ff | VC Partnerships Lead | Go To Market | Partnerships |
+| 2026\-11\-30 | OpenAI | ashby | openai | 811d3085\-41fb\-4e6d\-8003\-617fbde96818 | Global Events Strategy &amp; Operations Lead | Marketing | Marketing |
+| 2026\-11\-30 | Cohere | ashby | cohere | bb10d507\-b8ca\-4c48\-a137\-333b710b6908 | Finance Systems Senior Analyst | Business Operations | Finance |
+| 2026\-11\-30 | OpenAI | ashby | openai | c7af5de8\-ecd3\-4d0e\-99fb\-72a8d81111e3 | Executive Business Partner, OpenAI for Government | Executive Operations | Executive Operations |
+| 2026\-11\-30 | Harvey | ashby | harvey | 20e2cd4e\-52e5\-44c9\-a6c4\-f772628ada18 | Workplace Specialist | Human Resources | Workplace |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

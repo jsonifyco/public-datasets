@@ -1,0 +1,74 @@
+[
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "official_reference",
+    "type": "text"
+  },
+  {
+    "name": "official_url",
+    "type": "text"
+  },
+  {
+    "name": "subject",
+    "type": "text"
+  },
+  {
+    "name": "cited_legislation",
+    "type": "text"
+  },
+  {
+    "name": "date",
+    "type": "text"
+  },
+  {
+    "name": "date_note",
+    "type": "text"
+  },
+  {
+    "name": "full_text",
+    "type": "text"
+  },
+  {
+    "name": "consolidation_version",
+    "type": "text"
+  },
+  {
+    "name": "consolidation_date",
+    "type": "text"
+  },
+  {
+    "name": "version_url",
+    "type": "text"
+  },
+  {
+    "name": "date_as_stated",
+    "type": "text"
+  },
+  {
+    "name": "document_key",
+    "type": "text"
+  },
+  {
+    "name": "content_sha256",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "previous_versions",
+    "type": "jsonb"
+  },
+  {
+    "name": "change_type",
+    "type": "text"
+  }
+]

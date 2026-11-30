@@ -1,0 +1,62 @@
+[
+  {
+    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
+    "official_reference": "V2645-25",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2645-25",
+    "rule": "DGT coverage"
+  },
+  {
+    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
+    "official_reference": "V0627-25",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0627-25",
+    "rule": "DGT coverage"
+  },
+  {
+    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
+    "official_reference": "V2643-25",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2643-25",
+    "rule": "DGT coverage"
+  },
+  {
+    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
+    "official_reference": "V2633-25",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2633-25",
+    "rule": "DGT coverage"
+  },
+  {
+    "explanation": "The SHA-256 is calculated over the UTF-8 bytes of the complete plain text stored in the row, including its line breaks. Readers can reproduce the hash from that field.",
+    "official_reference": null,
+    "official_url": null,
+    "rule": "What is hashed"
+  },
+  {
+    "explanation": "For a consolidated BOE text the version identifier and date describe the edition read. The original gazette publication date is separate. Amending instruments have their own BOE references.",
+    "official_reference": null,
+    "official_url": null,
+    "rule": "Consolidated legislation"
+  },
+  {
+    "explanation": "BOE dates identify publication in the gazette. TEAC dates identify the resolution. DGT uses fecha de salida, the date the consultation answer was issued.",
+    "official_reference": null,
+    "official_url": null,
+    "rule": "Official dates"
+  },
+  {
+    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
+    "official_reference": "V5637-26",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5637-26",
+    "rule": "DGT coverage"
+  },
+  {
+    "explanation": "Each publisher has its own references. The source and official reference together form the permanent document key. Multiple search hits or criteria for the same TEAC resolution count once.",
+    "official_reference": null,
+    "official_url": null,
+    "rule": "One document per official reference"
+  },
+  {
+    "explanation": "First seen is when this collection first observed the document. Collected at is when it retrieved this copy. Both are UTC timestamps, separate from the official document date.",
+    "official_reference": null,
+    "official_url": null,
+    "rule": "Two clocks"
+  }
+]

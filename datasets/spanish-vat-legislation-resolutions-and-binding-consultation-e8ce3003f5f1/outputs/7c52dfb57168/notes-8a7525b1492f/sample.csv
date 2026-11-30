@@ -1,0 +1,11 @@
+rule,official_reference,official_url,explanation
+DGT coverage,V2645-25,https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2645-25,Official search returned HTTP 500. Fallback returned the search form without the answer.
+DGT coverage,V0627-25,https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0627-25,Official search returned HTTP 500. Fallback returned the search form without the answer.
+DGT coverage,V2643-25,https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2643-25,Official search returned HTTP 500. Fallback returned the search form without the answer.
+DGT coverage,V2633-25,https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2633-25,Official search returned HTTP 500. Fallback returned the search form without the answer.
+What is hashed,,,"The SHA-256 is calculated over the UTF-8 bytes of the complete plain text stored in the row, including its line breaks. Readers can reproduce the hash from that field."
+Consolidated legislation,,,For a consolidated BOE text the version identifier and date describe the edition read. The original gazette publication date is separate. Amending instruments have their own BOE references.
+Official dates,,,"BOE dates identify publication in the gazette. TEAC dates identify the resolution. DGT uses fecha de salida, the date the consultation answer was issued."
+DGT coverage,V5637-26,https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5637-26,Official search returned HTTP 500. Fallback returned the search form without the answer.
+One document per official reference,,,Each publisher has its own references. The source and official reference together form the permanent document key. Multiple search hits or criteria for the same TEAC resolution count once.
+Two clocks,,,"First seen is when this collection first observed the document. Collected at is when it retrieved this copy. Both are UTC timestamps, separate from the official document date."

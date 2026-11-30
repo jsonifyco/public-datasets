@@ -1,0 +1,70 @@
+[
+  {
+    "name": "venue_name",
+    "type": "text"
+  },
+  {
+    "name": "operator",
+    "type": "text"
+  },
+  {
+    "name": "address",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "postcode",
+    "type": "text"
+  },
+  {
+    "name": "latitude",
+    "type": "double precision"
+  },
+  {
+    "name": "longitude",
+    "type": "double precision"
+  },
+  {
+    "name": "padel_courts",
+    "type": "integer"
+  },
+  {
+    "name": "indoor_outdoor",
+    "type": "text"
+  },
+  {
+    "name": "booking_platform",
+    "type": "text"
+  },
+  {
+    "name": "booking_url",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "phone",
+    "type": "text"
+  },
+  {
+    "name": "off_peak_gbp_per_hour",
+    "type": "integer"
+  },
+  {
+    "name": "peak_gbp_per_hour",
+    "type": "integer"
+  },
+  {
+    "name": "source",
+    "type": "jsonb"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  }
+]

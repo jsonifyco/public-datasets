@@ -1,0 +1,86 @@
+[
+  {
+    "name": "access_note",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "dimension_basis",
+    "type": "text"
+  },
+  {
+    "name": "grade_treatment",
+    "type": "text"
+  },
+  {
+    "name": "in_stock",
+    "type": "boolean"
+  },
+  {
+    "name": "length_mm",
+    "type": "integer"
+  },
+  {
+    "name": "merchant",
+    "type": "text"
+  },
+  {
+    "name": "price_evidence",
+    "type": "text"
+  },
+  {
+    "name": "price_ex_vat",
+    "type": "double precision"
+  },
+  {
+    "name": "price_gbp",
+    "type": "double precision"
+  },
+  {
+    "name": "price_inc_vat",
+    "type": "double precision"
+  },
+  {
+    "name": "product_family",
+    "type": "text"
+  },
+  {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "stock_context",
+    "type": "text"
+  },
+  {
+    "name": "thickness_mm",
+    "type": "double precision"
+  },
+  {
+    "name": "timber_type_species",
+    "type": "text"
+  },
+  {
+    "name": "trade_bulk_price",
+    "type": "text"
+  },
+  {
+    "name": "unit",
+    "type": "text"
+  },
+  {
+    "name": "width_mm",
+    "type": "integer"
+  }
+]

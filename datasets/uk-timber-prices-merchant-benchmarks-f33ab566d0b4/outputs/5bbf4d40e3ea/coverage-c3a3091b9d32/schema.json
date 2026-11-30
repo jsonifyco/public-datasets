@@ -1,0 +1,26 @@
+[
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "coverage_note",
+    "type": "text"
+  },
+  {
+    "name": "merchant",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "requested_family",
+    "type": "text"
+  }
+]

@@ -2,33 +2,33 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Published generator interconnection queue records from CAISO, NYISO and BPA in one table, with project, fuel, capacity, status, location and proposed in\-service date where published\. The table contains 3,520 requests\.
+Published generator interconnection queue records from CAISO, NYISO and BPA in one table, with project, fuel, capacity, status, location and proposed in\-service date where published\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-generator-interconnection-queues-68fb9ee25003?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-23T10:04:00.137628Z
+- Last published: 2026-11-30T10:01:47.332478Z
 
 ## The brief
 
-> I need this data: Published generator interconnection queue records from CAISO, NYISO and BPA in one table, with project, fuel, capacity, status, location and proposed in\-service date where published\. The table contains 3,520 requests\.
+> I need this data: Published generator interconnection queue records from CAISO, NYISO and BPA in one table, with project, fuel, capacity, status, location and proposed in\-service date where published\.
 
 Summary from the public dataset description.
 
 ## US generator interconnection queues / requests
 
-3,520 total rows · 50 sampled · Output revision 4
-Published: 2026-11-23T10:04:00.137628Z · Producing pipeline version: 2
+3,520 total rows · 50 sampled · Output revision 5
+Published: 2026-11-30T10:01:47.332478Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.csv) · [JSON sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.json) · [Schema](outputs/1602d1c4c5ce/requests-ec72420df5df/schema.json)
 
 | capacity\_mw | county | first\_seen\_date | fuel\_type | interconnection\_customer | operator | point\_of\_interconnection | project\_name |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 200 | Klickitat &amp; Yakima | 2026\-11\-14 | Wind Turbine | None | BPA | New substation on BPA's 500 kV McNary\-John Day line | None |
-| 39 | Chautauqua | 2026\-11\-14 | W | Goldenrod Wind LLC | NYISO | Moon Road\-Hartfield 115kV Line159 | Goldenrod Wind |
-| 300 | Columbia | 2026\-11\-14 | Wind Turbine | RES North America | BPA | Lower Monumental\-Starbuck 500 kV line\. | 300MW Lower Monumental\-Starbuck |
-| 299 | Wasco | 2026\-11\-14 | Wind Turbine | None | BPA | BPA’s 230 kV Transmission Facilities in or close to Maupin Substation\. | None |
+| 450 | SAN BERNARDINO | 2026\-11\-14 | Solar | None | CAISO | BLM West\-Kramer 230kV line | DESERT GARNET PV |
+| 200 | Deschutes, Klamath or Lake | 2026\-11\-14 | Solar; Battery | None | BPA | LaPine 230kV Substation | None |
+| 600 | Douglas | 2026\-11\-14 | Biofuel | None | BPA | BPA's Gardiner 115 kV Substation or Tahkenitch 115 kV Substation\. | None |
+| 102 | MADERA | 2026\-11\-14 | Battery; Solar | None | CAISO | Borden Substation 70kV | LOTUS 2 SOLAR FARM |
 | 1 | Deschutes | 2026\-11\-14 | Water | Three Sisters Irrigation District | BPA | 68000 Hwy 20 W, Bend, OR  97701 | Sisters Irrigation Hydro Project |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.

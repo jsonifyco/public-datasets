@@ -328,6 +328,8 @@ flowchart LR
 - 2026-11-28T06:45:35.477944Z: repair failed
 - 2026-11-29T06:46:17.515293Z: no change
 - 2026-11-29T06:46:36.855594Z: temporary blocker
+- 2026-11-30T06:47:47.058213Z: no change
+- 2026-11-30T06:48:30.954290Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/feedance-google-shopping-competitor-prices-b7971db4006b?action=get) — CSV or JSON · Email required
 

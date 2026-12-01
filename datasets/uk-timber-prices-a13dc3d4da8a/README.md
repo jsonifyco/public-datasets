@@ -8,7 +8,7 @@ Official real and nominal timber price benchmarks for Great Britain and the Unit
 
 - Refresh: On demand
 - Active pipeline version: 1
-- Last published: 2026-11-30T15:27:08.485859Z
+- Last published: 2026-12-01T08:58:55.174253Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK timber price indices / Timber price indices
 
-406 total rows · 50 sampled · Output revision 1
-Published: 2026-11-30T15:27:08.485859Z · Producing pipeline version: 1
+406 total rows · 50 sampled · Output revision 2
+Published: 2026-12-01T08:58:55.174253Z · Producing pipeline version: 1
 
 [CSV sample](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/sample.csv) · [JSON sample](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/sample.json) · [Schema](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/schema.json)
 
 | base | frequency | geography | index\_name | period | publisher | quality\_rating | release\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sep 2026 = 100 | 6 months ending | Great Britain | Softwood Sawlog Price Index \(nominal terms\) | 2016\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| 2015 = 100 | Annual average | United Kingdom | Imported sawn or planed wood | 2023 | DBT / ONS | None | [https://www\.gov\.uk/government/statistics/building\-materials\-and\-components\-statistics\-october\-2026](<https://www.gov.uk/government/statistics/building-materials-and-components-statistics-october-2026>) |
-| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 2022\-09\-30 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 6 months ending | Great Britain | Other conifers Sawlog Price Index \(real terms\) | 2018\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 6 months ending | Great Britain | Small Roundwood Price Index \(real terms\) | 2016\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 1996\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 1995\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(real terms\) | 2005\-09\-30 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(real terms\) | 2009\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| 2015 = 100 | Monthly | United Kingdom | Particle board | 2026\-01 | DBT / ONS | C | [https://www\.gov\.uk/government/statistics/building\-materials\-and\-components\-statistics\-october\-2026](<https://www.gov.uk/government/statistics/building-materials-and-components-statistics-october-2026>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

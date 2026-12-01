@@ -7,7 +7,7 @@ Spanish VAT dataset of official legislation and central tax tribunal resolutions
 [Get the full dataset for free](https://www.jsonify.com/datasets/spanish-vat-legislation-resolutions-and-binding-consultation-e8ce3003f5f1?action=get) — CSV or JSON · Email required
 
 - Refresh: On demand
-- Active pipeline version: 1
+- Active pipeline version: 2
 - Last published: 2026-11-30T18:59:29.615053Z
 
 ## The brief
@@ -88,33 +88,46 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 flowchart LR
   n0["windows"]
   n1["references"]
-  n2["distinct"]
-  n3["documents"]
-  n4["changes"]
-  n5["tables"]
-  n6["Documents"]
-  n7["Notes"]
+  n2["plan#95;issue#95;dates"]
+  n3["official#95;issue#95;dates"]
+  n4["attach#95;issue#95;dates"]
+  n5["distinct"]
+  n6["documents"]
+  n7["changes"]
+  n8["tables"]
+  n9["Documents"]
+  n10["Notes"]
+  n11["BOE Versions"]
   n0 --> n1
   n1 --> n2
   n2 --> n3
   n3 --> n4
   n4 --> n5
   n5 --> n6
-  n5 --> n7
+  n6 --> n7
+  n7 --> n8
+  n8 --> n9
+  n8 --> n10
+  n8 --> n11
 ```
 
 - **windows**: Plan monthly IVA searches and identify the principal VAT legislation\.
 - **references**: Find official references within each search window\.
+- **plan\_issue\_dates**: Plan exact\-day PETETE searches for entries whose list omits the issue date\.
+- **official\_issue\_dates**: Match official consultation numbers against each precisely dated search\.
+- **attach\_issue\_dates**: Fill verified issue dates without dropping list records if a day search fails\.
 - **distinct**: Combine duplicate references within each source\.
 - **documents**: Read the complete official document and its dated metadata\.
 - **changes**: Compare complete\-text hashes with earlier observations\.
 - **tables**: Separate documents from explanatory notes\.
 - **Documents**: sink
 - **Notes**: sink
+- **BOE Versions**: sink
 
 ## Version history
 
 - 2026-11-30T18:49:30.793248Z: v1: Evaluate all tribunal criteria and the substantive VAT answer when selecting official documents\.
+- 2026-12-01T11:37:36.980525Z: v2: Adds VAT list entries, full\-answer retries and coverage notes, compares normalized consultation text, and shows superseded BOE editions\.
 
 ## Recorded repairs
 

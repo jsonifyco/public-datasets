@@ -1,4 +1,4 @@
-# UK Timber Prices: Merchant Benchmarks
+# UK merchant timber prices
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
@@ -7,8 +7,8 @@ UK timber prices from visible merchant offers, with qualifying GBP prices and un
 [Get the full dataset for free](https://www.jsonify.com/datasets/uk-timber-prices-merchant-benchmarks-f33ab566d0b4?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 1
-- Last published: 2026-11-30T16:11:55.350250Z
+- Active pipeline version: 3
+- Last published: 2026-12-01T09:22:16.829705Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK merchant timber prices / prices
 
-78 total rows · 10 sampled · Output revision 1
-Published: 2026-11-30T16:11:55.350250Z · Producing pipeline version: 1
+80 total rows · 10 sampled · Output revision 2
+Published: 2026-12-01T09:22:16.829705Z · Producing pipeline version: 3
 
 [CSV sample](outputs/5bbf4d40e3ea/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5bbf4d40e3ea/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5bbf4d40e3ea/prices-fe81f9390ffe/schema.json)
 
 | access\_note | collected\_at | dimension\_basis | grade\_treatment | in\_stock | length\_mm | merchant | price\_evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | 2026\-11\-30T16:08:45\.608892\+00:00 | stated | Suitable for structural use; BS EN 636: 2012\+A1:2015; CE marked | False | 2440 | B&amp;Q | Sold &amp; shipped by B&amp;Q £50 |
-| None | 2026\-11\-30T16:08:40\.277370\+00:00 | stated | BB/CC; unfinished | None | 2440 | B&amp;Q | £27\.65 |
-| None | 2026\-11\-30T16:11:38\.003609\+00:00 | actual | S/F Exc VI; untreated; kiln\-dried | None | 2400 | Wickes | Quantity: 1 £18\.80 |
-| The £34\.50 price is visible without logging in\. Login is prompted for saving the project list permanently\. | 2026\-11\-30T16:11:39\.106967\+00:00 | stated | CE2\+ structural plywood, C\+/C grade, conforms to EN636\-2S; phenolic glue to EN 314\-2 Class 3\. Edges and faces must be sealed for exterior use\. | None | 2440 | Wickes | Quantity: 1 £34\.50 |
-| Retail and trade prices are publicly displayed; the trade offer is marked “Access Trade Price”\. | 2026\-11\-30T16:10:46\.749719\+00:00 | actual | TP Best \(Unsorted Scandinavian\); planed all round | None | 1000 | Travis Perkins | Retail price £19\.52 per metre £16\.27 ex\. vat |
+| The £7 product price is visible without logging in\. | 2026\-12\-01T09:12:08\.081097\+00:00 | actual | C16 \(EN14081\), pressure treated and kiln dried | None | 2400 | Wickes | Product code: 166403 £7 |
+| None | 2026\-12\-01T09:10:38\.536005\+00:00 | stated | Green pressure treated \(UC4\), incised, rough sawn | None | 2400 | Travis Perkins | Retail price £17\.35 each £14\.46 ex\. vat |
+| Price is publicly displayed\. The login prompt is for saving the project list permanently\. | 2026\-12\-01T09:11:43\.342319\+00:00 | actual | C16, untreated | None | 2400 | Wickes | Quantity: 1 £6 |
+| None | 2026\-12\-01T09:10:38\.382500\+00:00 | stated | Brown, rough sawn, incised and pressure treated to UC4 for ground contact | None | 2400 | Travis Perkins | Retail price £17\.35 each £14\.46 ex\. vat |
+| None | 2026\-12\-01T09:11:42\.216036\+00:00 | actual | C24; high\-pressure treated with Tanalith 'E' \(or similar\), Treatment Class 2 | None | 6000 | Travis Perkins | Retail price £48\.86 each £40\.72 ex\. vat |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -61,18 +61,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## UK merchant timber prices / coverage
 
-72 total rows · 10 sampled · Output revision 1
-Published: 2026-11-30T16:11:55.350250Z · Producing pipeline version: 1
+70 total rows · 10 sampled · Output revision 2
+Published: 2026-12-01T09:22:16.829705Z · Producing pipeline version: 3
 
 [CSV sample](outputs/5bbf4d40e3ea/coverage-c3a3091b9d32/sample.csv) · [JSON sample](outputs/5bbf4d40e3ea/coverage-c3a3091b9d32/sample.json) · [Schema](outputs/5bbf4d40e3ea/coverage-c3a3091b9d32/schema.json)
 
 | collected\_at | coverage\_note | merchant | product\_url | record\_type | requested\_family |
 | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-30T16:09:14\.005014\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/caberwood\-moisture\-resistant\-mdf\-panel\-2440\-x\-1220\-x\-12mm\-natural\-FDFLM18A](<https://www.jewson.co.uk/p/caberwood-moisture-resistant-mdf-panel-2440-x-1220-x-12mm-natural-FDFLM18A>) | coverage | MDF |
-| 2026\-11\-30T16:10:19\.158176\+00:00 | Product page could not be verified; no public price established\. | Travis Perkins | [https://www\.travisperkins\.co\.uk/treated\-timber/22mm\-x\-150mm\-x\-2\-4m\-green\-treated\-unseasoned\-board/p/944531](<https://www.travisperkins.co.uk/treated-timber/22mm-x-150mm-x-2-4m-green-treated-unseasoned-board/p/944531>) | coverage | Decking boards |
-| 2026\-11\-30T16:09:23\.836129\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/latvian\-birch\-plywood\-pefc\-2440\-x\-1220\-x\-18mm\-PBLP8418](<https://www.jewson.co.uk/p/latvian-birch-plywood-pefc-2440-x-1220-x-18mm-PBLP8418>) | coverage | Structural plywood |
-| 2026\-11\-30T16:08:58\.628136\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/fsc\-incised\-post\-green\-treated\-2400\-x\-100\-x\-100mm\-TEP15G48](<https://www.jewson.co.uk/p/fsc-incised-post-green-treated-2400-x-100-x-100mm-TEP15G48>) | coverage | Fence posts |
-| 2026\-11\-30T16:10:06\.186891\+00:00 | Starting price or sale unit not tied to a single verified variant\. | Selco | [https://www\.selcobw\.com/sawn\-treated\-easi\-edge\-150\-x\-47mm\-6\-x\-2\-kiln\-dried\-c24\-020062102p](<https://www.selcobw.com/sawn-treated-easi-edge-150-x-47mm-6-x-2-kiln-dried-c24-020062102p>) | coverage | Treated carcassing 47x150 |
+| 2026\-12\-01T08:59:28\.567175\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/sterlingosb\-zero\-osb3\-2440\-x\-1220\-x\-18mm\-FSBBBA18](<https://www.jewson.co.uk/p/sterlingosb-zero-osb3-2440-x-1220-x-18mm-FSBBBA18>) | coverage | OSB3 |
+| 2026\-12\-01T08:58:57\.047271\+00:00 | B&amp;Q direct seller not confirmed; marketplace prices excluded\. | B&amp;Q | [https://www\.diy\.com/departments/pack\-of\-15\-total\-15\-units\-premium\-green\-treated\-slotted\-corner\-timber\-fence\-post\-100mm\-w\-x\-100mm\-h\-x\-2400mm\-l\-/0701017758532\_BQ\.prd](<https://www.diy.com/departments/pack-of-15-total-15-units-premium-green-treated-slotted-corner-timber-fence-post-100mm-w-x-100mm-h-x-2400mm-l-/0701017758532_BQ.prd>) | coverage | Fence posts |
+| 2026\-12\-01T08:59:25\.014886\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/caberwood\-mdf\-pro\-moisture\-resistant\-2440\-x\-1220\-x\-18mm\-FMDF18MR](<https://www.jewson.co.uk/p/caberwood-mdf-pro-moisture-resistant-2440-x-1220-x-18mm-FMDF18MR>) | coverage | MDF |
+| 2026\-12\-01T08:59:24\.898335\+00:00 | Jewson asks for a location to show local prices; no logged\-out price verified without a location\. | Jewson | [https://www\.jewson\.co\.uk/p/essgee\-sg\-marine\-plywood\-fsc\-2440\-x\-1220\-x\-12mm\-PLYMBF12](<https://www.jewson.co.uk/p/essgee-sg-marine-plywood-fsc-2440-x-1220-x-12mm-PLYMBF12>) | coverage | Hardwood\-faced plywood |
+| 2026\-12\-01T09:11:49\.383679\+00:00 | No qualifying public product price verified\. | Wickes | [https://www\.wickes\.co\.uk/Wickes\-Incised\-Exterior\-Grade\-Timber\-Joist\-\-\-47\-x\-150mm\-x\-2\-4m/p/256400](<https://www.wickes.co.uk/Wickes-Incised-Exterior-Grade-Timber-Joist---47-x-150mm-x-2-4m/p/256400>) | coverage | Decking boards |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -118,6 +118,8 @@ flowchart LR
 ## Version history
 
 - 2026-11-30T16:08:09.423706Z: v1: Adds weekly merchant timber price comparisons, separating location\-dependent availability, advertised trade tiers and listings without verified public prices\.
+- 2026-12-01T09:10:04.669096Z: v2: A product returning an extra field no longer stops the merchant price refresh\. Published columns and price verification remain unchanged\.
+- 2026-12-01T09:21:55.971721Z: v3: Keeps verified timber prices updating when an individual listing cannot be read, and avoids double\-counting Wickes and Travis Perkins products with alternate URLs\.
 
 ## Recorded repairs
 

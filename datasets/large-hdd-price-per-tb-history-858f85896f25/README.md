@@ -8,7 +8,7 @@ Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H P
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-11-30T09:04:51.206600Z
+- Last published: 2026-12-01T09:04:29.126019Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Large HDD price history / prices
 
-712 total rows · 50 sampled · Output revision 4
-Published: 2026-11-30T09:04:51.206600Z · Producing pipeline version: 2
+904 total rows · 50 sampled · Output revision 5
+Published: 2026-12-01T09:04:29.126019Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5d1f9ae99878/prices-fe81f9390ffe/schema.json)
 

@@ -101,7 +101,8 @@ flowchart LR
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-01T06:18:49.071730Z: no change
+- 2026-12-01T06:18:58.749000Z: temporary blocker
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/feedance-google-shopping-catalog-discovery-68fe77c792b8?action=get) — CSV or JSON · Email required
 

@@ -223,6 +223,30 @@
     "workplace_type": "OnSite"
   },
   {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "Reddit",
+    "department": [
+      "ML & Search"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "6960831",
+    "job_title": "Senior Machine Learning Engineer",
+    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
+    "last_updated_date": "2026-11-23T20:58:07-05:00",
+    "locations": [
+      "Remote - United States"
+    ],
+    "locations_source": [
+      "Remote - United States"
+    ],
+    "posted_date": "2025-08-14T15:50:35-04:00",
+    "remote_flag": true,
+    "team": null,
+    "workplace_type": "Remote"
+  },
+  {
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "Mistral",
     "department": [
@@ -357,6 +381,32 @@
     "remote_flag": true,
     "team": "Marketing",
     "workplace_type": "Remote"
+  },
+  {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "OpenAI",
+    "department": [
+      "Marketing"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "b65e5399-5bbc-4d1f-9148-9c122428dd94",
+    "job_title": "Research Product Marketing Manager",
+    "job_url": "https://jobs.ashbyhq.com/openai/b65e5399-5bbc-4d1f-9148-9c122428dd94",
+    "last_updated_date": null,
+    "locations": [
+      "San Francisco"
+    ],
+    "locations_source": [
+      "San Francisco"
+    ],
+    "posted_date": "2026-11-09T23:49:02.244+00:00",
+    "remote_flag": true,
+    "team": "Marketing",
+    "workplace_type": "Hybrid"
   },
   {
     "capture_date": "2026-11-26T09:01:12.984166+00:00",
@@ -715,6 +765,32 @@
     "workplace_type": "Hybrid"
   },
   {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "Plaid",
+    "department": [
+      "All Departments"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "deb08e02-522a-4b2f-8ed1-5dc5d61ef7bd",
+    "job_title": "Strategic Partnerships - Credit | Capital Markets",
+    "job_url": "https://jobs.ashbyhq.com/plaid/deb08e02-522a-4b2f-8ed1-5dc5d61ef7bd",
+    "last_updated_date": null,
+    "locations": [
+      "New York City Office"
+    ],
+    "locations_source": [
+      "New York City Office"
+    ],
+    "posted_date": "2026-03-30T22:18:21.945+00:00",
+    "remote_flag": true,
+    "team": "Partnerships",
+    "workplace_type": "Hybrid"
+  },
+  {
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "Databricks",
     "department": [
@@ -919,6 +995,34 @@
     "workplace_type": "Remote"
   },
   {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "OpenAI",
+    "department": [
+      "Strategy & Operations"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "cce31320-258d-4a2f-96f7-6782208d5db6",
+    "job_title": "Competitive Intelligence Lead ",
+    "job_url": "https://jobs.ashbyhq.com/openai/cce31320-258d-4a2f-96f7-6782208d5db6",
+    "last_updated_date": null,
+    "locations": [
+      "San Francisco",
+      "New York City"
+    ],
+    "locations_source": [
+      "San Francisco",
+      "New York City"
+    ],
+    "posted_date": "2026-11-18T20:36:09.442+00:00",
+    "remote_flag": null,
+    "team": "Strategy & Operations",
+    "workplace_type": null
+  },
+  {
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "Stripe",
     "department": [
@@ -938,6 +1042,30 @@
       "United States"
     ],
     "posted_date": "2026-09-25T11:31:22-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
+  },
+  {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "Databricks",
+    "department": [
+      "Engineering - Pipeline"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8220840002",
+    "job_title": "Staff Fullstack Engineer, Agentic Applications",
+    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002",
+    "last_updated_date": "2026-11-19T16:47:39-05:00",
+    "locations": [
+      "Mountain View, California"
+    ],
+    "locations_source": [
+      "Mountain View, California"
+    ],
+    "posted_date": "2026-06-04T13:25:54-04:00",
     "remote_flag": null,
     "team": null,
     "workplace_type": null
@@ -990,6 +1118,32 @@
       "San Francisco, CA • New York, NY • United States"
     ],
     "posted_date": "2026-10-27T12:25:21-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
+  },
+  {
+    "capture_date": "2026-12-01T09:05:02.384100+00:00",
+    "company": "Cloudflare",
+    "department": [
+      "Professional Services"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8043305",
+    "job_title": "Forward Deployed Engineer, Professional Services",
+    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305",
+    "last_updated_date": "2026-11-09T19:03:42-05:00",
+    "locations": [
+      "Distributed",
+      "Munich, Germany"
+    ],
+    "locations_source": [
+      "Distributed",
+      "Munich, Germany"
+    ],
+    "posted_date": "2026-09-23T15:27:31-04:00",
     "remote_flag": null,
     "team": null,
     "workplace_type": null
@@ -1122,158 +1276,6 @@
       "Osaka, Japan"
     ],
     "posted_date": "2024-11-27T23:41:34-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Databricks",
-    "department": [
-      "Field Engineering - FE Direct Enterprise"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8755492002",
-    "job_title": "Solutions Architect - Communications, Media, Entertainment and Games",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002",
-    "last_updated_date": "2026-11-19T16:47:39-05:00",
-    "locations": [
-      "New Jersey"
-    ],
-    "locations_source": [
-      "New Jersey"
-    ],
-    "posted_date": "2026-08-27T09:51:02-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-22T09:00:33.033946+00:00",
-    "company": "Stripe",
-    "department": [
-      "Global Operations"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8230758",
-    "job_title": "User Risk Strategist",
-    "job_url": "https://stripe.com/jobs/search?gh_jid=8230758",
-    "last_updated_date": "2026-11-19T12:12:27-05:00",
-    "locations": [
-      "New York, NY"
-    ],
-    "locations_source": [
-      "New York, NY "
-    ],
-    "posted_date": "2026-09-24T12:41:06-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-29T09:01:23.577043+00:00",
-    "company": "Anthropic",
-    "department": [
-      "Communications"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "5462557008",
-    "job_title": "Communications Manager, Claude Developer Platform",
-    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5462557008",
-    "last_updated_date": "2026-11-03T11:31:20-05:00",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "locations_source": [
-      "San Francisco, CA | New York City, NY | Seattle, WA"
-    ],
-    "posted_date": "2026-10-23T19:43:42-04:00",
-    "remote_flag": false,
-    "team": null,
-    "workplace_type": "On-Site"
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Datadog",
-    "department": [
-      "Business Recruiting"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "Full time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "8237641",
-    "job_title": "Recruiter II, Technical Solutions",
-    "job_url": "https://careers.datadoghq.com/detail/8237641/?gh_jid=8237641",
-    "last_updated_date": "2026-11-05T12:12:56-05:00",
-    "locations": [
-      "Boston, Massachusetts, USA",
-      "Denver, Colorado, USA",
-      "New York, New York, USA"
-    ],
-    "locations_source": [
-      "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA"
-    ],
-    "posted_date": "2026-09-29T14:26:47-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "OpenAI",
-    "department": [
-      "Applied AI"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "eefeb527-4e36-432e-a787-88e4672e29e1",
-    "job_title": "Software Engineer, Codex Cyber",
-    "job_url": "https://jobs.ashbyhq.com/openai/eefeb527-4e36-432e-a787-88e4672e29e1",
-    "last_updated_date": null,
-    "locations": [
-      "San Francisco"
-    ],
-    "locations_source": [
-      "San Francisco"
-    ],
-    "posted_date": "2026-07-07T05:36:29.100+00:00",
-    "remote_flag": null,
-    "team": "Codex - Engineering",
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Databricks",
-    "department": [
-      "Field Engineering - FE Direct Regulated"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-21",
-    "job_id": "8957103002",
-    "job_title": "Specialist Solutions Architect - AWS Infrastructure & AI Platform",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002",
-    "last_updated_date": "2026-11-20T14:09:44-05:00",
-    "locations": [
-      "United States"
-    ],
-    "locations_source": [
-      "United States"
-    ],
-    "posted_date": "2026-11-20T14:09:44-05:00",
     "remote_flag": null,
     "team": null,
     "workplace_type": null

@@ -7,8 +7,8 @@ Explore job postings from public Greenhouse and Ashby careers boards\. Export to
 [Get the full dataset for free](https://www.jsonify.com/datasets/tech-ai-jobs-daily-a221b54cd808?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 1
-- Last published: 2026-11-30T09:08:22.206272Z
+- Active pipeline version: 2
+- Last published: 2026-12-01T09:16:49.602949Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-80,034 total rows · 50 sampled · Output revision 12
-Published: 2026-11-30T09:08:22.206272Z · Producing pipeline version: 1
+86,624 total rows · 50 sampled · Output revision 13
+Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
@@ -56,8 +56,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-300 total rows · 50 sampled · Output revision 12
-Published: 2026-11-30T09:08:22.206272Z · Producing pipeline version: 1
+325 total rows · 50 sampled · Output revision 13
+Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
@@ -116,10 +116,13 @@ flowchart LR
 ## Version history
 
 - 2026-11-19T16:24:56.087118Z: v1: Created daily job history for 25 tech and AI companies with structured locations, consistent employment categories and first\-seen tracking\.
+- 2026-12-01T09:16:05.992897Z: v2: Confirm Cursor’s empty inventory on its official careers page when its former board is missing\.
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-01T09:06:17.035744Z: no change
+- 2026-12-01T09:16:22.463654Z: repaired
+- 2026-12-01T09:17:17.956199Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/tech-ai-jobs-daily-a221b54cd808?action=get) — CSV or JSON · Email required
 

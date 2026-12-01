@@ -111,7 +111,8 @@ flowchart LR
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-01T06:29:19.952343Z: no change
+- 2026-12-01T06:29:35.845163Z: temporary blocker
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/airside-transit-visa-rules-sample-d375a83266c3?action=get) — CSV or JSON · Email required
 

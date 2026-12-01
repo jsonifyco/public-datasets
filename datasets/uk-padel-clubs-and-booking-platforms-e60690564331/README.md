@@ -8,7 +8,7 @@ Explore UK padel venues, their booking platforms, and published court prices\.
 
 - Refresh: On demand
 - Active pipeline version: 1
-- Last published: 2026-11-30T16:11:25.661683Z
+- Last published: 2026-12-01T08:59:35.551997Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK padel clubs and booking platforms / venues
 
-25 total rows · 10 sampled · Output revision 1
-Published: 2026-11-30T16:11:25.661683Z · Producing pipeline version: 1
+24 total rows · 10 sampled · Output revision 2
+Published: 2026-12-01T08:59:35.551997Z · Producing pipeline version: 1
 
 [CSV sample](outputs/2ab3e40a4e6f/venues-bc318ecbb352/sample.csv) · [JSON sample](outputs/2ab3e40a4e6f/venues-bc318ecbb352/sample.json) · [Schema](outputs/2ab3e40a4e6f/venues-bc318ecbb352/schema.json)
 
 | venue\_name | operator | address | city | postcode | latitude | longitude | padel\_courts |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Game4Padel \| Parkside Padel Club \- The Green Quarter | Game4Padel | Parkside Yards Padel Club, The Green Quarter 1 Seva Drive Southall UB1 1GH | London | UB1 1GH | None | None | 3 |
-| The Padel Hub Reading | PADELHUB | Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH | Reading | RG1 3DH | None | None | None |
+| National Tennis Centre Padel | None | None | None | None | None | None | None |
+| EPSOM | PADELHUB | 7\-8 Blenheim Road, Epsom, KT19 9BE | Epsom | KT19 9BE | None | None | None |
+| PADELHUB FLEET | PADELHUB | Unit 3 Beacon Hill, Logistics Park, Fleet GU52 8DY | Fleet | GU52 8DY | None | None | None |
+| PADELHUB Reading | PADELHUB | Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH | Reading | RG1 3DH | None | None | None |
 | The Padel Club TraffordCity | The Padel Club | 15 Trafford Way, Manchester, M41 7JA | Manchester | M41 7JA | None | None | 11 |
-| Barn Elms Sports Centre | None | Queen Elizabeth Walk, SW13 0DG, London | London | SW13 0DG | 51\.47581504 | \-0\.23159085 | 1 |
-| Game4Padel \| Crystal Palace | Game4Padel | Ledrington Road, SE19 2BB, London | London | SE19 2BB | None | None | 2 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

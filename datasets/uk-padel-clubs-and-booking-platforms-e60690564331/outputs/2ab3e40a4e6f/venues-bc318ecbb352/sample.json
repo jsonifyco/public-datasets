@@ -1,115 +1,31 @@
 [
   {
-    "address": "Parkside Yards Padel Club, The Green Quarter 1 Seva Drive Southall UB1 1GH",
-    "booking_platform": "MATCHi",
-    "booking_url": "https://www.matchi.se/facilities/game4padelparkside?lang=en",
-    "city": "London",
-    "collected_at": "2026-11-30T16:11:01+00:00",
-    "indoor_outdoor": "Indoor",
-    "latitude": null,
-    "longitude": null,
-    "off_peak_gbp_per_hour": null,
-    "operator": "Game4Padel",
-    "padel_courts": 3,
-    "peak_gbp_per_hour": null,
-    "phone": null,
-    "postcode": "UB1 1GH",
-    "source": [
-      "https://www.matchi.se/facilities/game4padelparkside?lang=en"
-    ],
-    "venue_name": "Game4Padel | Parkside Padel Club - The Green Quarter",
-    "website": null
-  },
-  {
-    "address": "Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH",
-    "booking_platform": "Playtomic",
-    "booking_url": "https://playtomic.com/clubs/the-padel-hub-rg1-reading",
-    "city": "Reading",
-    "collected_at": "2026-11-30T16:10:55+00:00",
-    "indoor_outdoor": "Indoor",
-    "latitude": null,
-    "longitude": null,
-    "off_peak_gbp_per_hour": null,
-    "operator": "PADELHUB",
-    "padel_courts": null,
-    "peak_gbp_per_hour": null,
-    "phone": "07932 935 876",
-    "postcode": "RG1 3DH",
-    "source": [
-      "https://www.padelhub.uk/locations/reading"
-    ],
-    "venue_name": "The Padel Hub Reading",
-    "website": "https://www.padelhub.uk/locations/reading"
-  },
-  {
-    "address": "15 Trafford Way, Manchester, M41 7JA",
-    "booking_platform": "Playtomic",
+    "address": null,
+    "booking_platform": "ClubSpark",
     "booking_url": null,
-    "city": "Manchester",
-    "collected_at": "2026-11-30T16:10:47+00:00",
-    "indoor_outdoor": "Mixed",
+    "city": null,
+    "collected_at": "2026-12-01T08:58:30+00:00",
+    "indoor_outdoor": null,
     "latitude": null,
     "longitude": null,
-    "off_peak_gbp_per_hour": 32,
-    "operator": "The Padel Club",
-    "padel_courts": 11,
-    "peak_gbp_per_hour": 42,
-    "phone": "0161 358 0096",
-    "postcode": "M41 7JA",
-    "source": [
-      "https://thepadelclub.co.uk/club/trafford-city/"
-    ],
-    "venue_name": "The Padel Club TraffordCity",
-    "website": "https://thepadelclub.co.uk/club/trafford-city/"
-  },
-  {
-    "address": "Queen Elizabeth Walk, SW13 0DG, London",
-    "booking_platform": "Playtomic",
-    "booking_url": "https://playtomic.com/clubs/barn-elms-sports-centre",
-    "city": "London",
-    "collected_at": "2026-11-30T16:11:00+00:00",
-    "indoor_outdoor": "Outdoor",
-    "latitude": 51.47581504,
-    "longitude": -0.23159085,
     "off_peak_gbp_per_hour": null,
     "operator": null,
-    "padel_courts": 1,
+    "padel_courts": null,
     "peak_gbp_per_hour": null,
     "phone": null,
-    "postcode": "SW13 0DG",
+    "postcode": null,
     "source": [
-      "https://playtomic.com/clubs/barn-elms-sports-centre"
+      "https://clubspark.lta.org.uk/PadelNTC"
     ],
-    "venue_name": "Barn Elms Sports Centre",
-    "website": null
+    "venue_name": "National Tennis Centre Padel",
+    "website": "https://clubspark.lta.org.uk/PadelNTC"
   },
   {
-    "address": "Ledrington Road, SE19 2BB, London",
-    "booking_platform": "MATCHi",
-    "booking_url": "https://www.matchi.se/facilities/game4padelcrystalpalace?lang=en",
-    "city": "London",
-    "collected_at": "2026-11-30T16:11:04+00:00",
-    "indoor_outdoor": "Outdoor",
-    "latitude": null,
-    "longitude": null,
-    "off_peak_gbp_per_hour": null,
-    "operator": "Game4Padel",
-    "padel_courts": 2,
-    "peak_gbp_per_hour": null,
-    "phone": null,
-    "postcode": "SE19 2BB",
-    "source": [
-      "https://www.matchi.se/facilities/game4padelcrystalpalace?lang=en"
-    ],
-    "venue_name": "Game4Padel | Crystal Palace",
-    "website": "https://www.game4padel.com/"
-  },
-  {
-    "address": "Unit 1, Albion Close, Slough, SL2 5DT",
+    "address": "7-8 Blenheim Road, Epsom, KT19 9BE",
     "booking_platform": "Playtomic",
-    "booking_url": "https://playtomic.com/clubs/the-padel-hub-sl2-slough",
-    "city": "Slough",
-    "collected_at": "2026-11-30T16:10:59+00:00",
+    "booking_url": "https://playtomic.com/clubs/the-padel-hub-kt19-epsom",
+    "city": "Epsom",
+    "collected_at": "2026-12-01T08:58:22+00:00",
     "indoor_outdoor": "Indoor",
     "latitude": null,
     "longitude": null,
@@ -117,20 +33,20 @@
     "operator": "PADELHUB",
     "padel_courts": null,
     "peak_gbp_per_hour": null,
-    "phone": "07931 073 067",
-    "postcode": "SL2 5DT",
+    "phone": "07498 566 372",
+    "postcode": "KT19 9BE",
     "source": [
-      "https://www.padelhub.uk/locations/slough"
+      "https://www.padelhub.uk/locations/epsom"
     ],
-    "venue_name": "PADELHUB Slough",
-    "website": "https://www.padelhub.uk/locations/slough"
+    "venue_name": "EPSOM",
+    "website": "https://www.padelhub.uk/locations/epsom"
   },
   {
     "address": "Unit 3 Beacon Hill, Logistics Park, Fleet GU52 8DY",
     "booking_platform": "Playtomic",
     "booking_url": "https://playtomic.com/clubs/the-padel-hub-gu52-fleet",
     "city": "Fleet",
-    "collected_at": "2026-11-30T16:10:42+00:00",
+    "collected_at": "2026-12-01T08:58:28+00:00",
     "indoor_outdoor": "Indoor",
     "latitude": null,
     "longitude": null,
@@ -147,11 +63,137 @@
     "website": "https://www.padelhub.uk/locations/fleet"
   },
   {
+    "address": "Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH",
+    "booking_platform": "Playtomic",
+    "booking_url": "https://playtomic.com/clubs/the-padel-hub-rg1-reading",
+    "city": "Reading",
+    "collected_at": "2026-12-01T08:58:39+00:00",
+    "indoor_outdoor": "Indoor",
+    "latitude": null,
+    "longitude": null,
+    "off_peak_gbp_per_hour": null,
+    "operator": "PADELHUB",
+    "padel_courts": null,
+    "peak_gbp_per_hour": null,
+    "phone": "07932 935 876",
+    "postcode": "RG1 3DH",
+    "source": [
+      "https://www.padelhub.uk/locations/reading"
+    ],
+    "venue_name": "PADELHUB Reading",
+    "website": "https://www.padelhub.uk/locations/reading"
+  },
+  {
+    "address": "15 Trafford Way, Manchester, M41 7JA",
+    "booking_platform": "Playtomic",
+    "booking_url": null,
+    "city": "Manchester",
+    "collected_at": "2026-12-01T08:58:30+00:00",
+    "indoor_outdoor": "Mixed",
+    "latitude": null,
+    "longitude": null,
+    "off_peak_gbp_per_hour": 32,
+    "operator": "The Padel Club",
+    "padel_courts": 11,
+    "peak_gbp_per_hour": 42,
+    "phone": "0161 358 0096",
+    "postcode": "M41 7JA",
+    "source": [
+      "https://thepadelclub.co.uk/club/trafford-city/"
+    ],
+    "venue_name": "The Padel Club TraffordCity",
+    "website": "https://thepadelclub.co.uk/club/trafford-city/"
+  },
+  {
+    "address": "Unit A1 & A2 Adanac Trade Park, Adanac Drive, Southampton, SO16 0AU",
+    "booking_platform": "Playtomic",
+    "booking_url": "https://playtomic.com/clubs/the-padel-hub-so16-southampton",
+    "city": "Southampton",
+    "collected_at": "2026-12-01T08:58:49+00:00",
+    "indoor_outdoor": "Indoor",
+    "latitude": null,
+    "longitude": null,
+    "off_peak_gbp_per_hour": null,
+    "operator": "PADELHUB",
+    "padel_courts": null,
+    "peak_gbp_per_hour": null,
+    "phone": "07535 412 066",
+    "postcode": "SO16 0AU",
+    "source": [
+      "https://www.padelhub.uk/locations/southampton"
+    ],
+    "venue_name": "PADELHUB Southampton",
+    "website": "https://www.padelhub.uk/locations/southampton"
+  },
+  {
+    "address": "Unit 2 Branwen, Kinmel Bay, Conwy, North Wales, LL18 5JA",
+    "booking_platform": "Playtomic",
+    "booking_url": "https://playtomic.com/clubs/padel-world-uk",
+    "city": "Kinmel Bay",
+    "collected_at": "2026-12-01T08:58:51+00:00",
+    "indoor_outdoor": "Indoor",
+    "latitude": 53.29714306,
+    "longitude": -3.51979311,
+    "off_peak_gbp_per_hour": null,
+    "operator": "Padel World UK",
+    "padel_courts": 4,
+    "peak_gbp_per_hour": null,
+    "phone": null,
+    "postcode": "LL18 5JA",
+    "source": [
+      "https://playtomic.com/clubs/padel-world-uk"
+    ],
+    "venue_name": "Padel World Kinmel Bay",
+    "website": null
+  },
+  {
+    "address": "Hove Beach Park, Kingsway BN3 4FA, Hove",
+    "booking_platform": "MATCHi",
+    "booking_url": "https://www.matchi.se/facilities/game4padelhove?lang=en",
+    "city": "Hove",
+    "collected_at": "2026-12-01T08:58:56+00:00",
+    "indoor_outdoor": "Outdoor",
+    "latitude": null,
+    "longitude": null,
+    "off_peak_gbp_per_hour": null,
+    "operator": "Game4Padel",
+    "padel_courts": 4,
+    "peak_gbp_per_hour": null,
+    "phone": null,
+    "postcode": "BN3 4FA",
+    "source": [
+      "https://www.matchi.se/facilities/game4padelhove?lang=en"
+    ],
+    "venue_name": "Game4Padel | Hove Beach Park",
+    "website": null
+  },
+  {
+    "address": "2 Armoury Way, London SW18 1SH",
+    "booking_platform": "MATCHi",
+    "booking_url": "https://www.matchi.se/facilities/g4pthepadelyard?lang=en",
+    "city": "London",
+    "collected_at": "2026-12-01T08:58:24+00:00",
+    "indoor_outdoor": "Mixed",
+    "latitude": null,
+    "longitude": null,
+    "off_peak_gbp_per_hour": null,
+    "operator": "Game4Padel",
+    "padel_courts": 5,
+    "peak_gbp_per_hour": null,
+    "phone": null,
+    "postcode": "SW18 1SH",
+    "source": [
+      "https://www.matchi.se/facilities/g4pthepadelyard?lang=en"
+    ],
+    "venue_name": "G4P - The Padel Yard - Wandsworth",
+    "website": "https://www.thepadelyard.com/"
+  },
+  {
     "address": "Unit 11, Festival Trade Park, Off Wymans Lane, Kingsditch, Cheltenham, GL51 9NQ",
     "booking_platform": "Playtomic",
     "booking_url": null,
     "city": "Cheltenham",
-    "collected_at": "2026-11-30T16:11:09+00:00",
+    "collected_at": "2026-12-01T08:58:45+00:00",
     "indoor_outdoor": "Indoor",
     "latitude": null,
     "longitude": null,
@@ -166,47 +208,5 @@
     ],
     "venue_name": "The Padel Club Cheltenham",
     "website": "https://thepadelclub.co.uk/club/cheltenham/"
-  },
-  {
-    "address": "Saint Ann Way, Gloucester, GL1 5SF",
-    "booking_platform": "Playtomic",
-    "booking_url": null,
-    "city": "Gloucester",
-    "collected_at": "2026-11-30T16:11:11+00:00",
-    "indoor_outdoor": "Indoor",
-    "latitude": null,
-    "longitude": null,
-    "off_peak_gbp_per_hour": 28,
-    "operator": "The Padel Club",
-    "padel_courts": 9,
-    "peak_gbp_per_hour": 42,
-    "phone": "01452 491 004",
-    "postcode": "GL1 5SF",
-    "source": [
-      "https://thepadelclub.co.uk/club/gloucester-quays/"
-    ],
-    "venue_name": "The Padel Club Gloucester Quays",
-    "website": "https://thepadelclub.co.uk/club/gloucester-quays/"
-  },
-  {
-    "address": "35 Marvels Lane, SE12 9PN, London",
-    "booking_platform": "Playtomic",
-    "booking_url": "https://playtomic.com/clubs/bannatyne-grove-park",
-    "city": "London",
-    "collected_at": "2026-11-30T16:10:51+00:00",
-    "indoor_outdoor": "Outdoor",
-    "latitude": 51.43713059,
-    "longitude": 0.02539034,
-    "off_peak_gbp_per_hour": null,
-    "operator": null,
-    "padel_courts": 3,
-    "peak_gbp_per_hour": null,
-    "phone": null,
-    "postcode": "SE12 9PN",
-    "source": [
-      "https://playtomic.com/clubs/bannatyne-grove-park"
-    ],
-    "venue_name": "Bannatyne Grove Park",
-    "website": null
   }
 ]

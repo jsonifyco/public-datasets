@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S
 
 - Refresh: daily
 - Active pipeline version: 9
-- Last published: 2026-11-30T06:02:24.901158Z
+- Last published: 2026-12-01T06:05:39.590322Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-9,165 total rows · 50 sampled · Output revision 40
-Published: 2026-11-30T06:02:24.901158Z · Producing pipeline version: 9
+866 total rows · 50 sampled · Output revision 41
+Published: 2026-12-01T06:05:39.590322Z · Producing pipeline version: 9
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | gpu\_model | variant | instance | region | country | purchase\_model | commitment | price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| H100 | H100 NVL | Standard\_NC40ads\_H100\_v5 | uksouth | UK | low\_priority | Interruptible, no fixed term | 1\.745 |
-| L40S | NVIDIA L40S | NVIDIA L40S | North America | Regional | on\_demand | No fixed term | 18 |
-| H100 | H100 | p5\.48xlarge | US West \(N\. California\) | US | capacity\_block | Not stated | 47\.757 |
-| H100 | Nvidia H100 | a3\-megagpu\-8g | Provider list \(region unspecified\) | Global | commitment | 3 years | 40\.650103355 |
-| H100 | NVIDIA HGX H100 | GPU cluster | Global | Global | on\_demand | No fixed term | 3\.99 |
+| A100 | NVIDIA A100 PCIe 40 GB | Instance | Global | Global | on\_demand | No fixed term | 1\.99 |
+| A100 | A100 PCIE | Marketplace offer 45716571 | United Kingdom, GB | UK | on\_demand | No fixed term | 4\.002222222222223 |
+| H200 | Nvidia H200 | a3\-ultragpu\-8g | Provider list \(region unspecified\) | Global | commitment | 1 year | 58\.471933151 |
+| L40S | L40S | Serverless PRO inference; grouped with L40, 6000 Ada, MIG 48GB | Global | Global | serverless | Not stated | 1\.75 |
+| H100 | NVIDIA HGX H100 | GPU cluster | Global | Global | commitment | 91\-180 days | 3\.19 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

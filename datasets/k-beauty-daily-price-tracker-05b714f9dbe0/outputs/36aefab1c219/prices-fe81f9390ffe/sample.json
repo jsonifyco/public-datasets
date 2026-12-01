@@ -208,6 +208,22 @@
     "size": "30ml"
   },
   {
+    "advertised_discount_pct": 13,
+    "brand": "Anua",
+    "capture_date": "2026-12-01",
+    "capture_time": "2026-12-01T09:09:11+00:00",
+    "currency": "USD",
+    "current_price": 20,
+    "in_stock": true,
+    "list_price": 23.2,
+    "observation_key": "2026-12-01|YesStyle|anua_heartleaf_pore_control_cleansing_oil_200ml",
+    "product": "Heartleaf Pore Control Cleansing Oil",
+    "product_key": "anua_heartleaf_pore_control_cleansing_oil_200ml",
+    "product_url": "https://www.yesstyle.com/en/anua-heartleaf-pore-control-cleansing-oil-200ml/info.html/pid.1134490327",
+    "retailer": "YesStyle",
+    "size": "200ml"
+  },
+  {
     "advertised_discount_pct": null,
     "brand": "Round Lab",
     "capture_date": "2026-11-22",
@@ -368,6 +384,22 @@
     "size": "50ml"
   },
   {
+    "advertised_discount_pct": 23,
+    "brand": "Skin1004",
+    "capture_date": "2026-12-01",
+    "capture_time": "2026-12-01T09:12:02+00:00",
+    "currency": "USD",
+    "current_price": 16.83,
+    "in_stock": true,
+    "list_price": 22,
+    "observation_key": "2026-12-01|Olive Young Global|skin1004_madagascar_centella_ampoule_100ml",
+    "product": "Madagascar Centella Ampoule",
+    "product_key": "skin1004_madagascar_centella_ampoule_100ml",
+    "product_url": "https://global.oliveyoung.com/product/detail?prdtNo=GA250127893",
+    "retailer": "Olive Young Global",
+    "size": "100ml"
+  },
+  {
     "advertised_discount_pct": 30,
     "brand": "Anua",
     "capture_date": "2026-11-29",
@@ -382,6 +414,22 @@
     "product_url": "https://global.oliveyoung.com/product/detail?prdtNo=GA221016518",
     "retailer": "Olive Young Global",
     "size": "200ml"
+  },
+  {
+    "advertised_discount_pct": null,
+    "brand": "Anua",
+    "capture_date": "2026-12-01",
+    "capture_time": "2026-12-01T09:08:59+00:00",
+    "currency": "USD",
+    "current_price": 17.85,
+    "in_stock": null,
+    "list_price": 21,
+    "observation_key": "2026-12-01|Stylevana|anua_heartleaf_77_soothing_toner_250ml",
+    "product": "Heartleaf 77% Soothing Toner",
+    "product_key": "anua_heartleaf_77_soothing_toner_250ml",
+    "product_url": "https://www.stylevana.com/en_US/anua-heartleaf-77-soothing-toner-250ml29232.html",
+    "retailer": "Stylevana",
+    "size": "250ml"
   },
   {
     "advertised_discount_pct": 20,
@@ -494,6 +542,22 @@
     "product_url": "https://www.yesstyle.com/en/anua-heartleaf-77-soothing-toner-2025-version-250ml/info.html/pid.1134551761",
     "retailer": "YesStyle",
     "size": "250ml"
+  },
+  {
+    "advertised_discount_pct": null,
+    "brand": "Torriden",
+    "capture_date": "2026-12-01",
+    "capture_time": "2026-12-01T09:10:47+00:00",
+    "currency": "USD",
+    "current_price": 22.93,
+    "in_stock": false,
+    "list_price": 26,
+    "observation_key": "2026-12-01|Stylevana|torriden_cellmazing_vita_c_brightening_ampoule_30ml",
+    "product": "Cellmazing Vita C Brightening Ampoule",
+    "product_key": "torriden_cellmazing_vita_c_brightening_ampoule_30ml",
+    "product_url": "https://www.stylevana.com/en_US/deal-torriden-cellmazing-vita-c-brightening-ampoule-30ml.html",
+    "retailer": "Stylevana",
+    "size": "30ml"
   },
   {
     "advertised_discount_pct": 20,
@@ -734,69 +798,5 @@
     "product_url": "https://global.oliveyoung.com/product/detail?prdtNo=GA240122017",
     "retailer": "Olive Young Global",
     "size": "30ml"
-  },
-  {
-    "advertised_discount_pct": 20,
-    "brand": "Anua",
-    "capture_date": "2026-11-24",
-    "capture_time": "2026-11-24T09:01:13+00:00",
-    "currency": "USD",
-    "current_price": 20.4,
-    "in_stock": true,
-    "list_price": 25.5,
-    "observation_key": "2026-11-24|YesStyle|anua_heartleaf_77_soothing_toner_250ml",
-    "product": "Heartleaf 77% Soothing Toner",
-    "product_key": "anua_heartleaf_77_soothing_toner_250ml",
-    "product_url": "https://www.yesstyle.com/en/anua-heartleaf-77-soothing-toner-2025-version-250ml/info.html/pid.1134551761",
-    "retailer": "YesStyle",
-    "size": "250ml"
-  },
-  {
-    "advertised_discount_pct": 44,
-    "brand": "Anua",
-    "capture_date": "2026-11-24",
-    "capture_time": "2026-11-24T09:01:51+00:00",
-    "currency": "USD",
-    "current_price": 12.8,
-    "in_stock": true,
-    "list_price": 23,
-    "observation_key": "2026-11-24|Amazon US|anua_heartleaf_77_soothing_toner_250ml",
-    "product": "Heartleaf 77% Soothing Toner",
-    "product_key": "anua_heartleaf_77_soothing_toner_250ml",
-    "product_url": "https://www.amazon.com/dp/B08CMS8P67",
-    "retailer": "Amazon US",
-    "size": "250ml"
-  },
-  {
-    "advertised_discount_pct": 37,
-    "brand": "Skin1004",
-    "capture_date": "2026-11-21",
-    "capture_time": "2026-11-21T21:10:39+00:00",
-    "currency": "USD",
-    "current_price": 15,
-    "in_stock": true,
-    "list_price": 23.9,
-    "observation_key": "2026-11-21|YesStyle|skin1004_madagascar_centella_ampoule_100ml",
-    "product": "Madagascar Centella Ampoule",
-    "product_key": "skin1004_madagascar_centella_ampoule_100ml",
-    "product_url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916",
-    "retailer": "YesStyle",
-    "size": "100ml"
-  },
-  {
-    "advertised_discount_pct": null,
-    "brand": "Round Lab",
-    "capture_date": "2026-11-25",
-    "capture_time": "2026-11-25T09:01:21+00:00",
-    "currency": "USD",
-    "current_price": 19.6,
-    "in_stock": true,
-    "list_price": 28,
-    "observation_key": "2026-11-25|Stylevana|round_lab_birch_juice_moisturizing_sunscreen_50ml",
-    "product": "Birch Juice Moisturizing Sunscreen",
-    "product_key": "round_lab_birch_juice_moisturizing_sunscreen_50ml",
-    "product_url": "https://www.stylevana.com/en_US/round-lab-birch-juice-moisturizing-sun-cream-spf50-pa-50ml28716.html",
-    "retailer": "Stylevana",
-    "size": "50ml"
   }
 ]

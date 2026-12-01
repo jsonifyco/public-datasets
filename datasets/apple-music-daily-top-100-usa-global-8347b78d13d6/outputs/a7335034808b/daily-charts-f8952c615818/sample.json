@@ -100,6 +100,16 @@
     "song_title": "Golden"
   },
   {
+    "apple_music_song_id": "6790569133",
+    "apple_music_song_url": "https://music.apple.com/us/song/dead-fresh/6790569133",
+    "artist": "Lil Baby",
+    "chart": "USA",
+    "chart_date": "2026-12-01",
+    "position": 42,
+    "snapshot_key": "USA:2026-12-01:42",
+    "song_title": "Dead Fresh"
+  },
+  {
     "apple_music_song_id": "6810716062",
     "apple_music_song_url": "https://music.apple.com/us/song/so-good-feat-kendrick-lamar/6810716062",
     "artist": "Jhené Aiko",
@@ -168,6 +178,16 @@
     "position": 84,
     "snapshot_key": "USA:2026-11-29:84",
     "song_title": "Cowgirls (feat. ERNEST)"
+  },
+  {
+    "apple_music_song_id": "6829976181",
+    "apple_music_song_url": "https://music.apple.com/us/song/take-me-home-4-christmas/6829976181",
+    "artist": "Olivia Rodrigo",
+    "chart": "USA",
+    "chart_date": "2026-12-01",
+    "position": 89,
+    "snapshot_key": "USA:2026-12-01:89",
+    "song_title": "take me home (4 christmas)"
   },
   {
     "apple_music_song_id": "1450330686",
@@ -478,25 +498,5 @@
     "position": 26,
     "snapshot_key": "USA:2026-11-21:26",
     "song_title": "Underneath the Tree"
-  },
-  {
-    "apple_music_song_id": "1440661545",
-    "apple_music_song_url": "https://music.apple.com/us/song/baby-feat-ludacris/1440661545",
-    "artist": "Justin Bieber",
-    "chart": "Global",
-    "chart_date": "2026-11-25",
-    "position": 56,
-    "snapshot_key": "Global:2026-11-25:56",
-    "song_title": "Baby (feat. Ludacris)"
-  },
-  {
-    "apple_music_song_id": "255615879",
-    "apple_music_song_url": "https://music.apple.com/us/song/feliz-navidad/255615879",
-    "artist": "José Feliciano",
-    "chart": "Global",
-    "chart_date": "2026-11-28",
-    "position": 53,
-    "snapshot_key": "Global:2026-11-28:53",
-    "song_title": "Feliz Navidad"
   }
 ]

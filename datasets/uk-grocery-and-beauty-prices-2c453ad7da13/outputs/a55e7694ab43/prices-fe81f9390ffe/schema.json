@@ -1,0 +1,74 @@
+[
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "category_path",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "coverage_note",
+    "type": "text"
+  },
+  {
+    "name": "current_price_gbp",
+    "type": "double precision"
+  },
+  {
+    "name": "exact_pack_key",
+    "type": "text"
+  },
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "in_stock",
+    "type": "boolean"
+  },
+  {
+    "name": "loyalty_price_gbp",
+    "type": "double precision"
+  },
+  {
+    "name": "pack_size",
+    "type": "text"
+  },
+  {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "promo_price_gbp",
+    "type": "double precision"
+  },
+  {
+    "name": "promo_text",
+    "type": "text"
+  },
+  {
+    "name": "rating",
+    "type": "double precision"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "review_count",
+    "type": "integer"
+  },
+  {
+    "name": "unit_price",
+    "type": "text"
+  }
+]

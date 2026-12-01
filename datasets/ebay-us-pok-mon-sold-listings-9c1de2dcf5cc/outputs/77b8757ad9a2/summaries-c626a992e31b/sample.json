@@ -513,6 +513,25 @@
     "window_start": "2026-10-20"
   },
   {
+    "best_offer_count": 5,
+    "captured_at": "2026-12-01T09:01:27.210610+00:00",
+    "card": "Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10",
+    "coverage": "sale limit reached",
+    "currency": "USD",
+    "max_sold_price": 2100,
+    "median_sold_price": 1750,
+    "min_sold_price": 305,
+    "pages_read": 1,
+    "price_basis": "Displayed listing prices, excluding shipping; accepted Best Offer amounts may be lower. Raw condition varies.",
+    "rejected_results": 0,
+    "row_key": "2026-12-01T09:01:27.210610+00:00|Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10|summary",
+    "sales_count": 50,
+    "search_query": "Rayquaza VMAX 218/203 PSA 10 -proxy -jumbo -lot -Japanese",
+    "unknown_offer_status_count": 13,
+    "window_end": "2026-12-01",
+    "window_start": "2026-11-01"
+  },
+  {
     "best_offer_count": 14,
     "captured_at": "2026-11-18T09:00:59.903343+00:00",
     "card": "Charizard ex 151 SIR 199/165 | raw",
@@ -929,24 +948,5 @@
     "unknown_offer_status_count": 22,
     "window_end": "2026-11-24",
     "window_start": "2026-10-25"
-  },
-  {
-    "best_offer_count": 13,
-    "captured_at": "2026-11-29T09:01:08.431085+00:00",
-    "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
-    "coverage": "sale limit reached",
-    "currency": "USD",
-    "max_sold_price": 900,
-    "median_sold_price": 692.0450000000001,
-    "min_sold_price": 527.83,
-    "pages_read": 1,
-    "price_basis": "Displayed listing prices, excluding shipping; accepted Best Offer amounts may be lower. Raw condition varies.",
-    "rejected_results": 1,
-    "row_key": "2026-11-29T09:01:08.431085+00:00|Pikachu ex Surging Sparks SIR 238/191 | PSA 10|summary",
-    "sales_count": 50,
-    "search_query": "Pikachu ex 238/191 PSA 10 -proxy -jumbo -lot -Japanese",
-    "unknown_offer_status_count": 17,
-    "window_end": "2026-11-29",
-    "window_start": "2026-10-30"
   }
 ]

@@ -1,0 +1,102 @@
+[
+  {
+    "captured_at": "2026-12-01T08:57:11.597970+00:00",
+    "catalog_count": null,
+    "lead_count": 1,
+    "marketplace": "Amazon US",
+    "notes": "Brand search and Jaanuu storefront checked. One seller-verified third-party offer and the brand storefront reference are recorded. Other offers were not used without seller verification. Direct marketplace search for Perri Yoga Scrub Pant: returned a search page. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 8 indexed results, respectively, including unrelated results. One Royal Blue Perri offer was verified on the official brand listing; the storefront reference is excluded from product counts.",
+    "official_count": 1,
+    "source_url": "https://www.amazon.com/s?k=jaanuu+scrubs",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01T08:57:09.941974+00:00",
+    "catalog_count": null,
+    "lead_count": 4,
+    "marketplace": "Walmart",
+    "notes": "Brand search cards checked; unrelated results excluded. Direct marketplace search for Perri Yoga Scrub Pant: returned a search page. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 1 indexed results, respectively, including unrelated results. The additional Xenos product was out of stock and excluded.",
+    "official_count": 0,
+    "source_url": "https://www.walmart.com/search?q=jaanuu+scrubs",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01T08:57:38.838900+00:00",
+    "catalog_count": null,
+    "lead_count": 124,
+    "marketplace": "eBay",
+    "notes": "Brand search and related category cards checked. Seller names are absent where not verified on item pages. Most leads appear to be ordinary resale. Direct marketplace search for Perri Yoga Scrub Pant: unavailable. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 6 and 5 indexed results, respectively, including unrelated results. One named Perri listing was verified ended and excluded.",
+    "official_count": 0,
+    "source_url": "https://www.ebay.com/shop/jaanuu-scrubs",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01T08:57:37.681903+00:00",
+    "catalog_count": null,
+    "lead_count": 0,
+    "marketplace": "Temu",
+    "notes": "No usable branded listing surfaced; the direct page did not expose a verifiable result set. Direct marketplace search for Perri Yoga Scrub Pant: no usable listing text. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 5 indexed results, respectively, including unrelated results.",
+    "official_count": 0,
+    "source_url": "https://www.temu.com/search_result.html?search_key=jaanuu%20scrubs",
+    "status": "Public results unavailable"
+  },
+  {
+    "captured_at": "2026-12-01T08:58:19.465796+00:00",
+    "catalog_count": null,
+    "lead_count": 0,
+    "marketplace": "AliExpress",
+    "notes": "Indexed results were generic scrub categories; no qualifying item was verified. Direct marketplace search for Perri Yoga Scrub Pant: returned a search page. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 6 indexed results, respectively, including unrelated results.",
+    "official_count": 0,
+    "source_url": "https://www.aliexpress.com/w/wholesale-jaanuu-scrubs.html",
+    "status": "No qualifying listing verified"
+  },
+  {
+    "captured_at": "2026-12-01T08:58:00.521845+00:00",
+    "catalog_count": null,
+    "lead_count": 0,
+    "marketplace": "Shein",
+    "notes": "No brand or distinctive match was verified in the public results. Direct marketplace search for Perri Yoga Scrub Pant: returned a search page. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 0 indexed results, respectively, including unrelated results.",
+    "official_count": 0,
+    "source_url": "https://us.shein.com/pdsearch/jaanuu%20scrubs/",
+    "status": "No qualifying listing verified"
+  },
+  {
+    "captured_at": "2026-12-01T08:56:29.388077+00:00",
+    "catalog_count": null,
+    "lead_count": 1,
+    "marketplace": "Etsy",
+    "notes": "Branded search and one indexed Cesi product page checked. Unavailable or unverified listings were excluded. Direct marketplace search for Perri Yoga Scrub Pant: unavailable. Additional site-restricted searches for Perri Yoga Scrub Pant and Xenos Knit-Waist returned 8 and 0 indexed results, respectively, including unrelated results.",
+    "official_count": 0,
+    "source_url": "https://www.etsy.com/search?q=jaanuu+scrubs",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01T08:57:01.471996+00:00",
+    "catalog_count": null,
+    "lead_count": 27,
+    "marketplace": "Google / other storefronts",
+    "notes": "Direct Google search did not expose usable results; indexed brand and distinctive-name searches were used to find and check independent stores. Counts include downstream storefronts. Lookalike rows come from indexed product-page evidence where direct access failed. This is a bounded sample. USA Medical Supply describes itself as an authorized dealer; its listings are separately reported and excluded from this lead count.",
+    "official_count": 0,
+    "source_url": "https://www.google.com/search?q=Jaanuu+scrubs+%22add+to+cart%22+-site%3Ajaanuu.com",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01T08:56:29.388077+00:00",
+    "catalog_count": 1877,
+    "lead_count": 0,
+    "marketplace": "Jaanuu catalog",
+    "notes": "Public Shopify feed paged through the first empty page. Price is the lowest published variant price per product.",
+    "official_count": 0,
+    "source_url": "https://www.jaanuu.com/products.json?limit=250",
+    "status": "Collected"
+  },
+  {
+    "captured_at": "2026-12-01",
+    "catalog_count": null,
+    "lead_count": null,
+    "marketplace": "Amazon US",
+    "notes": "51 new distinct listings with usable images compared on this page. Count excludes listings already found on a previous query page.",
+    "official_count": null,
+    "source_url": "https://www.amazon.com/s?k=women+jogger+scrub+pants+yoga+waistband",
+    "status": "Image search reviewed"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "condition",
+    "type": "text"
+  },
+  {
+    "name": "confidence",
+    "type": "text"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "listing_title",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
+    "name": "main_image_url",
+    "type": "text"
+  },
+  {
+    "name": "marketplace",
+    "type": "text"
+  },
+  {
+    "name": "matched_jaanuu_product",
+    "type": "text"
+  },
+  {
+    "name": "matched_jaanuu_url",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "text"
+  },
+  {
+    "name": "seller",
+    "type": "text"
+  },
+  {
+    "name": "why_flagged",
+    "type": "text"
+  }
+]

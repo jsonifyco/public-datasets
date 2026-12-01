@@ -1,0 +1,26 @@
+[
+  {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "main_image_url",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  }
+]

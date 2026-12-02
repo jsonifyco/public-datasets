@@ -139,6 +139,13 @@ flowchart LR
 - 2026-11-30T14:11:07.105083Z: repaired
 - 2026-11-30T14:14:17.893972Z: no change
 - 2026-11-30T14:16:45.609178Z: repair failed
+- 2026-12-01T14:17:26.783592Z: no change
+- 2026-12-01T14:17:45.750563Z: repaired
+- 2026-12-01T14:28:40.810519Z: no change
+- 2026-12-01T14:30:01.889689Z: repaired
+- 2026-12-01T14:31:43.006167Z: no change
+- 2026-12-01T14:33:51.615813Z: no change
+- 2026-12-01T14:37:07.860554Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/google-us-weekly-paid-search-9accf80e8757?action=get) — CSV or JSON · Email required
 

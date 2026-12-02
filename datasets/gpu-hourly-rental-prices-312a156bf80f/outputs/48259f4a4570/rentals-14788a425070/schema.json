@@ -1,5 +1,9 @@
 [
   {
+    "name": "observation_id",
+    "type": "text"
+  },
+  {
     "name": "gpu_model",
     "type": "text"
   },
@@ -28,20 +32,12 @@
     "type": "text"
   },
   {
-    "name": "price",
-    "type": "double precision"
-  },
-  {
     "name": "currency",
     "type": "text"
   },
   {
     "name": "price_basis",
     "type": "text"
-  },
-  {
-    "name": "gpu_count",
-    "type": "integer"
   },
   {
     "name": "tax_note",
@@ -76,6 +72,10 @@
     "type": "text"
   },
   {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
     "name": "per_gpu_hour",
     "type": "double precision"
   },
@@ -84,7 +84,7 @@
     "type": "double precision"
   },
   {
-    "name": "observation_id",
-    "type": "text"
+    "name": "gpu_count",
+    "type": "integer"
   }
 ]

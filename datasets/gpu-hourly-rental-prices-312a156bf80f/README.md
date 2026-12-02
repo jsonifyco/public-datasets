@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S
 
 - Refresh: daily
 - Active pipeline version: 9
-- Last published: 2026-12-01T06:05:39.590322Z
+- Last published: 2026-12-02T06:01:29.977931Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-866 total rows · 50 sampled · Output revision 41
-Published: 2026-12-01T06:05:39.590322Z · Producing pipeline version: 9
+1,180 total rows · 50 sampled · Output revision 42
+Published: 2026-12-02T06:01:29.977931Z · Producing pipeline version: 9
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
-| gpu\_model | variant | instance | region | country | purchase\_model | commitment | price |
+| observation\_id | gpu\_model | variant | instance | region | country | purchase\_model | commitment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A100 | NVIDIA A100 PCIe 40 GB | Instance | Global | Global | on\_demand | No fixed term | 1\.99 |
-| A100 | A100 PCIE | Marketplace offer 45716571 | United Kingdom, GB | UK | on\_demand | No fixed term | 4\.002222222222223 |
-| H200 | Nvidia H200 | a3\-ultragpu\-8g | Provider list \(region unspecified\) | Global | commitment | 1 year | 58\.471933151 |
-| L40S | L40S | Serverless PRO inference; grouped with L40, 6000 Ada, MIG 48GB | Global | Global | serverless | Not stated | 1\.75 |
-| H100 | NVIDIA HGX H100 | GPU cluster | Global | Global | commitment | 91\-180 days | 3\.19 |
+| 890d28a8eda2aaf3caf15dcec85ab0f7a1488f6958b7294ef622e97faff53df6 | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| 46a03439379cc101a6517876d64e968559d4f90318a3836991ea081e001636ef | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| 20a7c9b6da0985b2142390214510928eee864c027d0b5824e2bed52a6d9c8e76 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 7d7993d214e467dc8de2d18cb0578e392890ad018b2c289226bafde1f22d4702 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| c1df0fbe5f386de16dc3ddeb0eec4c3a7a3b8392eab62113d754af6b6a5bc10a | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,6 +37,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| observation\_id | text |
 | gpu\_model | text |
 | variant | text |
 | instance | text |
@@ -44,10 +45,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | country | text |
 | purchase\_model | text |
 | commitment | text |
-| price | double precision |
 | currency | text |
 | price\_basis | text |
-| gpu\_count | integer |
 | tax\_note | text |
 | offer\_note | text |
 | evidence\_quote | text |
@@ -56,9 +55,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | observed\_at | text |
 | observed\_date | text |
 | price\_status | text |
+| price | double precision |
 | per\_gpu\_hour | double precision |
 | instance\_hour | double precision |
-| observation\_id | text |
+| gpu\_count | integer |
 
 ## How the pipeline works
 

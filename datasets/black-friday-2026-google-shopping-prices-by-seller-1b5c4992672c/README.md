@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Explore Google Shopping seller offers, product prices, and price trends across the United Kingdom, Germany, and the United States\.
+Explore Google Shopping seller offers and product prices, with retail price comparisons for branded products\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-11-30T14:26:30.625483Z
+- Last published: 2026-12-01T15:01:41.252402Z
 
 ## The brief
 
-> I need this data: Explore Google Shopping seller offers, product prices, and price trends across the United Kingdom, Germany, and the United States\.
+> I need this data: Explore Google Shopping seller offers and product prices, with retail price comparisons for branded products\.
 
 Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-30,663 total rows · 50 sampled · Output revision 10
-Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
+37,188 total rows · 50 sampled · Output revision 11
+Published: 2026-12-01T15:01:41.252402Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 | in stock | Fragrance | None | USD | 30\.56 | 30% off | 3614272648425 | None |
 | in stock | Toys | new | EUR | None | None | None | 42165 |
 | out of stock | Toys | None | EUR | None | None | None | 75379 |
-| out of stock | Toys | None | USD | None | None | None | 10329 |
-| in stock | Toys | None | GBP | None | None | None | 10313 |
+| in stock | Fragrance | None | EUR | None | None | 3614272648425 | None |
+| in stock | Smartwatches | None | GBP | None | None | None | 010\-02784\-01 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -60,8 +60,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-1,500 total rows · 50 sampled · Output revision 10
-Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
+1,800 total rows · 50 sampled · Output revision 11
+Published: 2026-12-01T15:01:41.252402Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
@@ -70,8 +70,8 @@ Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 | Toys | shop\.alex\-bikeshop\.de | partial | EUR | None | 44\.96 | 112\.43 | 42170 |
 | Coffee machines | None | not found | EUR | None | None | None | E950\-101 |
 | Tablets | None | found | USD | None | None | None | SM\-X510 |
-| Smartwatches | buybackworld store | partial | USD | None | 0 | 0 | 010\-02862\-10 |
-| Toys | Galeria | partial | EUR | None | \-12\.81 | \-22\.96 | 76427 |
+| Beauty | Techinn\.com | found | USD | None | None | None | BRI955/00 |
+| Blenders | myblender\.de | partial | EUR | None | 0 | 0 | E310 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -108,8 +108,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-1,500 total rows · 50 sampled · Output revision 10
-Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
+1,800 total rows · 50 sampled · Output revision 11
+Published: 2026-12-01T15:01:41.252402Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
@@ -117,9 +117,9 @@ Published: 2026-11-30T14:26:30.625483Z · Producing pipeline version: 4
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Beauty | True | USD | None | S9987/59 | United States | 2026\-11\-27T12:08:37\.625434\+00:00 | 0 |
 | Coffee machines | True | EUR | None | EC885\.M | Germany | 2026\-11\-30T08:06:45\.479910\+00:00 | 2 |
+| Televisions | True | USD | None | K55XR80 | United States | 2026\-12\-01T06:50:09\.684929\+00:00 | 23 |
 | Coffee machines | True | USD | None | SES875BSS | United States | 2026\-11\-27T10:52:00\.914997\+00:00 | 3 |
 | Toys | False | GBP | None | 75377 | United Kingdom | 2026\-11\-28T00:16:55\.116131\+00:00 | 6 |
-| Beauty | False | GBP | None | EH\-NA65 | United Kingdom | 2026\-11\-30T08:48:11\.010830\+00:00 | 0 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

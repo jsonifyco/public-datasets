@@ -332,6 +332,8 @@ flowchart LR
 - 2026-11-30T06:48:30.954290Z: no change
 - 2026-12-01T06:50:23.991067Z: no change
 - 2026-12-01T06:51:16.346288Z: no change
+- 2026-12-02T06:52:43.175468Z: no change
+- 2026-12-02T06:54:02.618149Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/feedance-google-shopping-competitor-prices-b7971db4006b?action=get) — CSV or JSON · Email required
 

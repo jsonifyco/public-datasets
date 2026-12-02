@@ -1,0 +1,130 @@
+[
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "headline",
+    "type": "text"
+  },
+  {
+    "name": "publication_date",
+    "type": "text"
+  },
+  {
+    "name": "alt_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "item_type",
+    "type": "text"
+  },
+  {
+    "name": "language",
+    "type": "text"
+  },
+  {
+    "name": "article_url",
+    "type": "text"
+  },
+  {
+    "name": "source_ir_page_url",
+    "type": "text"
+  },
+  {
+    "name": "original_language_url",
+    "type": "text"
+  },
+  {
+    "name": "body_text",
+    "type": "text"
+  },
+  {
+    "name": "body_source_url",
+    "type": "text"
+  },
+  {
+    "name": "body_source_type",
+    "type": "text"
+  },
+  {
+    "name": "body_status",
+    "type": "text"
+  },
+  {
+    "name": "body_notes",
+    "type": "text"
+  },
+  {
+    "name": "body_language",
+    "type": "text"
+  },
+  {
+    "name": "attachments",
+    "type": "jsonb"
+  },
+  {
+    "name": "content_hash",
+    "type": "text"
+  },
+  {
+    "name": "content_hash_basis",
+    "type": "text"
+  },
+  {
+    "name": "publication_date_raw",
+    "type": "text"
+  },
+  {
+    "name": "date_status",
+    "type": "text"
+  },
+  {
+    "name": "date_evidence",
+    "type": "text"
+  },
+  {
+    "name": "date_issue",
+    "type": "text"
+  },
+  {
+    "name": "publication_time_raw",
+    "type": "text"
+  },
+  {
+    "name": "publication_timezone_raw",
+    "type": "text"
+  },
+  {
+    "name": "publication_datetime",
+    "type": "text"
+  },
+  {
+    "name": "item_type_raw",
+    "type": "text"
+  },
+  {
+    "name": "content_hash_raw",
+    "type": "text"
+  },
+  {
+    "name": "dedup_status",
+    "type": "text"
+  },
+  {
+    "name": "release_companies",
+    "type": "jsonb"
+  }
+]

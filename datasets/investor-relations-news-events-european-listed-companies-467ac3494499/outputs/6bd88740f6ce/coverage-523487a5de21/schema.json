@@ -1,0 +1,70 @@
+[
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "ir_url",
+    "type": "text"
+  },
+  {
+    "name": "news_rows",
+    "type": "integer"
+  },
+  {
+    "name": "event_rows",
+    "type": "integer"
+  },
+  {
+    "name": "platforms",
+    "type": "jsonb"
+  },
+  {
+    "name": "pages_read",
+    "type": "integer"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "failure_reasons",
+    "type": "jsonb"
+  },
+  {
+    "name": "membership_date",
+    "type": "text"
+  },
+  {
+    "name": "status_reason",
+    "type": "text"
+  },
+  {
+    "name": "source_access_paths",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_access_status",
+    "type": "text"
+  },
+  {
+    "name": "replaced_sources",
+    "type": "jsonb"
+  },
+  {
+    "name": "blocked_sources",
+    "type": "jsonb"
+  }
+]

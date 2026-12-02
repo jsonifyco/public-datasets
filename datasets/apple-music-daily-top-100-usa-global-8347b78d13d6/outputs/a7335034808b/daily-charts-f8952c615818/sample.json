@@ -30,6 +30,16 @@
     "song_title": "E85"
   },
   {
+    "apple_music_song_id": "1485796558",
+    "apple_music_song_url": "https://music.apple.com/us/song/like-its-christmas/1485796558",
+    "artist": "Jonas Brothers",
+    "chart": "Global",
+    "chart_date": "2026-12-02",
+    "position": 32,
+    "snapshot_key": "Global:2026-12-02:32",
+    "song_title": "Like It's Christmas"
+  },
+  {
     "apple_music_song_id": "1418213269",
     "apple_music_song_url": "https://music.apple.com/us/song/gods-plan/1418213269",
     "artist": "Drake",
@@ -98,6 +108,16 @@
     "position": 60,
     "snapshot_key": "Global:2026-11-23:60",
     "song_title": "Golden"
+  },
+  {
+    "apple_music_song_id": "6822944296",
+    "apple_music_song_url": "https://music.apple.com/us/song/lies-feat-lana-del-rey/6822944296",
+    "artist": "Zach Bryan , Lana Del Rey",
+    "chart": "Global",
+    "chart_date": "2026-12-02",
+    "position": 39,
+    "snapshot_key": "Global:2026-12-02:39",
+    "song_title": "Lies (feat. Lana Del Rey)"
   },
   {
     "apple_music_song_id": "6790569133",
@@ -460,6 +480,16 @@
     "song_title": "Broken Clocks"
   },
   {
+    "apple_music_song_id": "1440640717",
+    "apple_music_song_url": "https://music.apple.com/us/song/mistletoe/1440640717",
+    "artist": "Justin Bieber",
+    "chart": "USA",
+    "chart_date": "2026-12-02",
+    "position": 31,
+    "snapshot_key": "USA:2026-12-02:31",
+    "song_title": "Mistletoe"
+  },
+  {
     "apple_music_song_id": "1818426110",
     "apple_music_song_url": "https://music.apple.com/us/song/cowgirls-feat-ernest/1818426110",
     "artist": "Morgan Wallen",
@@ -468,35 +498,5 @@
     "position": 54,
     "snapshot_key": "USA:2026-11-24:54",
     "song_title": "Cowgirls (feat. ERNEST)"
-  },
-  {
-    "apple_music_song_id": "171434594",
-    "apple_music_song_url": "https://music.apple.com/us/song/its-the-most-wonderful-time-of-the-year/171434594",
-    "artist": "Andy Williams",
-    "chart": "USA",
-    "chart_date": "2026-11-24",
-    "position": 72,
-    "snapshot_key": "USA:2026-11-24:72",
-    "song_title": "It's the Most Wonderful Time of the Year"
-  },
-  {
-    "apple_music_song_id": "1621119447",
-    "apple_music_song_url": "https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447",
-    "artist": "Future",
-    "chart": "USA",
-    "chart_date": "2026-11-19",
-    "position": 16,
-    "snapshot_key": "USA:2026-11-19:16",
-    "song_title": "WAIT FOR U (feat. Drake & Tems)"
-  },
-  {
-    "apple_music_song_id": "720861445",
-    "apple_music_song_url": "https://music.apple.com/us/song/underneath-the-tree/720861445",
-    "artist": "Kelly Clarkson",
-    "chart": "USA",
-    "chart_date": "2026-11-21",
-    "position": 26,
-    "snapshot_key": "USA:2026-11-21:26",
-    "song_title": "Underneath the Tree"
   }
 ]

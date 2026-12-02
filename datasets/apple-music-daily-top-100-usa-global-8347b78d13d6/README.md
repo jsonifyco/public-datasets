@@ -8,7 +8,7 @@ Apple Music Top 100 USA and Global chart dataset with chart position, song, arti
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-01T10:01:18.473434Z
+- Last published: 2026-12-02T10:00:24.196009Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Apple Music Daily Top 100 / daily\_charts
 
-3,000 total rows · 50 sampled · Output revision 16
-Published: 2026-12-01T10:01:18.473434Z · Producing pipeline version: 1
+3,200 total rows · 50 sampled · Output revision 17
+Published: 2026-12-02T10:00:24.196009Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.csv) · [JSON sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.json) · [Schema](outputs/a7335034808b/daily-charts-f8952c615818/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-01T10:01:18.473434Z · Producing pipeline version: 1
 | Global | 2026\-11\-27 | 9 | Nicole Kidman | ADÉLA | 6792884088 | [https://music\.apple\.com/us/song/nicole\-kidman/6792884088](<https://music.apple.com/us/song/nicole-kidman/6792884088>) | Global:2026\-11\-27:9 |
 | USA | 2026\-11\-17 | 75 | Passionfruit | Drake | 1440891494 | [https://music\.apple\.com/us/song/passionfruit/1440891494](<https://music.apple.com/us/song/passionfruit/1440891494>) | USA:2026\-11\-17:75 |
 | Global | 2026\-11\-26 | 74 | E85 | Don Toliver | 1871258330 | [https://music\.apple\.com/us/song/e85/1871258330](<https://music.apple.com/us/song/e85/1871258330>) | Global:2026\-11\-26:74 |
+| Global | 2026\-12\-02 | 32 | Like It's Christmas | Jonas Brothers | 1485796558 | [https://music\.apple\.com/us/song/like\-its\-christmas/1485796558](<https://music.apple.com/us/song/like-its-christmas/1485796558>) | Global:2026\-12\-02:32 |
 | USA | 2026\-11\-21 | 69 | God's Plan | Drake | 1418213269 | [https://music\.apple\.com/us/song/gods\-plan/1418213269](<https://music.apple.com/us/song/gods-plan/1418213269>) | USA:2026\-11\-21:69 |
-| Global | 2026\-11\-24 | 34 | WAIT FOR U \(feat\. Drake &amp; Tems\) | Future | 1621119447 | [https://music\.apple\.com/us/song/wait\-for\-u\-feat\-drake\-tems/1621119447](<https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447>) | Global:2026\-11\-24:34 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

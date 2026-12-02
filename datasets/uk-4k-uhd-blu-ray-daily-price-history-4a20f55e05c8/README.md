@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-UK 4K UHD Blu\-ray prices from HMV and Rarewaves, including prices in GBP, displayed was/RRP prices, advertised offers and stock status\. Export the price data to CSV, Excel or Google Sheets\.
+UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displayed was/RRP prices, advertised offers and stock status\. Export the price data to CSV, Excel or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/uk-4k-uhd-blu-ray-daily-price-history-4a20f55e05c8?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-01T09:08:06.037560Z
+- Last published: 2026-12-02T09:05:17.200852Z
 
 ## The brief
 
-> I need this data: UK 4K UHD Blu\-ray prices from HMV and Rarewaves, including prices in GBP, displayed was/RRP prices, advertised offers and stock status\. Export the price data to CSV, Excel or Google Sheets\.
+> I need this data: UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displayed was/RRP prices, advertised offers and stock status\. Export the price data to CSV, Excel or Google Sheets\.
 
 Summary from the public dataset description.
 
 ## UK 4K UHD Blu\-ray Price History / price\_history
 
-1,404 total rows · 50 sampled · Output revision 13
-Published: 2026-12-01T09:08:06.037560Z · Producing pipeline version: 1
+1,536 total rows · 50 sampled · Output revision 14
+Published: 2026-12-02T09:05:17.200852Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/1468933064cd/price-history-3b9b0d17ff6d/schema.json)
 

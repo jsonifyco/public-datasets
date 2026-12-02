@@ -1,0 +1,50 @@
+[
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "fund_name",
+    "type": "text"
+  },
+  {
+    "name": "issuer",
+    "type": "text"
+  },
+  {
+    "name": "market_price",
+    "type": "double precision"
+  },
+  {
+    "name": "market_price_date",
+    "type": "text"
+  },
+  {
+    "name": "nav",
+    "type": "double precision"
+  },
+  {
+    "name": "nav_date",
+    "type": "text"
+  },
+  {
+    "name": "premium_discount_pct",
+    "type": "double precision"
+  },
+  {
+    "name": "source_url_nav",
+    "type": "text"
+  },
+  {
+    "name": "source_url_price",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
+  }
+]

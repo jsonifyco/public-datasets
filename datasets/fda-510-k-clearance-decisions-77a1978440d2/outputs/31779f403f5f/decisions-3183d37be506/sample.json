@@ -656,6 +656,22 @@
     "product_code": "LON"
   },
   {
+    "applicant": "Auris Health, Inc.",
+    "applicant_city": "Santa Clara",
+    "applicant_country": "US",
+    "applicant_state": "CA",
+    "clearance_type": "Traditional",
+    "date_received": "2026-07-09",
+    "decision": "Substantially Equivalent",
+    "decision_date": "2026-11-17",
+    "device_class": "2",
+    "device_name": "Monarch Platform, Urology 2.0",
+    "fda_record_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262328",
+    "k_number": "K262328",
+    "medical_specialty": "Gastroenterology, Urology",
+    "product_code": "FGB"
+  },
+  {
     "applicant": "Cmr Surgical Limited",
     "applicant_city": "Cambridge",
     "applicant_country": "GB",
@@ -736,6 +752,22 @@
     "product_code": "DYB"
   },
   {
+    "applicant": "Hartalega Sdn Bhd",
+    "applicant_city": "Bandar Sri Damansara",
+    "applicant_country": "MY",
+    "applicant_state": "",
+    "clearance_type": "Special",
+    "date_received": "2026-08-17",
+    "decision": "Substantially Equivalent",
+    "decision_date": "2026-11-16",
+    "device_class": "1",
+    "device_name": "Nitrile Powder Free Examination Glove Tested for Use with Chemotherapy Drugs and Fentanyl Citrate (Pink)",
+    "fda_record_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262887",
+    "k_number": "K262887",
+    "medical_specialty": "General Hospital",
+    "product_code": "LZA"
+  },
+  {
     "applicant": "Avanutri Equipamentos DE Saúde",
     "applicant_city": "Tres Rios",
     "applicant_country": "BR",
@@ -766,37 +798,5 @@
     "k_number": "K253324",
     "medical_specialty": "Dental",
     "product_code": "EBI"
-  },
-  {
-    "applicant": "Alife Health",
-    "applicant_city": "Cambridge",
-    "applicant_country": "US",
-    "applicant_state": "MA",
-    "clearance_type": "Traditional",
-    "date_received": "2025-03-14",
-    "decision": "Substantially Equivalent",
-    "decision_date": "2026-05-15",
-    "device_class": "2",
-    "device_name": "Embryo Predict",
-    "fda_record_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250781",
-    "k_number": "K250781",
-    "medical_specialty": "Obstetrics/Gynecology",
-    "product_code": "PBH"
-  },
-  {
-    "applicant": "Zhuhai Pusen Medical Technology Co., Ltd.",
-    "applicant_city": "Zhuhai",
-    "applicant_country": "CN",
-    "applicant_state": "",
-    "clearance_type": "Traditional",
-    "date_received": "2026-02-17",
-    "decision": "Substantially Equivalent",
-    "decision_date": "2026-04-06",
-    "device_class": "2",
-    "device_name": "ClearEVAC Ureteral Aspirating Access Sheath (PUS-100-1040,PUS-100-1050, PUS-100-1240,PUS-100-1250)",
-    "fda_record_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260521",
-    "k_number": "K260521",
-    "medical_specialty": "Gastroenterology, Urology",
-    "product_code": "FED"
   }
 ]

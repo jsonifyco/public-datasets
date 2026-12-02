@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Explore job postings from public Greenhouse and Ashby careers boards\. Export to CSV, Excel or Google Sheets\.
+Explore job postings from public employer careers boards\. Export to CSV, Excel or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/tech-ai-jobs-daily-a221b54cd808?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 2
-- Last published: 2026-12-01T09:16:49.602949Z
+- Active pipeline version: 3
+- Last published: 2026-12-02T09:01:36.769827Z
 
 ## The brief
 
-> I need this data: Explore job postings from public Greenhouse and Ashby careers boards\. Export to CSV, Excel or Google Sheets\.
+> I need this data: Explore job postings from public employer careers boards\. Export to CSV, Excel or Google Sheets\.
 
 Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-86,624 total rows · 50 sampled · Output revision 13
-Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
+99,821 total rows · 50 sampled · Output revision 15
+Published: 2026-12-02T09:01:36.769827Z · Producing pipeline version: 3
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
 | 2026\-11\-27T09:01:11\.903526\+00:00 | Databricks | \["Professional Services Operations"\] | None | None | 2026\-11\-27 | 8960958002 | Deployment Strategist |
 | 2026\-11\-30T09:07:07\.438615\+00:00 | OpenAI | \["People"\] | \["Full\-time"\] | FullTime | 2026\-11\-30 | 10a7b54a\-4309\-4e01\-a20b\-e35a03b5462f | Recruiting Coordinator, Tokyo |
 | 2026\-11\-24T09:00:37\.017012\+00:00 | Databricks | \["Engineering \- Pipeline"\] | None | None | 2026\-11\-19 | 7642799002 | Staff Software Engineer \- Backend   |
+| 2026\-12\-01T15:18:28\.114862\+00:00 | Anthropic | \["Technical Program Management"\] | None | None | 2026\-11\-19 | 5380327008 | Technical Program Manager, RL Research |
 | 2026\-11\-30T09:07:07\.438615\+00:00 | Stripe | \["1141 AMER Delivery"\] | None | None | 2026\-11\-19 | 8203973 | Integration Engineer, Professional Services |
-| 2026\-11\-28T09:01:19\.408487\+00:00 | Databricks | \["Field Engineering \- Enablement"\] | None | None | 2026\-11\-19 | 8548502002 | Lead Technical Enablement Specialist, Field Capability &amp; Readiness |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -56,8 +56,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-325 total rows · 50 sampled · Output revision 13
-Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
+375 total rows · 50 sampled · Output revision 15
+Published: 2026-12-02T09:01:36.769827Z · Producing pipeline version: 3
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
@@ -66,8 +66,8 @@ Published: 2026-12-01T09:16:49.602949Z · Producing pipeline version: 2
 | [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Figma | True | Greenhouse | 143 |
 | [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-23T09:10:07\.650156\+00:00 | Discord | True | Greenhouse | 29 |
 | [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Vercel | True | Greenhouse | 86 |
-| [https://job\-boards\.greenhouse\.io/airbnb](<https://job-boards.greenhouse.io/airbnb>) | 2026\-11\-30T09:07:07\.438615\+00:00 | Airbnb | True | Greenhouse | 199 |
-| [https://job\-boards\.greenhouse\.io/scaleai](<https://job-boards.greenhouse.io/scaleai>) | 2026\-11\-25T09:00:33\.410506\+00:00 | Scale AI | True | Greenhouse | 157 |
+| [https://job\-boards\.greenhouse\.io/coinbase](<https://job-boards.greenhouse.io/coinbase>) | 2026\-12\-01T15:18:28\.114862\+00:00 | Coinbase | True | Greenhouse | 251 |
+| [https://job\-boards\.greenhouse\.io/datadog](<https://job-boards.greenhouse.io/datadog>) | 2026\-12\-01T15:18:28\.114862\+00:00 | Datadog | True | Greenhouse | 390 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -117,6 +117,7 @@ flowchart LR
 
 - 2026-11-19T16:24:56.087118Z: v1: Created daily job history for 25 tech and AI companies with structured locations, consistent employment categories and first\-seen tracking\.
 - 2026-12-01T09:16:05.992897Z: v2: Confirm Cursor’s empty inventory on its official careers page when its former board is missing\.
+- 2026-12-01T15:18:11.935373Z: v3: Collect Cursor roles from its official careers page and mark all zero counts incomplete\.
 
 ## Recorded repairs
 

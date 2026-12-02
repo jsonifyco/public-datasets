@@ -74,6 +74,31 @@
     "workplace_type": null
   },
   {
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Anthropic",
+    "department": [
+      "Technical Program Management"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5380327008",
+    "job_title": "Technical Program Manager, RL Research",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5380327008",
+    "last_updated_date": "2026-11-30T19:42:30-05:00",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "locations_source": [
+      "San Francisco, CA | New York City, NY"
+    ],
+    "posted_date": "2026-08-05T17:06:57-04:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
+  },
+  {
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
     "company": "Stripe",
     "department": [
@@ -168,6 +193,30 @@
       "Amsterdam, Netherlands"
     ],
     "posted_date": "2026-10-14T10:18:04-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
+  },
+  {
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Stripe",
+    "department": [
+      "6425 Finance Operations"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8221776",
+    "job_title": "AI Solutions Program Manager, Finance",
+    "job_url": "https://stripe.com/jobs/search?gh_jid=8221776",
+    "last_updated_date": "2026-11-19T12:12:27-05:00",
+    "locations": [
+      "SEA, SF, NYC, CHI"
+    ],
+    "locations_source": [
+      "SEA, SF, NYC, CHI"
+    ],
+    "posted_date": "2026-09-21T17:44:55-04:00",
     "remote_flag": null,
     "team": null,
     "workplace_type": null
@@ -275,6 +324,35 @@
     "workplace_type": "OnSite"
   },
   {
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Cloudflare",
+    "department": [
+      "Emerging Technology and Incubation"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8166601",
+    "job_title": "Senior Product Manager, Cloudflare Workers",
+    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8166601?gh_jid=8166601",
+    "last_updated_date": "2026-11-09T19:03:42-05:00",
+    "locations": [
+      "Hybrid",
+      "In-Office",
+      "Austin, US",
+      "London, UK"
+    ],
+    "locations_source": [
+      "Hybrid; In-Office",
+      "Austin, US",
+      "London, UK"
+    ],
+    "posted_date": "2026-10-13T07:16:50-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": "Hybrid"
+  },
+  {
     "capture_date": "2026-11-26T09:01:12.984166+00:00",
     "company": "Notion",
     "department": [
@@ -301,6 +379,33 @@
     "remote_flag": true,
     "team": "Early Career",
     "workplace_type": "Hybrid"
+  },
+  {
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Anthropic",
+    "department": [
+      "AI Research & Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5183053008",
+    "job_title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+    "last_updated_date": "2026-12-01T13:29:50-05:00",
+    "locations": [
+      "London, UK",
+      "Ontario, CAN",
+      "Remote-Friendly, United States",
+      "San Francisco, CA"
+    ],
+    "locations_source": [
+      "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
+    ],
+    "posted_date": "2026-04-23T23:14:47-04:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
   },
   {
     "capture_date": "2026-11-27T09:01:11.903526+00:00",
@@ -357,6 +462,31 @@
     "remote_flag": true,
     "team": "Engineering",
     "workplace_type": "Hybrid"
+  },
+  {
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Anthropic",
+    "department": [
+      "Engineering & Design - Product"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5383596008",
+    "job_title": "Developer Relations",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5383596008",
+    "last_updated_date": "2026-11-30T19:42:30-05:00",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "locations_source": [
+      "San Francisco, CA | New York City, NY"
+    ],
+    "posted_date": "2026-08-10T15:57:04-04:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
   },
   {
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
@@ -841,6 +971,32 @@
     "workplace_type": "Hybrid"
   },
   {
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Cloudflare",
+    "department": [
+      "Solution Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8357683",
+    "job_title": "Senior Customer Engineer, Majors - NE",
+    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683",
+    "last_updated_date": "2026-11-10T11:22:19-05:00",
+    "locations": [
+      "Hybrid",
+      "New York, NY"
+    ],
+    "locations_source": [
+      "Hybrid",
+      "New York, NY"
+    ],
+    "posted_date": "2026-11-10T11:22:19-05:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": "Hybrid"
+  },
+  {
     "capture_date": "2026-11-26T09:01:12.984166+00:00",
     "company": "Databricks",
     "department": [
@@ -1118,164 +1274,6 @@
       "San Francisco, CA • New York, NY • United States"
     ],
     "posted_date": "2026-10-27T12:25:21-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-12-01T09:05:02.384100+00:00",
-    "company": "Cloudflare",
-    "department": [
-      "Professional Services"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8043305",
-    "job_title": "Forward Deployed Engineer, Professional Services",
-    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305",
-    "last_updated_date": "2026-11-09T19:03:42-05:00",
-    "locations": [
-      "Distributed",
-      "Munich, Germany"
-    ],
-    "locations_source": [
-      "Distributed",
-      "Munich, Germany"
-    ],
-    "posted_date": "2026-09-23T15:27:31-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-19T16:31:15.157852+00:00",
-    "company": "Scale AI",
-    "department": [
-      "Public Sector Engineering"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "full-time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "4717701005",
-    "job_title": "Team Lead, ARC Software Engineering Team",
-    "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4717701005",
-    "last_updated_date": "2026-11-18T19:40:55-05:00",
-    "locations": [
-      "Washington, DC"
-    ],
-    "locations_source": [
-      "Washington, DC"
-    ],
-    "posted_date": "2026-07-24T12:40:41-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-27T09:01:11.903526+00:00",
-    "company": "Databricks",
-    "department": [
-      "Field Engineering - FE Direct Enterprise"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8918565002",
-    "job_title": "Sr. Solutions Engineer",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
-    "last_updated_date": "2026-11-19T16:47:39-05:00",
-    "locations": [
-      "Chicago, Illinois",
-      "Remote - California",
-      "Remote - New York",
-      "United States"
-    ],
-    "locations_source": [
-      "Chicago, Illinois; Remote - California; Remote - New York; United States"
-    ],
-    "posted_date": "2026-11-10T09:57:23-05:00",
-    "remote_flag": true,
-    "team": null,
-    "workplace_type": "Remote"
-  },
-  {
-    "capture_date": "2026-11-25T09:00:33.410506+00:00",
-    "company": "Anthropic",
-    "department": [
-      "Engineering & Design - Product"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-25",
-    "job_id": "5369102008",
-    "job_title": "Engineering Manager, Labs",
-    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
-    "last_updated_date": "2026-11-24T18:49:42-05:00",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "locations_source": [
-      "San Francisco, CA | New York City, NY"
-    ],
-    "posted_date": "2026-09-17T20:13:04-04:00",
-    "remote_flag": false,
-    "team": null,
-    "workplace_type": "On-Site"
-  },
-  {
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Mistral",
-    "department": [
-      "Human Resources"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "38140494-a26d-4b24-a777-3dd944215732",
-    "job_title": "People Tech & Analytics Engineer",
-    "job_url": "https://jobs.ashbyhq.com/mistral.ai/38140494-a26d-4b24-a777-3dd944215732",
-    "last_updated_date": null,
-    "locations": [
-      "Paris",
-      "London"
-    ],
-    "locations_source": [
-      "Paris",
-      "London"
-    ],
-    "posted_date": "2026-10-28T15:56:06.712+00:00",
-    "remote_flag": null,
-    "team": "HR Operations",
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-19T16:31:15.157852+00:00",
-    "company": "Datadog",
-    "department": [
-      "Enterprise Sales Engineering"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "Full time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "6430289",
-    "job_title": "Enterprise Sales Engineer",
-    "job_url": "https://careers.datadoghq.com/detail/6430289/?gh_jid=6430289",
-    "last_updated_date": "2026-11-17T23:01:31-05:00",
-    "locations": [
-      "Osaka, Japan"
-    ],
-    "locations_source": [
-      "Osaka, Japan"
-    ],
-    "posted_date": "2024-11-27T23:41:34-05:00",
     "remote_flag": null,
     "team": null,
     "workplace_type": null

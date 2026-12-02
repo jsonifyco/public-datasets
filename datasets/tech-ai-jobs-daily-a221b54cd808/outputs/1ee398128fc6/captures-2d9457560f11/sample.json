@@ -24,6 +24,30 @@
     "posting_count": 86
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/coinbase",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Coinbase",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 251
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/datadog",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Datadog",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 390
+  },
+  {
+    "board_url": "https://jobs.ashbyhq.com/supabase",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Supabase",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 82
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/airbnb",
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
     "company": "Airbnb",
@@ -80,12 +104,28 @@
     "posting_count": 122
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/stripe",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Stripe",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 766
+  },
+  {
     "board_url": "https://jobs.ashbyhq.com/cohere",
     "capture_date": "2026-11-22T09:00:33.033946+00:00",
     "company": "Cohere",
     "complete": true,
     "platform": "Ashby",
     "posting_count": 124
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/airbnb",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Airbnb",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 191
   },
   {
     "board_url": "https://jobs.ashbyhq.com/notion",
@@ -144,6 +184,14 @@
     "posting_count": 90
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/duolingo",
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Duolingo",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 55
+  },
+  {
     "board_url": "https://jobs.ashbyhq.com/replit",
     "capture_date": "2026-11-27T09:01:11.903526+00:00",
     "company": "Replit",
@@ -184,12 +232,36 @@
     "posting_count": 79
   },
   {
+    "board_url": "https://jobs.ashbyhq.com/plaid",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Plaid",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 143
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/scaleai",
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
     "company": "Scale AI",
     "complete": true,
     "platform": "Greenhouse",
     "posting_count": 158
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/airbnb",
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Airbnb",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 188
+  },
+  {
+    "board_url": "https://job-boards.greenhouse.io/figma",
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Figma",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 137
   },
   {
     "board_url": "https://job-boards.greenhouse.io/duolingo",
@@ -222,6 +294,14 @@
     "complete": true,
     "platform": "Ashby",
     "posting_count": 170
+  },
+  {
+    "board_url": "https://jobs.ashbyhq.com/ramp",
+    "capture_date": "2026-12-02T09:00:14.556158+00:00",
+    "company": "Ramp",
+    "complete": true,
+    "platform": "Ashby",
+    "posting_count": 181
   },
   {
     "board_url": "https://job-boards.greenhouse.io/figma",
@@ -304,99 +384,19 @@
     "posting_count": 256
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/databricks",
+    "capture_date": "2026-12-01T15:18:28.114862+00:00",
+    "company": "Databricks",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 884
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/reddit",
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "Reddit",
     "complete": true,
     "platform": "Greenhouse",
     "posting_count": 148
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/openai",
-    "capture_date": "2026-11-27T09:01:11.903526+00:00",
-    "company": "OpenAI",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 876
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/discord",
-    "capture_date": "2026-12-01T09:05:02.384100+00:00",
-    "company": "Discord",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 29
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/reddit",
-    "capture_date": "2026-11-24T09:00:37.017012+00:00",
-    "company": "Reddit",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 147
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/figma",
-    "capture_date": "2026-11-29T09:01:23.577043+00:00",
-    "company": "Figma",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 140
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/cloudflare",
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Cloudflare",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 503
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/anthropic",
-    "capture_date": "2026-11-19T16:31:15.157852+00:00",
-    "company": "Anthropic",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 638
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/scaleai",
-    "capture_date": "2026-11-22T09:00:33.033946+00:00",
-    "company": "Scale AI",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 166
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/datadog",
-    "capture_date": "2026-11-28T09:01:19.408487+00:00",
-    "company": "Datadog",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 392
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/openai",
-    "capture_date": "2026-12-01T09:05:02.384100+00:00",
-    "company": "OpenAI",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 864
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/Perplexity",
-    "capture_date": "2026-11-22T09:00:33.033946+00:00",
-    "company": "Perplexity",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 151
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/cursor",
-    "capture_date": "2026-11-21T09:00:30.919470+00:00",
-    "company": "Cursor",
-    "complete": true,
-    "platform": "Ashby",
-    "posting_count": 89
   }
 ]

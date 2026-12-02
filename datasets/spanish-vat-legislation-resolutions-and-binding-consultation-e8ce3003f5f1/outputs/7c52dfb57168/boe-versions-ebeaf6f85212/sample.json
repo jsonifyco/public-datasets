@@ -1,0 +1,62 @@
+[
+  {
+    "consolidation_date": "2026-11-25",
+    "consolidation_version": "20261125",
+    "content_sha256": "82504a136eb78363f7199724273a69661504d44675182443d52848493b692f85",
+    "document_key": "BOE:BOE-A-1992-28925",
+    "official_reference": "BOE-A-1992-28925",
+    "source": "BOE",
+    "version_status": "current",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925&tn=1&p=20261125"
+  },
+  {
+    "consolidation_date": "2026-11-25",
+    "consolidation_version": "20261125",
+    "content_sha256": "4773f1473766955b1438b51ffc7ba0e0e2cc916fa476be7b044a10d47d5526fc",
+    "document_key": "BOE:BOE-A-1992-28740",
+    "official_reference": "BOE-A-1992-28740",
+    "source": "BOE",
+    "version_status": "current",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740&tn=1&p=20261125"
+  },
+  {
+    "consolidation_date": "2026-02-28",
+    "consolidation_version": "20260228",
+    "content_sha256": "3b403bdfeeaa1231a39de5e7d99ecb73e320a0b67e412c8bd364355921d6b4ff",
+    "document_key": "BOE:BOE-A-1992-28925",
+    "official_reference": "BOE-A-1992-28925",
+    "source": "BOE",
+    "version_status": "superseded",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925&tn=1&p=20260228"
+  },
+  {
+    "consolidation_date": "2026-10-02",
+    "consolidation_version": "20261002",
+    "content_sha256": "07dbbf89ce47d42d58a7dd0332f57c91dca14193a2aae56bc5831fa9e6b03e50",
+    "document_key": "BOE:BOE-A-1992-28740",
+    "official_reference": "BOE-A-1992-28740",
+    "source": "BOE",
+    "version_status": "superseded",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740&tn=1&p=20261002"
+  },
+  {
+    "consolidation_date": "2026-10-07",
+    "consolidation_version": "20261007",
+    "content_sha256": "12e2e03d8db6ce0053e8c0e07f0d144125249241a7efb57dc2440304c79e90f9",
+    "document_key": "BOE:BOE-A-1992-28740",
+    "official_reference": "BOE-A-1992-28740",
+    "source": "BOE",
+    "version_status": "superseded",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740&tn=1&p=20261007"
+  },
+  {
+    "consolidation_date": "2026-02-04",
+    "consolidation_version": "20260204",
+    "content_sha256": "7ed60f7b9ad869917e74fc53726ee8e72cb5d8684f457edba0ca836b9d2554bb",
+    "document_key": "BOE:BOE-A-1992-28925",
+    "official_reference": "BOE-A-1992-28925",
+    "source": "BOE",
+    "version_status": "superseded",
+    "version_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925&tn=1&p=20260204"
+  }
+]

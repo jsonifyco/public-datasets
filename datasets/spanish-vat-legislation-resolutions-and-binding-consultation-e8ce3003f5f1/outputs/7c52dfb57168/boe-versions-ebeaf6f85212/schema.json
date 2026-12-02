@@ -1,0 +1,34 @@
+[
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "official_reference",
+    "type": "text"
+  },
+  {
+    "name": "document_key",
+    "type": "text"
+  },
+  {
+    "name": "consolidation_version",
+    "type": "text"
+  },
+  {
+    "name": "consolidation_date",
+    "type": "text"
+  },
+  {
+    "name": "version_url",
+    "type": "text"
+  },
+  {
+    "name": "content_sha256",
+    "type": "text"
+  },
+  {
+    "name": "version_status",
+    "type": "text"
+  }
+]

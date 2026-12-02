@@ -44,6 +44,10 @@
     "type": "text"
   },
   {
+    "name": "boe_version_history",
+    "type": "jsonb"
+  },
+  {
     "name": "date_as_stated",
     "type": "text"
   },
@@ -69,6 +73,38 @@
   },
   {
     "name": "change_type",
+    "type": "text"
+  },
+  {
+    "name": "full_text_status",
+    "type": "text"
+  },
+  {
+    "name": "question_asked",
+    "type": "text"
+  },
+  {
+    "name": "facts",
+    "type": "text"
+  },
+  {
+    "name": "results_list_summary",
+    "type": "text"
+  },
+  {
+    "name": "vat_search_filter",
+    "type": "text"
+  },
+  {
+    "name": "search_window_start",
+    "type": "text"
+  },
+  {
+    "name": "search_window_end",
+    "type": "text"
+  },
+  {
+    "name": "cited_legislation_note",
     "type": "text"
   }
 ]

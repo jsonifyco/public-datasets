@@ -1,62 +1,502 @@
 [
   {
-    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
-    "official_reference": "V2645-25",
-    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2645-25",
-    "rule": "DGT coverage"
-  },
-  {
-    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
-    "official_reference": "V0627-25",
-    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0627-25",
-    "rule": "DGT coverage"
-  },
-  {
-    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
-    "official_reference": "V2643-25",
-    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2643-25",
-    "rule": "DGT coverage"
-  },
-  {
-    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
-    "official_reference": "V2633-25",
-    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2633-25",
-    "rule": "DGT coverage"
-  },
-  {
-    "explanation": "The SHA-256 is calculated over the UTF-8 bytes of the complete plain text stored in the row, including its line breaks. Readers can reproduce the hash from that field.",
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
     "official_reference": null,
-    "official_url": null,
-    "rule": "What is hashed"
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-12-06",
+    "window_start": "2025-12-06"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-01-21",
+    "window_start": "2026-01-21"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-12-03",
+    "window_start": "2025-12-03"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2024-12-29",
+    "window_start": "2024-12-29"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-05-25",
+    "window_start": "2026-05-25"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-09-01",
+    "window_start": "2026-09-01"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-04",
+    "window_start": "2025-01-04"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-10-25",
+    "window_start": "2025-10-25"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-11-01",
+    "window_start": "2025-11-01"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-09-17",
+    "window_start": "2025-09-17"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-12-07",
+    "window_start": "2025-12-07"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-06-30",
+    "window_start": "2025-06-30"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-10-26",
+    "window_start": "2025-10-26"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-02-17",
+    "window_start": "2025-02-17"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-01-22",
+    "window_start": "2026-01-22"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-04-06",
+    "window_start": "2025-04-06"
   },
   {
     "explanation": "For a consolidated BOE text the version identifier and date describe the edition read. The original gazette publication date is separate. Amending instruments have their own BOE references.",
     "official_reference": null,
     "official_url": null,
-    "rule": "Consolidated legislation"
+    "result_page": null,
+    "rule": "Consolidated legislation",
+    "source": null,
+    "window_end": null,
+    "window_start": null
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-07-27",
+    "window_start": "2025-07-27"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-10-12",
+    "window_start": "2025-10-12"
   },
   {
     "explanation": "BOE dates identify publication in the gazette. TEAC dates identify the resolution. DGT uses fecha de salida, the date the consultation answer was issued.",
     "official_reference": null,
     "official_url": null,
-    "rule": "Official dates"
+    "result_page": null,
+    "rule": "Official dates",
+    "source": null,
+    "window_end": null,
+    "window_start": null
   },
   {
-    "explanation": "Official search returned HTTP 500. Fallback returned the search form without the answer.",
-    "official_reference": "V5637-26",
-    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5637-26",
-    "rule": "DGT coverage"
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-02-13",
+    "window_start": "2026-02-13"
   },
   {
-    "explanation": "Each publisher has its own references. The source and official reference together form the permanent document key. Multiple search hits or criteria for the same TEAC resolution count once.",
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-02-11",
+    "window_start": "2025-02-11"
+  },
+  {
+    "explanation": "PETETE request timed out. Fallback retrieval did not complete. Fallback retrieval did not complete.",
+    "official_reference": "V2584-24",
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2584-24",
+    "result_page": null,
+    "rule": "DGT document fetch failed",
+    "source": "DGT",
+    "window_end": null,
+    "window_start": null
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-04-02",
+    "window_start": "2025-04-02"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-02-14",
+    "window_start": "2026-02-14"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-11",
+    "window_start": "2025-01-11"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-05-27",
+    "window_start": "2025-05-27"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-09-28",
+    "window_start": "2026-09-28"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-11-23",
+    "window_start": "2025-11-23"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-10-17",
+    "window_start": "2025-10-17"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2024-12-06",
+    "window_start": "2024-12-06"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-04-03",
+    "window_start": "2025-04-03"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-03-02",
+    "window_start": "2025-03-02"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-02-10",
+    "window_start": "2026-02-10"
+  },
+  {
+    "explanation": "New means the reference has not been seen before. Unchanged means the stored text has the same hash as the previous observation. Revised means its hash changed; previous hashes are retained in the version history.",
     "official_reference": null,
     "official_url": null,
-    "rule": "One document per official reference"
+    "result_page": null,
+    "rule": "Changes between collections",
+    "source": null,
+    "window_end": null,
+    "window_start": null
   },
   {
-    "explanation": "First seen is when this collection first observed the document. Collected at is when it retrieved this copy. Both are UTC timestamps, separate from the official document date.",
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
     "official_reference": null,
-    "official_url": null,
-    "rule": "Two clocks"
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-08",
+    "window_start": "2025-01-08"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-09-24",
+    "window_start": "2026-09-24"
+  },
+  {
+    "explanation": "PETETE request timed out. The number of matching consultations is unknown.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT search failed",
+    "source": "DGT",
+    "window_end": "2026-07-31",
+    "window_start": "2026-07-01"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-03-02",
+    "window_start": "2026-03-02"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-09-01",
+    "window_start": "2025-09-01"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-09-20",
+    "window_start": "2026-09-20"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-09-21",
+    "window_start": "2025-09-21"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-10-07",
+    "window_start": "2025-10-07"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-09",
+    "window_start": "2025-01-09"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-02-01",
+    "window_start": "2025-02-01"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-12",
+    "window_start": "2025-01-12"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-04-25",
+    "window_start": "2025-04-25"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-29",
+    "window_start": "2025-01-29"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2026-05-03",
+    "window_start": "2026-05-03"
+  },
+  {
+    "explanation": "Could not verify the official PETETE binding result count. Exact issue dates could not be checked for this day.",
+    "official_reference": null,
+    "official_url": "https://petete.tributos.hacienda.gob.es/consultas/",
+    "result_page": null,
+    "rule": "DGT issue date search failed",
+    "source": "DGT",
+    "window_end": "2025-01-05",
+    "window_start": "2025-01-05"
   }
 ]

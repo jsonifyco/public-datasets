@@ -4,6 +4,10 @@
     "type": "text"
   },
   {
+    "name": "source",
+    "type": "text"
+  },
+  {
     "name": "official_reference",
     "type": "text"
   },
@@ -14,5 +18,17 @@
   {
     "name": "explanation",
     "type": "text"
+  },
+  {
+    "name": "window_start",
+    "type": "text"
+  },
+  {
+    "name": "window_end",
+    "type": "text"
+  },
+  {
+    "name": "result_page",
+    "type": "integer"
   }
 ]

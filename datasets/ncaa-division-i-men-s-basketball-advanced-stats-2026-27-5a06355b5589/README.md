@@ -8,7 +8,7 @@ NCAA Division I men's basketball team stats from Bart Torvik, including T\-Rank 
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-01T10:01:17.728774Z
+- Last published: 2026-12-02T10:00:21.468775Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## NCAA Division I Men's Basketball Advanced Stats 2026–27 / team\_captures
 
-6,205 total rows · 50 sampled · Output revision 17
-Published: 2026-12-01T10:01:17.728774Z · Producing pipeline version: 1
+6,570 total rows · 50 sampled · Output revision 18
+Published: 2026-12-02T10:00:21.468775Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.csv) · [JSON sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.json) · [Schema](outputs/3c02706620bf/team-captures-b62e049933b3/schema.json)
 

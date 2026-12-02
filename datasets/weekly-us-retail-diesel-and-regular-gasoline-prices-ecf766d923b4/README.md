@@ -8,7 +8,7 @@ Weekly US retail regular gasoline and diesel prices from the EIA\. Export to CSV
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-25T06:00:58.014315Z
+- Last published: 2026-12-02T06:00:38.702092Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## EIA weekly retail fuel prices / prices
 
-2,240 total rows · 50 sampled · Output revision 7
-Published: 2026-11-25T06:00:58.014315Z · Producing pipeline version: 1
+2,280 total rows · 50 sampled · Output revision 8
+Published: 2026-12-02T06:00:38.702092Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.json) · [Schema](outputs/a71484658f80/prices-fe81f9390ffe/schema.json)
 
 | area | area\_type | eia\_series\_id | price\_usd\_per\_gallon | product | source\_url | week\_date |
 | --- | --- | --- | --- | --- | --- | --- |
-| Florida | state | EMM\_EPMR\_PTE\_SFL\_DPG | 4\.282 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_SFL\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SFL_W.xls>) | 2026\-09\-28 |
-| Miami | city | EMM\_EPMR\_PTE\_YMIA\_DPG | 2\.882 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_YMIA\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YMIA_W.xls>) | 2026\-03\-02 |
-| Massachusetts | state | EMM\_EPMR\_PTE\_SMA\_DPG | 3\.806 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_SMA\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SMA_W.xls>) | 2026\-07\-13 |
-| Chicago | city | EMM\_EPMR\_PTE\_YORD\_DPG | 2\.909 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_YORD\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YORD_W.xls>) | 2026\-02\-23 |
-| San Francisco | city | EMM\_EPMR\_PTE\_Y05SF\_DPG | 6\.267 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y05SF\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls>) | 2026\-09\-28 |
+| U\.S\. | national | EMD\_EPD2D\_PTE\_NUS\_DPG | 6\.127 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_NUS\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_NUS_W.xls>) | 2026\-11\-09 |
+| New England \(PADD 1A\) | PADD region | EMD\_EPD2D\_PTE\_R1X\_DPG | 5\.716 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R1X\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls>) | 2026\-08\-24 |
+| Cleveland | city | EMM\_EPMR\_PTE\_YCLE\_DPG | 4\.197 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_YCLE\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YCLE_W.xls>) | 2026\-08\-03 |
+| West Coast \(PADD 5\) | PADD region | EMM\_EPMR\_PTE\_R50\_DPG | 5\.417 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R50\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls>) | 2026\-10\-26 |
+| Houston | city | EMM\_EPMR\_PTE\_Y44HO\_DPG | 3\.817 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y44HO\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y44HO_W.xls>) | 2026\-05\-11 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

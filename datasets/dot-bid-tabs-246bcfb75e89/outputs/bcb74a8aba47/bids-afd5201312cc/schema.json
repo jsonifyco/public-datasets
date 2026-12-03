@@ -1,34 +1,22 @@
 [
   {
-    "name": "row_key",
-    "type": "text"
-  },
-  {
-    "name": "state",
-    "type": "text"
-  },
-  {
     "name": "agency",
     "type": "text"
   },
   {
-    "name": "letting_date",
+    "name": "award_status",
     "type": "text"
   },
   {
-    "name": "contract_id",
-    "type": "text"
+    "name": "bid_amount",
+    "type": "double precision"
   },
   {
-    "name": "project_ids",
-    "type": "text"
+    "name": "bid_rank",
+    "type": "double precision"
   },
   {
-    "name": "county",
-    "type": "text"
-  },
-  {
-    "name": "project_description",
+    "name": "bidder_count",
     "type": "text"
   },
   {
@@ -36,31 +24,39 @@
     "type": "text"
   },
   {
-    "name": "bid_rank",
-    "type": "double precision"
+    "name": "contract_id",
+    "type": "text"
   },
   {
-    "name": "bid_amount",
-    "type": "double precision"
-  },
-  {
-    "name": "is_low_bid",
-    "type": "boolean"
-  },
-  {
-    "name": "bidder_count",
-    "type": "double precision"
+    "name": "county",
+    "type": "text"
   },
   {
     "name": "engineer_estimate",
     "type": "double precision"
   },
   {
-    "name": "award_status",
+    "name": "first_seen_date",
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "is_low_bid",
+    "type": "boolean"
+  },
+  {
+    "name": "letting_date",
+    "type": "text"
+  },
+  {
+    "name": "project_description",
+    "type": "text"
+  },
+  {
+    "name": "project_ids",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
     "type": "text"
   },
   {
@@ -68,7 +64,11 @@
     "type": "text"
   },
   {
-    "name": "first_seen_date",
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "state",
     "type": "text"
   }
 ]

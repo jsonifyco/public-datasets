@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-DOT bid tabs in one table: every bidder's total on highway construction lettings from WA, NJ, AL, SD, FL and CO DOTs, with rank and engineer's estimate, updated weekly\.
+Bid totals for highway construction lettings from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/dot-bid-tabs-246bcfb75e89?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T10:07:24.348638Z
+- Last published: 2026-12-03T08:04:04.550305Z
 
 ## The brief
 
-> I need this data: DOT bid tabs in one table: every bidder's total on highway construction lettings from WA, NJ, AL, SD, FL and CO DOTs, with rank and engineer's estimate, updated weekly\.
+> I need this data: Bid totals for highway construction lettings from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
 
 Summary from the public dataset description.
 
 ## DOT Bid Tabs / bids
 
-3,593 total rows · 50 sampled · Output revision 4
-Published: 2026-11-30T10:07:24.348638Z · Producing pipeline version: Unknown
+3,649 total rows · 50 sampled · Output revision 5
+Published: 2026-12-03T08:04:04.550305Z · Producing pipeline version: 2
 
 [CSV sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.csv) · [JSON sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.json) · [Schema](outputs/bcb74a8aba47/bids-afd5201312cc/schema.json)
 
-| row\_key | state | agency | letting\_date | contract\_id | project\_ids | county | project\_description |
+| agency | award\_status | bid\_amount | bid\_rank | bidder\_count | bidder\_name | contract\_id | county |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 96cefb622afd6b6a05f957c706598eba15096627da0efb1c619f1447855446d3 | NJ | New Jersey Department of Transportation | 2026\-11\-24 | 26602 | F00S\(213\), 133060, 2208294, 26602 | STATEWIDE | ITS Maintenance Job Order Contract Statewide \- 2026; Federal Project No: F00S\(213\); UPC No: 133060; CE No: 2208294; DP No: 26602 |
-| a871e8ba6351358cfa13a9743c917bf836d729a18e4c600a43c3ea373fc15523 | NJ | New Jersey Department of Transportation | 2026\-11\-24 | 26602 | F00S\(213\), 133060, 2208294, 26602 | STATEWIDE | ITS Maintenance Job Order Contract Statewide \- 2026; Federal Project No: F00S\(213\); UPC No: 133060; CE No: 2208294; DP No: 26602 |
-| 446a8fa1de102bed33d061c331d8dc0f64731c987f3ca81996769ef2ed20e189 | NJ | New Jersey Department of Transportation | 2026\-11\-24 | 26602 | F00S\(213\), 133060, 2208294, 26602 | STATEWIDE | ITS Maintenance Job Order Contract Statewide \- 2026; Federal Project No: F00S\(213\); UPC No: 133060; CE No: 2208294; DP No: 26602 |
-| 49c704a14fd2418f379c210c5b75ba824b7e497bfd378cbdbc7df967afd7dee8 | NJ | New Jersey Department of Transportation | 2026\-11\-19 | 047143590 | None | PASSAIC, MORRIS, BERGEN | Rt 287, Rt 202 to Ramapo River Contract No\. 047143590 CONCRETE PAVEMENT REHABILITATION Montville Township, Pequannock Township, Kinnelon Borough &amp; Riverdale Borough \- Morris County; Bloomingdale Borough, Pompton Lakes Borough &amp; Wanaque Borough \- Passaic County; Oakland Borough \- Bergen County |
-| 2717195d5e90db3d8b2aa972135fe31c94755105c56ccd5d4ff33bb4e84f43ea | NJ | New Jersey Department of Transportation | 2026\-11\-19 | 047143590 | None | PASSAIC, MORRIS, BERGEN | Rt 287, Rt 202 to Ramapo River Contract No\. 047143590 CONCRETE PAVEMENT REHABILITATION Montville Township, Pequannock Township, Kinnelon Borough &amp; Riverdale Borough \- Morris County; Bloomingdale Borough, Pompton Lakes Borough &amp; Wanaque Borough \- Passaic County; Oakland Borough \- Bergen County |
+| South Dakota Department of Transportation | None | 974594\.86 | None | None | Lehtola Builders, Inc\. | 09MQ | Spink |
+| Florida Department of Transportation | Non\-Winning Bid | 3099405\.21 | 5 | None | ECONOLITE SYSTEMS, INC\. | E7V15 | PINELLAS |
+| South Dakota Department of Transportation | None | 3631739\.8 | None | None | BITUMINOUS PAVING, INC\. | 06R5 | Hutchinson, Turner |
+| Florida Department of Transportation | Non\-Winning Bid | 105967564\.67 | 4 | None | LEAD ENGINEERING CONTRACTORS, LLC | E8V64 | BROWARD |
+| South Dakota Department of Transportation | None | 666491\.85 | None | None | MIDWEST CONTRACTING, LLC | 09MR | Grant |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| row\_key | text |
-| state | text |
 | agency | text |
-| letting\_date | text |
-| contract\_id | text |
-| project\_ids | text |
-| county | text |
-| project\_description | text |
-| bidder\_name | text |
-| bid\_rank | double precision |
-| bid\_amount | double precision |
-| is\_low\_bid | boolean |
-| bidder\_count | double precision |
-| engineer\_estimate | double precision |
 | award\_status | text |
-| source\_url | text |
-| source\_format | text |
+| bid\_amount | double precision |
+| bid\_rank | double precision |
+| bidder\_count | text |
+| bidder\_name | text |
+| contract\_id | text |
+| county | text |
+| engineer\_estimate | double precision |
 | first\_seen\_date | text |
+| is\_low\_bid | boolean |
+| letting\_date | text |
+| project\_description | text |
+| project\_ids | text |
+| row\_key | text |
+| source\_format | text |
+| source\_url | text |
+| state | text |
 
 ## How the pipeline works
 

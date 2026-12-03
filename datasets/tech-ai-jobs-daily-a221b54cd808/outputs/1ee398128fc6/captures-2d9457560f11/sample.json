@@ -152,6 +152,14 @@
     "posting_count": 150
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/anthropic",
+    "capture_date": "2026-12-03T09:00:46.276386+00:00",
+    "company": "Anthropic",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 644
+  },
+  {
     "board_url": "https://jobs.ashbyhq.com/plaid",
     "capture_date": "2026-11-27T09:01:11.903526+00:00",
     "company": "Plaid",
@@ -272,6 +280,14 @@
     "posting_count": 54
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/brex",
+    "capture_date": "2026-12-03T09:00:46.276386+00:00",
+    "company": "Brex",
+    "complete": true,
+    "platform": "Greenhouse",
+    "posting_count": 274
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/scaleai",
     "capture_date": "2026-11-24T09:00:37.017012+00:00",
     "company": "Scale AI",
@@ -382,21 +398,5 @@
     "complete": true,
     "platform": "Greenhouse",
     "posting_count": 256
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/databricks",
-    "capture_date": "2026-12-01T15:18:28.114862+00:00",
-    "company": "Databricks",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 884
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/reddit",
-    "capture_date": "2026-11-23T09:10:07.650156+00:00",
-    "company": "Reddit",
-    "complete": true,
-    "platform": "Greenhouse",
-    "posting_count": 148
   }
 ]

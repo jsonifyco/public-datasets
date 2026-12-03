@@ -7,8 +7,8 @@ Explore job postings from public employer careers boards\. Export to CSV, Excel 
 [Get the full dataset for free](https://www.jsonify.com/datasets/tech-ai-jobs-daily-a221b54cd808?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 3
-- Last published: 2026-12-02T09:01:36.769827Z
+- Active pipeline version: 4
+- Last published: 2026-12-03T09:02:02.310787Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-99,821 total rows · 50 sampled · Output revision 15
-Published: 2026-12-02T09:01:36.769827Z · Producing pipeline version: 3
+106,522 total rows · 50 sampled · Output revision 16
+Published: 2026-12-03T09:02:02.310787Z · Producing pipeline version: 4
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
@@ -56,8 +56,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-375 total rows · 50 sampled · Output revision 15
-Published: 2026-12-02T09:01:36.769827Z · Producing pipeline version: 3
+400 total rows · 50 sampled · Output revision 16
+Published: 2026-12-03T09:02:02.310787Z · Producing pipeline version: 4
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
@@ -118,6 +118,7 @@ flowchart LR
 - 2026-11-19T16:24:56.087118Z: v1: Created daily job history for 25 tech and AI companies with structured locations, consistent employment categories and first\-seen tracking\.
 - 2026-12-01T09:16:05.992897Z: v2: Confirm Cursor’s empty inventory on its official careers page when its former board is missing\.
 - 2026-12-01T15:18:11.935373Z: v3: Collect Cursor roles from its official careers page and mark all zero counts incomplete\.
+- 2026-12-02T11:15:35.143678Z: v4: Cursor’s daily count now comes from its live embedded Ashby board\. Empty counts remain flagged as incomplete\.
 
 ## Recorded repairs
 

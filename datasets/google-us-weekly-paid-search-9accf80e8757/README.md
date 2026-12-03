@@ -146,6 +146,8 @@ flowchart LR
 - 2026-12-01T14:31:43.006167Z: no change
 - 2026-12-01T14:33:51.615813Z: no change
 - 2026-12-01T14:37:07.860554Z: no change
+- 2026-12-02T14:38:03.605133Z: no change
+- 2026-12-02T14:40:21.910173Z: temporary blocker
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/google-us-weekly-paid-search-9accf80e8757?action=get) — CSV or JSON · Email required
 

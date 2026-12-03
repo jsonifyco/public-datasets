@@ -8,7 +8,7 @@ K\-beauty product price observations from public product pages on Olive Young Gl
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-02T09:09:38.818428Z
+- Last published: 2026-12-03T09:11:11.068549Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## K\-beauty Daily Price History / prices
 
-317 total rows · 50 sampled · Output revision 15
-Published: 2026-12-02T09:09:38.818428Z · Producing pipeline version: 4
+358 total rows · 50 sampled · Output revision 16
+Published: 2026-12-03T09:11:11.068549Z · Producing pipeline version: 4
 
 [CSV sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.json) · [Schema](outputs/36aefab1c219/prices-fe81f9390ffe/schema.json)
 

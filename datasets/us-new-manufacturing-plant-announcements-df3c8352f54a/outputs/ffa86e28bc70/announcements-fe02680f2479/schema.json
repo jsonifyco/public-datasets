@@ -1,0 +1,58 @@
+[
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "agency",
+    "type": "text"
+  },
+  {
+    "name": "announcement_date",
+    "type": "text"
+  },
+  {
+    "name": "company_name",
+    "type": "text"
+  },
+  {
+    "name": "project_type",
+    "type": "text"
+  },
+  {
+    "name": "industry",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "county",
+    "type": "text"
+  },
+  {
+    "name": "investment_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "jobs_new",
+    "type": "double precision"
+  },
+  {
+    "name": "headline",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  }
+]

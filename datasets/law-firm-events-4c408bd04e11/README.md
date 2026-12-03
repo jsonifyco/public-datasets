@@ -7,7 +7,7 @@ Event records associated with Abreu Advogados, PLMJ, VdA, Morais Leitão, Cuatre
 [Get the full dataset for free](https://www.jsonify.com/datasets/law-firm-events-4c408bd04e11?action=get) — CSV or JSON · Email required
 
 - Refresh: On demand
-- Active pipeline version: 5
+- Active pipeline version: 6
 - Last published: 2026-11-30T09:08:47.987479Z
 
 ## The brief
@@ -100,6 +100,7 @@ flowchart LR
 - 2026-11-05T09:04:51.136151Z: v3: Recover a missing event title from the announcement headline when the official listing confirms it\.
 - 2026-11-12T15:49:50.707785Z: v4: Limit results to Portugal\-relevant legal events organized or co\-organized by the firms\. Remove cultural events and external speaking appearances from earlier saved results, with source excerpts supporting inclusion\.
 - 2026-11-12T16:03:16.761265Z: v5: Correct organizing\-role checks so genuine co\-organized legal events are retained and welcome remarks or venue provision alone do not qualify\. Recheck earlier discoveries affected by the filter\.
+- 2026-12-03T09:29:35.761049Z: v6: Cuatrecasas discovery now reads the official monthly calendar and accepts explicitly empty months\.
 
 ## Recorded repairs
 

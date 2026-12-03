@@ -7,7 +7,7 @@ Netflix, Disney\+, Max, Apple TV\+ and more: streaming plan prices by country fr
 [Get the full dataset for free](https://www.jsonify.com/datasets/streaming-subscription-prices-by-country-5b733a529030?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 39
+- Active pipeline version: 40
 - Last published: 2026-11-30T20:48:40.076736Z
 
 ## The brief
@@ -136,6 +136,7 @@ flowchart LR
 - 2026-11-23T10:24:54.301012Z: v37: Uses Small for price reading and official\-site fallback, reuses unchanged market\-specific evidence, and applies announced prices when their effective dates arrive\.
 - 2026-11-23T11:14:28.908433Z: v38: Fixed updates stopping when official website search results include a page title\. Price and country checks remain unchanged\.
 - 2026-11-25T08:21:02.265398Z: v39: Corrected local monthly prices and advertising labels for the reported HBO Max, Disney\+ and Apple TV markets\. Apple TV in India is marked as included with iCloud\+\.
+- 2026-12-02T14:29:28.865655Z: v40: Restore UK Max and German Paramount\+ monthly pricing from official local pages\.
 
 ## Recorded repairs
 

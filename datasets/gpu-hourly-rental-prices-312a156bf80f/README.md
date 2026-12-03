@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S and MI300X\. Rows include purchase terms, price details, provider and source information, and observation dates\. Export to CSV or Google Sheets\.
+A dataset of published GPU rental prices, including GPU model, purchase terms, price details, provider and source information, and observation dates\. Export to CSV or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/gpu-hourly-rental-prices-312a156bf80f?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 9
-- Last published: 2026-12-02T06:01:29.977931Z
+- Active pipeline version: 10
+- Last published: 2026-12-03T07:46:08.301437Z
 
 ## The brief
 
-> I need this data: A dataset of published GPU rental prices, including H100, H200, B200, A100, L40S and MI300X\. Rows include purchase terms, price details, provider and source information, and observation dates\. Export to CSV or Google Sheets\.
+> I need this data: A dataset of published GPU rental prices, including GPU model, purchase terms, price details, provider and source information, and observation dates\. Export to CSV or Google Sheets\.
 
 Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-1,180 total rows · 50 sampled · Output revision 42
-Published: 2026-12-02T06:01:29.977931Z · Producing pipeline version: 9
+9,794 total rows · 50 sampled · Output revision 44
+Published: 2026-12-03T07:46:08.301437Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | observation\_id | gpu\_model | variant | instance | region | country | purchase\_model | commitment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 890d28a8eda2aaf3caf15dcec85ab0f7a1488f6958b7294ef622e97faff53df6 | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| 46a03439379cc101a6517876d64e968559d4f90318a3836991ea081e001636ef | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| 20a7c9b6da0985b2142390214510928eee864c027d0b5824e2bed52a6d9c8e76 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| 7d7993d214e467dc8de2d18cb0578e392890ad018b2c289226bafde1f22d4702 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| c1df0fbe5f386de16dc3ddeb0eec4c3a7a3b8392eab62113d754af6b6a5bc10a | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 1eb2464a4d17069893457864cdabb1c74c7788b21a0625e5272e65c11ca5fa4e | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| df12f51838eaeb3543ad6d1a102a3f4ff85601c1e1bf8f019c2f9dc9699aaf66 | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| 9388867a5e5be95a800d601761baf9976fb5f7973339d4a7698a75fecacf3e7d | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| a66edd704ed0978f7692cd5a87b4165a592b0f1d710bf322afaba3cef35ccf1a | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 7bdf5413840d93fe8f5285c1949791583c67610ef5f5cfa3d925292cec5acc70 | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -58,7 +58,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | price | double precision |
 | per\_gpu\_hour | double precision |
 | instance\_hour | double precision |
-| gpu\_count | integer |
+| gpu\_count | bigint |
 
 ## How the pipeline works
 
@@ -93,6 +93,7 @@ flowchart LR
 - 2026-11-07T06:44:44.602092Z: v7: Oracle GPU prices now come directly from its official price catalog matched to its hardware table, avoiding blank page prices and including all seven relevant offers\.
 - 2026-11-13T07:05:30.331104Z: v8: Standardized equivalent no\-commitment labels in new and historical GPU observations, retaining source billing wording\.
 - 2026-11-14T06:02:57.783359Z: v9: Fixed Google Cloud GPU count reading when pricing tables contain line breaks\. Price coverage and saved history are preserved\.
+- 2026-12-03T07:51:45.618273Z: v10: Protect historical dates by merging new observations by ID and rejecting capped runs or loss of earlier observations\.
 
 ## Recorded repairs
 

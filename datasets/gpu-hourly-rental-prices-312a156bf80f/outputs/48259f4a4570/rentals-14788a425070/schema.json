@@ -85,6 +85,6 @@
   },
   {
     "name": "gpu_count",
-    "type": "integer"
+    "type": "bigint"
   }
 ]

@@ -1,4 +1,4 @@
-# Drilling Permits: New Oil and Gas Permits in TX, OK and CO
+# Drilling Permits: Oil and Gas Permits in TX, OK and CO
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
@@ -8,7 +8,7 @@ A combined table of drilling permits published by the Texas RRC, Oklahoma OCC an
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-11-24T07:05:19.193159Z
+- Last published: 2026-12-03T07:54:40.702992Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US Approved Drilling Permits / permits
 
-1,621 total rows · 50 sampled · Output revision 4
-Published: 2026-11-24T07:05:19.193159Z · Producing pipeline version: 3
+1,835 total rows · 50 sampled · Output revision 5
+Published: 2026-12-03T07:54:40.702992Z · Producing pipeline version: 3
 
 [CSV sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.json) · [Schema](outputs/810b7daf8bdd/permits-f9b6938a67e1/schema.json)
 
@@ -27,8 +27,8 @@ Published: 2026-11-24T07:05:19.193159Z · Producing pipeline version: 3
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12335848 | DeWitt | None | 2026\-11\-22 | "29\.0748667" | "\-97\.5279361" | BURLINGTON RESOURCES O &amp; G CO LP | 109333 |
 | 32948635 | Midland | None | 2026\-11\-22 | None | None | DIAMONDBACK E&amp;P LLC | 217012 |
-| 41535816 | Scurry | None | 2026\-11\-22 | None | None | KINDER MORGAN PRODUCTION CO LLC | 463316 |
 | 20335839 | Harrison | None | 2026\-11\-22 | None | None | RFE OPERATING, LLC | 704776 |
+| 12353583 | Weld | WATTENBERG | 2026\-12\-03 | 40\.28812 | \-104\.417594 | KERR MCGEE OIL &amp; GAS ONSHORE LP | 47120 |
 | 10312787 | Rio Blanco | SULPHUR CREEK | 2026\-11\-22 | "39\.863672" | "\-108\.358606" | TEP ROCKY MOUNTAIN LLC | 96850 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.

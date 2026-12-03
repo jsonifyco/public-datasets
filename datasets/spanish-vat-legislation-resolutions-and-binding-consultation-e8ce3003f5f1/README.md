@@ -8,7 +8,7 @@ Spanish VAT sample covering BOE legislation, TEAC resolutions and DGT binding co
 
 - Refresh: On demand
 - Active pipeline version: 3
-- Last published: 2026-12-01T12:53:14.305781Z
+- Last published: 2026-12-02T11:28:58.745277Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Spanish VAT Law and Rulings / Documents
 
-1,041 total rows · 50 sampled · Output revision 3
-Published: 2026-12-01T12:53:14.305781Z · Producing pipeline version: Unknown
+1,041 total rows · 50 sampled · Output revision 4
+Published: 2026-12-02T11:28:58.745277Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/7c52dfb57168/documents-b4e929d8bcfe/sample.csv) · [JSON sample](outputs/7c52dfb57168/documents-b4e929d8bcfe/sample.json) · [Schema](outputs/7c52dfb57168/documents-b4e929d8bcfe/schema.json)
 
@@ -67,8 +67,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Spanish VAT Law and Rulings / Notes
 
-433 total rows · 50 sampled · Output revision 3
-Published: 2026-12-01T12:53:14.305781Z · Producing pipeline version: Unknown
+433 total rows · 50 sampled · Output revision 4
+Published: 2026-12-02T11:28:58.745277Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/7c52dfb57168/notes-8a7525b1492f/sample.csv) · [JSON sample](outputs/7c52dfb57168/notes-8a7525b1492f/sample.json) · [Schema](outputs/7c52dfb57168/notes-8a7525b1492f/schema.json)
 
@@ -97,8 +97,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Spanish VAT Law and Rulings / BOE Versions
 
-6 total rows · 6 sampled · Output revision 3
-Published: 2026-12-01T12:53:14.305781Z · Producing pipeline version: Unknown
+6 total rows · 6 sampled · Output revision 4
+Published: 2026-12-02T11:28:58.745277Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/7c52dfb57168/boe-versions-ebeaf6f85212/sample.csv) · [JSON sample](outputs/7c52dfb57168/boe-versions-ebeaf6f85212/sample.json) · [Schema](outputs/7c52dfb57168/boe-versions-ebeaf6f85212/schema.json)
 
@@ -191,7 +191,8 @@ flowchart LR
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-03T11:30:54.525475Z: no change
+- 2026-12-03T11:31:52.656742Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/spanish-vat-legislation-resolutions-and-binding-consultation-e8ce3003f5f1?action=get) — CSV or JSON · Email required
 

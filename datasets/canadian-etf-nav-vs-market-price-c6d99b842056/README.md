@@ -1,35 +1,35 @@
-# Canadian ETF NAV and Market Price
+# Vanguard, iShares, BMO and Global X Canadian ETF NAV vs\. market price dataset
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Canadian ETF NAV and market price history with official NAV per unit, TSX closing prices in CAD, and premiums or discounts when source dates match\.
+Canadian ETF NAV vs\. market price data, including official NAV per unit, TSX closing price and premium or discount\. Values are attributed to their source pages\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/canadian-etf-nav-vs-market-price-c6d99b842056?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 1
-- Last published: 2026-12-02T10:24:28.167387Z
+- Active pipeline version: 2
+- Last published: 2026-12-02T23:31:09.740215Z
 
 ## The brief
 
-> I need this data: Canadian ETF NAV and market price history with official NAV per unit, TSX closing prices in CAD, and premiums or discounts when source dates match\.
+> I need this data: Canadian ETF NAV vs\. market price data, including official NAV per unit, TSX closing price and premium or discount\. Values are attributed to their source pages\.
 
 Summary from the public dataset description.
 
 ## Canadian ETF NAV and Market Price History / etf\_captures
 
-20 total rows · 10 sampled · Output revision 1
-Published: 2026-12-02T10:24:28.167387Z · Producing pipeline version: 1
+40 total rows · 10 sampled · Output revision 2
+Published: 2026-12-02T23:31:09.740215Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.csv) · [JSON sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.json) · [Schema](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/schema.json)
 
-| capture\_date | currency | fund\_name | issuer | market\_price | market\_price\_date | nav | nav\_date |
+| capture\_date | currency | fund\_name | is\_stale | issuer | market\_price | market\_price\_date | nav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-02 | CAD | Vanguard FTSE Canadian High Dividend Yield Index ETF | Vanguard Canada | 74\.8 | 2026\-12\-01 | 74\.7773 | 2026\-12\-01 |
-| 2026\-12\-02 | CAD | iShares Core Growth ETF Portfolio | iShares Canada | 37\.89 | 2026\-12\-01 | 37\.88 | 2026\-12\-01 |
-| 2026\-12\-02 | CAD | BMO Growth ETF | BMO | 19\.28 | 2026\-10\-22 | 19\.2551 | 2026\-10\-22 |
-| 2026\-12\-02 | CAD | Vanguard All\-Equity ETF Portfolio | Vanguard Canada | 60\.55 | 2026\-12\-01 | 60\.5289 | 2026\-12\-01 |
-| 2026\-12\-02 | CAD | Vanguard S&amp;P 500 Index ETF | Vanguard Canada | 187\.62 | 2026\-12\-01 | 187\.7222 | 2026\-12\-01 |
+| 2026\-12\-02 | CAD | Global X S&amp;P/TSX 60 Index Corporate Class ETF | None | Global X Canada | 94\.26 | 2026\-11\-30 | 94\.46 |
+| 2026\-12\-02 | CAD | BMO S&amp;P 500 Index ETF | False | BMO | 115\.78 | 2026\-12\-01 | 115\.85553 |
+| 2026\-12\-02 | CAD | BMO S&amp;P 500 Index ETF | None | BMO | 115\.78 | 2026\-12\-01 | 115\.8555 |
+| 2026\-12\-02 | CAD | Vanguard S&amp;P 500 Index ETF | None | Vanguard Canada | 187\.62 | 2026\-12\-01 | 187\.7222 |
+| 2026\-12\-02 | CAD | Vanguard Balanced ETF Portfolio | None | Vanguard Canada | 38\.95 | 2026\-12\-01 | 38\.9662 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -40,6 +40,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | capture\_date | text |
 | currency | text |
 | fund\_name | text |
+| is\_stale | boolean |
 | issuer | text |
 | market\_price | double precision |
 | market\_price\_date | text |
@@ -68,6 +69,7 @@ flowchart LR
 ## Version history
 
 - 2026-12-02T10:22:57.060015Z: v1: Add daily historical Canadian ETF NAV and closing\-price comparisons with dated evidence\.
+- 2026-12-02T11:16:39.299058Z: v2: Read the live BMO quote feed for ZGRO, ZCN and ZSP, and add a boolean stale\-NAV flag for every fund\.
 
 ## Recorded repairs
 

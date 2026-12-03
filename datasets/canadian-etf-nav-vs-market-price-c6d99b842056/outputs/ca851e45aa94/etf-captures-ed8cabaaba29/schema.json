@@ -12,6 +12,10 @@
     "type": "text"
   },
   {
+    "name": "is_stale",
+    "type": "boolean"
+  },
+  {
     "name": "issuer",
     "type": "text"
   },

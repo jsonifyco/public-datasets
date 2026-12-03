@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Cattle market reports from 10 US sale barns in one table: steers, heifers, cows, bulls, bred cows and pairs with head, weights and prices\. Updated weekly\.
+Cattle market reports with price lines for steers, heifers, cows, bulls, bred cows and pairs, including head counts, weights and prices\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-cattle-market-reports-ccce08fab24b?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-27T18:56:02.031590Z
+- Last published: 2026-12-03T07:50:01.363354Z
 
 ## The brief
 
-> I need this data: Cattle market reports from 10 US sale barns in one table: steers, heifers, cows, bulls, bred cows and pairs with head, weights and prices\. Updated weekly\.
+> I need this data: Cattle market reports with price lines for steers, heifers, cows, bulls, bred cows and pairs, including head counts, weights and prices\.
 
 Summary from the public dataset description.
 
 ## US cattle auction prices / Prices
 
-6,173 total rows · 50 sampled · Output revision 2
-Published: 2026-11-27T18:56:02.031590Z · Producing pipeline version: 1
+6,744 total rows · 50 sampled · Output revision 3
+Published: 2026-12-03T07:50:01.363354Z · Producing pipeline version: 1
 
 [CSV sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.csv) · [JSON sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.json) · [Schema](outputs/388dd1f4524b/prices-5a6e4f56c0a2/schema.json)
 

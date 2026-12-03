@@ -8,7 +8,7 @@ A combined table of building permits from Chicago, New York City, Los Angeles, S
 
 - Refresh: weekly
 - Active pipeline version: 6
-- Last published: 2026-11-26T06:26:10.662937Z
+- Last published: 2026-12-03T06:16:26.547014Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US building permits / permits
 
-37,100 total rows · 50 sampled · Output revision 21
-Published: 2026-11-26T06:26:10.662937Z · Producing pipeline version: 6
+41,288 total rows · 50 sampled · Output revision 22
+Published: 2026-12-03T06:16:26.547014Z · Producing pipeline version: 6
 
 [CSV sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.json) · [Schema](outputs/c9ef3e98e123/permits-f9b6938a67e1/schema.json)
 

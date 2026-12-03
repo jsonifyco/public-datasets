@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 11
-- Last published: 2026-12-02T06:17:28.742218Z
+- Last published: 2026-12-03T06:14:11.636697Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-231 total rows · 50 sampled · Output revision 31
-Published: 2026-12-02T06:17:28.742218Z · Producing pipeline version: 11
+189 total rows · 50 sampled · Output revision 32
+Published: 2026-12-03T06:14:11.636697Z · Producing pipeline version: 11
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lisboa | Prazo não identificado no documento | 256400679 | Pessoa singular | None | 10458/26\.2T8SNT | 2026\-11\-26 | Outro |
-| Porto | Prazo identificado no documento | 201794594 | Pessoa singular | Fixado em \_\_20\_\_ dias no anúncio; os prazos para reclamação de créditos começam a correr finda a dilação de 5 dias, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. | 3760/26\.5T8STS | 2026\-11\-27 | declaração de insolvência |
-| Lisboa | Prazo identificado no documento | 515203718 | Empresa | 30 dias\. O prazo para a reclamação de créditos foi fixado em 30 dias e começa a correr finda a dilação, contada da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | 3905/26\.5T8VFX | 2026\-11\-27 | declaração de insolvência |
-| Porto | Prazo não identificado no documento | 204927595 | Pessoa singular | None | 2400/23\.9T8STS | 2026\-11\-27 | encerramento |
-| Lisboa | Prazo não identificado no documento | 185232280 | Pessoa singular | None | 30575/25\.5T8LSB | 2026\-11\-26 | encerramento |
+| Lisboa | Prazo não identificado no documento | 208788581 | Pessoa singular | None | 2673/26\.5T8VFX | 2026\-11\-27 | encerramento |
+| Lisboa | Prazo não identificado no documento | 252905474 | Pessoa singular | None | 2165/22\.1T8VFX | 2026\-12\-02 | encerramento |
+| Porto | Prazo não identificado no documento | 509573622 | Empresa | None | 9021/24\.7T8VNG | 2026\-11\-27 | encerramento |
+| Lisboa | Prazo não identificado no documento | 980627478 | Empresa | None | 7092/26\.0T8LSB | 2026\-11\-30 | encerramento |
+| Lisboa | Prazo não identificado no documento | 204094968 | Pessoa singular | None | 2848/26\.7T8VFX | 2026\-11\-30 | Outro |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-231 total rows · 50 sampled · Output revision 31
-Published: 2026-12-02T06:17:28.742218Z · Producing pipeline version: 11
+189 total rows · 50 sampled · Output revision 32
+Published: 2026-12-03T06:14:11.636697Z · Producing pipeline version: 11
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | claims\_deadline | court | debtor\_name | debtor\_nif | debtor\_type | district | insolvency\_administrator | notice\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | Arnaldo Paulo da Silva Rocha | 210522585 | individual | Porto | Carlos Manuel Santos Inácio | encerramento |
-| None | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 2 | Daniel José de Freitas Esaguy; Isabel Maria Ferreira Pires Esaguy | 116888326; 135231027 | individual | Lisboa | Carlos Manuel Prieto Machado Correia Pinto | other |
-| None | Sintra \- Tribunal Judicial da Comarca de Lisboa Oeste / Juízo de Comércio de Sintra \- Juiz 4 | MARCO ALEXANDRE COSTA PACHECO | 235147117 | individual | Lisboa | Manuel Luís Coelho Albuquerque | encerramento |
-| Prazo de trinta dias, contado a partir do termo dos éditos de cinco dias, que se contam da publicação deste edital, para os credores da massa insolvente contestarem a ação de verificação ulterior de créditos\. | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 2 | Honestwishings, Unipessoal, Ld\.ª | 517541653 | company | Porto | Andreia Sofia Lopes da Silva Penetra Gonçalves | other |
-| 30 dias, a contar do términus da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 2 | Jorge Manuel Gomes Esteves | 217837000 | individual | Lisboa | Carla Daniela Gomes de Macedo Fernandes Peres | declaração de insolvência |
+| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 3 | José Camilo Teixeira Araújo | 199608482 | individual | Porto | Filipa Catarina Camalhão Neiva Soares | other |
+| None | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 3 | Francisco Manuel Soares Alves | 239716116 | individual | Porto | João José de Oliveira Cruz Barbosa Castelhano | encerramento |
+| None | Vila Franca de Xira \- Tribunal Judicial da Comarca de Lisboa Norte / Juízo de Comércio de Vila Franca de Xira \- Juiz 3 | Magnoliasphalt Unipessoal Lda | 514980850 | company | Lisboa | Isabel Álvaro de Jesus Costa Vidal | declaração de insolvência |
+| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | Mónica Maria da Silva Vasconcelos | 211703664 | individual | Porto | João José de Oliveira Cruz Barbosa Castelhano | other |
+| No prazo de trinta dias, findos os éditos, contados da publicação deste edital \(correm éditos de cinco dias, contados da publicação deste edital\), para contestar a reclamação de créditos \(arts\. 146\.º e 148\.º do CIRE\)\. | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | High Point \- Administração e Formação, Sociedade Unipessoal, Ldª | 515742503 | company | Porto | Margarida Maria Fernandes Vaz Garcia dos Santos | other |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

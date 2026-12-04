@@ -15,6 +15,8 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,Server Part Deals,369,,false,,23.0625,true,https://www.newegg.com/p/9SIA994JPD8482
 2026-11-28T09:01:34.414850+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,Server Part Deals,369,,,,23.0625,true,https://www.newegg.com/p/9SIA994JPD8482
 2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,Server Part Deals,369,,false,,23.0625,true,https://www.newegg.com/p/9SIA994JPD8482
+2026-12-04T09:01:01.385976+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,Server Part Deals,389,,false,,24.3125,true,https://www.newegg.com/p/9SIA994JPD8482
+2026-12-04T09:01:01.385976+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-02T09:00:27.414125+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-11-30T09:01:18.500693+00:00,B&H Photo,US,USD,WD,WDBWLG0200HBK-NESN,Elements,20,external,,B&H Photo,499.99,879.99,false,,24.9995,true,https://www.bhphotovideo.com/c/product/1719161-REG/wd_wdbwlg0200hbk_nesn_elements_desktop_external_hard.html
@@ -22,6 +24,7 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-12-02T09:00:27.414125+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-12-03T09:02:39.246643+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
+2026-12-04T09:01:01.385976+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-11-28T09:01:34.414850+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-11-30T09:01:18.500693+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
@@ -39,13 +42,10 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-11-28T08:37:43.586660+00:00,Newegg.com,US,USD,Seagate,ST16000NM000J,Exos,16,internal,,Newegg.com,477.45,,,,29.8406,true,https://www.newegg.com/p/9UD1Z4-002P-022S9
 2026-12-03T09:02:39.246643+00:00,Newegg.com,US,USD,Seagate,ST16000NM000J,Exos,16,internal,,Newegg.com,477.45,,false,,29.8406,true,https://www.newegg.com/p/9UD1Z4-002P-022S9
 2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Seagate,ST16000NM000J,Exos,16,internal,,Newegg.com,477.45,,false,,29.8406,true,https://www.newegg.com/p/9UD1Z4-002P-022S9
+2026-12-04T09:01:01.385976+00:00,Newegg.com,US,USD,Seagate,ST16000NM000J,Exos,16,internal,,Newegg.com,477.45,,false,,29.8406,true,https://www.newegg.com/p/9UD1Z4-002P-022S9
 2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST16000NM000J,Exos,16,internal,,Newegg.com,477.45,,false,,29.8406,true,https://www.newegg.com/p/9UD1Z4-002P-022S9
 2026-12-03T09:02:39.246643+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,refurbished,Server Part Deals,599,,false,,29.95,true,https://www.newegg.com/p/9SIA994J1H1054
 2026-11-30T09:01:18.500693+00:00,Newegg.com,US,USD,Seagate,ST16000NM010G-HP-NOTRAY,Exos,16,internal,,Server Part Deals,489,,false,,30.5625,true,https://www.newegg.com/p/9SIA994M409569
 2026-11-28T09:01:34.414850+00:00,Newegg.com,US,USD,Seagate,ST16000NM010G-HP-NOTRAY,Exos,16,internal,,Server Part Deals,489,,,,30.5625,true,https://www.newegg.com/p/9SIA994M409569
 2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST16000NM010G-HP-NOTRAY,Exos,16,internal,,Server Part Deals,489,,false,,30.5625,true,https://www.newegg.com/p/9SIA994M409569
 2026-11-28T08:37:43.586660+00:00,Newegg.com,US,USD,Seagate,ST16000NM010G-HP-NOTRAY,Exos,16,internal,,Server Part Deals,489,,,,30.5625,true,https://www.newegg.com/p/9SIA994M409569
-2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Seagate,ST16000NM000G,Exos,16,internal,refurbished,goHardDrive,499.99,,false,,31.2494,true,https://www.newegg.com/p/9SIA5ADJMG7774
-2026-12-02T09:00:27.414125+00:00,Newegg.com,US,USD,Seagate,ST16000NM000G,Exos,16,internal,refurbished,goHardDrive,499.99,,false,,31.2494,true,https://www.newegg.com/p/9SIA5ADJMG7774
-2026-11-28T09:01:34.414850+00:00,Newegg.com,US,USD,Seagate,ST16000NM000G,Exos,16,internal,refurbished,goHardDrive,499.99,,,,31.2494,true,https://www.newegg.com/p/9SIA5ADJMG7774
-2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST16000NM000G,Exos,16,internal,refurbished,goHardDrive,499.99,,false,,31.2494,true,https://www.newegg.com/p/9SIA5ADJMG7774

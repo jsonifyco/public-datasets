@@ -8,7 +8,7 @@ Product offer data from Amazon\.eg and Noon Egypt, including prices in Egyptian 
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-12-03T09:04:22.717067Z
+- Last published: 2026-12-04T09:04:20.803078Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Egypt Retail Price History / price\_history
 
-288 total rows · 50 sampled · Output revision 6
-Published: 2026-12-03T09:04:22.717067Z · Producing pipeline version: 2
+338 total rows · 50 sampled · Output revision 7
+Published: 2026-12-04T09:04:20.803078Z · Producing pipeline version: 2
 
 [CSV sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/a022452a87f5/price-history-3b9b0d17ff6d/schema.json)
 

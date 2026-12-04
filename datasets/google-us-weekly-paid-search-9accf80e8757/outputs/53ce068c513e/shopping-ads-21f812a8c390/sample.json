@@ -1,5 +1,17 @@
 [
   {
+    "collected_at": "2026-12-04T17:52:32.840337+00:00",
+    "currency": "USD",
+    "keyword": "yoga mat",
+    "merchant": "DICK'S Sporting Goods",
+    "original_price": null,
+    "price": 24.99,
+    "product_title": "Gaiam 10mm Fitness Mat, Purple",
+    "rank": 8,
+    "rating": 4.8,
+    "review_count": "44"
+  },
+  {
     "collected_at": "2026-11-14T21:19:58.249590+00:00",
     "currency": "USD",
     "keyword": "air fryer",
@@ -20,6 +32,18 @@
     "price": 289,
     "product_title": "Silver Carry On Luggage - 20.5\" Best Multi Functional Carry On Suitcase with Polycarbonate Shell & Battery Charger with Capacity 35L by NOBL Travel",
     "rank": 1,
+    "rating": null,
+    "review_count": null
+  },
+  {
+    "collected_at": "2026-12-04T17:33:10.078158+00:00",
+    "currency": "USD",
+    "keyword": "standing desk",
+    "merchant": "ModernMate",
+    "original_price": null,
+    "price": 269,
+    "product_title": "48-Inch Electric Standing Desk with Drawers | ModernMate",
+    "rank": 8,
     "rating": null,
     "review_count": null
   },
@@ -156,6 +180,18 @@
     "review_count": "8k+"
   },
   {
+    "collected_at": "2026-12-04T17:53:36.430319+00:00",
+    "currency": "USD",
+    "keyword": "protein powder",
+    "merchant": "Kroger",
+    "original_price": null,
+    "price": 31.99,
+    "product_title": "BODY FORTRESS VANILLA PROTEIN POWDER, 1.55 lb",
+    "rank": 1,
+    "rating": 4.5,
+    "review_count": "184"
+  },
+  {
     "collected_at": "2026-11-16T14:15:02.803146+00:00",
     "currency": "USD",
     "keyword": "weighted blanket",
@@ -190,6 +226,18 @@
     "rank": 1,
     "rating": 4.8,
     "review_count": "2k+"
+  },
+  {
+    "collected_at": "2026-12-04T17:54:00.036567+00:00",
+    "currency": "USD",
+    "keyword": "weighted blanket",
+    "merchant": "Walmart",
+    "original_price": 50,
+    "price": 39.99,
+    "product_title": "Weighted Idea Weighted Blanket for Adults (Dark Grey,48 inchx72 inch,20lbs) Cooling Breathable Heavy Blanket with Premium Glass Beads All-Season Soft",
+    "rank": 5,
+    "rating": null,
+    "review_count": null
   },
   {
     "collected_at": "2026-11-14T21:46:50.578576+00:00",
@@ -264,6 +312,18 @@
     "review_count": null
   },
   {
+    "collected_at": "2026-12-04T17:54:11.752874+00:00",
+    "currency": "USD",
+    "keyword": "carry on luggage",
+    "merchant": "Kohl's",
+    "original_price": null,
+    "price": 29.24,
+    "product_title": "Hikolayae Shell 20-Inch Carry-On Hardside Spinner Luggage, Gray, 20 Carryon",
+    "rank": 7,
+    "rating": 2.7,
+    "review_count": "442"
+  },
+  {
     "collected_at": "2026-11-14T21:40:21.855335+00:00",
     "currency": "USD",
     "keyword": "robot vacuum",
@@ -298,6 +358,30 @@
     "rank": 10,
     "rating": 3.8,
     "review_count": "200"
+  },
+  {
+    "collected_at": "2026-12-04T17:54:00.036567+00:00",
+    "currency": "USD",
+    "keyword": "weighted blanket",
+    "merchant": "Lola Blankets",
+    "original_price": null,
+    "price": 475,
+    "product_title": "Fern Green | Weighted Blanket | The Lola XL | Life-Changing Softness | Lola Blankets",
+    "rank": 8,
+    "rating": 4.9,
+    "review_count": "1k+"
+  },
+  {
+    "collected_at": "2026-12-04T17:52:32.840337+00:00",
+    "currency": "USD",
+    "keyword": "yoga mat",
+    "merchant": "Walmart",
+    "original_price": 30,
+    "price": 23.97,
+    "product_title": "4w 10mm Thick Yoga Mat- TPE Non-Slip Exercise Mats with Strap for Home Workout/Pilates for Women Men 72 inch26 inch(Green + Grey), Size: 72 x 26",
+    "rank": 5,
+    "rating": 4.3,
+    "review_count": "6"
   },
   {
     "collected_at": "2026-11-16T14:06:38.487168+00:00",
@@ -346,6 +430,18 @@
     "rank": 5,
     "rating": null,
     "review_count": null
+  },
+  {
+    "collected_at": "2026-12-04T17:32:21.112907+00:00",
+    "currency": "USD",
+    "keyword": "mesh wifi router",
+    "merchant": "Target",
+    "original_price": 140,
+    "price": 99.99,
+    "product_title": "Deco X10(3-Pack)",
+    "rank": 3,
+    "rating": 4.6,
+    "review_count": "169"
   },
   {
     "collected_at": "2026-11-14T21:23:37.836860+00:00",
@@ -420,6 +516,18 @@
     "review_count": "9k+"
   },
   {
+    "collected_at": "2026-12-04T17:54:24.301348+00:00",
+    "currency": "USD",
+    "keyword": "dash cam",
+    "merchant": "Walmart",
+    "original_price": null,
+    "price": 75.98,
+    "product_title": "Redtiger A8 Dash Cam Front and Rear, 4K Car Dash Camera with AI Driver Assistance, Built-in Gps, 3.18 inch IPS Touch Screen, Night Vision, 24H Parking",
+    "rank": 4,
+    "rating": 3.7,
+    "review_count": "40"
+  },
+  {
     "collected_at": "2026-11-24T14:18:50.378489+00:00",
     "currency": "USD",
     "keyword": "electric bike",
@@ -468,6 +576,18 @@
     "review_count": "7k+"
   },
   {
+    "collected_at": "2026-12-04T17:38:46.815635+00:00",
+    "currency": "USD",
+    "keyword": "electric toothbrush",
+    "merchant": "Kohl's",
+    "original_price": 50,
+    "price": 29.99,
+    "product_title": "Philips Sonicare 4100 | Rechargeable Electric Toothbrush | Dentist-Recommended Timer",
+    "rank": 4,
+    "rating": 4.2,
+    "review_count": "5k+"
+  },
+  {
     "collected_at": "2026-11-24T14:10:11.746567+00:00",
     "currency": "USD",
     "keyword": "air purifier",
@@ -478,125 +598,5 @@
     "rank": 2,
     "rating": 4.9,
     "review_count": "4k+"
-  },
-  {
-    "collected_at": "2026-11-14T21:38:48.090253+00:00",
-    "currency": "USD",
-    "keyword": "ergonomic office chair",
-    "merchant": "Wayfair",
-    "original_price": null,
-    "price": 199.99,
-    "product_title": "Katrein Ergonomic Heated Massage Executive Chair Inbox Zero Upholstery Color: Beige",
-    "rank": 8,
-    "rating": 4.1,
-    "review_count": "634"
-  },
-  {
-    "collected_at": "2026-11-24T14:12:33.541122+00:00",
-    "currency": "USD",
-    "keyword": "yoga mat",
-    "merchant": "Liforme",
-    "original_price": 165,
-    "price": 140.25,
-    "product_title": "Liforme Classic Yoga Mat | Liforme Pink",
-    "rank": 3,
-    "rating": 4.8,
-    "review_count": "4k+"
-  },
-  {
-    "collected_at": "2026-11-16T14:01:22.423085+00:00",
-    "currency": "USD",
-    "keyword": "standing desk",
-    "merchant": "Walmart",
-    "original_price": null,
-    "price": 119.99,
-    "product_title": "Amadwell 55 inch Electric Height Adjustable Standing Desk, 27.6 inch Deep Work Table with Cable Management, Home Office Desks, Size: 55 inch(no",
-    "rank": 4,
-    "rating": null,
-    "review_count": null
-  },
-  {
-    "collected_at": "2026-11-24T14:16:40.115344+00:00",
-    "currency": "USD",
-    "keyword": "carry on luggage",
-    "merchant": "Walmart",
-    "original_price": null,
-    "price": 52.99,
-    "product_title": "Smicure Carry On Luggage Set 5 Piece with Spinner Wheel, Hardside Lightweight Suitcase with Duffel Bag and Travel Essentials, Blue, Size: Large",
-    "rank": 6,
-    "rating": 3.8,
-    "review_count": "77"
-  },
-  {
-    "collected_at": "2026-11-14T21:40:21.855335+00:00",
-    "currency": "USD",
-    "keyword": "robot vacuum",
-    "merchant": "Target",
-    "original_price": 450,
-    "price": 179.99,
-    "product_title": "iRobot Roomba 205 DustCompactor Cordless Vacuum U112020 5.8\" Cleaning Path Black",
-    "rank": 7,
-    "rating": 3.6,
-    "review_count": "167"
-  },
-  {
-    "collected_at": "2026-11-14T21:47:24.177090+00:00",
-    "currency": "USD",
-    "keyword": "electric bike",
-    "merchant": "aipasbike",
-    "original_price": null,
-    "price": 899,
-    "product_title": "1800W, 85Miles, 48V 17.5Ah, 30+ Mph, Aipas M2 Pro Xterrain Fat Tire Electric Bikes, eBikes for Big Guys",
-    "rank": 8,
-    "rating": 4.8,
-    "review_count": "1k+"
-  },
-  {
-    "collected_at": "2026-11-24T14:18:50.378489+00:00",
-    "currency": "USD",
-    "keyword": "electric bike",
-    "merchant": "Walmart",
-    "original_price": 190,
-    "price": 149.99,
-    "product_title": "500w Foldable Commuter Electric Bike with Basket for Adults,14 inch Tires, 36V 12Ah Battery, 19.9 mph, 35 Miles Range, Suitable for Commuting,",
-    "rank": 10,
-    "rating": null,
-    "review_count": null
-  },
-  {
-    "collected_at": "2026-11-16T14:02:04.986262+00:00",
-    "currency": "USD",
-    "keyword": "robot vacuum",
-    "merchant": "iRobot.com",
-    "original_price": null,
-    "price": 1199.99,
-    "product_title": "Roomba Max 875 Combo Robot + AutoWash Dock | Self-Cleaning Mop and Vacuum | iRobot",
-    "rank": 1,
-    "rating": 4.8,
-    "review_count": "18"
-  },
-  {
-    "collected_at": "2026-11-14T21:40:21.855335+00:00",
-    "currency": "USD",
-    "keyword": "robot vacuum",
-    "merchant": "iRobot.com",
-    "original_price": 1000,
-    "price": 699.99,
-    "product_title": "Roomba Max 775 Combo Robot + AutoWash Dock | AI Robot Vacuum | Roller Mop | iRobot",
-    "rank": 2,
-    "rating": 4.3,
-    "review_count": "46"
-  },
-  {
-    "collected_at": "2026-11-16T14:06:38.487168+00:00",
-    "currency": "USD",
-    "keyword": "electric toothbrush",
-    "merchant": "Target",
-    "original_price": null,
-    "price": 49.99,
-    "product_title": "Oral-B Pro 1000 Power Rechargeable Battery Electric Toothbrush with Multiple Modes - White",
-    "rank": 6,
-    "rating": 4.4,
-    "review_count": "5k+"
   }
 ]

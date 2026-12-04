@@ -44,6 +44,17 @@
     "sitelinks_offers_text": "Black Friday: Up to 80% off All Items"
   },
   {
+    "advertiser_domain": "amazon.com",
+    "collected_at": "2026-12-04T17:54:00.036567+00:00",
+    "description": "Find deals and compare prices on weighted blanket at Amazon.com",
+    "display_url": "https://www.amazon.com",
+    "headline": "Low Prices Weighted Blanket - Shop Weighted Blanket on...",
+    "keyword": "weighted blanket",
+    "position_block": "top",
+    "position_rank": 3,
+    "sitelinks_offers_text": null
+  },
+  {
     "advertiser_domain": "onuia.com",
     "collected_at": "2026-11-16T14:14:04.082115+00:00",
     "description": "Black Friday: the Suite Topper is up to 50% off. Free worldwide shipping. Shop now! Twice the fill of a standard topper, box-stitched so it keeps its depth. Shop...",
@@ -75,6 +86,39 @@
     "position_block": "top",
     "position_rank": 2,
     "sitelinks_offers_text": "‎ REDTIGER Front Rear Dash Cam · ‎ Fast WiFi Video Transfers"
+  },
+  {
+    "advertiser_domain": "amazon.com",
+    "collected_at": "2026-12-04T17:54:24.301348+00:00",
+    "description": "Find deals and compare prices on dash cam at Amazon.com. Read customer reviews & find best...",
+    "display_url": "https://www.amazon.com",
+    "headline": "Shop Dash Cam on Amazon - Low Prices Dash Cam",
+    "keyword": "dash cam",
+    "position_block": "top",
+    "position_rank": 1,
+    "sitelinks_offers_text": null
+  },
+  {
+    "advertiser_domain": "medifyair.com",
+    "collected_at": "2026-12-04T17:36:15.904744+00:00",
+    "description": "40% off your first filter, and 10% off for life! Get the right filter, on time, auto-shipped and always compatible. Professional Guidance. Get a Quick Quote.",
+    "display_url": "https://www.medifyair.com",
+    "headline": "Medify Air | 40% off Filters",
+    "keyword": "air purifier",
+    "position_block": "bottom",
+    "position_rank": 1,
+    "sitelinks_offers_text": null
+  },
+  {
+    "advertiser_domain": "gotrax.com",
+    "collected_at": "2026-12-04T17:55:48.702549+00:00",
+    "description": "Our Class 3 eBikes reach maximum speeds of 25 to 28 miles per hour on pedal assist. Electric bikes for all kinds of riders from GOTRAX. 2 Year Warranty. Free Shipping. 14 Day Return Period. Highlights: Product Guides Available, Multiple...",
+    "display_url": "https://www.gotrax.com › ebikes",
+    "headline": "GOTRAX Electric Bikes | The E-Bike Teens Actually Want",
+    "keyword": "electric bike",
+    "position_block": "bottom",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ E-Bike Mistakes To Avoid · ‎ Shop Our Sale · ‎ Electric Bike Deals · ‎ eBike Deals · ‎ Shop Sales & Discounts"
   },
   {
     "advertiser_domain": "chicagotribune.com",
@@ -110,6 +154,17 @@
     "sitelinks_offers_text": null
   },
   {
+    "advertiser_domain": "samsonite.com",
+    "collected_at": "2026-12-04T17:54:11.752874+00:00",
+    "description": "Check in to the season in style this year with Samsonite. Save up to 40% on select styles. Carry on...",
+    "display_url": "https://shop.samsonite.com › carryon",
+    "headline": "Shop Samsonite Carry-Ons - Up To 40% Off + Free Shipping",
+    "keyword": "carry on luggage",
+    "position_block": "top",
+    "position_rank": 1,
+    "sitelinks_offers_text": "‎ Up To 40% Off · ‎ Carry On Luggage · ‎ Carry-On Luggage & Suitcases · ‎ Sets Starting at $159.99 | Deal: Up to 40% off Luggage & Bags"
+  },
+  {
     "advertiser_domain": "thepillowhome.com",
     "collected_at": "2026-11-16T14:14:04.082115+00:00",
     "description": "5 Best Bed Topper that Stops Back & Shoulder Pain When Nothing Else Works in 2026. 5 Best Orthopedic Matress Topper for Back & Shoulder Pain (2026 Edition) 31 Toppers Lab Tested. No More Sliding Toppers.",
@@ -141,6 +196,17 @@
     "position_block": "top",
     "position_rank": 3,
     "sitelinks_offers_text": "‎ Best Dash Cam 2026 · ‎ Dash Cam Winner 2026"
+  },
+  {
+    "advertiser_domain": "buyereviews.com",
+    "collected_at": "2026-12-04T17:38:46.815635+00:00",
+    "description": "Electric Toothbrush - See the best options compared side-by-side now. Here you will find the best electric toothbrushes and prices.",
+    "display_url": "https://www.buyereviews.com › electric_toothb",
+    "headline": "10 Best Electric Toothbrushes - Electric Toothbrushes of 2026",
+    "keyword": "electric toothbrush",
+    "position_block": "bottom",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ Best Electric Toothbrush 2026 · ‎ Don't buy a Electric Toothbrush before seeing our clear winner | Deal: Up to 70% off Top Products"
   },
   {
     "advertiser_domain": "merakitech.com",
@@ -231,6 +297,28 @@
     "sitelinks_offers_text": null
   },
   {
+    "advertiser_domain": "bestreviews.guide",
+    "collected_at": "2026-12-04T17:36:15.904744+00:00",
+    "description": "The 10 best air purifiers for your home in 2026, ranked. HEPA and carbon filter picks. Our FAQ covers what a good air purifier costs, how often to change filters...",
+    "display_url": "https://www.bestreviews.guide › air-purifier › top-10",
+    "headline": "10 Best Air Purifier 2026 in the US",
+    "keyword": "air purifier",
+    "position_block": "bottom",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ Best Home Air Purifier · ‎ Air Purifier Ranked for 2026 · ‎ Air Purifiers for Pets · ‎ HEPA Air Purifiers"
+  },
+  {
+    "advertiser_domain": "chicagotribune.com",
+    "collected_at": "2026-12-04T17:38:46.815635+00:00",
+    "description": "We Compared Philips vs Oral-B vs AquaSonic. Read the Expert... Read more",
+    "display_url": "https://reviews.chicagotribune.com › toothbrushes",
+    "headline": "5 Best Electric Toothbrushes - See Best Reviews of 2026",
+    "keyword": "electric toothbrush",
+    "position_block": "top",
+    "position_rank": 1,
+    "sitelinks_offers_text": "‎ Best Electric Toothbrushes - Dec. 2026 · ‎ There's One Clear Winner Now · ‎ Shop the Best Deals Here"
+  },
+  {
     "advertiser_domain": "nytimes.com",
     "collected_at": "2026-11-24T14:16:40.115344+00:00",
     "description": "Find the perfect carry-on luggage for you with Wirecutter's unbiased testing and reviews. Here is the best carry-on luggage, expert tested and reviewed. Shop...",
@@ -286,6 +374,28 @@
     "sitelinks_offers_text": null
   },
   {
+    "advertiser_domain": "eero.com",
+    "collected_at": "2026-12-04T17:32:21.112907+00:00",
+    "description": "Shop now, set up in minutes with the app, and upgrade your home wifi today. Gaming, streaming, and work calls in one home: eero Pro 7 tri-band mesh has you covered. Ultra-fast wireless.",
+    "display_url": "https://www.eero.com",
+    "headline": "Whole Home Mesh Coverage | Premium Wi-Fi 7 Performance",
+    "keyword": "mesh wifi router",
+    "position_block": "top",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ Shop eero 6+ · ‎ Find your eero system · ‎ eero official site · ‎ eero Plus premium service"
+  },
+  {
+    "advertiser_domain": "dormeousa.com",
+    "collected_at": "2026-12-04T17:53:47.451575+00:00",
+    "description": "The Dormeo® Cyber Monday Sale is On. Enjoy 35% Off All Toppers for a Limited Time. Our Toppers Adapt to your Shape to Prevent Discomfort no...",
+    "display_url": "https://www.dormeousa.com › cyber › monday",
+    "headline": "The Dormeo® Cyber Monday Sale - Our Cyber Monday Sale is On",
+    "keyword": "mattress topper",
+    "position_block": "bottom",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ Dormeo Cyber Monday Sale · ‎ Dormeo® Mattress Toppers · ‎ 35% Off Premium Toppers | Cyber Monday: 35% off All Mattress Toppers"
+  },
+  {
     "advertiser_domain": "liforme.com",
     "collected_at": "2026-11-16T14:08:44.203301+00:00",
     "description": "Up to 40% Off For Our Biggest Sale Of The year. Shop Now. The world's first yoga mat alignment system with revolutionary GripForMe technology. Types: Yoga...",
@@ -317,6 +427,17 @@
     "position_block": "bottom",
     "position_rank": 1,
     "sitelinks_offers_text": null
+  },
+  {
+    "advertiser_domain": "uline.com",
+    "collected_at": "2026-12-04T17:34:35.763746+00:00",
+    "description": "Shop our huge selection of office chairs – task, ergo, big and tall, sit-stand and more!",
+    "display_url": "https://www.uline.com › office-chairs",
+    "headline": "Ergonomic Office Chairs - In Stock – Ships Today - Fast Delivery",
+    "keyword": "ergonomic office chair",
+    "position_block": "top",
+    "position_rank": 1,
+    "sitelinks_offers_text": "‎ 24/7 Chairs · ‎ Ergo Mesh Chairs · ‎ Office Chairs for Every Need · ‎ High-Quality Office Furniture"
   },
   {
     "advertiser_domain": "bluettipower.com",
@@ -374,6 +495,17 @@
     "sitelinks_offers_text": "‎ Black Friday Sale · ‎ Minimalist Running Shoes · ‎ It's time to run slow · ‎ Made For Every Run, Walk, Hike | Black Friday: Up to 40% off Past-season Styles"
   },
   {
+    "advertiser_domain": "verywellfit.com",
+    "collected_at": "2026-12-04T17:52:22.241310+00:00",
+    "description": "Verywell Fit Ranked The 12 Best Yoga Mats Available In Dec 2026. Yoga Mat. Yoga Mat Reviews & Rankings. Local Delivery Available. 30+ Yoga Mats Tested. Types: Limited-Time Deals, Discounts, And More.",
+    "display_url": "https://www.verywellfit.com › dec-reviews › yoga-mats",
+    "headline": "The Top 12 Yoga Mats Of 2026 - Tested By Fitness Experts",
+    "keyword": "yoga mat",
+    "position_block": "bottom",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ Cyber Monday Deals · ‎ Our Picks · ‎ Shop Today's Best Deals · ‎ What To Look For · ‎ Why Trust Us?"
+  },
+  {
     "advertiser_domain": "manduka.com",
     "collected_at": "2026-11-14T21:44:59.155556+00:00",
     "description": "The #1 teacher recommended mat mindfully made for a lifetime of flow.",
@@ -385,6 +517,28 @@
     "sitelinks_offers_text": null
   },
   {
+    "advertiser_domain": "branchfurniture.com",
+    "collected_at": "2026-12-04T17:34:35.763746+00:00",
+    "description": "Work From Home in Comfort with Branch's High Quality Ergonomic Chairs.",
+    "display_url": "https://www.branchfurniture.com › ergonomic › chair",
+    "headline": "The Best Ergonomic Chairs - The Sale Of The Year Is Here",
+    "keyword": "ergonomic office chair",
+    "position_block": "top",
+    "position_rank": 2,
+    "sitelinks_offers_text": "‎ The Black Friday Sale · ‎ Mid vs High Back Chairs · ‎ Ergonomic Chairs · ‎ Cyber Week: Office Chairs"
+  },
+  {
+    "advertiser_domain": "adt.com",
+    "collected_at": "2026-12-04T17:56:00.823376+00:00",
+    "description": "Buying Security Cameras? ADT® Offers Trusted Indoor & Outdoor Solutions.",
+    "display_url": "https://www.adt.com",
+    "headline": "Wireless Security Cameras - Limited Time Offers & Deals",
+    "keyword": "home security camera",
+    "position_block": "bottom",
+    "position_rank": 1,
+    "sitelinks_offers_text": "‎ ADT® New Customer Promotions · ‎ ADT Promotional Offers · ‎ Wireless Outdoor Cameras · ‎ ADT Blu"
+  },
+  {
     "advertiser_domain": "transparentlabs.com",
     "collected_at": "2026-11-14T21:45:57.315200+00:00",
     "description": "One of the industry’s highest protein-by-weight ratios (28g of protein per 32g scoop). Made from naturally fed, hormone-free cow whey. One of the cleanest proteins on the market.",
@@ -394,159 +548,5 @@
     "position_block": "bottom",
     "position_rank": 1,
     "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "consumertopreviews.com",
-    "collected_at": "2026-11-16T14:15:02.803146+00:00",
-    "description": "We tested 100+ weighted blankets. See the #1 blanket experts recommend in 2026. Shop now. Fall asleep faster with Deep Pressure Stimulation. Cooling glass beads. 90-day guarantee.",
-    "display_url": "https://www.consumertopreviews.com › weightedblanket › tested-reviewed",
-    "headline": "Best 5 Weighted Blankets 2026 - Don't Waste Your Money",
-    "keyword": "weighted blanket",
-    "position_block": "top",
-    "position_rank": 1,
-    "sitelinks_offers_text": "‎ How We Test · ‎ All Categories · ‎ Contact Us · ‎ About Us · ‎ Explore Reviews"
-  },
-  {
-    "advertiser_domain": "aipasbike.com",
-    "collected_at": "2026-11-16T14:22:43.603253+00:00",
-    "description": "Enjoy better value across commuter, folding, fat tire, and off-road rides",
-    "display_url": "https://www.aipasbike.com",
-    "headline": "Best Value Ebikes - 60%off the entire vehicle",
-    "keyword": "electric bike",
-    "position_block": "bottom",
-    "position_rank": 2,
-    "sitelinks_offers_text": "‎ A2 Black Friday Sale · ‎ Long Range E-Bikes · ‎ Off-Road Electric Bikes · ‎ All Terrains E-Bike | Black Friday: Up to 60% off BFCM Lowest Prices"
-  },
-  {
-    "advertiser_domain": "flexispot.com",
-    "collected_at": "2026-11-23T14:02:13.210679+00:00",
-    "description": "Alternate between sitting and standing to boost productivity and... Read more",
-    "display_url": "https://www.flexispot.com",
-    "headline": "Black Friday Sale - Ergonomic Standing Desks",
-    "keyword": "standing desk",
-    "position_block": "top",
-    "position_rank": 2,
-    "sitelinks_offers_text": "Black Friday: Up to 80% off All Items"
-  },
-  {
-    "advertiser_domain": "consumertestreports.com",
-    "collected_at": "2026-11-16T14:06:38.487168+00:00",
-    "description": "We thoroughly tested over 30 models. Here are the top 5 electric toothbrushes of... Read more",
-    "display_url": "https://www.consumertestreports.com",
-    "headline": "Top 5 Electric Toothbrushes - November 2026",
-    "keyword": "electric toothbrush",
-    "position_block": "top",
-    "position_rank": 1,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "on.com",
-    "collected_at": "2026-11-14T21:44:35.713385+00:00",
-    "description": "Swiss Engineered Running Shoes — Perform All Day, Every Day In On's Running Shoes - Shop Now! See our collection of Swiss-engineered performance running shoes and clothing. Limited editions.",
-    "display_url": "https://www.on.com › running-shoes",
-    "headline": "On. Dream On",
-    "keyword": "running shoes",
-    "position_block": "bottom",
-    "position_rank": 2,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "consumermattress.org",
-    "collected_at": "2026-11-14T21:46:08.136852+00:00",
-    "description": "Compare our top 10 mattress toppers for 2027. See which topper ranked #1 overall. Read more",
-    "display_url": "https://www.consumermattress.org",
-    "headline": "10 Best Mattress Toppers 2027 - Read This Before You Purchase",
-    "keyword": "mattress topper",
-    "position_block": "top",
-    "position_rank": 1,
-    "sitelinks_offers_text": "‎ See the #1 Rated Topper 2027 · ‎ Our #1 Mattress Topper · ‎ #1 Rated for Side Sleep · ‎ Contact Us | Black Friday: $1,500 off Puffy Mattress · Code PUFFYBF · Valid Oct 23 - Nov 30"
-  },
-  {
-    "advertiser_domain": "buyereviews.com",
-    "collected_at": "2026-11-24T14:18:14.089841+00:00",
-    "description": "Portable Power Station - See the best options compared side-by-side now. Off-grid power solutions. Find the best solar generator for you. No More Buyer's...",
-    "display_url": "https://www.buyereviews.com › best_solar › generators",
-    "headline": "Top 10 Portable Power Station - There's One Clear Winner",
-    "keyword": "portable power station",
-    "position_block": "bottom",
-    "position_rank": 1,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "lectricebikes.com",
-    "collected_at": "2026-11-24T14:18:50.378489+00:00",
-    "description": "Get the lowest prices of the year with Lectric's Black Friday Sale. Save up to $800! No matter what your needs are, we have an eBike that will fit perfectly in your lifestyle! Fully Assembled. Eco-Friendly.",
-    "display_url": "https://www.lectricebikes.com",
-    "headline": "Black Friday Sale on eBikes - Electric Bicycles for Sale",
-    "keyword": "electric bike",
-    "position_block": "bottom",
-    "position_rank": 1,
-    "sitelinks_offers_text": "‎ Black Friday Sale · ‎ Best eBike for the Money · ‎ Lectric eBikes® · ‎ Contact Us · ‎ Best eBikes of 2026"
-  },
-  {
-    "advertiser_domain": "amazon.com",
-    "collected_at": "2026-11-16T14:03:56.686970+00:00",
-    "description": "Top brands and great deals with fast Prime delivery. Shop on Amazon.",
-    "display_url": "https://www.amazon.com › air+fryer › cooking-fryers",
-    "headline": "Amazon® Official Site - Fryers From Top Brands",
-    "keyword": "air fryer",
-    "position_block": "top",
-    "position_rank": 2,
-    "sitelinks_offers_text": "‎ Up to 50% Off Home Outlet · ‎ Next Gen Home Trends · ‎ New Arrivals Home · ‎ Bedding & Bath"
-  },
-  {
-    "advertiser_domain": "chicagotribune.com",
-    "collected_at": "2026-11-16T14:06:38.487168+00:00",
-    "description": "Which Electric Toothbrushes are the Best? Read our Expert Reviews! Read more",
-    "display_url": "https://reviews.chicagotribune.com › toothbrushes",
-    "headline": "5 Best Electric Toothbrushes - There's One Clear Winner Now",
-    "keyword": "electric toothbrush",
-    "position_block": "top",
-    "position_rank": 3,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "tempurpedictoppers.com",
-    "collected_at": "2026-11-16T14:14:04.082115+00:00",
-    "description": "Save up to 30% on TEMPUR® Toppers. Upgrade Your Bed With TEMPUR Material®. Designed for...",
-    "display_url": "https://www.tempurpedictoppers.com",
-    "headline": "Official Tempur-Pedic® Topper - Save up to 30% Ends Soon",
-    "keyword": "mattress topper",
-    "position_block": "top",
-    "position_rank": 3,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "irobot.com",
-    "collected_at": "2026-11-14T21:39:35.709644+00:00",
-    "description": "New Roomba® 715 Vac Robot — The New Roomba® 715 Vac Robot + AutoEmpty™ Dock​ Keeps Your Floors Effortlessly Clean.",
-    "display_url": "https://www.irobot.com › roomba_715 › vac_robot",
-    "headline": "Roomba® Official Site",
-    "keyword": "robot vacuum",
-    "position_block": "bottom",
-    "position_rank": 1,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "bestluggage.org",
-    "collected_at": "2026-11-16T14:19:18.495697+00:00",
-    "description": "We tested 8 popular carry-ons across 20+ flights. One clearly beat the rest. See it here. Our #1 scored 9.7/10 in testing. See how the other 4 carry-ons stacked up.",
-    "display_url": "https://www.bestluggage.org",
-    "headline": "Top 5 Carry-On Bags of 2026 - Most Reviewed Carry-On",
-    "keyword": "carry on luggage",
-    "position_block": "top",
-    "position_rank": 1,
-    "sitelinks_offers_text": null
-  },
-  {
-    "advertiser_domain": "bargainhunter.com",
-    "collected_at": "2026-11-24T14:10:34.782293+00:00",
-    "description": "Our 10 Best robot vacuum - Black Friday 2026 | Bargainhunter.com. Expert 2026 Insights. Compare Unbiased Robot Vacuums. See Why Millions Trust Us! This...",
-    "display_url": "https://www.bargainhunter.com",
-    "headline": "10 Best robot vacuum - Black Friday 2026",
-    "keyword": "robot vacuum",
-    "position_block": "bottom",
-    "position_rank": 2,
-    "sitelinks_offers_text": "‎ 10 Best Robot Vacuums · ‎ The Best Value For Money · ‎ 10 Best Laptops · ‎ 10 Best Air Fryers | Deal: Up to 70% off Best Robot Vacuum"
   }
 ]

@@ -8,7 +8,7 @@ Google US paid search dataset covering text ads and Shopping listings\.
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-11-24T14:22:55.581820Z
+- Last published: 2026-12-04T17:57:05.520561Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Google US paid search observations / text\_ads
 
-251 total rows · 50 sampled · Output revision 5
-Published: 2026-11-24T14:22:55.581820Z · Producing pipeline version: 4
+327 total rows · 50 sampled · Output revision 6
+Published: 2026-12-04T17:57:05.520561Z · Producing pipeline version: 4
 
 [CSV sample](outputs/53ce068c513e/text-ads-74d560e8a207/sample.csv) · [JSON sample](outputs/53ce068c513e/text-ads-74d560e8a207/sample.json) · [Schema](outputs/53ce068c513e/text-ads-74d560e8a207/schema.json)
 
@@ -29,7 +29,7 @@ Published: 2026-11-24T14:22:55.581820Z · Producing pipeline version: 4
 | amazon\.com | 2026\-11\-24T14:17:03\.831646\+00:00 | Shop the official VIOFO store for 4K dash cams with Sony STARVIS 2 sensors\. Read more | [https://www\.amazon\.com](<https://www.amazon.com>) › viofo › dash\-cam | Best Dash Cam Official Site \- VIOFO Black Friday Deals | dash cam | top | 2 |
 | consumerchoicereport\.com | 2026\-11\-24T14:15:35\.839766\+00:00 | Compare 2026's Top 5 Weighted Blankets\. Test Results, Rankings &amp; Clear Winner\. Read more | [https://www\.consumerchoicereport\.com](<https://www.consumerchoicereport.com>) | Top 5 Weighted Blankets \(2026\) \- Don't Waste Your Money | weighted blanket | top | 1 |
 | flexispot\.com | 2026\-11\-16T14:01:22\.423085\+00:00 | Alternate between sitting and standing to boost productivity and reduce daily\.\.\. | [https://www\.flexispot\.com](<https://www.flexispot.com>) | FlexiSpot Standing Desks \- Black Friday Sale | standing desk | top | 3 |
-| onuia\.com | 2026\-11\-16T14:14:04\.082115\+00:00 | Black Friday: the Suite Topper is up to 50% off\. Free worldwide shipping\. Shop now\! Twice the fill of a standard topper, box\-stitched so it keeps its depth\. Shop\.\.\. | [https://www\.onuia\.com](<https://www.onuia.com>) › black\-friday › cloud | Black Friday Topper Deal \- Black Friday: Up To 50% Off | mattress topper | bottom | 1 |
+| amazon\.com | 2026\-12\-04T17:54:00\.036567\+00:00 | Find deals and compare prices on weighted blanket at Amazon\.com | [https://www\.amazon\.com](<https://www.amazon.com>) | Low Prices Weighted Blanket \- Shop Weighted Blanket on\.\.\. | weighted blanket | top | 3 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -49,18 +49,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Google US paid search observations / shopping\_ads
 
-568 total rows · 50 sampled · Output revision 5
-Published: 2026-11-24T14:22:55.581820Z · Producing pipeline version: 4
+733 total rows · 50 sampled · Output revision 6
+Published: 2026-12-04T17:57:05.520561Z · Producing pipeline version: 4
 
 [CSV sample](outputs/53ce068c513e/shopping-ads-21f812a8c390/sample.csv) · [JSON sample](outputs/53ce068c513e/shopping-ads-21f812a8c390/sample.json) · [Schema](outputs/53ce068c513e/shopping-ads-21f812a8c390/schema.json)
 
 | collected\_at | currency | keyword | merchant | original\_price | price | product\_title | rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026\-12\-04T17:52:32\.840337\+00:00 | USD | yoga mat | DICK'S Sporting Goods | None | 24\.99 | Gaiam 10mm Fitness Mat, Purple | 8 |
 | 2026\-11\-14T21:19:58\.249590\+00:00 | USD | air fryer | Kroger | None | 34\.99 | Chefman TurboFry Touch 6\-Quart Easy\-View Air Fryer \- Thanksgiving Essentials | 7 |
 | 2026\-11\-14T21:46:39\.759306\+00:00 | USD | carry on luggage | NOBL Travel | None | 289 | Silver Carry On Luggage \- 20\.5" Best Multi Functional Carry On Suitcase with Polycarbonate Shell &amp; Battery Charger with Capacity 35L by NOBL Travel | 1 |
+| 2026\-12\-04T17:33:10\.078158\+00:00 | USD | standing desk | ModernMate | None | 269 | 48\-Inch Electric Standing Desk with Drawers \| ModernMate | 8 |
 | 2026\-11\-24T14:18:14\.089841\+00:00 | USD | portable power station | UDPower | None | 579\.99 | 1200W Portable power Station for Camping \| 1200W Solar Generator for RV Camping | 6 |
-| 2026\-11\-14T21:46:30\.268001\+00:00 | USD | weighted blanket | Bare Home | 92 | 73\.59 | Bare Home Cotton Weighted Blanket, 12 lb, 48"x72", Sand – Glass Bead Weighted Blanket with Stitched Pockets | 8 |
-| 2026\-11\-14T21:47:01\.404729\+00:00 | USD | portable power station | UDPower | None | 529\.99 | 1200W Portable power Station for Camping \| 1200W Solar Generator for RV Camping | 8 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -154,6 +154,12 @@ flowchart LR
 - 2026-12-03T17:21:06.774835Z: repaired
 - 2026-12-03T17:27:07.741645Z: repaired
 - 2026-12-03T17:28:52.553545Z: repaired
+- 2026-12-04T17:30:06.793377Z: no change
+- 2026-12-04T17:31:53.231865Z: repaired
+- 2026-12-04T17:44:16.106603Z: repaired
+- 2026-12-04T17:49:53.817163Z: repaired
+- 2026-12-04T17:50:08.800911Z: repaired
+[More history on the dataset page](https://www.jsonify.com/datasets/google-us-weekly-paid-search-9accf80e8757#history)
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/google-us-weekly-paid-search-9accf80e8757?action=get) — CSV or JSON · Email required
 

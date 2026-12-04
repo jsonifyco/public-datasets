@@ -8,7 +8,7 @@ Explore job postings from public employer careers boards\. Export to CSV, Excel 
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-03T09:02:02.310787Z
+- Last published: 2026-12-04T09:02:06.582887Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-106,522 total rows · 50 sampled · Output revision 16
-Published: 2026-12-03T09:02:02.310787Z · Producing pipeline version: 4
+113,145 total rows · 50 sampled · Output revision 17
+Published: 2026-12-04T09:02:06.582887Z · Producing pipeline version: 4
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
@@ -56,8 +56,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-400 total rows · 50 sampled · Output revision 16
-Published: 2026-12-03T09:02:02.310787Z · Producing pipeline version: 4
+425 total rows · 50 sampled · Output revision 17
+Published: 2026-12-04T09:02:06.582887Z · Producing pipeline version: 4
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 

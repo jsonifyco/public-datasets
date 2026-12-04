@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including GPU model, purchase terms, p
 
 - Refresh: daily
 - Active pipeline version: 10
-- Last published: 2026-12-03T07:46:08.301437Z
+- Last published: 2026-12-04T06:01:57.247314Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-9,794 total rows · 50 sampled · Output revision 44
-Published: 2026-12-03T07:46:08.301437Z · Producing pipeline version: Unknown
+10,100 total rows · 50 sampled · Output revision 45
+Published: 2026-12-04T06:01:57.247314Z · Producing pipeline version: 10
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | observation\_id | gpu\_model | variant | instance | region | country | purchase\_model | commitment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1eb2464a4d17069893457864cdabb1c74c7788b21a0625e5272e65c11ca5fa4e | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| df12f51838eaeb3543ad6d1a102a3f4ff85601c1e1bf8f019c2f9dc9699aaf66 | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| 9388867a5e5be95a800d601761baf9976fb5f7973339d4a7698a75fecacf3e7d | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| a66edd704ed0978f7692cd5a87b4165a592b0f1d710bf322afaba3cef35ccf1a | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| 7bdf5413840d93fe8f5285c1949791583c67610ef5f5cfa3d925292cec5acc70 | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 42c171ae0c1f2edf3a583ac0d857a65e5fcdab9a2a6c033f8fa114f9a4e915cc | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| fa60bcccade706e3ebf6a2054a3af4041738174072e592a3810a3b5f84a78d4f | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
+| f48ab7a4824e436fc409e04814c8c077e4b35f0deafd2764b64dc6347360ed59 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 7e1790fc63adcc45a840af3057359effa2a71d9506b705e68175bf8c75d02e6d | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 1b95773c35402091b1f9adb2537ddcdc46ef3bdebbd4ce47c05698bb8c20a360 | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -58,7 +58,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | price | double precision |
 | per\_gpu\_hour | double precision |
 | instance\_hour | double precision |
-| gpu\_count | bigint |
+| gpu\_count | integer |
 
 ## How the pipeline works
 

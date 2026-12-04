@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-02T17:39:19.618398Z
+- Last published: 2026-12-03T18:13:25.665189Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-43,126 total rows · 50 sampled · Output revision 12
-Published: 2026-12-02T17:39:19.618398Z · Producing pipeline version: 4
+47,940 total rows · 50 sampled · Output revision 13
+Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
@@ -60,18 +60,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-2,100 total rows · 50 sampled · Output revision 12
-Published: 2026-12-02T17:39:19.618398Z · Producing pipeline version: 4
+2,400 total rows · 50 sampled · Output revision 13
+Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
 | Category | Cheapest seller | Coverage status | Currency | GTIN | Lowest price change | Lowest price change % | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Toys | Retired Sets | partial | GBP | None | \-62\.99 | \-39\.87 | 76426 |
 | Televisions | Gamingoase\.de | found | EUR | None | 0 | 0 | QE65QN90D |
 | Toys | shop\.alex\-bikeshop\.de | partial | EUR | None | 44\.96 | 112\.43 | 42170 |
+| Headphones | Smart Home Sounds | partial | GBP | None | \-5 | \-7\.81 | WF\-C710N |
 | Coffee machines | None | not found | EUR | None | None | None | E950\-101 |
-| Coffee machines | coffeefriend\.de | found | EUR | None | 0 | 0 | ECAM290\.61\.B |
-| Tablets | None | found | USD | None | None | None | SM\-X510 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -108,18 +108,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-2,100 total rows · 50 sampled · Output revision 12
-Published: 2026-12-02T17:39:19.618398Z · Producing pipeline version: 4
+2,400 total rows · 50 sampled · Output revision 13
+Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
 | Category | Complete | Currency | GTIN | MPN | Market | Observed at | Offer count |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Blenders | True | EUR | None | BN800 | Germany | 2026\-12\-03T09:55:43\.513813\+00:00 | 9 |
+| Beauty | False | USD | None | EH\-NA65 | United States | 2026\-12\-03T10:39:23\.365333\+00:00 | 0 |
 | Beauty | True | USD | None | S9987/59 | United States | 2026\-11\-27T12:08:37\.625434\+00:00 | 0 |
 | Coffee machines | True | EUR | None | EC885\.M | Germany | 2026\-11\-30T08:06:45\.479910\+00:00 | 2 |
 | Televisions | True | USD | None | K55XR80 | United States | 2026\-12\-01T06:50:09\.684929\+00:00 | 23 |
-| Coffee machines | True | USD | None | SES875BSS | United States | 2026\-11\-27T10:52:00\.914997\+00:00 | 3 |
-| Headphones | True | GBP | None | TUNE770NC | United Kingdom | 2026\-12\-02T06:16:52\.485978\+00:00 | 12 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

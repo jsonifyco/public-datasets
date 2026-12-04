@@ -120,6 +120,16 @@
     "song_title": "Lies (feat. Lana Del Rey)"
   },
   {
+    "apple_music_song_id": "1440642743",
+    "apple_music_song_url": "https://music.apple.com/us/song/marvins-room/1440642743",
+    "artist": "Drake",
+    "chart": "USA",
+    "chart_date": "2026-12-04",
+    "position": 36,
+    "snapshot_key": "USA:2026-12-04:36",
+    "song_title": "Marvins Room"
+  },
+  {
     "apple_music_song_id": "6790569133",
     "apple_music_song_url": "https://music.apple.com/us/song/dead-fresh/6790569133",
     "artist": "Lil Baby",
@@ -488,15 +498,5 @@
     "position": 90,
     "snapshot_key": "Global:2026-11-17:90",
     "song_title": "Brand New"
-  },
-  {
-    "apple_music_song_id": "6763091996",
-    "apple_music_song_url": "https://music.apple.com/us/song/i-cant-love-you-anymore/6763091996",
-    "artist": "Ella Langley , Morgan Wallen",
-    "chart": "USA",
-    "chart_date": "2026-11-26",
-    "position": 25,
-    "snapshot_key": "USA:2026-11-26:25",
-    "song_title": "I Can't Love You Anymore"
   }
 ]

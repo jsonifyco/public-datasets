@@ -1,5 +1,17 @@
 checked_at,published_at,release_age_days,release_id,release_name,release_notes,release_url,repository,repository_url,source_url,tool,use_case,version
-2026-12-03T08:00:38.528127+00:00,2026-12-02T19:54:05Z,0,466656019,Release v2.7.3 🌈,"## ⚠️ Important Upgrade Notes
+2026-12-04T08:00:37.885175+00:00,2026-12-03T09:05:19Z,0,467482219,n8n@3.4.3,"## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852))
+
+<!-- This is an auto-generated description by cubic. -->
+<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46165?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46165&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
+<!-- End of auto-generated description by cubic. -->
+
+",https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.4.3
+2026-12-04T08:00:37.803117+00:00,2026-12-02T19:54:05Z,1,466656019,Release v2.7.3 🌈,"## ⚠️ Important Upgrade Notes
 
 - **For EE users, Temporal removed:** all workflows use the built-in engine. After upgrading, administrators may drop the unused `temporal` and `temporal_visibility` schemas and `temporal` database role. See the [workflow engine transition guide](https://docs.appsmith.com/getting-started/setup/instance-management/upgrade-checkpoint-v2.5.0-temporal) for more details.
 
@@ -52,7 +64,7 @@ checked_at,published_at,release_age_days,release_id,release_name,release_notes,r
 - `APPSMITH_REDIS_URL` can be composed from `APPSMITH_REDIS_HOST`, `APPSMITH_REDIS_PORT` and `APPSMITH_REDIS_PASSWORD`. ([#42556](https://github.com/appsmithorg/appsmith/pull/42556))
 - Git SSH URLs accept single-character usernames. ([#42648](https://github.com/appsmithorg/appsmith/pull/42648))
 - Bitbucket SSH connections use Bitbucket's new hostname. ([#42705](https://github.com/appsmithorg/appsmith/pull/42705))",https://github.com/appsmithorg/appsmith/releases/tag/v2.7.3,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.7.3
-2026-12-03T08:00:38.661751+00:00,2026-11-30T15:28:28Z,2,463563840,v4.3.0,"## What's Changed
+2026-12-04T08:00:37.762457+00:00,2026-11-30T15:28:28Z,3,463563840,v4.3.0,"## What's Changed
 * Merge Cloud changes back to master by @budibase-release-automation[bot] in https://github.com/Budibase/budibase/pull/20156
 * [#19957] Support restricted table views as agent tools by @melohagan in https://github.com/Budibase/budibase/pull/20104
 * Reload grid after bulk deleting every loaded row by @Dylanbbs in https://github.com/Budibase/budibase/pull/20148
@@ -85,15 +97,3 @@ checked_at,published_at,release_age_days,release_id,release_name,release_notes,r
 * @gavinhenderson made their first contribution in https://github.com/Budibase/budibase/pull/20189
 
 **Full Changelog**: https://github.com/Budibase/budibase/compare/v4.2.0...v4.3.0",https://github.com/Budibase/budibase/releases/tag/v4.3.0,Budibase/budibase,https://github.com/Budibase/budibase,https://api.github.com/repos/Budibase/budibase/releases/latest,Budibase,Low-code business apps and operational workflows,v4.3.0
-2026-12-03T08:00:38.577807+00:00,2026-12-02T08:19:54Z,0,465998191,n8n@3.4.2,"## [3.4.2](https://github.com/n8n-io/n8n/compare/n8n@3.4.1...n8n@3.4.2) (2026-12-02)
-
-
-### Bug Fixes
-
-* **core:** Raise a pulled workflow redaction policy to the instance floor ([#45961](https://github.com/n8n-io/n8n/issues/45961)) ([70e7c69](https://github.com/n8n-io/n8n/commit/70e7c69ad7b1a0685d9dd0c4aa648be9d1442889))
-
-<!-- This is an auto-generated description by cubic. -->
-<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46013?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46013?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46013&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
-<!-- End of auto-generated description by cubic. -->
-
-",https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.4.2

@@ -8,7 +8,7 @@ eBay US sold listings for Pokémon cards, with displayed sold price, shipping, s
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-12-03T09:06:58.377847Z
+- Last published: 2026-12-04T09:06:27.919158Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-16,580 total rows · 50 sampled · Output revision 21
-Published: 2026-12-03T09:06:58.377847Z · Producing pipeline version: 3
+17,452 total rows · 50 sampled · Output revision 22
+Published: 2026-12-04T09:06:27.919158Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
 | best\_offer\_accepted | captured\_at | card | condition | currency | grade | image\_url | image\_urls |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | None | 2026\-11\-19T09:00:14\.653814\+00:00 | Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>)"\] |
+| None | 2026\-12\-04T09:01:16\.373411\+00:00 | Espeon VMAX Fusion Strike Alt Art 270/264 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/d88AAeSwClZrC0ki/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/d88AAeSwClZrC0ki/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/d88AAeSwClZrC0ki/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/d88AAeSwClZrC0ki/s-l1600.jpg>)"\] |
 | None | 2026\-11\-25T09:01:00\.785634\+00:00 | Venusaur ex 151 SIR 198/165 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>)"\] |
 | None | 2026\-11\-28T09:01:18\.239502\+00:00 | Magikarp Paldea Evolved Illustration Rare 203/193 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/jtgAAeSwsIhq\-mOO/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/jtgAAeSwsIhq-mOO/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/jtgAAeSwsIhq\-mOO/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/jtgAAeSwsIhq-mOO/s-l1600.jpg>)"\] |
 | None | 2026\-12\-03T09:01:12\.826481\+00:00 | Sylveon VMAX Evolving Skies Alt Art 212/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/isAAAeSw9aVq8pwe/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/isAAAeSw9aVq8pwe/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/isAAAeSw9aVq8pwe/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/isAAAeSw9aVq8pwe/s-l1600.jpg>)"\] |
-| None | 2026\-11\-29T09:01:08\.431085\+00:00 | Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/vP4AAeSwGNdq87KI/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/vP4AAeSwGNdq87KI/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/vP4AAeSwGNdq87KI/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/vP4AAeSwGNdq87KI/s-l1600.jpg>)"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -58,8 +58,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-380 total rows · 50 sampled · Output revision 21
-Published: 2026-12-03T09:06:58.377847Z · Producing pipeline version: 3
+400 total rows · 50 sampled · Output revision 22
+Published: 2026-12-04T09:06:27.919158Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 

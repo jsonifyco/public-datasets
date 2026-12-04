@@ -193,6 +193,8 @@ flowchart LR
 
 - 2026-12-03T11:30:54.525475Z: no change
 - 2026-12-03T11:31:52.656742Z: no change
+- 2026-12-04T11:32:58.210095Z: no change
+- 2026-12-04T11:33:27.773171Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/spanish-vat-legislation-resolutions-and-binding-consultation-e8ce3003f5f1?action=get) — CSV or JSON · Email required
 

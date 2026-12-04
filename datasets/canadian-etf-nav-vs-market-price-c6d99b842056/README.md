@@ -8,7 +8,7 @@ Canadian ETF NAV vs\. market price data, including official NAV per unit, TSX cl
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-02T23:31:09.740215Z
+- Last published: 2026-12-03T23:31:03.959595Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Canadian ETF NAV and Market Price History / etf\_captures
 
-40 total rows · 10 sampled · Output revision 2
-Published: 2026-12-02T23:31:09.740215Z · Producing pipeline version: 2
+60 total rows · 10 sampled · Output revision 3
+Published: 2026-12-03T23:31:03.959595Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.csv) · [JSON sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.json) · [Schema](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/schema.json)
 

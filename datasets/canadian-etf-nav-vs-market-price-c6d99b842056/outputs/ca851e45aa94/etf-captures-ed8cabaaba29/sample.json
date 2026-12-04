@@ -75,6 +75,21 @@
     "ticker": "VBAL"
   },
   {
+    "capture_date": "2026-12-03",
+    "currency": "CAD",
+    "fund_name": "Vanguard FTSE Canada All Cap Index ETF",
+    "is_stale": false,
+    "issuer": "Vanguard Canada",
+    "market_price": 71.14,
+    "market_price_date": "2026-12-01",
+    "nav": 71.1584,
+    "nav_date": "2026-12-01",
+    "premium_discount_pct": -0.0258578,
+    "source_url_nav": "https://www.vanguard.ca/en/product/etf/equity/9561/vanguard-ftse-canada-all-cap-index-etf",
+    "source_url_price": "https://www.vanguard.ca/en/product/etf/equity/9561/vanguard-ftse-canada-all-cap-index-etf",
+    "ticker": "VCN"
+  },
+  {
     "capture_date": "2026-12-02",
     "currency": "CAD",
     "fund_name": "Vanguard FTSE Canada All Cap Index ETF",
@@ -103,6 +118,21 @@
     "source_url_nav": "https://www.vanguard.ca/en/product/etf/equity/9561/vanguard-ftse-canada-all-cap-index-etf",
     "source_url_price": "https://www.vanguard.ca/en/product/etf/equity/9561/vanguard-ftse-canada-all-cap-index-etf",
     "ticker": "VCN"
+  },
+  {
+    "capture_date": "2026-12-03",
+    "currency": "CAD",
+    "fund_name": "iShares S&P/TSX Composite High Dividend Index ETF",
+    "is_stale": false,
+    "issuer": "iShares Canada",
+    "market_price": 40.34,
+    "market_price_date": "2026-12-02",
+    "nav": 40.35,
+    "nav_date": "2026-12-02",
+    "premium_discount_pct": -0.02478315,
+    "source_url_nav": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
+    "source_url_price": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
+    "ticker": "XEI"
   },
   {
     "capture_date": "2026-12-02",
@@ -118,35 +148,5 @@
     "source_url_nav": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
     "source_url_price": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
     "ticker": "ZCN"
-  },
-  {
-    "capture_date": "2026-12-02",
-    "currency": "CAD",
-    "fund_name": "iShares S&P/TSX Composite High Dividend Index ETF",
-    "is_stale": false,
-    "issuer": "iShares Canada",
-    "market_price": 39.88,
-    "market_price_date": "2026-12-01",
-    "nav": 39.88,
-    "nav_date": "2026-12-01",
-    "premium_discount_pct": 0,
-    "source_url_nav": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
-    "source_url_price": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
-    "ticker": "XEI"
-  },
-  {
-    "capture_date": "2026-12-02",
-    "currency": "CAD",
-    "fund_name": "iShares S&P/TSX Composite High Dividend Index ETF",
-    "is_stale": null,
-    "issuer": "iShares Canada",
-    "market_price": 39.88,
-    "market_price_date": "2026-12-01",
-    "nav": 39.88,
-    "nav_date": "2026-12-01",
-    "premium_discount_pct": 0,
-    "source_url_nav": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
-    "source_url_price": "https://www.blackrock.com/ca/investors/en/products/239846/ishares-sptsx-equity-income-index-etf",
-    "ticker": "XEI"
   }
 ]

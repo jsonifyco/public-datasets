@@ -8,7 +8,7 @@ A searchable calendar of US trade shows and conferences sourced from convention 
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T09:18:47.259984Z
+- Last published: 2026-12-07T09:16:31.383720Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Upcoming US convention center events / upcoming\_events
 
-353 total rows · 50 sampled · Output revision 3
-Published: 2026-11-30T09:18:47.259984Z · Producing pipeline version: 2
+364 total rows · 50 sampled · Output revision 4
+Published: 2026-12-07T09:16:31.383720Z · Producing pipeline version: 2
 
 [CSV sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.csv) · [JSON sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.json) · [Schema](outputs/3b2851726f69/upcoming-events-54b6d8b38960/schema.json)
 
 | city | end\_date | event\_key | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| San Antonio | 2027\-10\-22 | 35:Henry B\. González Convention Center49:Prospanica Annual Conference and Career Expo 202710:2027\-10\-20 | Prospanica Annual Conference and Career Expo 2027 | Conference | None | None | 2026\-11\-26 |
-| Hartford | 2027\-04\-01 | 29:Connecticut Convention Center22:EANE Leadership Summit10:2027\-04\-01 | EANE Leadership Summit | Summit | [https://www\.eane\.org/leadership\-summit\-2027/](<https://www.eane.org/leadership-summit-2027/>) | None | 2026\-11\-26 |
-| Boston | 2027\-03\-20 | 47:Thomas M\. Menino Convention &amp; Exhibition Center60:National Science Teachers Association Annual Convention 202710:2027\-03\-18 | National Science Teachers Association Annual Convention 2027 | Convention | [http://www\.nsta\.org](<http://www.nsta.org>) | None | 2026\-11\-26 |
-| Boston | 2027\-09\-24 | 47:Thomas M\. Menino Convention &amp; Exhibition Center48:North American Spine Society Annual Meeting 202710:2027\-09\-22 | North American Spine Society Annual Meeting 2027 | None | [http://www\.spine\.org](<http://www.spine.org>) | None | 2026\-11\-26 |
-| Pittsburgh | 2027\-04\-15 | 35:David L\. Lawrence Convention Center72:The National Center for Employee Ownership \- NCEO Annual Conference 202710:2027\-04\-12 | The National Center for Employee Ownership \- NCEO Annual Conference 2027 | Conference | None | None | 2026\-11\-26 |
+| San Antonio | 2027\-06\-18 | 35:Henry B\. González Convention Center53:Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo10:2027\-06\-10 | Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo | Conference | None | None | 2026\-11\-26 |
+| Boston | 2027\-06\-09 | 49:John B\. Hynes Veterans Memorial Convention Center19:Klaviyo K: BOS 202710:2027\-06\-07 | Klaviyo K: BOS 2027 | None | None | None | 2026\-11\-26 |
+| Atlanta | 2027\-01\-28 | 29:Georgia World Congress Center47:2027 International Production &amp; Processing Expo10:2027\-01\-26 | 2027 International Production &amp; Processing Expo | None | None | None | 2026\-11\-26 |
+| Boston | 2027\-11\-17 | 49:John B\. Hynes Veterans Memorial Convention Center27:Advanced Therapies USA 202710:2027\-11\-16 | Advanced Therapies USA 2027 | None | None | None | 2026\-11\-26 |
+| Miami Beach | 2027\-03\-09 | 29:Miami Beach Convention Center43:Jewelers International Showcase Spring 202710:2027\-03\-07 | Jewelers International Showcase Spring 2027 | None | None | None | 2026\-11\-26 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -1,66 +1,18 @@
 [
   {
-    "name": "company",
-    "type": "text"
-  },
-  {
-    "name": "ticker",
-    "type": "text"
-  },
-  {
-    "name": "isin",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "headline",
-    "type": "text"
-  },
-  {
-    "name": "publication_date",
-    "type": "text"
-  },
-  {
     "name": "alt_urls",
     "type": "jsonb"
-  },
-  {
-    "name": "item_type",
-    "type": "text"
-  },
-  {
-    "name": "language",
-    "type": "text"
   },
   {
     "name": "article_url",
     "type": "text"
   },
   {
-    "name": "source_ir_page_url",
-    "type": "text"
+    "name": "attachments",
+    "type": "jsonb"
   },
   {
-    "name": "original_language_url",
-    "type": "text"
-  },
-  {
-    "name": "body_text",
-    "type": "text"
-  },
-  {
-    "name": "body_source_url",
-    "type": "text"
-  },
-  {
-    "name": "body_source_type",
-    "type": "text"
-  },
-  {
-    "name": "body_status",
+    "name": "body_language",
     "type": "text"
   },
   {
@@ -68,12 +20,24 @@
     "type": "text"
   },
   {
-    "name": "body_language",
+    "name": "body_source_type",
     "type": "text"
   },
   {
-    "name": "attachments",
-    "type": "jsonb"
+    "name": "body_source_url",
+    "type": "text"
+  },
+  {
+    "name": "body_status",
+    "type": "text"
+  },
+  {
+    "name": "body_text",
+    "type": "text"
+  },
+  {
+    "name": "company",
+    "type": "text"
   },
   {
     "name": "content_hash",
@@ -84,11 +48,11 @@
     "type": "text"
   },
   {
-    "name": "publication_date_raw",
+    "name": "content_hash_raw",
     "type": "text"
   },
   {
-    "name": "date_status",
+    "name": "country",
     "type": "text"
   },
   {
@@ -100,6 +64,54 @@
     "type": "text"
   },
   {
+    "name": "date_status",
+    "type": "text"
+  },
+  {
+    "name": "dedup_status",
+    "type": "text"
+  },
+  {
+    "name": "headline",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "item_type",
+    "type": "text"
+  },
+  {
+    "name": "item_type_raw",
+    "type": "text"
+  },
+  {
+    "name": "language",
+    "type": "text"
+  },
+  {
+    "name": "lei",
+    "type": "text"
+  },
+  {
+    "name": "original_language_url",
+    "type": "text"
+  },
+  {
+    "name": "publication_date",
+    "type": "text"
+  },
+  {
+    "name": "publication_date_raw",
+    "type": "text"
+  },
+  {
+    "name": "publication_datetime",
+    "type": "text"
+  },
+  {
     "name": "publication_time_raw",
     "type": "text"
   },
@@ -108,23 +120,15 @@
     "type": "text"
   },
   {
-    "name": "publication_datetime",
-    "type": "text"
-  },
-  {
-    "name": "item_type_raw",
-    "type": "text"
-  },
-  {
-    "name": "content_hash_raw",
-    "type": "text"
-  },
-  {
-    "name": "dedup_status",
-    "type": "text"
-  },
-  {
     "name": "release_companies",
     "type": "jsonb"
+  },
+  {
+    "name": "source_ir_page_url",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
   }
 ]

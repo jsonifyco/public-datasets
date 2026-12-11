@@ -28,6 +28,10 @@
     "type": "text"
   },
   {
+    "name": "identifier_status",
+    "type": "text"
+  },
+  {
     "name": "identity_source_url",
     "type": "text"
   },
@@ -44,7 +48,19 @@
     "type": "text"
   },
   {
+    "name": "isin_source_date",
+    "type": "text"
+  },
+  {
     "name": "isin_source_url",
+    "type": "text"
+  },
+  {
+    "name": "lei",
+    "type": "text"
+  },
+  {
+    "name": "lei_source_url",
     "type": "text"
   },
   {
@@ -80,23 +96,7 @@
     "type": "text"
   },
   {
-    "name": "isin_source_date",
-    "type": "text"
-  },
-  {
-    "name": "lei",
-    "type": "text"
-  },
-  {
-    "name": "lei_source_url",
-    "type": "text"
-  },
-  {
     "name": "verified_at",
-    "type": "text"
-  },
-  {
-    "name": "identifier_status",
     "type": "text"
   }
 ]

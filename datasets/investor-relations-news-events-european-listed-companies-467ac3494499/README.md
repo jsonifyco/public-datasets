@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Investor relations news, financial calendars and company\-level coverage for the STOXX Europe 600\.
+Investor relations news, financial events, and company coverage for the STOXX Europe 600, with source and evidence details\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/investor-relations-news-events-european-listed-companies-467ac3494499?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 13
-- Last published: 2026-12-01T13:34:49.352454Z
+- Active pipeline version: 21
+- Last published: 2026-12-10T21:37:55.306428Z
 
 ## The brief
 
-> I need this data: Investor relations news, financial calendars and company\-level coverage for the STOXX Europe 600\.
+> I need this data: Investor relations news, financial events, and company coverage for the STOXX Europe 600, with source and evidence details\.
 
 Summary from the public dataset description.
 
 ## European investor relations news and events / News
 
-3,764 total rows · 50 sampled · Output revision 9
-Published: 2026-12-01T13:34:49.352454Z · Producing pipeline version: Unknown
+5,753 total rows · 50 sampled · Output revision 18
+Published: 2026-12-10T21:37:55.278257Z · Producing pipeline version: 21
 
 [CSV sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.json) · [Schema](outputs/5fe0935f4fe3/news-69752f2313b2/schema.json)
 
-| company | ticker | isin | country | headline | publication\_date | alt\_urls | item\_type |
+| alt\_urls | article\_url | attachments | body\_language | body\_notes | body\_source\_type | body\_source\_url | body\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Naturgy Energy Group | None | ES0116870314 | ES | Naturgy increases net profit by 5% in the first nine months of 2026 | 2026\-10\-29 | \["[https://www\.naturgy\.com/notas\-de\-prensa/naturgy\-mejora\-su\-beneficio\-neto\-un\-5\-en\-los\-nueve\-primeros\-meses\-de\-2026/](<https://www.naturgy.com/notas-de-prensa/naturgy-mejora-su-beneficio-neto-un-5-en-los-nueve-primeros-meses-de-2026/>)"\] | results |
-| HALEON | HLN | GB00BMX86B70 | GB | Transactions in Own Shares | 2026\-11\-09 | \[\] | capital markets/financing |
-| BOUYGUES | EN | FR0000120503 | FR | Appointment of Clotilde Solier as Chief Financial Officer of Bouygues Construction | 2026\-09\-03 | \[\] | management change |
-| RENTOKIL INITIAL | None | None | GB | Transaction in Own Shares | None | \[\] | capital markets/financing |
-| MERCEDES\-BENZ GROUP | None | None | DE | Morgan Stanley voting rights at 0\.4% incl\. voting rights through instruments at 5\.24%\. | 2026\-09\-04 | \[\] | governance/AGM |
+| \[\] | [https://otp\.tools\.investis\.com/clients/uk/taylor\_wimpey1/rns/regulatory\-story\.aspx?cid=229&amp;newsid=2121231](<https://otp.tools.investis.com/clients/uk/taylor_wimpey1/rns/regulatory-story.aspx?cid=229&amp;newsid=2121231>) | \[\] | en | No unambiguous full release PDF could be selected; Substantive release text was not available | None | None | unavailable |
+| \[\] | [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en-GB&amp;companycode=services>) | \[\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en-GB&amp;companycode=services>) | partial |
+| \[\] | [https://otp\.tools\.investis\.com/clients/uk/barclays1/rns/regulatory\-story\.aspx?cid=68&amp;newsid=2110647](<https://otp.tools.investis.com/clients/uk/barclays1/rns/regulatory-story.aspx?cid=68&amp;newsid=2110647>) | \[\] | en | No unambiguous full release PDF could be selected; Substantive release text was not available | None | None | unavailable |
+| \[\] | [https://www\.orange\.com/en/press\-release/information\-sur\-les\-operations\-effectuees\-dans\-le\-cadre\-dun\-programme\-de\-rachat\-dactions\-hors\-contrat\-de\-liquidite\-517594\-517594](<https://www.orange.com/en/press-release/information-sur-les-operations-effectuees-dans-le-cadre-dun-programme-de-rachat-dactions-hors-contrat-de-liquidite-517594-517594>) | \[\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://www\.orange\.com/en/press\-release/information\-sur\-les\-operations\-effectuees\-dans\-le\-cadre\-dun\-programme\-de\-rachat\-dactions\-hors\-contrat\-de\-liquidite\-517594\-517594](<https://www.orange.com/en/press-release/information-sur-les-operations-effectuees-dans-le-cadre-dun-programme-de-rachat-dactions-hors-contrat-de-liquidite-517594-517594>) | partial |
+| \[\] | [https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>) | \[\{"url": "[https://www\.endeavourmining\.com/download\_file/view/ea174acd\-c35b\-42cb\-a8df\-246b88ba77b3/](<https://www.endeavourmining.com/download_file/view/ea174acd-c35b-42cb-a8df-246b88ba77b3/>)", "label": "PDF Press Release", "source\_url": "[https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>)"}\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>) | partial |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,53 +37,54 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| company | text |
-| ticker | text |
-| isin | text |
-| country | text |
-| headline | text |
-| publication\_date | text |
 | alt\_urls | jsonb |
-| item\_type | text |
-| language | text |
 | article\_url | text |
-| source\_ir\_page\_url | text |
-| original\_language\_url | text |
-| body\_text | text |
-| body\_source\_url | text |
-| body\_source\_type | text |
-| body\_status | text |
-| body\_notes | text |
-| body\_language | text |
 | attachments | jsonb |
+| body\_language | text |
+| body\_notes | text |
+| body\_source\_type | text |
+| body\_source\_url | text |
+| body\_status | text |
+| body\_text | text |
+| company | text |
 | content\_hash | text |
 | content\_hash\_basis | text |
-| publication\_date\_raw | text |
-| date\_status | text |
+| content\_hash\_raw | text |
+| country | text |
 | date\_evidence | text |
 | date\_issue | text |
+| date\_status | text |
+| dedup\_status | text |
+| headline | text |
+| isin | text |
+| item\_type | text |
+| item\_type\_raw | text |
+| language | text |
+| lei | text |
+| original\_language\_url | text |
+| publication\_date | text |
+| publication\_date\_raw | text |
+| publication\_datetime | text |
 | publication\_time\_raw | text |
 | publication\_timezone\_raw | text |
-| publication\_datetime | text |
-| item\_type\_raw | text |
-| content\_hash\_raw | text |
-| dedup\_status | text |
 | release\_companies | jsonb |
+| source\_ir\_page\_url | text |
+| ticker | text |
 
 ## European investor relations news and events / Events
 
-3,464 total rows · 50 sampled · Output revision 9
-Published: 2026-12-01T13:34:49.352454Z · Producing pipeline version: Unknown
+3,328 total rows · 50 sampled · Output revision 18
+Published: 2026-12-10T21:37:55.278257Z · Producing pipeline version: 21
 
 [CSV sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.json) · [Schema](outputs/5fe0935f4fe3/events-8d14f6e72de8/schema.json)
 
-| company | ticker | isin | event\_name | event\_type | event\_date | event\_time | timezone |
+| company | date\_evidence | date\_issue | date\_status | event\_date | event\_date\_raw | event\_name | event\_time |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| THYSSENKRUPP | None | None | GESCHÄFTSBERICHT 2025/2026 \(Oktober bis September\) | results | None | None | None |
-| AVANZA BANK HLDG | None | SE0012454072 | Avanza's Annual General Meeting 2026 | AGM | None | None | None |
-| BKW | BKW | CH0130293662 | Annual General Meeting | AGM | 2027\-05\-04 | None | None |
-| HOLMEN B | None | None | Annual General Meeting 2026 | AGM | None | None | None |
-| INTERCONTINENTAL HOTELS GRP | IHG | GB00BHJYC057 | Q3 Trading Update | results | 2026\-10\-22 | None | None |
+| TAG IMMOBILIEN AG | None | The row appears under the heading 'Publications 2027' and names the item 'Publication of Interim Statement Q3 2027'\. The raw date 11/09/2027 is numeric with both day and month at most 12, so it is ambiguous between November 9 and September 11\. The page uses MM/DD elsewhere \(e\.g\., 05/27/2027, 09/21/2027\), which suggests November 9, but the source has no explicit article metadata or spelled\-out date confirming the format for this entry\. The page's metadata date \(2026\-11\-30\) is the page date, not the event date, so it was not used\. Therefore date\_iso is null\. | ambiguous | None | 11/09/2027 | Publication of Interim Statement Q3 2027 | None |
+| ACS | None | The UBS Business Services, Leisure and Transport Conference is listed with the raw date 10/09/2026\. That numeric day/month is ambiguous \(October 9 or September 10\)\. The page has no spelled\-out date and no explicit article metadata resolving the format\. Other rows on the page \(for example 16/09/2026 and 24/11/2026\) suggest day\-first formatting, but that is an inference from neighbouring entries, not explicit confirmation for this item, so the date is left null\. The og:title \('Investor's agenda \- Shareholders &amp; Investors \- Grupo ACS'\) provides no date\. The page lists this under 'Other upcoming events and conferences' with no year heading beyond the 2026 values in the date column\. | ambiguous | None | 10/09/2026 | UBS Business Services, Leisure and Transport Conference | None |
+| ASSICURAZIONI GENERALI | 09 Mar 2027 | None | normalized | 2027\-03\-09 | 09 Mar 2027 | Results release | None |
+| EURONEXT | Friday 6 November 2026 at 09:00 CET \(Paris time\) / 08:00 GMT \(London time\) | None | normalized | 2026\-11\-06 | Friday 6 November 2026 at 09:00 CET \(Paris time\) / 08:00 GMT \(London time\) | Q3 2026 results analysts call | 09:00:00 |
+| FRESENIUS MEDICAL CARE | None | The Berenberg European Conference \(Windsor\) is listed under 'Past events' with the numeric date 12/03/2026\. The year is explicit, but the day/month is ambiguous\. The page uses MM/DD order elsewhere \(e\.g\., 11/24/2026\), but the source has no explicit article metadata or spelled\-out date confirming this entry's day and month, so the ISO date cannot be confirmed\. | ambiguous | None | 12/03/2026 | Berenberg European Conference | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -92,36 +93,37 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | company | text |
-| ticker | text |
-| isin | text |
-| event\_name | text |
-| event\_type | text |
-| event\_date | text |
-| event\_time | text |
-| timezone | text |
-| webcast\_url | text |
-| source\_url | text |
-| event\_date\_raw | text |
-| date\_status | text |
 | date\_evidence | text |
 | date\_issue | text |
+| date\_status | text |
+| event\_date | text |
+| event\_date\_raw | text |
+| event\_name | text |
+| event\_time | text |
 | event\_time\_raw | text |
+| event\_type | text |
+| isin | text |
+| lei | text |
+| source\_url | text |
+| ticker | text |
+| timezone | text |
 | timezone\_raw | text |
+| webcast\_url | text |
 
 ## European investor relations coverage / Coverage
 
-600 total rows · 50 sampled · Output revision 8
-Published: 2026-12-01T13:33:11.514794Z · Producing pipeline version: Unknown
+600 total rows · 50 sampled · Output revision 17
+Published: 2026-12-10T21:37:55.306428Z · Producing pipeline version: 21
 
 [CSV sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.json) · [Schema](outputs/6bd88740f6ce/coverage-523487a5de21/schema.json)
 
-| company | ticker | isin | country | ir\_url | news\_rows | event\_rows | platforms |
+| blocked\_sources | company | country | coverage\_status | event\_rows | failure\_reasons | ir\_url | isin |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ORANGE | ORA | FR0000133308 | FR | [https://www\.orange\.com/en/finance/financial\-and\-extra\-financial\-information](<https://www.orange.com/en/finance/financial-and-extra-financial-information>) | 3 | 3 | \["custom HTML"\] |
-| ENTAIN | None | None | GB | [https://www\.entaingroup\.com/investor\-relations/](<https://www.entaingroup.com/investor-relations/>) | 3 | 2 | \["custom HTML"\] |
-| MERCK | None | None | DE | [https://www\.emdgroup\.com/en/investors\.html](<https://www.emdgroup.com/en/investors.html>) | 0 | 0 | \[\] |
-| BENEFIT SYSTEMS | None | None | PL | [https://www\.benefitsystems\.pl/en/for\-investor](<https://www.benefitsystems.pl/en/for-investor>) | 10 | 1 | \["custom HTML"\] |
-| HENNES &amp; MAURITZ B | None | None | SE | [https://hmgroup\.com/investors/](<https://hmgroup.com/investors/>) | 1 | 7 | \["WordPress"\] |
+| None | SUBSEA7 | NO | covered | 2 | \["The Regulatory News listing region is empty in the supplied content: the 'Related Content' heading is followed by no dated news items, pagination, or archive links\. The news records appear to be missing from this capture, so no release rows could be extracted\.", "Time limit reached on the news listing", "retained records from completed pages", "The Upcoming events section on this page is abbreviated to '\.\.\.', so the individual upcoming event entries are not shown here and could not be extracted from this source\.", "Body [https://www\.subsea7\.com/en/media/company\-news/2026/Subsea7\_awarded\_contract\_extension\_offshore\_Norway\_Nov\_26\.html](<https://www.subsea7.com/en/media/company-news/2026/Subsea7_awarded_contract_extension_offshore_Norway_Nov_26.html>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.subsea7\.com/en/media/company\-news/2026/Subsea7\_awarded\_contract\_offshore\_US\_13\_Nov\_2026\.html](<https://www.subsea7.com/en/media/company-news/2026/Subsea7_awarded_contract_offshore_US_13_Nov_2026.html>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.subsea7\.com/en/media/company\-news/2026/Subsea7\_awarded\_contract\_offshore\_Norway\_Nov2026\.html](<https://www.subsea7.com/en/media/company-news/2026/Subsea7_awarded_contract_offshore_Norway_Nov2026.html>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.subsea7\.com/en/media/company\-news/2026/Subsea7\_awarded\_contract\_extension\_offshore\_Turkiye\.html](<https://www.subsea7.com/en/media/company-news/2026/Subsea7_awarded_contract_extension_offshore_Turkiye.html>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8183501&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8183501&amp;lang=en-GB&amp;companycode=services>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8180065&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8180065&amp;lang=en-GB&amp;companycode=services>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8176122&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8176122&amp;lang=en-GB&amp;companycode=services>): Text recovered, but complete article boundaries or all PDF pages could not be verified"\] | [https://www\.subsea7\.com/en/investors\.html](<https://www.subsea7.com/en/investors.html>) | LU0075646355 |
+| None | UMG | NL | covered | 2 | \[\] | [https://www\.universalmusic\.com/investors](<https://www.universalmusic.com/investors>) | NL0015000IY2 |
+| None | STANDARD CHARTERED | GB | covered | 12 | \["Body [https://www\.sc\.com/en/press\-release/retail\-online\-mobile\-banking\-service\-update/](<https://www.sc.com/en/press-release/retail-online-mobile-banking-service-update/>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.sc\.com/en/press\-release/standard\-chartered\-singapore\-asean\-investor\-seminar/](<https://www.sc.com/en/press-release/standard-chartered-singapore-asean-investor-seminar/>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified", "Unresolved item date: Standard Chartered Investor Event 2026", "1 item has unresolved source dates"\] | [https://www\.sc\.com/en/investors/](<https://www.sc.com/en/investors/>) | GB0004082847 |
+| None | SGS | CH | covered | 10 | \["Interactive pagination requires site\-specific verification", "Body [https://www\.sgs\.com/en/news/2026/11/sgs\-strengthens\-food\-testing\-business\-in\-north\-america\-with\-agreement\-to\-acquire\-deibel\-laboratories](<https://www.sgs.com/en/news/2026/11/sgs-strengthens-food-testing-business-in-north-america-with-agreement-to-acquire-deibel-laboratories>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.sgs\.com/en/news/2026/10/sgs\-announces\-the\-acquisition\-of\-dominios\-electricos](<https://www.sgs.com/en/news/2026/10/sgs-announces-the-acquisition-of-dominios-electricos>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.sgs\.com/en/news/2026/10/sgs\-announces\-the\-acquisition\-of\-konatec](<https://www.sgs.com/en/news/2026/10/sgs-announces-the-acquisition-of-konatec>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Unresolved item date: Capital Markets Event 2026", "1 item has unresolved source dates"\] | [https://www\.sgs\.com/en/investors/investor\-relations](<https://www.sgs.com/en/investors/investor-relations>) | CH1256740924 |
+| None | TOTALENERGIES | FR | covered | 7 | \["Time limit reached on the news listing", "retained records from completed pages", "Body [https://totalenergies\.com/newsroom/allemagne\-totalenergies\-et\-rwe\-fusionnent\-trois\-projets\-pour\-creer\-un\-cluster\-eolien\-en\-mer\-de\-5\-gw\-533222/?lang=eng](<https://totalenergies.com/newsroom/allemagne-totalenergies-et-rwe-fusionnent-trois-projets-pour-creer-un-cluster-eolien-en-mer-de-5-gw-533222/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-publie\-une\-nouvelle\-edition\-de\-son\-document\-dinformation\-sur\-les\-droits\-humains\-522650/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-publie-une-nouvelle-edition-de-son-document-dinformation-sur-les-droits-humains-522650/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/oil\-gas\-decarbonization\-charter\-reports\-continued\-progress\-as\-signatories\-strengthen\-delivery/?lang=eng](<https://totalenergies.com/newsroom/oil-gas-decarbonization-charter-reports-continued-progress-as-signatories-strengthen-delivery/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-energy\-outlook\-2026\-517258/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-energy-outlook-2026-517258/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/malaysia\-totalenergies\-signs\-agreements\-to\-acquire\-operated\-interest\-in\-two\-major\-offshore\-gas\-fields/?lang=eng](<https://totalenergies.com/newsroom/malaysia-totalenergies-signs-agreements-to-acquire-operated-interest-in-two-major-offshore-gas-fields/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-strengthens\-cooperation\-with\-petronas\-sonangol\-and\-oil\-india\-limited\-to\-reduce\-methane\-emissions/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-strengthens-cooperation-with-petronas-sonangol-and-oil-india-limited-to-reduce-methane-emissions/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/malaysia\-totalenergies\-approves\-teja\-and\-pepulut\-gas\-development\-to\-supply\-malaysia\-lng/?lang=eng](<https://totalenergies.com/newsroom/malaysia-totalenergies-approves-teja-and-pepulut-gas-development-to-supply-malaysia-lng/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/allemagne\-totalenergies\-renforce\-son\-business\-electricite\-avec\-lacquisition\-des\-actifs\-solaires\-denerparc\-533582/?lang=eng](<https://totalenergies.com/newsroom/allemagne-totalenergies-renforce-son-business-electricite-avec-lacquisition-des-actifs-solaires-denerparc-533582/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/united\-states\-totalenergies\-strengthens\-its\-partnership\-with\-continental\-resources\-to\-develop\-its\-gas\-production/?lang=eng](<https://totalenergies.com/newsroom/united-states-totalenergies-strengthens-its-partnership-with-continental-resources-to-develop-its-gas-production/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/nigeria\-totalenergies\-farms\-down\-40\-interest\-in\-offshore\-block\-opl257/?lang=eng](<https://totalenergies.com/newsroom/nigeria-totalenergies-farms-down-40-interest-in-offshore-block-opl257/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/resultats\-du\-troisieme\-trimestre\-2026\-516472/?lang=eng](<https://totalenergies.com/newsroom/resultats-du-troisieme-trimestre-2026-516472/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025\-516460/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025-516460/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/united\-states\-totalenergies\-enters\-26\-chevron\-operated\-offshore\-exploration\-blocks\-strengthening\-the\-successful\-us\-partnership\-between\-both\-companies/?lang=eng](<https://totalenergies.com/newsroom/united-states-totalenergies-enters-26-chevron-operated-offshore-exploration-blocks-strengthening-the-successful-us-partnership-between-both-companies/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-renforce\-le\-partage\-de\-la\-valeur\-avec\-ses\-salaries\-et\-le\-soutien\-a\-leur\-pouvoir\-dachat\-denergies\-515500/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-renforce-le-partage-de-la-valeur-avec-ses-salaries-et-le-soutien-a-leur-pouvoir-dachat-denergies-515500/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/nigeria\-totalenergies\-completes\-the\-divestment\-of\-its\-oil\-interest\-in\-renaissance\-jv\-formerly\-spdc/?lang=eng](<https://totalenergies.com/newsroom/nigeria-totalenergies-completes-the-divestment-of-its-oil-interest-in-renaissance-jv-formerly-spdc/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/etats\-unis\-totalenergies\-etend\-sa\-coentreprise\-avec\-kkr\-avec\-lajout\-dun\-portefeuille\-de\-700\-mw\-de\-renouvelables\-506845/?lang=eng](<https://totalenergies.com/newsroom/etats-unis-totalenergies-etend-sa-coentreprise-avec-kkr-avec-lajout-dun-portefeuille-de-700-mw-de-renouvelables-506845/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/azerbaidjan\-totalenergies\-annonce\-la\-decision\-finale\-dinvestissement\-du\-developpement\-full\-field\-dabsheron\-501076/?lang=eng](<https://totalenergies.com/newsroom/azerbaidjan-totalenergies-annonce-la-decision-finale-dinvestissement-du-developpement-full-field-dabsheron-501076/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/le\-conseil\-dadministration\-de\-totalenergies\-reaffirme\-la\-pertinence\-de\-la\-strategie\-de\-la\-compagnie\-et\-sa\-confiance\-dans\-la\-gouvernance\-et\-le\-management\-pour\-poursuivre\-sa\-mise\-en\-oeuvre\-500851/?lang=eng](<https://totalenergies.com/newsroom/le-conseil-dadministration-de-totalenergies-reaffirme-la-pertinence-de-la-strategie-de-la-compagnie-et-sa-confiance-dans-la-gouvernance-et-le-management-pour-poursuivre-sa-mise-en-oeuvre-500851/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/nigeria\-totalenergies\-launches\-the\-ima\-gas\-development\-to\-supply\-nigeria\-lng\-liquefaction\-plant/?lang=eng](<https://totalenergies.com/newsroom/nigeria-totalenergies-launches-the-ima-gas-development-to-supply-nigeria-lng-liquefaction-plant/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/totalenergies\-signs\-an\-agreement\-with\-gip\-on\-african\-energy\-infrastructure\-assets/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-signs-an-agreement-with-gip-on-african-energy-infrastructure-assets/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/la\-fondation\-totalenergies\-et\-la\-fondation\-du\-patrimoine\-soutiennent\-la\-sauvegarde\-du\-fort\-boyard\-et\-celebrent\-20\-ans\-dengagement\-au\-service\-du\-patrimoine\-et\-de\-linsertion/?lang=fra](<https://totalenergies.com/newsroom/la-fondation-totalenergies-et-la-fondation-du-patrimoine-soutiennent-la-sauvegarde-du-fort-boyard-et-celebrent-20-ans-dengagement-au-service-du-patrimoine-et-de-linsertion/?lang=fra>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/une\-majorite\-de\-francais\-58\-se\-disent\-favorables\-a\-une\-transition\-progressive\-a\-horizon\-2040/?lang=fra](<https://totalenergies.com/newsroom/une-majorite-de-francais-58-se-disent-favorables-a-une-transition-progressive-a-horizon-2040/?lang=fra>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/chine\-totalenergies\-fournira\-900\-000\-tonnes\-de\-gnl\-par\-an\-a\-jiangsu\-guoxin\-group\-pendant\-15\-ans\-517516/?lang=eng](<https://totalenergies.com/newsroom/chine-totalenergies-fournira-900-000-tonnes-de-gnl-par-an-a-jiangsu-guoxin-group-pendant-15-ans-517516/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://totalenergies\.com/newsroom/emirats\-arabes\-unis\-totalenergies\-signe\-un\-accord\-dapprovisionnement\-en\-gaz\-naturel\-liquefie\-dune\-duree\-de\-cinq\-ans\-avec\-adnoc\-gas\-517351/?lang=eng](<https://totalenergies.com/newsroom/emirats-arabes-unis-totalenergies-signe-un-accord-dapprovisionnement-en-gaz-naturel-liquefie-dune-duree-de-cinq-ans-avec-adnoc-gas-517351/?lang=eng>): Text recovered, but complete article boundaries or all PDF pages could not be verified"\] | [https://totalenergies\.com/investors](<https://totalenergies.com/investors>) | FR0000120271 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -129,38 +131,43 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| blocked\_sources | text |
 | company | text |
-| ticker | text |
-| isin | text |
 | country | text |
-| ir\_url | text |
-| news\_rows | integer |
+| coverage\_status | text |
 | event\_rows | integer |
-| platforms | jsonb |
-| pages\_read | integer |
-| status | text |
 | failure\_reasons | jsonb |
+| ir\_url | text |
+| isin | text |
+| lei | text |
 | membership\_date | text |
-| status\_reason | text |
-| source\_access\_paths | jsonb |
+| news\_rows | integer |
+| news\_unresolved\_date | integer |
+| news\_verified\_in\_window | integer |
+| pages\_read | integer |
+| platforms | jsonb |
+| replaced\_sources | text |
+| source\_access\_paths | text |
 | source\_access\_status | text |
-| replaced\_sources | jsonb |
-| blocked\_sources | jsonb |
+| ticker | text |
+| verification\_notes | jsonb |
+| verified\_empty\_as\_of | text |
+| verified\_empty\_window\_start | text |
 
 ## STOXX Europe 600 constituent directory / main
 
-600 total rows · 50 sampled · Output revision 9
-Published: 2026-12-01T13:33:11.856065Z · Producing pipeline version: Unknown
+600 total rows · 50 sampled · Output revision 18
+Published: 2026-12-10T21:37:55.286425Z · Producing pipeline version: 21
 
 [CSV sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.json) · [Schema](outputs/d11f632f0c73/main-0d6e4079e367/schema.json)
 
-| company | country | discovery\_evidence\_at | discovery\_status | events\_stale | events\_urls | events\_verified\_at | identity\_source\_url |
+| company | country | discovery\_evidence\_at | discovery\_status | events\_stale | events\_urls | events\_verified\_at | identifier\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AVOLTA | CH | 2026\-11\-02 | Verified | False | \["[https://www\.avoltaworld\.com/en/investors/investor\-relations\-agenda](<https://www.avoltaworld.com/en/investors/investor-relations-agenda>)", "[https://www\.avoltaworld\.com/en/3Q2026](<https://www.avoltaworld.com/en/3Q2026>)", "[https://www\.avoltaworld\.com/en/AGM2026](<https://www.avoltaworld.com/en/AGM2026>)", "[https://www\.avoltaworld\.com/en/investors](<https://www.avoltaworld.com/en/investors>)"\] | 2026\-11\-22 | [https://www\.six\-group\.com/sheldon/equity\_issuers/v1/equity\_issuers\.csv](<https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv>) |
-| KBC ANCORA | BE | 2026\-11\-02 | Verified | False | \["[https://www\.kbcancora\.be/en/kalender/2026/20260929\_jaarverslag\_beschikbaar](<https://www.kbcancora.be/en/kalender/2026/20260929_jaarverslag_beschikbaar>)", "[https://www\.kbcancora\.be/en/kalender/2026/20261030\_algemene\_vergadering](<https://www.kbcancora.be/en/kalender/2026/20261030_algemene_vergadering>)", "[https://www\.kbcancora\.be/en/kalender/2027/20270129\_halfjaarlijks\_financieel\_verslag](<https://www.kbcancora.be/en/kalender/2027/20270129_halfjaarlijks_financieel_verslag>)", "[https://www\.kbcancora\.be/en/kalender/2027/20270827\_jaarlijks\_communique](<https://www.kbcancora.be/en/kalender/2027/20270827_jaarlijks_communique>)", "[https://www\.kbcancora\.be/en/](<https://www.kbcancora.be/en/>)"\] | 2026\-11\-23 | [https://registers\.esma\.europa\.eu/solr/esma\_registers\_firds/select?q=lei%3A549300I4XZ0RR3ZOSZ55\+AND\+gnr\_cfi\_code%3AES%2A\+AND\+mic%3AXBRU\+AND\+latest\_received\_flag%3A1&amp;rows=10&amp;start=0&amp;wt=json](<https://registers.esma.europa.eu/solr/esma_registers_firds/select?q=lei%3A549300I4XZ0RR3ZOSZ55+AND+gnr_cfi_code%3AES%2A+AND+mic%3AXBRU+AND+latest_received_flag%3A1&amp;rows=10&amp;start=0&amp;wt=json>) |
-| LPP | PL | 2026\-11\-02 | Issuer legal name and LEI could not be confirmed by GLEIF; Constituent ISIN not confirmed; Issuer LEI not cross\-verified | False | \["[https://www\.lpp\.com/en/investor\-relations/calendar](<https://www.lpp.com/en/investor-relations/calendar>)", "[https://www\.lpp\.com/en/investor\-relations/materials\-for\-investors/video\-materials/](<https://www.lpp.com/en/investor-relations/materials-for-investors/video-materials/>)", "[https://www\.lpp\.com/en/investor\-relations/](<https://www.lpp.com/en/investor-relations/>)"\] | 2026\-11\-22 | None |
-| PIRELLI &amp; C\. S\.P\.A\. | IT | 2026\-11\-02 | Official IR URL not resolved; Verified | True | \["[https://corporate\.pirelli\.com/corporate/en\-ww/investors/events](<https://corporate.pirelli.com/corporate/en-ww/investors/events>)"\] | None | [https://registers\.esma\.europa\.eu/solr/esma\_registers\_firds/select?q=lei%3A815600A0C9AFC1F2A709\+AND\+gnr\_cfi\_code%3AES%2A\+AND\+latest\_received\_flag%3A1&amp;rows=150&amp;wt=json](<https://registers.esma.europa.eu/solr/esma_registers_firds/select?q=lei%3A815600A0C9AFC1F2A709+AND+gnr_cfi_code%3AES%2A+AND+latest_received_flag%3A1&amp;rows=150&amp;wt=json>) |
-| QUILTER | GB | 2026\-11\-02 | Verified | False | \["[https://plc\.quilter\.com/investor\-relations/financial\-calendar/](<https://plc.quilter.com/investor-relations/financial-calendar/>)", "[https://plc\.quilter\.com/investor\-relations/](<https://plc.quilter.com/investor-relations/>)"\] | 2026\-11\-23 | [https://data\.fca\.org\.uk/artefacts/FIRDS/FULINS\_E\_20261128\_01of01\.zip](<https://data.fca.org.uk/artefacts/FIRDS/FULINS_E_20261128_01of01.zip>) |
+| STELLANTIS | IT | 2026\-11\-21 | Verified | False | \["[https://www\.stellantis\.com/en/investors](<https://www.stellantis.com/en/investors>)", "[https://www\.stellantis\.com/en/investors/reporting/quarterly\-results\-materials](<https://www.stellantis.com/en/investors/reporting/quarterly-results-materials>)", "[https://www\.stellantis\.com/en/investors/events\-and\-presentations](<https://www.stellantis.com/en/investors/events-and-presentations>)", "[https://www\.stellantis\.com/en/investors/events/stellantis\-investor\-day\-2026](<https://www.stellantis.com/en/investors/events/stellantis-investor-day-2026>)"\] | None | None |
+| Naturgy Energy Group | ES | 2026\-11\-21 | Verified | False | \["[https://www\.naturgy\.com/en/shareholders\-and\-investors/financial\-information/quarterly\-results/](<https://www.naturgy.com/en/shareholders-and-investors/financial-information/quarterly-results/>)", "[https://www\.naturgy\.com/en/shareholders\-and\-investors/the\-company/financial\-calendar/](<https://www.naturgy.com/en/shareholders-and-investors/the-company/financial-calendar/>)", "[https://www\.naturgy\.com/en/shareholders\-and\-investors/financial\-information/](<https://www.naturgy.com/en/shareholders-and-investors/financial-information/>)"\] | None | None |
+| DE LONGHI | IT | 2026\-11\-02 | Verified | False | \["[https://www\.delonghigroup\.com/en/investor/financial\-calendar](<https://www.delonghigroup.com/en/investor/financial-calendar>)", "[https://www\.delonghigroup\.com/en/investor/investing\-de\-longhi\-group](<https://www.delonghigroup.com/en/investor/investing-de-longhi-group>)"\] | 2026\-11\-23 | Verified |
+| BIOMERIEUX | FR | 2026\-11\-02 | Verified | False | \["[https://www\.biomerieux\.com/corp/en/investors/calendar\-\-\-contact\.html](<https://www.biomerieux.com/corp/en/investors/calendar---contact.html>)", "[https://www\.biomerieux\.com/corp/en/investors\.html](<https://www.biomerieux.com/corp/en/investors.html>)"\] | 2026\-11\-22 | Verified |
+| SCHNEIDER ELECTRIC | FR | 2026\-11\-21 | Verified | False | \["[https://www\.se\.com/ww/en/about\-us/investor\-relations/financial\-calendar\-and\-events](<https://www.se.com/ww/en/about-us/investor-relations/financial-calendar-and-events>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/individual\-shareholders/annual\-general\-meeting](<https://www.se.com/ww/en/about-us/investor-relations/individual-shareholders/annual-general-meeting>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/capital\-markets\-day](<https://www.se.com/ww/en/about-us/investor-relations/capital-markets-day>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/](<https://www.se.com/ww/en/about-us/investor-relations/>)"\] | None | Verified |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -175,11 +182,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | events\_stale | boolean |
 | events\_urls | jsonb |
 | events\_verified\_at | text |
+| identifier\_status | text |
 | identity\_source\_url | text |
 | identity\_verified\_at | text |
 | ir\_url | text |
 | isin | text |
+| isin\_source\_date | text |
 | isin\_source\_url | text |
+| lei | text |
+| lei\_source\_url | text |
 | membership\_date | text |
 | membership\_source\_url | text |
 | news\_stale | boolean |
@@ -188,11 +199,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | ric | text |
 | ticker | text |
 | ticker\_source\_url | text |
-| isin\_source\_date | text |
-| lei | text |
-| lei\_source\_url | text |
 | verified\_at | text |
-| identifier\_status | text |
 
 ## How the pipeline works
 
@@ -202,23 +209,25 @@ flowchart LR
   n1["previous#95;events"]
   n2["previous#95;news"]
   n3["recovered#95;discovery"]
-  n4["constituents"]
-  n5["refresh#95;membership"]
-  n6["discover#95;ir"]
-  n7["directory#95;ready"]
-  n8["collect#95;listings"]
-  n9["group#95;issuer#95;details"]
-  n10["verify#95;items"]
-  n11["deduplicate#95;report"]
-  n12["group#95;issuer#95;dates"]
-  n13["normalize#95;dates#95;categories"]
-  n14["reconcile#95;quality"]
-  n15["tables"]
-  n16["News"]
-  n17["Events"]
-  n18["main"]
-  n19["Coverage"]
-  n5 --> n6
+  n4["exchange#95;identifier#95;reference"]
+  n5["constituents"]
+  n6["refresh#95;membership"]
+  n7["discover#95;ir"]
+  n8["directory#95;ready"]
+  n9["collect#95;listings"]
+  n10["group#95;issuer#95;details"]
+  n11["verify#95;items"]
+  n12["deduplicate#95;report"]
+  n13["group#95;issuer#95;dates"]
+  n14["normalize#95;dates#95;categories"]
+  n15["select#95;final#95;empty#95;issuers"]
+  n16["recover#95;final#95;empty#95;issuers"]
+  n17["reconcile#95;quality"]
+  n18["tables"]
+  n19["News"]
+  n20["Events"]
+  n21["main"]
+  n22["Coverage"]
   n6 --> n7
   n7 --> n8
   n8 --> n9
@@ -228,27 +237,38 @@ flowchart LR
   n12 --> n13
   n13 --> n14
   n14 --> n15
-  n15 --> n18
-  n0 --> n5
-  n1 --> n5
-  n2 --> n5
-  n3 --> n5
-  n4 --> n5
-  n15 --> n19
-  n15 --> n17
   n15 --> n16
-  n4 --> n5
-  n0 --> n5
-  n3 --> n5
-  n0 --> n11
-  n1 --> n11
-  n2 --> n11
+  n16 --> n17
+  n17 --> n18
+  n18 --> n21
+  n0 --> n6
+  n1 --> n6
+  n2 --> n6
+  n3 --> n6
+  n4 --> n6
+  n5 --> n6
+  n18 --> n22
+  n18 --> n20
+  n18 --> n19
+  n5 --> n6
+  n4 --> n6
+  n0 --> n6
+  n3 --> n6
+  n5 --> n7
+  n0 --> n12
+  n1 --> n12
+  n2 --> n12
+  n5 --> n17
+  n0 --> n17
+  n1 --> n17
+  n2 --> n17
 ```
 
 - **previous\_coverage**: Prior per\-company collection facts used for targeted repairs\.
 - **previous\_events**: Previously published events retained during targeted repairs\.
 - **previous\_news**: Previously published news retained during targeted repairs\.
 - **recovered\_discovery**: Exact partial saved issuer discovery from the stopped collection\. Used only to fill verified company facts, never as the membership universe\.
+- **exchange\_identifier\_reference**: Previously resolved official security identifiers for the same dated index membership, used only to fill gaps\.
 - **constituents**: STOXX Europe 600 company directory\. Membership is refreshed from the latest public STOXX snapshot; verified IR links are reused\.
 - **refresh\_membership**: Validate the saved official membership when requested; otherwise read the latest official STOXX list\.
 - **discover\_ir**: Verify official company IR pages, share identifiers, financial news and calendar links using public sources\.
@@ -259,6 +279,8 @@ flowchart LR
 - **deduplicate\_report**: Keep English translations, reconcile the date window, and produce company\-level coverage and failure reasons\.
 - **group\_issuer\_dates**: Keep prior and newly collected dates together by company and carry forward blocked websites\.
 - **normalize\_dates\_categories**: Normalize stated dates and categories without making further requests to a website that denied access\.
+- **select\_final\_empty\_issuers**: Identify issuers for which no in\-window record remains after verification\.
+- **recover\_final\_empty\_issuers**: Check independent issuer feeds when all primary items were excluded\.
 - **reconcile\_quality**: Combine exact duplicate releases, retain alternative URLs, and calculate coverage statuses from the final records\.
 - **tables**: Separate the News and Events workbook from the company input directory and collection coverage report\.
 - **News**: Investor and corporate news within the requested lookback window\.
@@ -281,10 +303,20 @@ flowchart LR
 - 2026-11-25T17:03:38.195243Z: v11: Recover Ferrari’s featured and historical financial calendar events from its official corporate site\.
 - 2026-11-25T17:07:23.233990Z: v12: Keep binary financial downloads as attachments and exclude a cultural talk from financial events\.
 - 2026-11-28T14:29:05.112347Z: v13: Use Coverage to pick up both missing identifiers and saved identifiers still awaiting an official recheck\. Preserve the related release and event fixes\.
+- 2026-12-07T19:29:39.821439Z: v14: News, Events and Coverage use consistent company identifiers\. Coverage distinguishes inconclusive checks, issuer listing refusals and verified empty windows\. The refresh looks for independent official feeds when issuer listings yield no verified records\.
+- 2026-12-09T22:38:42.464790Z: v15: Repair the zero\-row issuer batch and protect shared announcements for unselected companies\.
+- 2026-12-10T05:00:05.100527Z: v16: Follow official Investis regulatory archive pages and match saved release links without counting tracking variants twice\.
+- 2026-12-10T14:46:00.101408Z: v17: Recover official exchange disclosures, verify their bodies and combine corroborated translations while preserving other issuers\.
+- 2026-12-10T15:32:36.303262Z: v18: Repair Aviva and argenx listing navigation, matching Aviva’s calendar and webcast entries by their dated event pages\.
+- 2026-12-10T16:04:00.820264Z: v19: Follow numbered release archives for Capgemini, CD Projekt, Banco Sabadell and Frontline; support PDF\-only cards and keep the matched quarterly spreadsheet as an attachment\.
+- 2026-12-10T17:05:34.901810Z: v20: Follow public investor news archive pages for seven Drupal issuers, preserving page numbers when the publisher links back to the archive root\.
+- 2026-12-10T21:28:50.799586Z: v21: Repair numbered archive traversal, verify release details, reconcile matching copies and publish separate verified and unresolved news counts\.
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-07T08:07:55.698662Z: no change
+- 2026-12-07T08:08:34.960755Z: no change
+- 2026-12-07T08:13:02.277332Z: temporary blocker
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/investor-relations-news-events-european-listed-companies-467ac3494499?action=get) — CSV or JSON · Email required
 

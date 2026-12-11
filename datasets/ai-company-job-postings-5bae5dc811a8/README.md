@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-AI company job postings from public job boards, including title, team, location, workplace type and published salary ranges where available\.
+Job postings from public job boards, with titles, teams, locations, workplace types and published salary ranges where available\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/ai-company-job-postings-5bae5dc811a8?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-11-30T07:02:25.799941Z
+- Last published: 2026-12-07T07:02:05.098328Z
 
 ## The brief
 
-> I need this data: AI company job postings from public job boards, including title, team, location, workplace type and published salary ranges where available\.
+> I need this data: Job postings from public job boards, with titles, teams, locations, workplace types and published salary ranges where available\.
 
 Summary from the public dataset description.
 
 ## AI company job postings / jobs
 
-5,982 total rows · 50 sampled · Output revision 12
-Published: 2026-11-30T07:02:25.799941Z · Producing pipeline version: 4
+6,228 total rows · 50 sampled · Output revision 13
+Published: 2026-12-07T07:02:05.098328Z · Producing pipeline version: 4
 
 [CSV sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.csv) · [JSON sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.json) · [Schema](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/schema.json)
 
 | first\_seen\_date | company | ats | board | posting\_id | title | department | team |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-30 | OpenAI | ashby | openai | f5a29cef\-1699\-4619\-ab8f\-06b7038038ff | VC Partnerships Lead | Go To Market | Partnerships |
-| 2026\-11\-30 | OpenAI | ashby | openai | 811d3085\-41fb\-4e6d\-8003\-617fbde96818 | Global Events Strategy &amp; Operations Lead | Marketing | Marketing |
-| 2026\-11\-30 | Cohere | ashby | cohere | bb10d507\-b8ca\-4c48\-a137\-333b710b6908 | Finance Systems Senior Analyst | Business Operations | Finance |
-| 2026\-11\-30 | OpenAI | ashby | openai | c7af5de8\-ecd3\-4d0e\-99fb\-72a8d81111e3 | Executive Business Partner, OpenAI for Government | Executive Operations | Executive Operations |
-| 2026\-11\-30 | Harvey | ashby | harvey | 20e2cd4e\-52e5\-44c9\-a6c4\-f772628ada18 | Workplace Specialist | Human Resources | Workplace |
+| 2026\-12\-07 | OpenAI | ashby | openai | a49e0044\-d261\-4286\-a789\-17ca09b3efab | Partner Director | Go To Market | Partnerships |
+| 2026\-12\-07 | Anthropic | greenhouse | anthropic | 5498583008 | Safeguards Enforcement Analyst, CBRNE Evaluations | Safeguards \(Trust &amp; Safety\) | None |
+| 2026\-12\-07 | OpenAI | ashby | openai | 6a54037b\-0a71\-497c\-b665\-a9c35a806a19 | Learning Specialist, Forward\-Deployed Engineering | Go To Market | Technical Success |
+| 2026\-12\-07 | Anthropic | greenhouse | anthropic | 5497268008 | Content Marketing Manager, Enterprise | Marketing &amp; Brand | None |
+| 2026\-12\-07 | Cognition | ashby | cognition | bd007689\-5b11\-4401\-8284\-d445974fb234 | Product Designer | Research &amp; Development | Design |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

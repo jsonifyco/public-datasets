@@ -8,7 +8,7 @@ FDA 510\(k\) database of clearance decisions, with device, applicant, product co
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-02T06:00:47.991957Z
+- Last published: 2026-12-09T06:01:15.527403Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## FDA 510\(k\) clearance decisions / decisions
 
-3,514 total rows · 50 sampled · Output revision 7
-Published: 2026-12-02T06:00:47.991957Z · Producing pipeline version: 2
+3,586 total rows · 50 sampled · Output revision 8
+Published: 2026-12-09T06:01:15.527403Z · Producing pipeline version: 2
 
 [CSV sample](outputs/31779f403f5f/decisions-3183d37be506/sample.csv) · [JSON sample](outputs/31779f403f5f/decisions-3183d37be506/sample.json) · [Schema](outputs/31779f403f5f/decisions-3183d37be506/schema.json)
 

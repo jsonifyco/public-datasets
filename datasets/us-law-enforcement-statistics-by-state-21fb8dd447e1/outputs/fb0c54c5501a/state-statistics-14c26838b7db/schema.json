@@ -1,0 +1,70 @@
+[
+  {
+    "name": "agencies_reporting",
+    "type": "integer"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "capture_key",
+    "type": "text"
+  },
+  {
+    "name": "civilian_employees",
+    "type": "integer"
+  },
+  {
+    "name": "data_year",
+    "type": "integer"
+  },
+  {
+    "name": "estimated_violent_crime_per_100000",
+    "type": "double precision"
+  },
+  {
+    "name": "nibrs_participating_agencies",
+    "type": "integer"
+  },
+  {
+    "name": "officers_per_1000_residents",
+    "type": "double precision"
+  },
+  {
+    "name": "population_covered",
+    "type": "integer"
+  },
+  {
+    "name": "source_name",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "staffing_reporting_agencies",
+    "type": "integer"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "state_abbr",
+    "type": "text"
+  },
+  {
+    "name": "sworn_officers",
+    "type": "integer"
+  },
+  {
+    "name": "total_agencies",
+    "type": "integer"
+  },
+  {
+    "name": "total_law_enforcement_employees",
+    "type": "integer"
+  }
+]

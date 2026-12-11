@@ -8,7 +8,7 @@ Mining permits from North Carolina, Virginia and Pennsylvania, with permittee, c
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-12-04T07:01:17.190859Z
+- Last published: 2026-12-11T07:01:03.841382Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US State Mining Permits / permits
 
-1,001 total rows · 50 sampled · Output revision 6
-Published: 2026-12-04T07:01:17.190859Z · Producing pipeline version: 4
+1,001 total rows · 50 sampled · Output revision 7
+Published: 2026-12-11T07:01:03.841382Z · Producing pipeline version: 4
 
 [CSV sample](outputs/29825fb7d6a5/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/29825fb7d6a5/permits-f9b6938a67e1/sample.json) · [Schema](outputs/29825fb7d6a5/permits-f9b6938a67e1/schema.json)
 

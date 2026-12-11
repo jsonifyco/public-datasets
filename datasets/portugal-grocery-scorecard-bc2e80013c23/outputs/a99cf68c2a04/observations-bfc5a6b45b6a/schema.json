@@ -1,0 +1,74 @@
+[
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "data_type",
+    "type": "text"
+  },
+  {
+    "name": "evidence",
+    "type": "text"
+  },
+  {
+    "name": "metric",
+    "type": "text"
+  },
+  {
+    "name": "observation_id",
+    "type": "text"
+  },
+  {
+    "name": "period",
+    "type": "text"
+  },
+  {
+    "name": "period_end",
+    "type": "text"
+  },
+  {
+    "name": "period_start",
+    "type": "text"
+  },
+  {
+    "name": "prior_year_value",
+    "type": "double precision"
+  },
+  {
+    "name": "product",
+    "type": "text"
+  },
+  {
+    "name": "promotion_note",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "scope",
+    "type": "text"
+  },
+  {
+    "name": "sku",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "unit",
+    "type": "text"
+  },
+  {
+    "name": "value",
+    "type": "double precision"
+  }
+]

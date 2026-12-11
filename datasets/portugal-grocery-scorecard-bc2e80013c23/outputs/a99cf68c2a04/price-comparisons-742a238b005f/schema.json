@@ -1,0 +1,62 @@
+[
+  {
+    "name": "advertised_date",
+    "type": "text"
+  },
+  {
+    "name": "advertised_price",
+    "type": "double precision"
+  },
+  {
+    "name": "advertised_source_url",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "comparison_status",
+    "type": "text"
+  },
+  {
+    "name": "evaluated_on",
+    "type": "text"
+  },
+  {
+    "name": "observation_id",
+    "type": "text"
+  },
+  {
+    "name": "paid_period_end",
+    "type": "text"
+  },
+  {
+    "name": "paid_period_start",
+    "type": "text"
+  },
+  {
+    "name": "paid_price",
+    "type": "double precision"
+  },
+  {
+    "name": "paid_source_url",
+    "type": "text"
+  },
+  {
+    "name": "product",
+    "type": "text"
+  },
+  {
+    "name": "promotion_note",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "unit",
+    "type": "text"
+  }
+]

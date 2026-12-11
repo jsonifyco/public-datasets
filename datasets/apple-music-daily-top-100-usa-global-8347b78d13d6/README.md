@@ -8,7 +8,7 @@ Apple Music Top 100 USA and Global chart dataset with chart position, song, arti
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-10T10:00:49.836950Z
+- Last published: 2026-12-11T10:00:46.060480Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Apple Music Daily Top 100 / daily\_charts
 
-4,800 total rows · 50 sampled · Output revision 25
-Published: 2026-12-10T10:00:49.836950Z · Producing pipeline version: 1
+5,000 total rows · 50 sampled · Output revision 26
+Published: 2026-12-11T10:00:46.060480Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.csv) · [JSON sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.json) · [Schema](outputs/a7335034808b/daily-charts-f8952c615818/schema.json)
 

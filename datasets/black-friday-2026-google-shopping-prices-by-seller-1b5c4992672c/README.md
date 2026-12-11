@@ -1,4 +1,4 @@
-# Black Friday 2026: Google Shopping Prices by Seller
+# Google Shopping Prices by Seller
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-03T18:13:25.665189Z
+- Last published: 2026-12-10T17:24:33.390495Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-47,940 total rows · 50 sampled · Output revision 13
-Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
+82,507 total rows · 50 sampled · Output revision 20
+Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
 | Availability | Category | Condition | Currency | Discount % | Discount badge | GTIN | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| in stock | Toys | None | EUR | None | None | None | 10342 |
+| in stock | Toys | None | EUR | None | None | None | 10313 |
 | in stock | Toys | None | EUR | None | None | None | 10313 |
 | in stock | Fragrance | None | USD | 30\.56 | 30% off | 3614272648425 | None |
-| in stock | Toys | new | EUR | None | None | None | 42165 |
-| out of stock | Toys | None | EUR | None | None | None | 75379 |
-| in stock | Fragrance | None | EUR | None | None | 3614272648425 | None |
+| out of stock | Toys | None | GBP | None | None | None | 42172 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -60,18 +60,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-2,400 total rows · 50 sampled · Output revision 13
-Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
+4,500 total rows · 50 sampled · Output revision 20
+Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
 | Category | Cheapest seller | Coverage status | Currency | GTIN | Lowest price change | Lowest price change % | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Gaming | GCC Gamers | partial | GBP | None | 53\.15 | 20\.85 | T300RS |
 | Toys | Retired Sets | partial | GBP | None | \-62\.99 | \-39\.87 | 76426 |
+| Headphones | None | partial | GBP | None | None | None | 509266 |
+| Toys | None | found | USD | None | None | None | 75395 |
 | Televisions | Gamingoase\.de | found | EUR | None | 0 | 0 | QE65QN90D |
-| Toys | shop\.alex\-bikeshop\.de | partial | EUR | None | 44\.96 | 112\.43 | 42170 |
-| Headphones | Smart Home Sounds | partial | GBP | None | \-5 | \-7\.81 | WF\-C710N |
-| Coffee machines | None | not found | EUR | None | None | None | E950\-101 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -108,18 +108,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-2,400 total rows · 50 sampled · Output revision 13
-Published: 2026-12-03T18:13:25.665189Z · Producing pipeline version: 4
+4,500 total rows · 50 sampled · Output revision 20
+Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
 | Category | Complete | Currency | GTIN | MPN | Market | Observed at | Offer count |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Blenders | True | EUR | None | BN800 | Germany | 2026\-12\-03T09:55:43\.513813\+00:00 | 9 |
+| Toys | False | EUR | None | 42161 | Germany | 2026\-12\-04T16:31:46\.234100\+00:00 | 59 |
+| Blenders | False | USD | None | BN750 | United States | 2026\-12\-08T10:11:50\.369273\+00:00 | 0 |
 | Beauty | False | USD | None | EH\-NA65 | United States | 2026\-12\-03T10:39:23\.365333\+00:00 | 0 |
-| Beauty | True | USD | None | S9987/59 | United States | 2026\-11\-27T12:08:37\.625434\+00:00 | 0 |
-| Coffee machines | True | EUR | None | EC885\.M | Germany | 2026\-11\-30T08:06:45\.479910\+00:00 | 2 |
-| Televisions | True | USD | None | K55XR80 | United States | 2026\-12\-01T06:50:09\.684929\+00:00 | 23 |
+| Toys | False | EUR | None | 42154 | Germany | 2026\-12\-04T16:24:49\.302583\+00:00 | 0 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

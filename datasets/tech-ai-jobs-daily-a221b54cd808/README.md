@@ -7,8 +7,8 @@ Explore job postings from public employer careers boards\. Export to CSV, Excel 
 [Get the full dataset for free](https://www.jsonify.com/datasets/tech-ai-jobs-daily-a221b54cd808?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 4
-- Last published: 2026-12-04T09:02:06.582887Z
+- Active pipeline version: 5
+- Last published: 2026-12-10T09:02:13.395779Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-113,145 total rows · 50 sampled · Output revision 17
-Published: 2026-12-04T09:02:06.582887Z · Producing pipeline version: 4
+152,830 total rows · 50 sampled · Output revision 23
+Published: 2026-12-10T09:02:13.395779Z · Producing pipeline version: 5
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
@@ -29,7 +29,7 @@ Published: 2026-12-04T09:02:06.582887Z · Producing pipeline version: 4
 | 2026\-11\-30T09:07:07\.438615\+00:00 | OpenAI | \["People"\] | \["Full\-time"\] | FullTime | 2026\-11\-30 | 10a7b54a\-4309\-4e01\-a20b\-e35a03b5462f | Recruiting Coordinator, Tokyo |
 | 2026\-11\-24T09:00:37\.017012\+00:00 | Databricks | \["Engineering \- Pipeline"\] | None | None | 2026\-11\-19 | 7642799002 | Staff Software Engineer \- Backend   |
 | 2026\-12\-01T15:18:28\.114862\+00:00 | Anthropic | \["Technical Program Management"\] | None | None | 2026\-11\-19 | 5380327008 | Technical Program Manager, RL Research |
-| 2026\-11\-30T09:07:07\.438615\+00:00 | Stripe | \["1141 AMER Delivery"\] | None | None | 2026\-11\-19 | 8203973 | Integration Engineer, Professional Services |
+| 2026\-12\-06T09:04:45\.542899\+00:00 | Reddit | \["Data Science"\] | None | None | 2026\-11\-19 | 8072076 | Staff Data Scientist \- Ads Measurement, Signals, Privacy |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -56,18 +56,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Tech &amp; AI Job History / captures
 
-425 total rows · 50 sampled · Output revision 17
-Published: 2026-12-04T09:02:06.582887Z · Producing pipeline version: 4
+575 total rows · 50 sampled · Output revision 23
+Published: 2026-12-10T09:02:13.395779Z · Producing pipeline version: 5
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
-| board\_url | capture\_date | company | complete | platform | posting\_count |
-| --- | --- | --- | --- | --- | --- |
-| [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Figma | True | Greenhouse | 143 |
-| [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-23T09:10:07\.650156\+00:00 | Discord | True | Greenhouse | 29 |
-| [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Vercel | True | Greenhouse | 86 |
-| [https://job\-boards\.greenhouse\.io/coinbase](<https://job-boards.greenhouse.io/coinbase>) | 2026\-12\-01T15:18:28\.114862\+00:00 | Coinbase | True | Greenhouse | 251 |
-| [https://job\-boards\.greenhouse\.io/datadog](<https://job-boards.greenhouse.io/datadog>) | 2026\-12\-01T15:18:28\.114862\+00:00 | Datadog | True | Greenhouse | 390 |
+| board\_url | capture\_date | company | complete | note | platform | posting\_count |
+| --- | --- | --- | --- | --- | --- | --- |
+| [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Figma | True | None | Greenhouse | 143 |
+| [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-23T09:10:07\.650156\+00:00 | Discord | True | None | Greenhouse | 29 |
+| [https://jobs\.ashbyhq\.com/cohere](<https://jobs.ashbyhq.com/cohere>) | 2026\-12\-07T09:01:22\.512846\+00:00 | Cohere | True | None | Ashby | 112 |
+| [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Vercel | True | None | Greenhouse | 86 |
+| [https://job\-boards\.greenhouse\.io/brex](<https://job-boards.greenhouse.io/brex>) | 2026\-12\-09T09:00:36\.916668\+00:00 | Brex | True | None | Greenhouse | 264 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -79,6 +79,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | capture\_date | text |
 | company | text |
 | complete | boolean |
+| note | text |
 | platform | text |
 | posting\_count | integer |
 
@@ -119,6 +120,7 @@ flowchart LR
 - 2026-12-01T09:16:05.992897Z: v2: Confirm Cursor’s empty inventory on its official careers page when its former board is missing\.
 - 2026-12-01T15:18:11.935373Z: v3: Collect Cursor roles from its official careers page and mark all zero counts incomplete\.
 - 2026-12-02T11:15:35.143678Z: v4: Cursor’s daily count now comes from its live embedded Ashby board\. Empty counts remain flagged as incomplete\.
+- 2026-12-05T10:12:24.294825Z: v5: Cursor stays in the daily panel\. Its captures now explain when the former job board has been reassigned or has no public listings\.
 
 ## Recorded repairs
 

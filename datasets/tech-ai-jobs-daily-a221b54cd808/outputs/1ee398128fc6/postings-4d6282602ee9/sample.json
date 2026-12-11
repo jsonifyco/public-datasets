@@ -99,6 +99,30 @@
     "workplace_type": "On-Site"
   },
   {
+    "capture_date": "2026-12-06T09:04:45.542899+00:00",
+    "company": "Reddit",
+    "department": [
+      "Data Science"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8072076",
+    "job_title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
+    "last_updated_date": "2026-12-05T19:15:49-05:00",
+    "locations": [
+      "Remote - United States"
+    ],
+    "locations_source": [
+      "Remote - United States"
+    ],
+    "posted_date": "2026-07-17T12:15:48-04:00",
+    "remote_flag": true,
+    "team": null,
+    "workplace_type": "Remote"
+  },
+  {
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
     "company": "Stripe",
     "department": [
@@ -222,6 +246,30 @@
     "workplace_type": null
   },
   {
+    "capture_date": "2026-12-06T09:04:45.542899+00:00",
+    "company": "Reddit",
+    "department": [
+      "Infrastructure"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8379092",
+    "job_title": "Engineering Manager, Ranking Platform ",
+    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8379092",
+    "last_updated_date": "2026-11-23T11:30:54-05:00",
+    "locations": [
+      "Remote - United States"
+    ],
+    "locations_source": [
+      "Remote - United States"
+    ],
+    "posted_date": "2026-11-11T11:03:16-05:00",
+    "remote_flag": true,
+    "team": null,
+    "workplace_type": "Remote"
+  },
+  {
     "capture_date": "2026-11-22T09:00:33.033946+00:00",
     "company": "Brex",
     "department": [
@@ -294,6 +342,30 @@
     "remote_flag": true,
     "team": null,
     "workplace_type": "Remote"
+  },
+  {
+    "capture_date": "2026-12-07T09:01:22.512846+00:00",
+    "company": "Stripe",
+    "department": [
+      "8525 Radar - Eng"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8287912",
+    "job_title": "Staff Software Engineer, Radar",
+    "job_url": "https://stripe.com/jobs/search?gh_jid=8287912",
+    "last_updated_date": "2026-11-19T12:12:29-05:00",
+    "locations": [
+      "San Francisco, Seattle"
+    ],
+    "locations_source": [
+      "San Francisco, Seattle"
+    ],
+    "posted_date": "2026-10-20T12:07:32-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
   },
   {
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
@@ -408,6 +480,54 @@
     "workplace_type": "On-Site"
   },
   {
+    "capture_date": "2026-12-08T09:00:54.188622+00:00",
+    "company": "Anthropic",
+    "department": [
+      "AI Research & Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5468937008",
+    "job_title": "Research Scientist, Discovery (Engineering & Applied Sciences)",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
+    "last_updated_date": "2026-12-01T13:29:50-05:00",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "locations_source": [
+      "San Francisco, CA"
+    ],
+    "posted_date": "2026-11-05T13:52:27-05:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
+  },
+  {
+    "capture_date": "2026-12-08T09:00:54.188622+00:00",
+    "company": "Scale AI",
+    "department": [
+      "GPS Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "4673310005",
+    "job_title": "Senior Full-Stack Software Engineer, (Forward Deployed), GPS",
+    "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4673310005",
+    "last_updated_date": "2026-11-18T19:40:55-05:00",
+    "locations": [
+      "London, UK"
+    ],
+    "locations_source": [
+      "London, UK"
+    ],
+    "posted_date": "2026-03-24T12:50:34-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
+  },
+  {
     "capture_date": "2026-12-03T09:00:46.276386+00:00",
     "company": "Datadog",
     "department": [
@@ -431,6 +551,34 @@
     "posted_date": "2026-11-20T11:36:41-05:00",
     "remote_flag": null,
     "team": null,
+    "workplace_type": null
+  },
+  {
+    "capture_date": "2026-12-06T09:04:45.542899+00:00",
+    "company": "Perplexity",
+    "department": [
+      "Product Management"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "a8c79425-eb48-40e0-8557-93460fa67097",
+    "job_title": "Product Manager, Platform",
+    "job_url": "https://jobs.ashbyhq.com/Perplexity/a8c79425-eb48-40e0-8557-93460fa67097",
+    "last_updated_date": null,
+    "locations": [
+      "New York City",
+      "San Francisco"
+    ],
+    "locations_source": [
+      "New York City",
+      "San Francisco"
+    ],
+    "posted_date": "2026-10-02T22:04:40.814+00:00",
+    "remote_flag": null,
+    "team": "Product Management",
     "workplace_type": null
   },
   {
@@ -490,6 +638,30 @@
     "workplace_type": "Hybrid"
   },
   {
+    "capture_date": "2026-12-08T09:00:54.188622+00:00",
+    "company": "Reddit",
+    "department": [
+      "Sales"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-21",
+    "job_id": "8399795",
+    "job_title": "Lead Client Partner, Large Customer Sales (AUS)",
+    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8399795",
+    "last_updated_date": "2026-12-02T12:52:37-05:00",
+    "locations": [
+      "Sydney, Australia"
+    ],
+    "locations_source": [
+      "Sydney, Australia"
+    ],
+    "posted_date": "2026-11-20T15:52:01-05:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": null
+  },
+  {
     "capture_date": "2026-12-01T15:18:28.114862+00:00",
     "company": "Anthropic",
     "department": [
@@ -513,6 +685,58 @@
     "remote_flag": false,
     "team": null,
     "workplace_type": "On-Site"
+  },
+  {
+    "capture_date": "2026-12-05T09:05:40.002385+00:00",
+    "company": "Perplexity",
+    "department": [
+      "Data Science"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "d680e788-14d3-43f6-8ce8-5df486ca32d0",
+    "job_title": "Member of Data Staff (Data Scientist)",
+    "job_url": "https://jobs.ashbyhq.com/Perplexity/d680e788-14d3-43f6-8ce8-5df486ca32d0",
+    "last_updated_date": null,
+    "locations": [
+      "San Francisco"
+    ],
+    "locations_source": [
+      "San Francisco"
+    ],
+    "posted_date": "2026-02-20T22:15:24.417+00:00",
+    "remote_flag": false,
+    "team": "Data Science",
+    "workplace_type": "OnSite"
+  },
+  {
+    "capture_date": "2026-12-05T09:05:40.002385+00:00",
+    "company": "Mistral",
+    "department": [
+      "Solutions"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-11-19",
+    "job_id": "4589a3be-baca-49cd-806f-6159f56bea6a",
+    "job_title": "Applied AI Engineer, CyberSecurity, Defense",
+    "job_url": "https://jobs.ashbyhq.com/mistral.ai/4589a3be-baca-49cd-806f-6159f56bea6a",
+    "last_updated_date": null,
+    "locations": [
+      "Paris"
+    ],
+    "locations_source": [
+      "Paris"
+    ],
+    "posted_date": "2026-11-17T01:44:20.800+00:00",
+    "remote_flag": null,
+    "team": "Use-Case",
+    "workplace_type": null
   },
   {
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
@@ -636,6 +860,66 @@
     "posted_date": "2026-08-31T21:38:54.505+00:00",
     "remote_flag": true,
     "team": "Support Delivery",
+    "workplace_type": "Hybrid"
+  },
+  {
+    "capture_date": "2026-12-09T09:00:36.916668+00:00",
+    "company": "Cloudflare",
+    "department": [
+      "Solution Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8238015",
+    "job_title": "Senior Customer Engineer SLED TX (Austin, Dallas or Houston) ",
+    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8238015?gh_jid=8238015",
+    "last_updated_date": "2026-12-04T14:24:15-05:00",
+    "locations": [
+      "Hybrid",
+      "Austin, TX",
+      "Dallas, TX",
+      "Houston, TX"
+    ],
+    "locations_source": [
+      "Hybrid",
+      "Austin, TX",
+      "Dallas, TX",
+      "Houston, TX"
+    ],
+    "posted_date": "2026-09-30T09:26:26-04:00",
+    "remote_flag": null,
+    "team": null,
+    "workplace_type": "Hybrid"
+  },
+  {
+    "capture_date": "2026-12-08T09:00:54.188622+00:00",
+    "company": "Cloudflare",
+    "department": [
+      "People & Places"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-25",
+    "job_id": "8399112",
+    "job_title": "People Operations Onboarding Specialist",
+    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8399112?gh_jid=8399112",
+    "last_updated_date": "2026-12-04T14:24:15-05:00",
+    "locations": [
+      "Hybrid",
+      "Austin, TX",
+      "London, UK",
+      "San Francisco, CA"
+    ],
+    "locations_source": [
+      "Hybrid",
+      "Austin, TX",
+      "London, UK",
+      "San Francisco, CA"
+    ],
+    "posted_date": "2026-11-24T12:15:16-05:00",
+    "remote_flag": null,
+    "team": null,
     "workplace_type": "Hybrid"
   },
   {
@@ -787,6 +1071,80 @@
     "workplace_type": "Hybrid"
   },
   {
+    "capture_date": "2026-12-07T09:01:22.512846+00:00",
+    "company": "Anthropic",
+    "department": [
+      "AI Research & Engineering"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "5239733008",
+    "job_title": "Research Scientist, Life Sciences",
+    "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5239733008",
+    "last_updated_date": "2026-12-01T13:29:50-05:00",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "locations_source": [
+      "San Francisco, CA"
+    ],
+    "posted_date": "2026-06-02T18:08:52-04:00",
+    "remote_flag": false,
+    "team": null,
+    "workplace_type": "On-Site"
+  },
+  {
+    "capture_date": "2026-12-10T09:00:34.090015+00:00",
+    "company": "OpenAI",
+    "department": [
+      "Applied AI"
+    ],
+    "employment_type": [
+      "Full-time"
+    ],
+    "employment_type_source": "FullTime",
+    "first_seen_date": "2026-12-01",
+    "job_id": "9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
+    "job_title": "Software Engineer, Businesses on ChatGPT",
+    "job_url": "https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
+    "last_updated_date": null,
+    "locations": [
+      "San Francisco"
+    ],
+    "locations_source": [
+      "San Francisco"
+    ],
+    "posted_date": "2026-11-30T17:59:02.376+00:00",
+    "remote_flag": true,
+    "team": "Applied AI Engineering",
+    "workplace_type": "Hybrid"
+  },
+  {
+    "capture_date": "2026-12-09T09:00:36.916668+00:00",
+    "company": "Databricks",
+    "department": [
+      "Enterprise Sales"
+    ],
+    "employment_type": null,
+    "employment_type_source": null,
+    "first_seen_date": "2026-11-19",
+    "job_id": "8844022002",
+    "job_title": "Enterprise Account Executive - China",
+    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8844022002",
+    "last_updated_date": "2026-12-04T04:21:30-05:00",
+    "locations": [
+      "Remote - China"
+    ],
+    "locations_source": [
+      "Remote - China"
+    ],
+    "posted_date": "2026-09-25T02:45:26-04:00",
+    "remote_flag": true,
+    "team": null,
+    "workplace_type": "Remote"
+  },
+  {
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "OpenAI",
     "department": [
@@ -915,369 +1273,5 @@
     "remote_flag": null,
     "team": "Post-training",
     "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-22T09:00:33.033946+00:00",
-    "company": "OpenAI",
-    "department": [
-      "Go To Market"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "654f8dde-2ccb-4349-aeb7-40f454f28cce",
-    "job_title": "User Education Lead",
-    "job_url": "https://jobs.ashbyhq.com/openai/654f8dde-2ccb-4349-aeb7-40f454f28cce",
-    "last_updated_date": null,
-    "locations": [
-      "San Francisco",
-      "New York City"
-    ],
-    "locations_source": [
-      "San Francisco",
-      "New York City"
-    ],
-    "posted_date": "2026-11-05T20:29:23.673+00:00",
-    "remote_flag": true,
-    "team": "Technical Success",
-    "workplace_type": "Hybrid"
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Brex",
-    "department": [
-      "Engineering"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8618076002",
-    "job_title": "Staff Software Engineer, Banking",
-    "job_url": "https://www.brex.com/careers/8618076002?gh_jid=8618076002",
-    "last_updated_date": "2026-07-22T13:26:02-04:00",
-    "locations": [
-      "Seattle, Washington, United States"
-    ],
-    "locations_source": [
-      "Seattle, Washington, United States"
-    ],
-    "posted_date": "2026-07-02T12:35:20-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-25T09:00:33.410506+00:00",
-    "company": "Datadog",
-    "department": [
-      "Enterprise Sales Engineering"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "Full time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "8284998",
-    "job_title": "Regional Manager, Sales Engineering - AI Accounts",
-    "job_url": "https://careers.datadoghq.com/detail/8284998/?gh_jid=8284998",
-    "last_updated_date": "2026-11-05T12:12:56-05:00",
-    "locations": [
-      "California, USA, Remote"
-    ],
-    "locations_source": [
-      "California, USA, Remote"
-    ],
-    "posted_date": "2026-10-22T12:30:56-04:00",
-    "remote_flag": true,
-    "team": null,
-    "workplace_type": "Remote"
-  },
-  {
-    "capture_date": "2026-11-22T09:00:33.033946+00:00",
-    "company": "Cloudflare",
-    "department": [
-      "Mid Market"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8203740",
-    "job_title": "Senior Territory Account Executive, Central Eastern Europe - Digital Natives",
-    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8203740?gh_jid=8203740",
-    "last_updated_date": "2026-11-10T08:28:40-05:00",
-    "locations": [
-      "Hybrid",
-      "Amsterdam, Netherlands",
-      "London, UK"
-    ],
-    "locations_source": [
-      "Hybrid",
-      "Amsterdam, Netherlands",
-      "London, UK"
-    ],
-    "posted_date": "2026-11-10T08:28:40-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": "Hybrid"
-  },
-  {
-    "capture_date": "2026-12-01T09:05:02.384100+00:00",
-    "company": "Plaid",
-    "department": [
-      "All Departments"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "deb08e02-522a-4b2f-8ed1-5dc5d61ef7bd",
-    "job_title": "Strategic Partnerships - Credit | Capital Markets",
-    "job_url": "https://jobs.ashbyhq.com/plaid/deb08e02-522a-4b2f-8ed1-5dc5d61ef7bd",
-    "last_updated_date": null,
-    "locations": [
-      "New York City Office"
-    ],
-    "locations_source": [
-      "New York City Office"
-    ],
-    "posted_date": "2026-03-30T22:18:21.945+00:00",
-    "remote_flag": true,
-    "team": "Partnerships",
-    "workplace_type": "Hybrid"
-  },
-  {
-    "capture_date": "2026-11-23T09:10:07.650156+00:00",
-    "company": "Databricks",
-    "department": [
-      "Field Engineering - Other"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8885039002",
-    "job_title": "Solutions Architect - Banking and Capital Markets (FINS)",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002",
-    "last_updated_date": "2026-11-19T16:47:39-05:00",
-    "locations": [
-      "New Jersey",
-      "New York City, New York",
-      "Remote - New York"
-    ],
-    "locations_source": [
-      "New Jersey; New York City, New York; Remote - New York"
-    ],
-    "posted_date": "2026-11-10T16:48:11-05:00",
-    "remote_flag": true,
-    "team": null,
-    "workplace_type": "Remote"
-  },
-  {
-    "capture_date": "2026-11-29T09:01:23.577043+00:00",
-    "company": "Airbnb",
-    "department": [
-      "Sales"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8365363",
-    "job_title": "Account Executive (Hotels)",
-    "job_url": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
-    "last_updated_date": "2026-11-11T07:32:56-05:00",
-    "locations": [
-      "Barcelona, Spain"
-    ],
-    "locations_source": [
-      "Barcelona, Spain"
-    ],
-    "posted_date": "2026-11-10T04:49:33-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": "Hybrid"
-  },
-  {
-    "capture_date": "2026-12-02T09:00:14.556158+00:00",
-    "company": "Cloudflare",
-    "department": [
-      "Solution Engineering"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8357683",
-    "job_title": "Senior Customer Engineer, Majors - NE",
-    "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683",
-    "last_updated_date": "2026-11-10T11:22:19-05:00",
-    "locations": [
-      "Hybrid",
-      "New York, NY"
-    ],
-    "locations_source": [
-      "Hybrid",
-      "New York, NY"
-    ],
-    "posted_date": "2026-11-10T11:22:19-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": "Hybrid"
-  },
-  {
-    "capture_date": "2026-11-26T09:01:12.984166+00:00",
-    "company": "Databricks",
-    "department": [
-      "Field Engineering - FE Direct Regulated"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8933544002",
-    "job_title": "Applied AI Architect",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
-    "last_updated_date": "2026-11-19T16:47:39-05:00",
-    "locations": [
-      "United States"
-    ],
-    "locations_source": [
-      "United States"
-    ],
-    "posted_date": "2026-11-06T12:57:55-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-25T09:00:33.410506+00:00",
-    "company": "Mistral",
-    "department": [
-      "Business"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "8af37aff-c88b-46aa-a84b-68f1b80436ab",
-    "job_title": "Partner Manager Lead – NVIDIA",
-    "job_url": "https://jobs.ashbyhq.com/mistral.ai/8af37aff-c88b-46aa-a84b-68f1b80436ab",
-    "last_updated_date": null,
-    "locations": [
-      "Palo Alto"
-    ],
-    "locations_source": [
-      "Palo Alto"
-    ],
-    "posted_date": "2026-11-02T18:23:07.129+00:00",
-    "remote_flag": null,
-    "team": "Partner Operations",
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-12-04T09:00:52.982733+00:00",
-    "company": "Brex",
-    "department": [
-      "Sales"
-    ],
-    "employment_type": null,
-    "employment_type_source": null,
-    "first_seen_date": "2026-11-19",
-    "job_id": "8928812002",
-    "job_title": "Senior Director, Client Sales ",
-    "job_url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-    "last_updated_date": "2026-12-01T11:18:04-05:00",
-    "locations": [
-      "New York, New York, United States"
-    ],
-    "locations_source": [
-      "New York, New York, United States"
-    ],
-    "posted_date": "2026-11-03T12:33:15-05:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-25T09:00:33.410506+00:00",
-    "company": "Datadog",
-    "department": [
-      "Enterprise Sales"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "Full time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "7338800",
-    "job_title": "Strategic Account Executive (Saudi Arabia)",
-    "job_url": "https://careers.datadoghq.com/detail/7338800/?gh_jid=7338800",
-    "last_updated_date": "2026-11-05T12:12:56-05:00",
-    "locations": [
-      "Riyadh, Saudi Arabia"
-    ],
-    "locations_source": [
-      "Riyadh, Saudi Arabia"
-    ],
-    "posted_date": "2026-04-14T08:07:12-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-11-24T09:00:37.017012+00:00",
-    "company": "Scale AI",
-    "department": [
-      "Public Sector Engineering"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "full-time",
-    "first_seen_date": "2026-11-19",
-    "job_id": "4732798005",
-    "job_title": "Senior Machine Learning Engineer, Public Sector",
-    "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4732798005",
-    "last_updated_date": "2026-11-18T19:40:55-05:00",
-    "locations": [
-      "Denver, CO",
-      "Honolulu, HI",
-      "Washington, DC"
-    ],
-    "locations_source": [
-      "Denver, CO; Honolulu, HI; Washington, DC"
-    ],
-    "posted_date": "2026-09-10T13:36:42-04:00",
-    "remote_flag": null,
-    "team": null,
-    "workplace_type": null
-  },
-  {
-    "capture_date": "2026-12-03T09:00:46.276386+00:00",
-    "company": "OpenAI",
-    "department": [
-      "Go To Market"
-    ],
-    "employment_type": [
-      "Full-time"
-    ],
-    "employment_type_source": "FullTime",
-    "first_seen_date": "2026-11-19",
-    "job_id": "0cf4a8f4-a57a-494b-aad8-4df8ac096939",
-    "job_title": "Business Development Manager, Product Partnerships",
-    "job_url": "https://jobs.ashbyhq.com/openai/0cf4a8f4-a57a-494b-aad8-4df8ac096939",
-    "last_updated_date": null,
-    "locations": [
-      "Munich, Germany",
-      "London, UK"
-    ],
-    "locations_source": [
-      "Munich, Germany",
-      "London, UK"
-    ],
-    "posted_date": "2026-11-06T12:21:16.115+00:00",
-    "remote_flag": true,
-    "team": "Partnerships",
-    "workplace_type": "Hybrid"
   }
 ]

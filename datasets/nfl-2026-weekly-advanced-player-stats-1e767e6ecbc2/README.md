@@ -8,7 +8,7 @@ NFL 2026 regular\-season player stats, including passing, rushing and receiving 
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-01T10:01:13.010562Z
+- Last published: 2026-12-08T10:01:24.820725Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## NFL 2026 Advanced Player Stats History / player\_stats
 
-1,687 total rows · 50 sampled · Output revision 3
-Published: 2026-12-01T10:01:13.010562Z · Producing pipeline version: 1
+2,265 total rows · 50 sampled · Output revision 4
+Published: 2026-12-08T10:01:24.820725Z · Producing pipeline version: 1
 
 [CSV sample](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/sample.csv) · [JSON sample](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/sample.json) · [Schema](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-01T10:01:13.010562Z · Producing pipeline version: 1
 | 2026\-12\-01T10:01:05\.544008\+00:00:00\-0041547 | 2026\-12\-01 | 2026\-12\-01T10:01:05\.544008\+00:00 | 2026 | REG | 00\-0041547 | KC Concepcion | CLE |
 | 2026\-11\-24T10:00:26\.731522\+00:00:00\-0040583 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.731522\+00:00 | 2026 | REG | 00\-0040583 | Woody Marks | HOU |
 | 2026\-11\-24T10:00:26\.731522\+00:00:00\-0034351 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.731522\+00:00 | 2026 | REG | 00\-0034351 | Dallas Goedert | PHI |
+| 2026\-12\-08T10:01:10\.108769\+00:00:00\-0036550 | 2026\-12\-08 | 2026\-12\-08T10:01:10\.108769\+00:00 | 2026 | REG | 00\-0036550 | Rashod Bateman | BAL |
 | 2026\-12\-01T10:01:05\.544008\+00:00:00\-0033873 | 2026\-12\-01 | 2026\-12\-01T10:01:05\.544008\+00:00 | 2026 | REG | 00\-0033873 | Patrick Mahomes | KC |
-| 2026\-11\-23T10:23:04\.344758\+00:00:00\-0028986 | 2026\-11\-23 | 2026\-11\-23T10:23:04\.344758\+00:00 | 2026 | REG | 00\-0028986 | Case Keenum | CHI |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Cities",
+    "type": "text"
+  },
+  {
+    "name": "Classification source links",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Coverage status",
+    "type": "text"
+  },
+  {
+    "name": "Direct-employer rank",
+    "type": "integer"
+  },
+  {
+    "name": "Earliest posted date",
+    "type": "text"
+  },
+  {
+    "name": "Employer",
+    "type": "text"
+  },
+  {
+    "name": "Employer aliases",
+    "type": "text"
+  },
+  {
+    "name": "Employer classification explanation",
+    "type": "text"
+  },
+  {
+    "name": "Employer classification quotes",
+    "type": "text"
+  },
+  {
+    "name": "Employer identity status",
+    "type": "text"
+  },
+  {
+    "name": "Employer reference",
+    "type": "text"
+  },
+  {
+    "name": "Employer type",
+    "type": "text"
+  },
+  {
+    "name": "Example posting link",
+    "type": "text"
+  },
+  {
+    "name": "First seen",
+    "type": "text"
+  },
+  {
+    "name": "Identity basis",
+    "type": "text"
+  },
+  {
+    "name": "Job postings",
+    "type": "integer"
+  },
+  {
+    "name": "Last seen",
+    "type": "text"
+  },
+  {
+    "name": "Latest posted date",
+    "type": "text"
+  },
+  {
+    "name": "Pay stated postings",
+    "type": "integer"
+  },
+  {
+    "name": "Possible duplicate postings",
+    "type": "integer"
+  },
+  {
+    "name": "Possible same name entities",
+    "type": "integer"
+  },
+  {
+    "name": "Rank within country",
+    "type": "integer"
+  },
+  {
+    "name": "Source employer ids",
+    "type": "text"
+  },
+  {
+    "name": "Sources",
+    "type": "text"
+  },
+  {
+    "name": "Staffing agency",
+    "type": "boolean"
+  },
+  {
+    "name": "Top role families",
+    "type": "text"
+  }
+]

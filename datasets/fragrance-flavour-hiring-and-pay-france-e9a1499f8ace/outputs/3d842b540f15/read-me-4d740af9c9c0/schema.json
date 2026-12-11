@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Explanation",
+    "type": "text"
+  },
+  {
+    "name": "Topic",
+    "type": "text"
+  }
+]

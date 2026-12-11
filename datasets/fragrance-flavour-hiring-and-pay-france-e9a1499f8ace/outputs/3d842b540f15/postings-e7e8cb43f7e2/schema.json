@@ -1,0 +1,298 @@
+[
+  {
+    "name": "Benchmark role",
+    "type": "text"
+  },
+  {
+    "name": "City",
+    "type": "text"
+  },
+  {
+    "name": "Classification source links",
+    "type": "text"
+  },
+  {
+    "name": "Company description",
+    "type": "text"
+  },
+  {
+    "name": "Company name normalized",
+    "type": "text"
+  },
+  {
+    "name": "Contract type",
+    "type": "text"
+  },
+  {
+    "name": "Contract type as stated",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Currency units per USD",
+    "type": "double precision"
+  },
+  {
+    "name": "Date basis",
+    "type": "text"
+  },
+  {
+    "name": "Employer",
+    "type": "text"
+  },
+  {
+    "name": "Employer classification explanation",
+    "type": "text"
+  },
+  {
+    "name": "Employer classification quotes",
+    "type": "text"
+  },
+  {
+    "name": "Employer identity basis",
+    "type": "text"
+  },
+  {
+    "name": "Employer identity status",
+    "type": "text"
+  },
+  {
+    "name": "Employer industry",
+    "type": "text"
+  },
+  {
+    "name": "Employer profile link",
+    "type": "text"
+  },
+  {
+    "name": "Employer reference",
+    "type": "text"
+  },
+  {
+    "name": "Employer type",
+    "type": "text"
+  },
+  {
+    "name": "Employer website link",
+    "type": "text"
+  },
+  {
+    "name": "Exchange-rate date",
+    "type": "text"
+  },
+  {
+    "name": "Exchange-rate source link",
+    "type": "text"
+  },
+  {
+    "name": "First seen",
+    "type": "text"
+  },
+  {
+    "name": "Gross or net",
+    "type": "text"
+  },
+  {
+    "name": "Hours evidence",
+    "type": "text"
+  },
+  {
+    "name": "Job description",
+    "type": "text"
+  },
+  {
+    "name": "Job title",
+    "type": "text"
+  },
+  {
+    "name": "Last seen",
+    "type": "text"
+  },
+  {
+    "name": "Local currency",
+    "type": "text"
+  },
+  {
+    "name": "Local fx date",
+    "type": "text"
+  },
+  {
+    "name": "Local fx rate",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly maximum (USD)",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly maximum (local)",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly minimum (USD)",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly minimum (local)",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly pay max",
+    "type": "double precision"
+  },
+  {
+    "name": "Monthly pay min",
+    "type": "double precision"
+  },
+  {
+    "name": "Normalization note",
+    "type": "text"
+  },
+  {
+    "name": "Paid hours per week",
+    "type": "text"
+  },
+  {
+    "name": "Pay approximate",
+    "type": "boolean"
+  },
+  {
+    "name": "Pay component",
+    "type": "text"
+  },
+  {
+    "name": "Pay conflict",
+    "type": "boolean"
+  },
+  {
+    "name": "Pay currency",
+    "type": "text"
+  },
+  {
+    "name": "Pay evidence link",
+    "type": "text"
+  },
+  {
+    "name": "Pay maximum",
+    "type": "double precision"
+  },
+  {
+    "name": "Pay minimum",
+    "type": "double precision"
+  },
+  {
+    "name": "Pay notes",
+    "type": "text"
+  },
+  {
+    "name": "Pay period",
+    "type": "text"
+  },
+  {
+    "name": "Pay stated",
+    "type": "boolean"
+  },
+  {
+    "name": "Possible cross board duplicate",
+    "type": "boolean"
+  },
+  {
+    "name": "Possible same name entities",
+    "type": "text"
+  },
+  {
+    "name": "Posted date",
+    "type": "text"
+  },
+  {
+    "name": "Posting ID",
+    "type": "text"
+  },
+  {
+    "name": "QA note",
+    "type": "text"
+  },
+  {
+    "name": "Quoted pay evidence",
+    "type": "text"
+  },
+  {
+    "name": "Region",
+    "type": "text"
+  },
+  {
+    "name": "Region as stated",
+    "type": "text"
+  },
+  {
+    "name": "Retrieved at",
+    "type": "text"
+  },
+  {
+    "name": "Role family",
+    "type": "text"
+  },
+  {
+    "name": "Salary",
+    "type": "text"
+  },
+  {
+    "name": "Salary currency",
+    "type": "text"
+  },
+  {
+    "name": "Search source link",
+    "type": "text"
+  },
+  {
+    "name": "Seniority",
+    "type": "text"
+  },
+  {
+    "name": "Skills",
+    "type": "jsonb"
+  },
+  {
+    "name": "Source",
+    "type": "text"
+  },
+  {
+    "name": "Source employer reference",
+    "type": "text"
+  },
+  {
+    "name": "Source hiring organization",
+    "type": "text"
+  },
+  {
+    "name": "Source link",
+    "type": "text"
+  },
+  {
+    "name": "Source observations",
+    "type": "jsonb"
+  },
+  {
+    "name": "Source posting reference",
+    "type": "text"
+  },
+  {
+    "name": "Staffing agency",
+    "type": "boolean"
+  },
+  {
+    "name": "Valid through",
+    "type": "text"
+  },
+  {
+    "name": "Work arrangement",
+    "type": "text"
+  },
+  {
+    "name": "Work arrangement as stated",
+    "type": "text"
+  }
+]

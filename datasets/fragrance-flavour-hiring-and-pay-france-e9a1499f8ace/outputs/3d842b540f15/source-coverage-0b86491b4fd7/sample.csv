@@ -1,0 +1,51 @@
+Country,Detail checks,Discovered listings,Employer,Note,Observed at,Pay stated postings,Primary postings,Records,Source,Source link,Stage,Status
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179873889W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179836832W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179853101W,detail,Excluded
+France,,,Symrise,The initial route did not render APEC search results; trying the alternate public search URL.,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi?q=Symrise&page=0,search,Unverified
+France,,,Givaudan,,2026-12-10T05:46:00.206723+00:00,,,1,Indeed France,https://fr.indeed.com/viewjob?jk=2ac43ec2129e135b,detail,Verified posting
+France,,,Robertet,,2026-12-10T05:46:00.206723+00:00,,,1,Robertet careers,https://www.robertet.com/carrieres/nos-offres-demplois/page/3/?country=france,detail,Verified posting
+France,,,Symrise,Traversed public page; source totals can include non-target employers.,2026-12-10T05:46:00.206723+00:00,,,16,Indeed France,https://fr.indeed.com/jobs?q=Symrise&l=France,search,Page read
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179814368W,detail,Excluded
+France,,,dsm-firmenich,Job detail did not render.,2026-12-10T05:46:00.206723+00:00,,,,dsm-firmenich careers,https://jobs.dsm-firmenich.com/careers/job/562949978952130?domain=dsm.com,detail,Failed
+France,,,Mane,APEC did not render the individual vacancy.,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179922184W,detail,Failed
+France,,,Mane,Could not verify the expected source content,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179929707W,detail,Failed
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179803554W,detail,Excluded
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,10,Mane careers,https://hrs.emea.mane.com/offre-de-emploi/liste-offres.aspx?mode=list&LCID=1036,search,Page read
+France,,,Givaudan,,2026-12-10T05:46:00.206723+00:00,,,1,Givaudan careers,https://careers.givaudan.com/global/fr/job/GIVGIVGB118679EXTERNALFRGLOBAL,detail,Verified posting
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,1,Mane careers,https://hrs.emea.mane.com/offre-de-emploi/emploi-agent-d-entrepot-h-f_1922.aspx,detail,Verified posting
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179790044W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179938415W,detail,Excluded
+France,,,dsm-firmenich,HTTP 404; Could not establish an active individual posting.,2026-12-10T05:46:00.206723+00:00,,,,France Travail,https://candidat.francetravail.fr/offres/recherche/detail/212VLZX,detail,Unverified
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179902132W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179914803W,detail,Excluded
+France,,,Givaudan,France index total: 52,2026-12-10T05:46:00.206723+00:00,,,2,Givaudan careers,https://careers.givaudan.com/global/fr/jobs-in-france?from=50&s=1,search,Page read
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179928712W,detail,Excluded
+France,,,Mane,Traversed public page; source totals can include non-target employers.,2026-12-10T05:46:00.206723+00:00,,,20,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi?q=Mane&page=0,search,Page read
+France,1,1,Takasago,Page read: 1; Ranked discovery only: 1; Unverified: 1; Records count verified distinct postings observed on this source; Primary postings count retained lead sources.,2026-12-10T05:46:00.206723+00:00,,,,France Travail,https://candidat.francetravail.fr/offres/recherche?motsCles=Takasago,source total,Partial
+France,,,Givaudan,,2026-12-10T05:46:00.206723+00:00,,,1,Givaudan careers,https://careers.givaudan.com/global/fr/job/GIVGIVGB120357EXTERNALFRGLOBAL,detail,Verified posting
+France,,,Mane,Could not establish an active individual posting.,2026-12-10T05:46:00.206723+00:00,,,,France Travail,https://candidat.francetravail.fr/offres/recherche/detail/216NGXR,detail,Unverified
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179844187W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179870490W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179788187W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179867124W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179825729W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179962581W,detail,Excluded
+France,,,Givaudan,,2026-12-10T05:46:00.206723+00:00,,,1,Givaudan careers,https://careers.givaudan.com/global/fr/job/GIVGIVGB120705EXTERNALFRGLOBAL,detail,Verified posting
+France,0,0,Symrise,Functional cookies selected: 1; Partial: 1; Ranked discovery only: 1; Records count verified distinct postings observed on this source; Primary postings count retained lead sources.,2026-12-10T05:46:00.206723+00:00,,,,Symrise careers,https://www.symrise.com/careers/career-opportunities/,source total,Partial
+France,,,IFF,Workday France facet: 11; filtered total: 11; offset: 0,2026-12-10T05:46:00.206723+00:00,,,11,IFF careers,https://iff.wd5.myworkdayjobs.com/IFF_Careers,search,Page read
+France,,,Mane,Could not verify the expected source content,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179835666W,detail,Failed
+France,,,Robertet,Search index leads are not counted as current unless verified on the live posting.,2026-12-10T05:46:00.206723+00:00,,,0,Indeed France,https://fr.indeed.com/jobs?q=Robertet&l=France,secondary discovery,Ranked discovery only
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179958518W,detail,Excluded
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,1,Mane careers,https://hrs.emea.mane.com/offre-de-emploi/emploi-qualiticien-ne-hygiene-capsules-h-f_1522.aspx,detail,Verified posting
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179850497W,detail,Excluded
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179823046W,detail,Excluded
+France,,,Mane,APEC did not render the individual vacancy.,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179786689W,detail,Failed
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,1,Indeed France,https://fr.indeed.com/viewjob?jk=0b942905b03113e8,detail,Verified posting
+France,,,Mane,APEC did not render the individual vacancy.,2026-12-10T05:46:00.206723+00:00,,,,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179649468W,detail,Failed
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,1,Indeed France,https://fr.indeed.com/viewjob?jk=16dcbfe3e863fda8,detail,Verified posting
+France,,,Mane,Could not establish an active individual posting.,2026-12-10T05:46:00.206723+00:00,,,,France Travail,https://candidat.francetravail.fr/offres/recherche/detail/214DYLC,detail,Unverified
+France,,,Mane,APEC lists a different hiring organization.,2026-12-10T05:46:00.206723+00:00,,,0,APEC,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179786367W,detail,Excluded
+France,,,Mane,,2026-12-10T05:46:00.206723+00:00,,,1,Mane careers,https://hrs.emea.mane.com/offre-de-emploi/emploi-gestionnaire-client-h-f_1975.aspx,detail,Verified posting
+France,,,Symrise,,2026-12-10T05:46:00.206723+00:00,,,1,Indeed France,https://fr.indeed.com/viewjob?jk=80f6ee1f6259a626,detail,Verified posting
+France,,,Givaudan,,2026-12-10T05:46:00.206723+00:00,,,1,Givaudan careers,https://careers.givaudan.com/global/fr/job/GIVGIVGB120485EXTERNALFRGLOBAL,detail,Verified posting

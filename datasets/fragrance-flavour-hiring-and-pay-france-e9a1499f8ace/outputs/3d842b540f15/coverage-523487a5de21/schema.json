@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Agency employer share",
+    "type": "text"
+  },
+  {
+    "name": "Agency employers",
+    "type": "text"
+  },
+  {
+    "name": "Agency posting share",
+    "type": "text"
+  },
+  {
+    "name": "Blocked pages",
+    "type": "integer"
+  },
+  {
+    "name": "Bpo employers",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Coverage note",
+    "type": "text"
+  },
+  {
+    "name": "Coverage status",
+    "type": "text"
+  },
+  {
+    "name": "Deadline skips",
+    "type": "text"
+  },
+  {
+    "name": "Direct employers",
+    "type": "integer"
+  },
+  {
+    "name": "Discovered postings",
+    "type": "integer"
+  },
+  {
+    "name": "Error pages",
+    "type": "integer"
+  },
+  {
+    "name": "Identified employers",
+    "type": "integer"
+  },
+  {
+    "name": "Job postings",
+    "type": "integer"
+  },
+  {
+    "name": "Outside date window",
+    "type": "integer"
+  },
+  {
+    "name": "Pay stated postings",
+    "type": "integer"
+  },
+  {
+    "name": "Possible duplicate postings",
+    "type": "integer"
+  },
+  {
+    "name": "Possible same name entities",
+    "type": "text"
+  },
+  {
+    "name": "Searches attempted",
+    "type": "integer"
+  },
+  {
+    "name": "Searches planned",
+    "type": "integer"
+  },
+  {
+    "name": "Searches read",
+    "type": "integer"
+  },
+  {
+    "name": "Selected postings",
+    "type": "integer"
+  },
+  {
+    "name": "Share of postings stating pay",
+    "type": "double precision"
+  },
+  {
+    "name": "Unknown employers",
+    "type": "text"
+  },
+  {
+    "name": "Unresolved advertisers",
+    "type": "text"
+  },
+  {
+    "name": "Window end",
+    "type": "text"
+  },
+  {
+    "name": "Window start",
+    "type": "text"
+  }
+]

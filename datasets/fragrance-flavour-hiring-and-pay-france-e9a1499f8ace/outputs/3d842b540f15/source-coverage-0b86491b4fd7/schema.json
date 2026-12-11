@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Detail checks",
+    "type": "integer"
+  },
+  {
+    "name": "Discovered listings",
+    "type": "integer"
+  },
+  {
+    "name": "Employer",
+    "type": "text"
+  },
+  {
+    "name": "Note",
+    "type": "text"
+  },
+  {
+    "name": "Observed at",
+    "type": "text"
+  },
+  {
+    "name": "Pay stated postings",
+    "type": "integer"
+  },
+  {
+    "name": "Primary postings",
+    "type": "integer"
+  },
+  {
+    "name": "Records",
+    "type": "integer"
+  },
+  {
+    "name": "Source",
+    "type": "text"
+  },
+  {
+    "name": "Source link",
+    "type": "text"
+  },
+  {
+    "name": "Stage",
+    "type": "text"
+  },
+  {
+    "name": "Status",
+    "type": "text"
+  }
+]

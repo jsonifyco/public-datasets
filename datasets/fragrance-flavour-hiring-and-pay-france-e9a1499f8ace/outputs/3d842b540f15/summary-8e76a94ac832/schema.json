@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Confidence",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Currency units per USD",
+    "type": "double precision"
+  },
+  {
+    "name": "Exact-pay data points",
+    "type": "integer"
+  },
+  {
+    "name": "Exchange-rate date",
+    "type": "text"
+  },
+  {
+    "name": "Exchange-rate source link",
+    "type": "text"
+  },
+  {
+    "name": "Highest stated monthly pay (USD)",
+    "type": "double precision"
+  },
+  {
+    "name": "Highest stated monthly pay (local)",
+    "type": "double precision"
+  },
+  {
+    "name": "Local currency",
+    "type": "text"
+  },
+  {
+    "name": "Lowest stated monthly pay (USD)",
+    "type": "double precision"
+  },
+  {
+    "name": "Lowest stated monthly pay (local)",
+    "type": "double precision"
+  },
+  {
+    "name": "Median monthly pay (USD)",
+    "type": "text"
+  },
+  {
+    "name": "Median monthly pay (local)",
+    "type": "text"
+  },
+  {
+    "name": "Mixed-basis median (USD)",
+    "type": "text"
+  },
+  {
+    "name": "Mixed-basis median (local)",
+    "type": "text"
+  },
+  {
+    "name": "Pay tax bases in median",
+    "type": "text"
+  },
+  {
+    "name": "Points in headline median",
+    "type": "integer"
+  },
+  {
+    "name": "Postings with pay",
+    "type": "integer"
+  },
+  {
+    "name": "QA note",
+    "type": "text"
+  },
+  {
+    "name": "Range only postings",
+    "type": "integer"
+  },
+  {
+    "name": "Role",
+    "type": "text"
+  }
+]

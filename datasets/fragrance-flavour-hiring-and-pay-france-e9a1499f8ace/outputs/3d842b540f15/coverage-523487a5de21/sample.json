@@ -1,0 +1,31 @@
+[
+  {
+    "Agency employer share": null,
+    "Agency employers": null,
+    "Agency posting share": null,
+    "Blocked pages": 6,
+    "Bpo employers": null,
+    "Country": "France",
+    "Coverage note": "Public vacancies verified in the named scope at collection time. Some source searches are partial or failed; unresolved duplicates may remain. Counts are advertisements and do not measure hiring or the entire market.",
+    "Coverage status": "partial_search_snapshot",
+    "Deadline skips": null,
+    "Direct employers": 6,
+    "Discovered postings": 878,
+    "Error pages": 169,
+    "Identified employers": 6,
+    "Job postings": 223,
+    "Outside date window": 0,
+    "Pay stated postings": 4,
+    "Possible duplicate postings": 85,
+    "Possible same name entities": null,
+    "Searches attempted": 35,
+    "Searches planned": 35,
+    "Searches read": 20,
+    "Selected postings": 878,
+    "Share of postings stating pay": 0.017937219730941704,
+    "Unknown employers": null,
+    "Unresolved advertisers": null,
+    "Window end": "2026-12-10",
+    "Window start": "2026-12-10"
+  }
+]

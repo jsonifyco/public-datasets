@@ -7,8 +7,8 @@ K\-beauty product price observations from public product pages on Olive Young Gl
 [Get the full dataset for free](https://www.jsonify.com/datasets/k-beauty-daily-price-tracker-05b714f9dbe0?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 4
-- Last published: 2026-12-04T09:11:23.932437Z
+- Active pipeline version: 5
+- Last published: 2026-12-10T09:10:49.299930Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## K\-beauty Daily Price History / prices
 
-399 total rows · 50 sampled · Output revision 17
-Published: 2026-12-04T09:11:23.932437Z · Producing pipeline version: 4
+635 total rows · 50 sampled · Output revision 23
+Published: 2026-12-10T09:10:49.299930Z · Producing pipeline version: 5
 
 [CSV sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.json) · [Schema](outputs/36aefab1c219/prices-fe81f9390ffe/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-04T09:11:23.932437Z · Producing pipeline version: 4
 | 33 | Torriden | 2026\-12\-02 | 2026\-12\-02T09:07:59\+00:00 | USD | 18\.62 | True | 28 |
 | 14 | COSRX | 2026\-11\-22 | 2026\-11\-22T09:02:28\+00:00 | USD | 18\.8 | True | 22 |
 | None | Torriden | 2026\-12\-02 | 2026\-12\-02T09:07:44\+00:00 | USD | 21\.6 | True | 27 |
-| 30 | Beauty of Joseon | 2026\-11\-22 | 2026\-11\-22T09:01:59\+00:00 | USD | 12\.6 | True | 18 |
-| None | Skin1004 | 2026\-11\-30 | 2026\-11\-30T09:15:21\+00:00 | USD | 15 | True | 22 |
+| None | COSRX | 2026\-12\-07 | 2026\-12\-07T09:04:04\+00:00 | USD | 22 | True | None |
+| None | Torriden | 2026\-12\-06 | 2026\-12\-06T09:04:41\+00:00 | USD | 20\.38 | None | 24 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -80,10 +80,15 @@ flowchart LR
 - 2026-11-21T20:35:45.876798Z: v2: Excluded first\-order coupon banners from advertised product discounts\.
 - 2026-11-21T21:10:23.903213Z: v3: Replaced Round Lab Dokdo toner in future captures with Birch Juice sunscreen and added exact UTC capture times\. Existing history is retained\.
 - 2026-11-29T19:12:19.342069Z: v4: Track all thirteen products, including renewed DIVE\-IN and Dokdo, restore retailer coverage and refuse silent whole\-store loss\.
+- 2026-12-08T09:25:10.909590Z: v5: Restored the Stylevana lookup using the retailer’s exact US storefront pages while preserving prices for sold\-out items\.
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-08T09:08:56.039063Z: no change
+- 2026-12-08T09:09:52.525638Z: repaired
+- 2026-12-08T09:19:11.166608Z: no change
+- 2026-12-08T09:25:17.675532Z: repaired
+- 2026-12-08T09:32:13.579825Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/k-beauty-daily-price-tracker-05b714f9dbe0?action=get) — CSV or JSON · Email required
 

@@ -1,0 +1,226 @@
+[
+  {
+    "name": "company_name",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "domain",
+    "type": "text"
+  },
+  {
+    "name": "hq_country",
+    "type": "text"
+  },
+  {
+    "name": "hq_city",
+    "type": "text"
+  },
+  {
+    "name": "year_founded",
+    "type": "integer"
+  },
+  {
+    "name": "linkedin_url",
+    "type": "text"
+  },
+  {
+    "name": "registry_id",
+    "type": "text"
+  },
+  {
+    "name": "founder_names",
+    "type": "jsonb"
+  },
+  {
+    "name": "founder_profile_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "founder_background",
+    "type": "text"
+  },
+  {
+    "name": "has_technical_founder",
+    "type": "boolean"
+  },
+  {
+    "name": "has_experienced_founder",
+    "type": "boolean"
+  },
+  {
+    "name": "headcount",
+    "type": "jsonb"
+  },
+  {
+    "name": "inferred_stage",
+    "type": "text"
+  },
+  {
+    "name": "total_raised",
+    "type": "text"
+  },
+  {
+    "name": "latest_round_type",
+    "type": "text"
+  },
+  {
+    "name": "latest_round_size",
+    "type": "text"
+  },
+  {
+    "name": "latest_round_date",
+    "type": "text"
+  },
+  {
+    "name": "known_investors",
+    "type": "jsonb"
+  },
+  {
+    "name": "is_spinout",
+    "type": "boolean"
+  },
+  {
+    "name": "parent_organisation",
+    "type": "text"
+  },
+  {
+    "name": "one_line_description",
+    "type": "text"
+  },
+  {
+    "name": "extended_description",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "target_customer",
+    "type": "text"
+  },
+  {
+    "name": "industry",
+    "type": "text"
+  },
+  {
+    "name": "tech_keywords",
+    "type": "jsonb"
+  },
+  {
+    "name": "future_of_compute_relevance",
+    "type": "text"
+  },
+  {
+    "name": "patents",
+    "type": "jsonb"
+  },
+  {
+    "name": "notable_customers",
+    "type": "jsonb"
+  },
+  {
+    "name": "arr_band",
+    "type": "text"
+  },
+  {
+    "name": "customer_count",
+    "type": "jsonb"
+  },
+  {
+    "name": "discovery_sources",
+    "type": "jsonb"
+  },
+  {
+    "name": "evidence_snippet",
+    "type": "text"
+  },
+  {
+    "name": "first_seen",
+    "type": "text"
+  },
+  {
+    "name": "last_updated",
+    "type": "text"
+  },
+  {
+    "name": "relevance_score",
+    "type": "double precision"
+  },
+  {
+    "name": "fit_status",
+    "type": "text"
+  },
+  {
+    "name": "fit_rationale",
+    "type": "text"
+  },
+  {
+    "name": "public_financing_source_passages",
+    "type": "jsonb"
+  },
+  {
+    "name": "direct_profile_lookup_status",
+    "type": "text"
+  },
+  {
+    "name": "web_financing_observations",
+    "type": "jsonb"
+  },
+  {
+    "name": "provider_financing_observations",
+    "type": "jsonb"
+  },
+  {
+    "name": "founder_assessment_names",
+    "type": "jsonb"
+  },
+  {
+    "name": "founder_provider_profiles",
+    "type": "jsonb"
+  },
+  {
+    "name": "financing_note",
+    "type": "text"
+  },
+  {
+    "name": "primary_discovery_source",
+    "type": "text"
+  },
+  {
+    "name": "founder_evidence_unknown",
+    "type": "boolean"
+  },
+  {
+    "name": "field_sources",
+    "type": "jsonb"
+  },
+  {
+    "name": "provider_fields",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_concentration_status",
+    "type": "text"
+  },
+  {
+    "name": "relevance_score_absolute",
+    "type": "integer"
+  },
+  {
+    "name": "score_basis",
+    "type": "text"
+  },
+  {
+    "name": "operating_presence_evidence",
+    "type": "text"
+  },
+  {
+    "name": "other_reported_financing",
+    "type": "jsonb"
+  }
+]

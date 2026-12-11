@@ -8,7 +8,7 @@ Marktplaats car dealer dataset with seller profiles, locations, membership tenur
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T07:02:56.393907Z
+- Last published: 2026-12-07T07:02:31.432647Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Marktplaats car dealers / sellers
 
-50 total rows · 10 sampled · Output revision 4
-Published: 2026-11-30T07:02:56.393907Z · Producing pipeline version: 2
+50 total rows · 10 sampled · Output revision 5
+Published: 2026-12-07T07:02:31.432647Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.csv) · [JSON sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.json) · [Schema](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/schema.json)
 
 | active\_listing\_count | category | collected\_at | location | member\_since | seller\_name | seller\_profile\_url | seller\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | Auto's | 2026\-11\-30T07:02:07\.344550\+00:00 | Doesburg | 4 jaar | Experience Store Doesburg | [https://www\.marktplaats\.nl/u/experience\-store\-doesburg/45728236/](<https://www.marktplaats.nl/u/experience-store-doesburg/45728236/>) | business |
-| 33 | Auto's | 2026\-11\-30T07:02:14\.508296\+00:00 | Rijswijk | 21 jaar | Korteland Auto's | [https://www\.marktplaats\.nl/u/korteland\-auto\-s/98846/](<https://www.marktplaats.nl/u/korteland-auto-s/98846/>) | business |
-| 7 | Auto's | 2026\-11\-30T07:01:56\.433132\+00:00 | Etten\-Leur | 20 jaar | Vosdonk Occasions | [https://www\.marktplaats\.nl/u/vosdonk\-occasions/4749129/](<https://www.marktplaats.nl/u/vosdonk-occasions/4749129/>) | business |
-| 7 | Auto's | 2026\-11\-30T07:01:55\.905170\+00:00 | Soesterberg | 6 jaar | AutoPalace Soesterberg | [https://www\.marktplaats\.nl/u/autopalace\-soesterberg/39935006/](<https://www.marktplaats.nl/u/autopalace-soesterberg/39935006/>) | business |
-| 26 | Auto's | 2026\-11\-30T07:02:03\.993641\+00:00 | Tull en 't Waal | 1 jaar | Van Waal Cars | [https://www\.marktplaats\.nl/u/van\-waal\-cars/56290400/](<https://www.marktplaats.nl/u/van-waal-cars/56290400/>) | business |
+| 20 | Auto's | 2026\-12\-07T07:01:34\.625087\+00:00 | Halsteren | 2 jaar | Boz Customsz B\.V\. | [https://www\.marktplaats\.nl/u/boz\-customsz\-b\-v/51795951/](<https://www.marktplaats.nl/u/boz-customsz-b-v/51795951/>) | business |
+| 25 | Auto's | 2026\-12\-07T07:01:32\.606146\+00:00 | Rhoon | 17 jaar | Bosch Car Service Palsgraaf | [https://www\.marktplaats\.nl/u/bosch\-car\-service\-palsgraaf/764764/](<https://www.marktplaats.nl/u/bosch-car-service-palsgraaf/764764/>) | business |
+| 273 | Auto's | 2026\-12\-07T07:01:25\.838046\+00:00 | Leerdam | 19 jaar | Europe\-Vans B\.V\. | [https://www\.marktplaats\.nl/u/europe\-vans\-b\-v/6615185/](<https://www.marktplaats.nl/u/europe-vans-b-v/6615185/>) | business |
+| 10 | Auto's | 2026\-12\-07T07:01:49\.264460\+00:00 | Almelo | 1 jaar | Cars of Twente | [https://www\.marktplaats\.nl/u/cars\-of\-twente/56662849/](<https://www.marktplaats.nl/u/cars-of-twente/56662849/>) | business |
+| 5 | Auto's | 2026\-12\-07T07:01:37\.409327\+00:00 | Alphen aan den Rijn | 9 jaar | Voisin &amp; Co | [https://www\.marktplaats\.nl/u/voisin\-co/26124696/](<https://www.marktplaats.nl/u/voisin-co/26124696/>) | business |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

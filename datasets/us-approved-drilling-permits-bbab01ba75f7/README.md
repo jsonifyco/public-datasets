@@ -8,7 +8,7 @@ A combined table of drilling permits published by the Texas RRC, Oklahoma OCC an
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-03T07:54:40.702992Z
+- Last published: 2026-12-08T07:05:26.387367Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US Approved Drilling Permits / permits
 
-1,835 total rows · 50 sampled · Output revision 5
-Published: 2026-12-03T07:54:40.702992Z · Producing pipeline version: 3
+1,932 total rows · 50 sampled · Output revision 6
+Published: 2026-12-08T07:05:26.387367Z · Producing pipeline version: 3
 
 [CSV sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.json) · [Schema](outputs/810b7daf8bdd/permits-f9b6938a67e1/schema.json)
 

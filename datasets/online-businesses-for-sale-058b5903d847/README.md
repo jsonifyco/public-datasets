@@ -8,7 +8,7 @@ Online businesses for sale, with listing details such as asking prices, revenue,
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-30T08:01:19.034678Z
+- Last published: 2026-12-07T08:01:07.831019Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Online businesses for sale / listings
 
-220 total rows · 50 sampled · Output revision 4
-Published: 2026-11-30T08:01:19.034678Z · Producing pipeline version: 1
+216 total rows · 50 sampled · Output revision 5
+Published: 2026-12-07T08:01:07.831019Z · Producing pipeline version: 1
 
 [CSV sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.json) · [Schema](outputs/519131a8bf0c/listings-8a836f245cd6/schema.json)
 
 | annual\_net\_profit\_usd | annual\_revenue\_usd | asking\_price\_usd | business\_type | captured\_at | displayed\_multiple | listed\_date | listing\_id |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | 7164 | 20092 | Ecommerce | 2026\-11\-30T08:01:08\.921820\+00:00 | None | None | 14960668 |
-| 368748 | 431648 | 884994 | Info Product, YouTube | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.4x annual SDE; 29x monthly SDE | 2026\-10\-30T13:00:00\.497Z | 98096 |
-| 111090 | 843750 | 299943 | Amazon FBA | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.7x annual SDE; 32x monthly SDE | 2026\-09\-28T10:00:00\.381Z | 97447 |
-| 139860 | 292417 | 405592 | eCommerce | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.9x annual SDE; 35x monthly SDE | 2026\-09\-29T13:00:00\.267Z | 97292 |
-| 931574 | 4476198 | 1863149 | Amazon FBA | 2026\-11\-30T08:01:08\.921820\+00:00 | 2\.0x annual SDE; 24x monthly SDE | 2025\-11\-27T17:00:01\.635Z | 87338 |
+| None | 432 | None | Ecommerce | 2026\-12\-07T08:00:57\.679992\+00:00 | None | None | 15061232 |
+| 46471 | 50959 | 83647 | Digital Product, Display Advertising | 2026\-12\-07T08:00:57\.679992\+00:00 | 1\.8x annual SDE; 22x monthly SDE | 2025\-05\-05T13:00:01\.036Z | 84353 |
+| 133837 | 285317 | 361361 | Agency, Service | 2026\-12\-07T08:00:57\.679992\+00:00 | 2\.7x annual SDE; 32x monthly SDE | 2026\-11\-12T11:00:00\.857Z | 97955 |
+| 3636 | 5064 | None | Newsletter | 2026\-12\-07T08:00:57\.679992\+00:00 | 3\.3x profit | None | 14519287 |
+| 33315 | 386669 | 66630 | Amazon FBA | 2026\-12\-07T08:00:57\.679992\+00:00 | 2\.0x annual SDE; 24x monthly SDE | 2025\-11\-19T17:00:20\.078Z | 88948 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

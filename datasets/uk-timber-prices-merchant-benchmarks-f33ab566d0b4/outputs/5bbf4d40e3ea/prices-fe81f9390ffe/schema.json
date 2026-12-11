@@ -17,7 +17,7 @@
   },
   {
     "name": "in_stock",
-    "type": "boolean"
+    "type": "text"
   },
   {
     "name": "length_mm",

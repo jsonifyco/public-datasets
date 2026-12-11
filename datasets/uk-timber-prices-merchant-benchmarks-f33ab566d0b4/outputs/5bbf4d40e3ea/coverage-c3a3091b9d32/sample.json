@@ -1,22 +1,6 @@
 [
   {
-    "collected_at": "2026-12-01T08:59:28.567175+00:00",
-    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
-    "merchant": "Jewson",
-    "product_url": "https://www.jewson.co.uk/p/sterlingosb-zero-osb3-2440-x-1220-x-18mm-FSBBBA18",
-    "record_type": "coverage",
-    "requested_family": "OSB3"
-  },
-  {
-    "collected_at": "2026-12-01T08:58:57.047271+00:00",
-    "coverage_note": "B&Q direct seller not confirmed; marketplace prices excluded.",
-    "merchant": "B&Q",
-    "product_url": "https://www.diy.com/departments/pack-of-15-total-15-units-premium-green-treated-slotted-corner-timber-fence-post-100mm-w-x-100mm-h-x-2400mm-l-/0701017758532_BQ.prd",
-    "record_type": "coverage",
-    "requested_family": "Fence posts"
-  },
-  {
-    "collected_at": "2026-12-01T08:59:25.014886+00:00",
+    "collected_at": "2026-12-07T06:01:43.734503+00:00",
     "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
     "merchant": "Jewson",
     "product_url": "https://www.jewson.co.uk/p/caberwood-mdf-pro-moisture-resistant-2440-x-1220-x-18mm-FMDF18MR",
@@ -24,7 +8,31 @@
     "requested_family": "MDF"
   },
   {
-    "collected_at": "2026-12-01T08:59:24.898335+00:00",
+    "collected_at": "2026-12-07T06:01:34.424979+00:00",
+    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
+    "merchant": "Jewson",
+    "product_url": "https://www.jewson.co.uk/p/hardwood-plywood-poplar-core-fsc-2440-x-1220-x-12mm-PEGF8412",
+    "record_type": "coverage",
+    "requested_family": "Hardwood-faced plywood"
+  },
+  {
+    "collected_at": "2026-12-07T06:01:36.791668+00:00",
+    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
+    "merchant": "Jewson",
+    "product_url": "https://www.jewson.co.uk/p/ultipro-hardwood-plywood-fsc-2440-x-1220-x-12mm-PHBF8412",
+    "record_type": "coverage",
+    "requested_family": "Hardwood-faced plywood"
+  },
+  {
+    "collected_at": "2026-12-07T06:09:52.189930+00:00",
+    "coverage_note": "Alternate URL for a merchant SKU already counted in prices.",
+    "merchant": "Wickes",
+    "product_url": "https://www.wickes.co.uk/Wickes-C24-Treated-Kiln-Dried-Regularised-Timber---45-x-145-x-4800mm/p/178225",
+    "record_type": "coverage",
+    "requested_family": "Treated sawn carcassing"
+  },
+  {
+    "collected_at": "2026-12-07T06:01:43.727411+00:00",
     "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
     "merchant": "Jewson",
     "product_url": "https://www.jewson.co.uk/p/essgee-sg-marine-plywood-fsc-2440-x-1220-x-12mm-PLYMBF12",
@@ -32,31 +40,15 @@
     "requested_family": "Hardwood-faced plywood"
   },
   {
-    "collected_at": "2026-12-01T09:11:49.383679+00:00",
-    "coverage_note": "No qualifying public product price verified.",
-    "merchant": "Wickes",
-    "product_url": "https://www.wickes.co.uk/Wickes-Incised-Exterior-Grade-Timber-Joist---47-x-150mm-x-2-4m/p/256400",
+    "collected_at": "2026-12-07T06:01:06.213561+00:00",
+    "coverage_note": "B&Q direct seller not confirmed; marketplace prices excluded.",
+    "merchant": "B&Q",
+    "product_url": "https://www.diy.com/departments/18mm-mdf-sheets-2440x1220mm-x-10-sheets-free-delivery/8974563211309_BQ.prd",
     "record_type": "coverage",
-    "requested_family": "Decking boards"
+    "requested_family": "MDF"
   },
   {
-    "collected_at": "2026-12-01T08:59:37.166767+00:00",
-    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
-    "merchant": "Jewson",
-    "product_url": "https://www.jewson.co.uk/p/international-timber-kiln-dried-regularised-carcassing-100-x-47mm-PAJT4710",
-    "record_type": "coverage",
-    "requested_family": "Treated carcassing 47x100"
-  },
-  {
-    "collected_at": "2026-12-01T08:59:40.821540+00:00",
-    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
-    "merchant": "Jewson",
-    "product_url": "https://www.jewson.co.uk/p/pefc-c24-regularised-joist-premium-treated-kiln-dried-47-x-100mm-PAJT4710",
-    "record_type": "coverage",
-    "requested_family": "Treated carcassing 47x100"
-  },
-  {
-    "collected_at": "2026-12-01T08:59:23.240752+00:00",
+    "collected_at": "2026-12-07T06:01:39.764900+00:00",
     "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
     "merchant": "Jewson",
     "product_url": "https://www.jewson.co.uk/p/eucalyptus-hardwood-plywood-fsc-2440-x-1220-x-12mm-PLY12FS1",
@@ -64,15 +56,23 @@
     "requested_family": "Hardwood-faced plywood"
   },
   {
-    "collected_at": "2026-12-01T08:59:05.861285+00:00",
-    "coverage_note": "B&Q direct seller not confirmed; marketplace prices excluded.",
-    "merchant": "B&Q",
-    "product_url": "https://www.diy.com/departments/47mm-x-150mm-sawn-treated-timber-c24-6-x-2-2-4m-pack-of-20/5678904001201_BQ.prd",
+    "collected_at": "2026-12-07T06:01:18.594078+00:00",
+    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
+    "merchant": "Jewson",
+    "product_url": "https://www.jewson.co.uk/p/pefc-cls-kiln-dried-c16-50-x-75-x-2400mm-untreated-act-size-38-x-63-PCL5075A",
+    "record_type": "coverage",
+    "requested_family": "CLS studwork"
+  },
+  {
+    "collected_at": "2026-12-07T06:02:12.956406+00:00",
+    "coverage_note": "Jewson asks for a location to show local prices; no logged-out price verified without a location.",
+    "merchant": "Jewson",
+    "product_url": "https://www.jewson.co.uk/p/pefc-premium-c24-treated-kiln-dried-regularised-carcassing-150-x-47mm-PAJT4715",
     "record_type": "coverage",
     "requested_family": "Treated carcassing 47x150"
   },
   {
-    "collected_at": "2026-12-01T08:59:01.849796+00:00",
+    "collected_at": "2026-12-07T06:01:10.271025+00:00",
     "coverage_note": "B&Q direct seller not confirmed; marketplace prices excluded.",
     "merchant": "B&Q",
     "product_url": "https://www.diy.com/departments/4x3-inch-planed-timber-l-1500mm-w-69-h-94mm-pack-of-2/5060950719068_BQ.prd",

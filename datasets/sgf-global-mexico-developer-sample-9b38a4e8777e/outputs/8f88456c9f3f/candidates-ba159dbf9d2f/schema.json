@@ -1,0 +1,54 @@
+[
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "contact_route",
+    "type": "text"
+  },
+  {
+    "name": "contactability",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "display_name",
+    "type": "text"
+  },
+  {
+    "name": "english_level",
+    "type": "text"
+  },
+  {
+    "name": "headline",
+    "type": "text"
+  },
+  {
+    "name": "last_active",
+    "type": "text"
+  },
+  {
+    "name": "profile_url",
+    "type": "text"
+  },
+  {
+    "name": "rate_or_availability",
+    "type": "text"
+  },
+  {
+    "name": "skills",
+    "type": "jsonb"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "years_experience",
+    "type": "text"
+  }
+]

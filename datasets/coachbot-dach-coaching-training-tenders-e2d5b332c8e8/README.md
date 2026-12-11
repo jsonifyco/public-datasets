@@ -8,7 +8,7 @@ Public coaching, leadership development, training and e\-learning tender notices
 
 - Refresh: daily
 - Active pipeline version: 7
-- Last published: 2026-12-10T08:01:41.362486Z
+- Last published: 2026-12-11T08:03:55.293672Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Coachbot \| DACH Coaching &amp; Training Tenders / Tenders
 
-319 total rows · 50 sampled · Output revision 10
-Published: 2026-12-10T08:01:41.362486Z · Producing pipeline version: 7
+318 total rows · 50 sampled · Output revision 11
+Published: 2026-12-11T08:03:55.293672Z · Producing pipeline version: 7
 
 [CSV sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.csv) · [JSON sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.json) · [Schema](outputs/adb23efa953e/tenders-7e626c78fe5c/schema.json)
 
 | buyer | category | country | cpv\_codes | currency | deadline\_date | estimated\_value | notice\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Deutsche Gesellschaft für Internationale Zusammenarbeit \(GIZ\) GmbH | training &amp; L&amp;D | DE | \["65300000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25877440&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25877440&amp;noticeVersion=1>) |
-| Bundesagentur für Arbeit, Regionales Einkaufszentrum Nord | coaching | DE | \["80400000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=81e13dcb\-38c8\-4be3\-96d9\-c0e2e6d55fbc&amp;noticeVersion=01](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=81e13dcb-38c8-4be3-96d9-c0e2e6d55fbc&amp;noticeVersion=01>) |
-| Ärztekammer für Wien | e\-learning | AT | \["72000000", "80000000", "80320000", "80420000", "80520000", "80530000"\] | None | 2026\-10\-23 | None | [https://ted\.europa\.eu/de/notice/\-/detail/663380\-2026](<https://ted.europa.eu/de/notice/-/detail/663380-2026>) |
-| Die Autobahn GmbH des Bundes | training &amp; L&amp;D | DE | \["80500000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25966602&amp;noticeVersion=2](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25966602&amp;noticeVersion=2>) |
-| BVC Behörde für Finanzen und Bezirke | training &amp; L&amp;D | DE | \["79414000", "79430000", "79633000"\] | None | 2026\-12\-08 | None | [https://ted\.europa\.eu/de/notice/\-/detail/774414\-2026](<https://ted.europa.eu/de/notice/-/detail/774414-2026>) |
+| Bundesagentur für Arbeit Regionales Einkaufszentrum Bayern \(mit Zuständigkeit für Bayern und Sachsen\) | coaching | DE | \["80000000"\] | None | 2026\-12\-14 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=70d6b443\-3c67\-4dd2\-afad\-9c1c356738a8&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=70d6b443-3c67-4dd2-afad-9c1c356738a8&amp;noticeVersion=1>) |
+| Stadt Halle \(Saale\), FB Recht, Team Submission | training &amp; L&amp;D | DE | \["80320000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1>) |
+| BAPersBw I 1\.5\.2\.3 Team Beschaffung BFD/ZAW | e\-learning | DE | \["80000000"\] | None | 2026\-11\-11 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=94bfad44\-a316\-45f2\-a9fb\-d99fb475789d&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=94bfad44-a316-45f2-a9fb-d99fb475789d&amp;noticeVersion=1>) |
+| Deutsche Gesellschaft für Internationale Zusammenarbeit \(GIZ\) GmbH | training &amp; L&amp;D | DE | \["79411000", "79411100"\] | None | 2026\-11\-24 | None | [https://ted\.europa\.eu/de/notice/\-/detail/740139\-2026](<https://ted.europa.eu/de/notice/-/detail/740139-2026>) |
+| Eigenbetrieb für Arbeit \- Jobcenter Saalekreis | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26033294&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033294&amp;noticeVersion=1>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

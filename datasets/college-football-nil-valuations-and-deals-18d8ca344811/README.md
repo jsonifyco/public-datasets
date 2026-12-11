@@ -8,7 +8,7 @@ Explore On3 college football NIL valuations and reported player deals, with play
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-11-30T08:18:46.243959Z
+- Last published: 2026-12-07T08:09:08.156515Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## College Football NIL Valuations and Deals / valuations
 
-300 total rows · 50 sampled · Output revision 5
-Published: 2026-11-30T08:18:46.243959Z · Producing pipeline version: 3
+400 total rows · 50 sampled · Output revision 6
+Published: 2026-12-07T08:09:08.156515Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/valuations-950174dc721f/sample.csv) · [JSON sample](outputs/760e3739ff27/valuations-950174dc721f/sample.json) · [Schema](outputs/760e3739ff27/valuations-950174dc721f/schema.json)
 
@@ -51,8 +51,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## College Football NIL Valuations and Deals / deals
 
-295 total rows · 50 sampled · Output revision 5
-Published: 2026-11-30T08:18:46.243959Z · Producing pipeline version: 3
+395 total rows · 50 sampled · Output revision 6
+Published: 2026-12-07T08:09:08.156515Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/deals-146879387a6c/sample.csv) · [JSON sample](outputs/760e3739ff27/deals-146879387a6c/sample.json) · [Schema](outputs/760e3739ff27/deals-146879387a6c/schema.json)
 

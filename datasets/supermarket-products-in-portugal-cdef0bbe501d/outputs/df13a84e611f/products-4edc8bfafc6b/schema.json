@@ -1,0 +1,126 @@
+[
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "name",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "ean",
+    "type": "text"
+  },
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "is_private_label",
+    "type": "boolean"
+  },
+  {
+    "name": "category_path",
+    "type": "text"
+  },
+  {
+    "name": "pack_size_text",
+    "type": "text"
+  },
+  {
+    "name": "pack_size_value",
+    "type": "double precision"
+  },
+  {
+    "name": "pack_size_unit",
+    "type": "text"
+  },
+  {
+    "name": "price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "unit_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "unit_price_basis",
+    "type": "text"
+  },
+  {
+    "name": "promo_text",
+    "type": "text"
+  },
+  {
+    "name": "promo_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "ingredients",
+    "type": "text"
+  },
+  {
+    "name": "nutri_score",
+    "type": "text"
+  },
+  {
+    "name": "observed_date",
+    "type": "text"
+  },
+  {
+    "name": "energy_kcal",
+    "type": "double precision"
+  },
+  {
+    "name": "fat_g",
+    "type": "double precision"
+  },
+  {
+    "name": "saturated_fat_g",
+    "type": "double precision"
+  },
+  {
+    "name": "carbohydrate_g",
+    "type": "double precision"
+  },
+  {
+    "name": "sugars_g",
+    "type": "double precision"
+  },
+  {
+    "name": "fibre_g",
+    "type": "double precision"
+  },
+  {
+    "name": "protein_g",
+    "type": "double precision"
+  },
+  {
+    "name": "salt_g",
+    "type": "double precision"
+  },
+  {
+    "name": "additional_eans",
+    "type": "jsonb"
+  },
+  {
+    "name": "loyalty_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "regular_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "evidence_source",
+    "type": "text"
+  }
+]

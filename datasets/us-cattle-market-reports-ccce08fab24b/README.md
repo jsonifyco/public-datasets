@@ -8,7 +8,7 @@ Cattle market reports with price lines for steers, heifers, cows, bulls, bred co
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-03T07:50:01.363354Z
+- Last published: 2026-12-08T08:00:44.178707Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US cattle auction prices / Prices
 
-6,744 total rows · 50 sampled · Output revision 3
-Published: 2026-12-03T07:50:01.363354Z · Producing pipeline version: 1
+7,114 total rows · 50 sampled · Output revision 4
+Published: 2026-12-08T08:00:44.178707Z · Producing pipeline version: 1
 
 [CSV sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.csv) · [JSON sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.json) · [Schema](outputs/388dd1f4524b/prices-5a6e4f56c0a2/schema.json)
 

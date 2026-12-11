@@ -1,0 +1,62 @@
+[
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "countries",
+    "type": "jsonb"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "description",
+    "type": "text"
+  },
+  {
+    "name": "employer_source_url",
+    "type": "text"
+  },
+  {
+    "name": "employment_type",
+    "type": "text"
+  },
+  {
+    "name": "job_id",
+    "type": "text"
+  },
+  {
+    "name": "job_url",
+    "type": "text"
+  },
+  {
+    "name": "location",
+    "type": "text"
+  },
+  {
+    "name": "locations",
+    "type": "jsonb"
+  },
+  {
+    "name": "posted_date",
+    "type": "text"
+  },
+  {
+    "name": "source_job_id",
+    "type": "text"
+  },
+  {
+    "name": "team",
+    "type": "text"
+  },
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "workplace",
+    "type": "text"
+  }
+]

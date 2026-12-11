@@ -1,0 +1,138 @@
+[
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "size_band",
+    "type": "text"
+  },
+  {
+    "name": "size_source",
+    "type": "text"
+  },
+  {
+    "name": "directory_source",
+    "type": "text"
+  },
+  {
+    "name": "coaching_share",
+    "type": "text"
+  },
+  {
+    "name": "focus",
+    "type": "jsonb"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "market_tier",
+    "type": "integer"
+  },
+  {
+    "name": "services",
+    "type": "text"
+  },
+  {
+    "name": "readiness_signal",
+    "type": "text"
+  },
+  {
+    "name": "suggested_pilot",
+    "type": "text"
+  },
+  {
+    "name": "buyer_name",
+    "type": "text"
+  },
+  {
+    "name": "buyer_role",
+    "type": "text"
+  },
+  {
+    "name": "company_key",
+    "type": "text"
+  },
+  {
+    "name": "service_source",
+    "type": "text"
+  },
+  {
+    "name": "ai_readiness_source",
+    "type": "text"
+  },
+  {
+    "name": "buyer_source",
+    "type": "text"
+  },
+  {
+    "name": "delivery_constraint",
+    "type": "text"
+  },
+  {
+    "name": "delivery_evidence",
+    "type": "text"
+  },
+  {
+    "name": "delivery_source",
+    "type": "text"
+  },
+  {
+    "name": "work_ai_could_unlock",
+    "type": "text"
+  },
+  {
+    "name": "qualification_status",
+    "type": "text"
+  },
+  {
+    "name": "verification_note",
+    "type": "text"
+  },
+  {
+    "name": "headcount_evidence",
+    "type": "text"
+  },
+  {
+    "name": "headcount_source",
+    "type": "text"
+  },
+  {
+    "name": "ai_coaching_check",
+    "type": "text"
+  },
+  {
+    "name": "ai_hiring_check",
+    "type": "text"
+  },
+  {
+    "name": "ai_offer_status",
+    "type": "text"
+  },
+  {
+    "name": "ai_offer_source",
+    "type": "text"
+  },
+  {
+    "name": "hiring_query",
+    "type": "text"
+  },
+  {
+    "name": "hiring_results_reviewed",
+    "type": "integer"
+  },
+  {
+    "name": "checked_on",
+    "type": "text"
+  }
+]

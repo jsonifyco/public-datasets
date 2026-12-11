@@ -7,8 +7,8 @@ A prospect directory of boutique coaching and training firms, with service detai
 [Get the full dataset for free](https://www.jsonify.com/datasets/boutique-coaching-training-ai-prospects-0a537d4f4470?action=get) — CSV or JSON · Email required
 
 - Refresh: On demand
-- Active pipeline version: 1
-- Last published: 2026-12-01T15:06:27.088407Z
+- Active pipeline version: 2
+- Last published: 2026-12-04T23:59:47.673139Z
 
 ## The brief
 
@@ -18,18 +18,23 @@ Summary from the public dataset description.
 
 ## Coaching and Training Prospects / prospects
 
-121 total rows · 50 sampled · Output revision 1
-Published: 2026-12-01T15:06:27.088407Z · Producing pipeline version: 1
+0 total rows · 0 sampled · Output revision 2
+Published: 2026-12-04T23:59:47.673139Z · Producing pipeline version: 2
 
-[CSV sample](outputs/654d0c5faaaa/prospects-ece0055f6ad1/sample.csv) · [JSON sample](outputs/654d0c5faaaa/prospects-ece0055f6ad1/sample.json) · [Schema](outputs/654d0c5faaaa/prospects-ece0055f6ad1/schema.json)
+[JSON sample](outputs/654d0c5faaaa/prospects-ece0055f6ad1/sample.json) · [Schema](outputs/654d0c5faaaa/prospects-ece0055f6ad1/schema.json)
 
-| company | country | city | size\_band | website | size\_source | directory\_source | coaching\_share |
+This worksheet has no rows or public columns. No CSV sample is available.
+
+## Coaching and Training Prospects / verification
+
+1 total rows · 1 sampled · Output revision 2
+Published: 2026-12-04T23:59:47.673139Z · Producing pipeline version: 2
+
+[CSV sample](outputs/654d0c5faaaa/verification-4183b7793fd2/sample.csv) · [JSON sample](outputs/654d0c5faaaa/verification-4183b7793fd2/sample.json) · [Schema](outputs/654d0c5faaaa/verification-4183b7793fd2/schema.json)
+
+| company | country | city | size\_band | size\_source | directory\_source | coaching\_share | focus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Leaderia | France | Paris, France | 10\-49 | [https://www\.leaderia\.com/](<https://www.leaderia.com/>) | [https://clutch\.co/profile/leaderia](<https://clutch.co/profile/leaderia>) | [https://clutch\.co/fr/corporate\-training](<https://clutch.co/fr/corporate-training>) | 50 |
-| NEW ANGLES | France | Paris, France | 10\-49 | [https://newangles\.eu/](<https://newangles.eu/>) | [https://clutch\.co/profile/new\-angles](<https://clutch.co/profile/new-angles>) | [https://clutch\.co/fr/corporate\-training](<https://clutch.co/fr/corporate-training>) | 50 |
-| Computerland | Mexico | Guadalajara, Mexico | 10\-49 | [https://computerland\.com\.mx/](<https://computerland.com.mx/>) | [https://clutch\.co/profile/computerland](<https://clutch.co/profile/computerland>) | [https://clutch\.co/mx/corporate\-training](<https://clutch.co/mx/corporate-training>) | 25 |
-| Why training FZE | United Arab Emirates | Dubai, United Arab Emirates | 10\-49 | [https://why\-training\.com/](<https://why-training.com/>) | [https://clutch\.co/profile/why\-training\-fze](<https://clutch.co/profile/why-training-fze>) | [https://clutch\.co/ae/corporate\-training](<https://clutch.co/ae/corporate-training>) | 100 |
-| Tricycle Europe | Netherlands | Amsterdam, Netherlands | 10\-49 | [https://www\.tricycle\-europe\.com/](<https://www.tricycle-europe.com/>) | [https://clutch\.co/profile/tricycle\-europe](<https://clutch.co/profile/tricycle-europe>) | [https://clutch\.co/nl/corporate\-training](<https://clutch.co/nl/corporate-training>) | 40 |
+| Fitvision | Ireland | None | 11\-20 | [https://prospeo\.io/c/fitvision](<https://prospeo.io/c/fitvision>) | None | None | \[\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -41,16 +46,30 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | country | text |
 | city | text |
 | size\_band | text |
-| website | text |
 | size\_source | text |
 | directory\_source | text |
-| coaching\_share | integer |
+| coaching\_share | text |
 | focus | jsonb |
+| website | text |
+| market\_tier | integer |
 | services | text |
 | readiness\_signal | text |
 | suggested\_pilot | text |
+| buyer\_name | text |
+| buyer\_role | text |
 | company\_key | text |
 | service\_source | text |
+| ai\_readiness\_source | text |
+| buyer\_source | text |
+| delivery\_constraint | text |
+| delivery\_evidence | text |
+| delivery\_source | text |
+| work\_ai\_could\_unlock | text |
+| qualification\_status | text |
+| verification\_note | text |
+| headcount\_evidence | text |
+| headcount\_source | text |
+| ai\_coaching\_check | text |
 | ai\_hiring\_check | text |
 | ai\_offer\_status | text |
 | ai\_offer\_source | text |
@@ -67,24 +86,31 @@ flowchart LR
   n2["select#95;firms"]
   n3["screen#95;firm"]
   n4["finalize"]
-  n5["prospects"]
+  n5["qualification"]
+  n6["verification"]
+  n7["prospects"]
   n0 --> n1
   n1 --> n2
   n2 --> n3
   n3 --> n4
   n4 --> n5
+  n5 --> n7
+  n5 --> n6
 ```
 
 - **plan**: Select the country directories and scope for this collection\.
 - **directory**: Read public directory pages and retain listings with matching reported size and training services\.
-- **select\_firms**: Merge repeat listings and give each market a turn before filling the screening budget\.
-- **screen\_firm**: Assess services and hiring evidence and suggest an AI pilot tied to a published workflow\.
+- **select\_firms**: Deduplicate discovered agencies and screen the US first, then EU, then other markets\.
+- **screen\_firm**: Check company size, buyer and service fit, validate a public delivery bottleneck, and check for AI conflicts\.
 - **finalize**: Keep one record per verified company website, including firms found in multiple countries\.
-- **prospects**: Boutique coaching and training firms with a documented case for AI augmentation\.
+- **qualification**: Separate fully qualified prospects from leads with an unresolved eligibility check\.
+- **verification**: Agencies with a documented delivery signal and a specific unresolved eligibility question\.
+- **prospects**: Corporate coaching and training agencies with evidenced delivery constraints and an AI opportunity\.
 
 ## Version history
 
 - 2026-12-01T14:22:42.516783Z: v1: Finds boutique coaching and training firms across global directories and suggests a first AI project, with separate public checks for specialist vacancies and existing AI offerings\.
+- 2026-12-04T22:46:32.067896Z: v2: Re\-screen the verification register and freshly check corporate services, buyer, headcount and AI conflicts without treating a dated signal as strict evidence\.
 
 ## Recorded repairs
 

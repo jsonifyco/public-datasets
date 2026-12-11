@@ -8,7 +8,7 @@ NCAA Division I men's basketball team stats from Bart Torvik, including T\-Rank 
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-04T10:00:47.978625Z
+- Last published: 2026-12-10T10:00:47.289510Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## NCAA Division I Men's Basketball Advanced Stats 2026–27 / team\_captures
 
-7,300 total rows · 50 sampled · Output revision 20
-Published: 2026-12-04T10:00:47.978625Z · Producing pipeline version: 1
+9,490 total rows · 50 sampled · Output revision 26
+Published: 2026-12-10T10:00:47.289510Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.csv) · [JSON sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.json) · [Schema](outputs/3c02706620bf/team-captures-b62e049933b3/schema.json)
 
 | adjusted\_defensive\_efficiency | adjusted\_offensive\_efficiency | adjusted\_tempo | barthag | capture\_date | captured\_at | conference | def\_efg\_pct |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 101\.10515683966443 | 112\.68228199473694 | 68\.75987997987521 | 0\.7767328134698961 | 2026\-12\-07 | 2026\-12\-07T10:00:58\.757539\+00:00 | ACC | 47\.3 |
 | 107\.98036752839172 | 106\.2474821220303 | 69\.83531293476553 | 0\.45362104028085765 | 2026\-11\-21 | 2026\-11\-21T10:00:11\.249744\+00:00 | UAC | 55\.6 |
 | 114\.49907015604342 | 98\.77963065652322 | 69\.30122008370327 | 0\.1546918987568584 | 2026\-11\-27 | 2026\-11\-27T10:01:02\.627765\+00:00 | AE | 51\.7 |
+| 93\.23587995557884 | 120\.25131757986486 | 71\.31343202370284 | 0\.9491259850028297 | 2026\-12\-09 | 2026\-12\-09T10:00:31\.854753\+00:00 | ACC | 43\.6 |
 | 93\.90354429267866 | 115\.80079203651329 | 69\.51909085039209 | 0\.9176197715122041 | 2026\-11\-30 | 2026\-11\-30T10:01:07\.520637\+00:00 | SEC | 45\.8 |
-| 105\.19256583056404 | 109\.22031061595314 | 68\.01283959545437 | 0\.6063763811151638 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.869200\+00:00 | MVC | 46\.3 |
-| 111\.26740497010407 | 102\.64016261779446 | 70\.00356752742115 | 0\.28330402489380985 | 2026\-11\-26 | 2026\-11\-26T10:01:02\.939566\+00:00 | Metro | 52\.3 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

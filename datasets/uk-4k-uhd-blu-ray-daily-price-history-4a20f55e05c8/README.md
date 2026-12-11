@@ -8,7 +8,7 @@ UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displaye
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-04T09:04:41.381791Z
+- Last published: 2026-12-10T09:03:01.645456Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK 4K UHD Blu\-ray Price History / price\_history
 
-1,803 total rows · 50 sampled · Output revision 16
-Published: 2026-12-04T09:04:41.381791Z · Producing pipeline version: 1
+2,640 total rows · 50 sampled · Output revision 22
+Published: 2026-12-10T09:03:01.645456Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/1468933064cd/price-history-3b9b0d17ff6d/schema.json)
 
 | advertised\_discount\_pct | advertised\_offer | capture\_date | captured\_at | edition\_note | format | in\_stock | observation\_key |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | None | None | 2026\-12\-01 | 2026\-12\-01T09:05:50\.689651\+00:00 | Dual Format | 4K Ultra HD | True | 2026\-12\-01T09:05:50\.689651\+00:00\|Rarewaves\|5021866029528 |
+| None | None | 2026\-12\-09 | 2026\-12\-09T09:00:38\.422717\+00:00 | Limited Edition | 4K Ultra HD | True | 2026\-12\-09T09:00:38\.422717\+00:00\|Rarewaves\|5027035029368 |
 | 20 | 20% Off \- Use Code HIDEF20 | 2026\-11\-25 | 2026\-11\-25T09:00:28\.192798\+00:00 | Gremlins | 4K Ultra HD Blu\-ray | False | 2026\-11\-25T09:00:28\.192798\+00:00\|HMV\|591297 |
+| None | None | 2026\-12\-07 | 2026\-12\-07T09:07:55\.932398\+00:00 | Blow Out \- The Criterion Collection | 4K Ultra HD Blu\-ray | False | 2026\-12\-07T09:07:55\.932398\+00:00\|HMV\|334909 |
 | None | None | 2026\-12\-04 | 2026\-12\-04T09:02:43\.386473\+00:00 | Dual Format | 4K Ultra HD | True | 2026\-12\-04T09:02:43\.386473\+00:00\|Rarewaves\|5056719201233 |
-| 20 | 20% Off \- Use Code HIDEF20 | 2026\-11\-26 | 2026\-11\-26T09:01:06\.939648\+00:00 | House of the Dragon: Season 2 \(hmv Exclusive\) | 4K Ultra HD Blu\-ray | False | 2026\-11\-26T09:01:06\.939648\+00:00\|HMV\|453130 |
-| None | None | 2026\-12\-01 | 2026\-12\-01T09:05:50\.689651\+00:00 | Limited Edition | 4K Ultra HD | True | 2026\-12\-01T09:05:50\.689651\+00:00\|Rarewaves\|5027035030937 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -8,7 +8,7 @@ A dataset of published GPU rental prices, including GPU model, purchase terms, p
 
 - Refresh: daily
 - Active pipeline version: 10
-- Last published: 2026-12-04T06:01:57.247314Z
+- Last published: 2026-12-06T06:01:56.344900Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## GPU hourly rental prices / rentals
 
-10,100 total rows · 50 sampled · Output revision 45
-Published: 2026-12-04T06:01:57.247314Z · Producing pipeline version: 10
+10,654 total rows · 50 sampled · Output revision 47
+Published: 2026-12-06T06:01:56.344900Z · Producing pipeline version: 10
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
 | observation\_id | gpu\_model | variant | instance | region | country | purchase\_model | commitment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 42c171ae0c1f2edf3a583ac0d857a65e5fcdab9a2a6c033f8fa114f9a4e915cc | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| fa60bcccade706e3ebf6a2054a3af4041738174072e592a3810a3b5f84a78d4f | A100 | A100 | p4de\.24xlarge | US East \(N\. Virginia\) | US | capacity\_block | Not stated |
-| f48ab7a4824e436fc409e04814c8c077e4b35f0deafd2764b64dc6347360ed59 | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| 7e1790fc63adcc45a840af3057359effa2a71d9506b705e68175bf8c75d02e6d | A100 | A100 | p4de\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
-| 1b95773c35402091b1f9adb2537ddcdc46ef3bdebbd4ce47c05698bb8c20a360 | A100 | A100 | p4d\.24xlarge | US West \(Oregon\) | US | capacity\_block | Not stated |
+| 2e660bd7564d5b7b1193e8cb344c14cc716505230cb7bef0b794a85d2fc8619e | L40S | NVIDIA L40S with AMD CPU | NVIDIA L40S with AMD CPU | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
+| 74274107926ac7fd4aff3d76b7eb162fffd6647622f7c2d1395935f07229fda1 | L40S | NVIDIA L40S with AMD CPU | NVIDIA L40S with AMD CPU | Global list \(region unspecified\) | Global | spot | Interruptible, no fixed term |
+| b93c1b67381f654b8e5172906868f753797d3affe1890c6ae74ba16612007c1d | L40S | NVIDIA L40S with Intel CPU | NVIDIA L40S with Intel CPU | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
+| 67c98c692febb3f2ff2231a71a0caa1d5dddd342b8bf423484081f642060f11e | L40S | NVIDIA L40S with Intel CPU | NVIDIA L40S with Intel CPU | Global list \(region unspecified\) | Global | spot | Interruptible, no fixed term |
+| 61b78074f0364f85121b7ea25b4a5ffbe48f0d676f161088695d0f5e2d21b086 | H100 | NVIDIA HGX H100 | NVIDIA HGX H100 | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -107,6 +107,10 @@ flowchart LR
 - 2026-11-14T06:01:50.319301Z: no change
 - 2026-11-14T06:03:13.397269Z: repaired
 - 2026-11-14T06:04:33.312784Z: repaired
+- 2026-12-07T06:11:37.428153Z: no change
+- 2026-12-07T06:11:51.661016Z: repaired
+- 2026-12-07T06:12:41.562571Z: repaired
+- 2026-12-07T06:15:39.808451Z: repair failed
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/gpu-hourly-rental-prices-312a156bf80f?action=get) — CSV or JSON · Email required
 

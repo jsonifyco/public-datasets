@@ -8,7 +8,7 @@ Texas Department of Insurance receivership listings and the Texas Property and C
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-11-30T08:04:30.397276Z
+- Last published: 2026-12-07T08:08:10.042831Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Texas Insurance Company Receiverships / receiverships
 
-702 total rows · 50 sampled · Output revision 5
-Published: 2026-11-30T08:04:30.397276Z · Producing pipeline version: 3
+702 total rows · 50 sampled · Output revision 6
+Published: 2026-12-07T08:08:10.042831Z · Producing pipeline version: 3
 
 [CSV sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.csv) · [JSON sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.json) · [Schema](outputs/d03bd13018e8/receiverships-dec6f28e2698/schema.json)
 
 | company\_name | date\_closed | date\_placed | date\_placed\_source\_url | directory\_date | domicile\_state | line\_of\_business | liquidation\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Southern Star Title Company, LLC | 2014\-03\-21 | 2009\-01\-08 | [https://www\.tdi\.texas\.gov/receiverships/documents/543ssfinalrpt\.pdf](<https://www.tdi.texas.gov/receiverships/documents/543ssfinalrpt.pdf>) | None | TX | Title Agent | 2009\-01\-08 |
-| George D\. Albright Agency | 1991\-04\-30 | 1985\-09\-23 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=6](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=6>) | None | TX | P&amp;C | None |
-| Kenilworth Ins\. Co\. | 1992\-03\-10 | 1982\-04\-26 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | IL | P&amp;C | None |
-| Southwest Union Life Ins\. | 1975\-10\-29 | 1974\-09\-06 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=13](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=13>) | None | TX | LAH | None |
-| State Fire and Casualty | 1976\-03\-19 | 1969\-07\-15 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=13](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=13>) | None | FL | P&amp;C | None |
+| National Benefit Life Ins\. Co\. | 1995\-05\-08 | 1990\-08\-23 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) | None | TX | LAH | None |
+| American Agency Lloyds | 1957\-11\-25 | 1940\-01\-05 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) | None | TX | P&amp;C | None |
+| Mutual Protective Association, et al | 1976\-03\-16 | 1966\-05\-17 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) | None | TX | None | None |
+| Legal Protective Life Ins\. Co\. | 1994\-07\-26 | 1990\-10\-17 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | TX | LAH | None |
+| Lloyds of America Ins\. Co\. | 1992\-01\-24 | 1982\-09\-27 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | TX | P&amp;C | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -87,7 +87,9 @@ flowchart LR
 
 ## Recorded repairs
 
-No published records.
+- 2026-12-07T08:02:54.232464Z: no change
+- 2026-12-07T08:03:38.810823Z: repaired
+- 2026-12-07T08:08:43.024113Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/texas-insurance-company-receiverships-e519ee9a85b0?action=get) — CSV or JSON · Email required
 

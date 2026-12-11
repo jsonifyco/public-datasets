@@ -7,8 +7,8 @@ Clinical trial registry data from ClinicalTrials\.gov, EU CTIS and ISRCTN in one
 [Get the full dataset for free](https://www.jsonify.com/datasets/clinical-trial-registrations-clinicaltrials-gov-eu-ctis-isrc-0c54ba927797?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 2
-- Last published: 2026-12-09T08:01:49.144042Z
+- Active pipeline version: 3
+- Last published: 2026-12-11T08:13:45.773958Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Clinical Trial Registrations / trials
 
-4,883 total rows · 50 sampled · Output revision 3
-Published: 2026-12-09T08:01:49.144042Z · Producing pipeline version: 2
+5,340 total rows · 50 sampled · Output revision 4
+Published: 2026-12-11T08:13:45.773958Z · Producing pipeline version: 3
 
 [CSV sample](outputs/eae9c06c6298/trials-959a9132f6c7/sample.csv) · [JSON sample](outputs/eae9c06c6298/trials-959a9132f6c7/sample.json) · [Schema](outputs/eae9c06c6298/trials-959a9132f6c7/schema.json)
 
@@ -60,20 +60,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ```mermaid
 flowchart LR
-  n0["windows"]
-  n1["registry#95;days"]
-  n2["count#95;sources"]
-  n3["track#95;observations"]
-  n4["trials"]
-  n0 --> n1
+  n0["history"]
+  n1["windows"]
+  n2["registry#95;days"]
+  n3["count#95;sources"]
+  n4["plan#95;checks"]
+  n5["verify#95;history"]
+  n6["track#95;observations"]
+  n7["trials"]
   n1 --> n2
   n2 --> n3
   n3 --> n4
+  n4 --> n5
+  n5 --> n6
+  n6 --> n7
+  n0 --> n1
+  n0 --> n4
+  n0 --> n5
 ```
 
+- **history**: Previously published trial rows
 - **windows**: Select registry dates to check\.
 - **registry\_days**: Read registry listings for the selected dates\.
 - **count\_sources**: Count empty and unavailable registries; keep other complete sources\.
+- **plan\_checks**: Group existing trials for sponsor checks\.
+- **verify\_history**: Verify saved sponsors using matching registry records\.
 - **track\_observations**: Keep each trial's original observation and enforce the monthly publication limit\.
 - **trials**: sink
 
@@ -81,6 +92,7 @@ flowchart LR
 
 - 2026-12-07T13:55:57.000650Z: v1: Preserves named research bureaus and other clearly designated institutions as sponsors while excluding individual and ambiguous names\.
 - 2026-12-07T14:18:27.226947Z: v2: Preserves registry\-stated sponsors with the individual sponsor exception, uses EU CTIS text statuses, and saves stated enrollment counts\.
+- 2026-12-11T08:10:50.827411Z: v3: Check personal sponsors on new and saved registrations while protecting registry\-confirmed organisations and original observation dates\.
 
 ## Recorded repairs
 

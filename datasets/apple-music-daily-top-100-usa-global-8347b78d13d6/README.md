@@ -8,7 +8,7 @@ Apple Music Top 100 USA and Global chart dataset with chart position, song, arti
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-04T10:00:50.376455Z
+- Last published: 2026-12-10T10:00:49.836950Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Apple Music Daily Top 100 / daily\_charts
 
-3,600 total rows · 50 sampled · Output revision 19
-Published: 2026-12-04T10:00:50.376455Z · Producing pipeline version: 1
+4,800 total rows · 50 sampled · Output revision 25
+Published: 2026-12-10T10:00:49.836950Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.csv) · [JSON sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.json) · [Schema](outputs/a7335034808b/daily-charts-f8952c615818/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-12-04T10:00:50.376455Z · Producing pipeline version: 1
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Global | 2026\-11\-27 | 9 | Nicole Kidman | ADÉLA | 6792884088 | [https://music\.apple\.com/us/song/nicole\-kidman/6792884088](<https://music.apple.com/us/song/nicole-kidman/6792884088>) | Global:2026\-11\-27:9 |
 | USA | 2026\-11\-17 | 75 | Passionfruit | Drake | 1440891494 | [https://music\.apple\.com/us/song/passionfruit/1440891494](<https://music.apple.com/us/song/passionfruit/1440891494>) | USA:2026\-11\-17:75 |
+| Global | 2026\-12\-09 | 100 | Shiwaawase | VAUNDY | 1714599822 | [https://music\.apple\.com/us/song/shiwaawase/1714599822](<https://music.apple.com/us/song/shiwaawase/1714599822>) | Global:2026\-12\-09:100 |
 | Global | 2026\-11\-26 | 74 | E85 | Don Toliver | 1871258330 | [https://music\.apple\.com/us/song/e85/1871258330](<https://music.apple.com/us/song/e85/1871258330>) | Global:2026\-11\-26:74 |
 | Global | 2026\-12\-02 | 32 | Like It's Christmas | Jonas Brothers | 1485796558 | [https://music\.apple\.com/us/song/like\-its\-christmas/1485796558](<https://music.apple.com/us/song/like-its-christmas/1485796558>) | Global:2026\-12\-02:32 |
-| USA | 2026\-11\-21 | 69 | God's Plan | Drake | 1418213269 | [https://music\.apple\.com/us/song/gods\-plan/1418213269](<https://music.apple.com/us/song/gods-plan/1418213269>) | USA:2026\-11\-21:69 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

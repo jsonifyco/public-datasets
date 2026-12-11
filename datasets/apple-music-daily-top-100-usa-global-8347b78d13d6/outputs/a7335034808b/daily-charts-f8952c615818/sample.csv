@@ -1,16 +1,22 @@
 chart,chart_date,position,song_title,artist,apple_music_song_id,apple_music_song_url,snapshot_key
 Global,2026-11-27,9,Nicole Kidman,ADÉLA,6792884088,https://music.apple.com/us/song/nicole-kidman/6792884088,Global:2026-11-27:9
 USA,2026-11-17,75,Passionfruit,Drake,1440891494,https://music.apple.com/us/song/passionfruit/1440891494,USA:2026-11-17:75
+Global,2026-12-09,100,Shiwaawase,VAUNDY,1714599822,https://music.apple.com/us/song/shiwaawase/1714599822,Global:2026-12-09:100
 Global,2026-11-26,74,E85,Don Toliver,1871258330,https://music.apple.com/us/song/e85/1871258330,Global:2026-11-26:74
 Global,2026-12-02,32,Like It's Christmas,Jonas Brothers,1485796558,https://music.apple.com/us/song/like-its-christmas/1485796558,Global:2026-12-02:32
 USA,2026-11-21,69,God's Plan,Drake,1418213269,https://music.apple.com/us/song/gods-plan/1418213269,USA:2026-11-21:69
 Global,2026-11-24,34,WAIT FOR U (feat. Drake & Tems),Future,1621119447,https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447,Global:2026-11-24:34
 USA,2026-11-17,12,Stop The Wedding!,Ashe,6795697687,https://music.apple.com/us/song/stop-the-wedding/6795697687,USA:2026-11-17:12
+USA,2026-12-10,5,MSG (feat. SZA),Don Toliver,6842594061,https://music.apple.com/us/song/msg-feat-sza/6842594061,USA:2026-12-10:5
 Global,2026-11-28,83,drop dead,Olivia Rodrigo,1889992113,https://music.apple.com/us/song/drop-dead/1889992113,Global:2026-11-28:83
 Global,2026-11-23,95,E85,Don Toliver,1871258330,https://music.apple.com/us/song/e85/1871258330,Global:2026-11-23:95
 USA,2026-11-23,79,E85,Don Toliver,1871258330,https://music.apple.com/us/song/e85/1871258330,USA:2026-11-23:79
 Global,2026-11-23,60,Golden,"HUNTR/X , EJAE , AUDREY NUNA , REI AMI , KPop Demon Hunters Cast",1820264150,https://music.apple.com/us/song/golden/1820264150,Global:2026-11-23:60
 Global,2026-12-02,39,Lies (feat. Lana Del Rey),"Zach Bryan , Lana Del Rey",6822944296,https://music.apple.com/us/song/lies-feat-lana-del-rey/6822944296,Global:2026-12-02:39
+USA,2026-12-05,42,Be Her,Ella Langley,1869436845,https://music.apple.com/us/song/be-her/1869436845,USA:2026-12-05:42
+Global,2026-12-07,95,Ordinary,Alex Warren,1793663645,https://music.apple.com/us/song/ordinary/1793663645,Global:2026-12-07:95
+USA,2026-12-06,19,It's the Most Wonderful Time of the Year,Andy Williams,171434594,https://music.apple.com/us/song/its-the-most-wonderful-time-of-the-year/171434594,USA:2026-12-06:19
+USA,2026-12-09,68,Sum 2 Prove,Lil Baby,1534816484,https://music.apple.com/us/song/sum-2-prove/1534816484,USA:2026-12-09:68
 USA,2026-12-04,36,Marvins Room,Drake,1440642743,https://music.apple.com/us/song/marvins-room/1440642743,USA:2026-12-04:36
 USA,2026-12-01,42,Dead Fresh,Lil Baby,6790569133,https://music.apple.com/us/song/dead-fresh/6790569133,USA:2026-12-01:42
 USA,2026-11-20,42,So Good (feat. Kendrick Lamar),Jhené Aiko,6810716062,https://music.apple.com/us/song/so-good-feat-kendrick-lamar/6810716062,USA:2026-11-20:42
@@ -20,32 +26,26 @@ Global,2026-11-19,56,E85,Don Toliver,,,Global:2026-11-19:56
 Global,2026-11-19,62,I'm The Problem,Morgan Wallen,1802103970,https://music.apple.com/us/song/im-the-problem/1802103970,Global:2026-11-19:62
 Global,2026-11-26,59,Marvins Room,Drake,1440642743,https://music.apple.com/us/song/marvins-room/1440642743,Global:2026-11-26:59
 Global,2026-11-18,100,Billie Jean,Michael Jackson,269573364,https://music.apple.com/us/song/billie-jean/269573364,Global:2026-11-18:100
+USA,2026-12-09,21,War Hero,Don Toliver,6842594075,https://music.apple.com/us/song/war-hero/6842594075,USA:2026-12-09:21
+USA,2026-12-05,6,Jingle Bell Rock,Bobby Helms,1358462132,https://music.apple.com/us/song/jingle-bell-rock/1358462132,USA:2026-12-05:6
 USA,2026-11-29,84,Cowgirls (feat. ERNEST),Morgan Wallen,1818426110,https://music.apple.com/us/song/cowgirls-feat-ernest/1818426110,USA:2026-11-29:84
 USA,2026-12-01,89,take me home (4 christmas),Olivia Rodrigo,6829976181,https://music.apple.com/us/song/take-me-home-4-christmas/6829976181,USA:2026-12-01:89
 Global,2026-11-25,74,"thank u, next",Ariana Grande,1450330686,https://music.apple.com/us/song/thank-u-next/1450330686,Global:2026-11-25:74
 USA,2026-11-21,74,Great Expectation,SIENNA SPIRO,6769552411,https://music.apple.com/us/song/great-expectation/6769552411,USA:2026-11-21:74
 USA,2026-11-23,4,Flower In A Hurricane [From GTAVI: Original Score],"Justice , Tame Impala , SZA , King Gizzard & The Lizard Wizard",6819802968,https://music.apple.com/us/song/flower-in-a-hurricane-from-gtavi-original-score/6819802968,USA:2026-11-23:4
 Global,2026-11-28,14,Santa Tell Me,Ariana Grande,1444319982,https://music.apple.com/us/song/santa-tell-me/1444319982,Global:2026-11-28:14
+Global,2026-12-05,10,Flower In A Hurricane,"Justice , SZA , King Gizzard & The Lizard Wizard , Tame Impala",6812477273,https://music.apple.com/us/song/flower-in-a-hurricane/6812477273,Global:2026-12-05:10
 USA,2026-11-23,29,I'm The Problem,Morgan Wallen,1802103970,https://music.apple.com/us/song/im-the-problem/1802103970,USA:2026-11-23:29
 Global,2026-12-03,42,Suzuki,Fuerza Regida,6812477298,https://music.apple.com/us/song/suzuki/6812477298,Global:2026-12-03:42
 Global,2026-11-28,84,Into You,Ariana Grande,1545270163,https://music.apple.com/us/song/into-you/1545270163,Global:2026-11-28:84
+USA,2026-12-10,48,Last Christmas,Wham!,282658482,https://music.apple.com/us/song/last-christmas/282658482,USA:2026-12-10:48
 USA,2026-11-19,96,Controlla,Drake,1440841382,https://music.apple.com/us/song/controlla/1440841382,USA:2026-11-19:96
 Global,2026-11-28,37,Solar Eclipse,"Drake , Don Toliver",6818209989,https://music.apple.com/us/song/solar-eclipse/6818209989,Global:2026-11-28:37
 USA,2026-11-24,80,Man I Need,Olivia Dean,1817609509,https://music.apple.com/us/song/man-i-need/1817609509,USA:2026-11-24:80
 USA,2026-11-17,35,Don't We,Morgan Wallen,1802104400,https://music.apple.com/us/song/dont-we/1802104400,USA:2026-11-17:35
+USA,2026-12-06,41,WAIT FOR U (feat. Drake & Tems),Future,1621119447,https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447,USA:2026-12-06:41
 USA,2026-11-29,35,I Can't Love You Anymore,"Ella Langley , Morgan Wallen",6763091996,https://music.apple.com/us/song/i-cant-love-you-anymore/6763091996,USA:2026-11-29:35
 USA,2026-11-25,32,Sum 2 Prove,Lil Baby,1534816484,https://music.apple.com/us/song/sum-2-prove/1534816484,USA:2026-11-25:32
 USA,2026-11-26,21,Nicole Kidman,ADÉLA,6792884088,https://music.apple.com/us/song/nicole-kidman/6792884088,USA:2026-11-26:21
 USA,2026-11-23,11,In A Minute,Lil Baby,1648587330,https://music.apple.com/us/song/in-a-minute/1648587330,USA:2026-11-23:11
 USA,2026-11-20,74,Mr. Brightside,The Killers,1526194192,https://music.apple.com/us/song/mr-brightside/1526194192,USA:2026-11-20:74
-USA,2026-12-03,91,Leave You Alone (feat. Ne-Yo),Jeezy,1440760661,https://music.apple.com/us/song/leave-you-alone-feat-ne-yo/1440760661,USA:2026-12-03:91
-USA,2026-11-18,37,Stick Talk,Future,1017055092,https://music.apple.com/us/song/stick-talk/1017055092,USA:2026-11-18:37
-Global,2026-11-23,41,Boston,STELLA LEFTY,1884403093,https://music.apple.com/us/song/boston/1884403093,Global:2026-11-23:41
-USA,2026-11-30,63,Snooze,SZA,1657869492,https://music.apple.com/us/song/snooze/1657869492,USA:2026-11-30:63
-Global,2026-11-28,21,"Yes! Tokyo (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)","EBiDAN Ebisu Gakuen Boys Club , chotokkyu , M!LK , GNJB",6793862983,https://music.apple.com/us/song/yes-tokyo-feat-super-dragon-sakurashimeji-one-n-only/6793862983,Global:2026-11-28:21
-Global,2026-11-26,18,musubi,Ayumu Imazu,6817260751,https://music.apple.com/us/song/musubi/6817260751,Global:2026-11-26:18
-Global,2026-11-30,88,"thank u, next",Ariana Grande,1450330686,https://music.apple.com/us/song/thank-u-next/1450330686,Global:2026-11-30:88
-Global,2026-11-22,94,Power Trip (feat. Miguel),J. Cole,1529510489,https://music.apple.com/us/song/power-trip-feat-miguel/1529510489,Global:2026-11-22:94
-USA,2026-11-24,47,Just In Case,Morgan Wallen,1802103977,https://music.apple.com/us/song/just-in-case/1802103977,USA:2026-11-24:47
-USA,2026-11-18,42,"Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",Future,6831506154,https://music.apple.com/us/song/ya-hit-feat-drake-travis-scott-loe-shimmy/6831506154,USA:2026-11-18:42
-Global,2026-11-17,90,Brand New,Mrs. GREEN APPLE,6788211810,https://music.apple.com/us/song/brand-new/6788211810,Global:2026-11-17:90

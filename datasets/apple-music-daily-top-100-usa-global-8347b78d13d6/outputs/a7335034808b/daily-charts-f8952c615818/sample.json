@@ -20,6 +20,16 @@
     "song_title": "Passionfruit"
   },
   {
+    "apple_music_song_id": "1714599822",
+    "apple_music_song_url": "https://music.apple.com/us/song/shiwaawase/1714599822",
+    "artist": "VAUNDY",
+    "chart": "Global",
+    "chart_date": "2026-12-09",
+    "position": 100,
+    "snapshot_key": "Global:2026-12-09:100",
+    "song_title": "Shiwaawase"
+  },
+  {
     "apple_music_song_id": "1871258330",
     "apple_music_song_url": "https://music.apple.com/us/song/e85/1871258330",
     "artist": "Don Toliver",
@@ -70,6 +80,16 @@
     "song_title": "Stop The Wedding!"
   },
   {
+    "apple_music_song_id": "6842594061",
+    "apple_music_song_url": "https://music.apple.com/us/song/msg-feat-sza/6842594061",
+    "artist": "Don Toliver",
+    "chart": "USA",
+    "chart_date": "2026-12-10",
+    "position": 5,
+    "snapshot_key": "USA:2026-12-10:5",
+    "song_title": "MSG (feat. SZA)"
+  },
+  {
     "apple_music_song_id": "1889992113",
     "apple_music_song_url": "https://music.apple.com/us/song/drop-dead/1889992113",
     "artist": "Olivia Rodrigo",
@@ -118,6 +138,46 @@
     "position": 39,
     "snapshot_key": "Global:2026-12-02:39",
     "song_title": "Lies (feat. Lana Del Rey)"
+  },
+  {
+    "apple_music_song_id": "1869436845",
+    "apple_music_song_url": "https://music.apple.com/us/song/be-her/1869436845",
+    "artist": "Ella Langley",
+    "chart": "USA",
+    "chart_date": "2026-12-05",
+    "position": 42,
+    "snapshot_key": "USA:2026-12-05:42",
+    "song_title": "Be Her"
+  },
+  {
+    "apple_music_song_id": "1793663645",
+    "apple_music_song_url": "https://music.apple.com/us/song/ordinary/1793663645",
+    "artist": "Alex Warren",
+    "chart": "Global",
+    "chart_date": "2026-12-07",
+    "position": 95,
+    "snapshot_key": "Global:2026-12-07:95",
+    "song_title": "Ordinary"
+  },
+  {
+    "apple_music_song_id": "171434594",
+    "apple_music_song_url": "https://music.apple.com/us/song/its-the-most-wonderful-time-of-the-year/171434594",
+    "artist": "Andy Williams",
+    "chart": "USA",
+    "chart_date": "2026-12-06",
+    "position": 19,
+    "snapshot_key": "USA:2026-12-06:19",
+    "song_title": "It's the Most Wonderful Time of the Year"
+  },
+  {
+    "apple_music_song_id": "1534816484",
+    "apple_music_song_url": "https://music.apple.com/us/song/sum-2-prove/1534816484",
+    "artist": "Lil Baby",
+    "chart": "USA",
+    "chart_date": "2026-12-09",
+    "position": 68,
+    "snapshot_key": "USA:2026-12-09:68",
+    "song_title": "Sum 2 Prove"
   },
   {
     "apple_music_song_id": "1440642743",
@@ -210,6 +270,26 @@
     "song_title": "Billie Jean"
   },
   {
+    "apple_music_song_id": "6842594075",
+    "apple_music_song_url": "https://music.apple.com/us/song/war-hero/6842594075",
+    "artist": "Don Toliver",
+    "chart": "USA",
+    "chart_date": "2026-12-09",
+    "position": 21,
+    "snapshot_key": "USA:2026-12-09:21",
+    "song_title": "War Hero"
+  },
+  {
+    "apple_music_song_id": "1358462132",
+    "apple_music_song_url": "https://music.apple.com/us/song/jingle-bell-rock/1358462132",
+    "artist": "Bobby Helms",
+    "chart": "USA",
+    "chart_date": "2026-12-05",
+    "position": 6,
+    "snapshot_key": "USA:2026-12-05:6",
+    "song_title": "Jingle Bell Rock"
+  },
+  {
     "apple_music_song_id": "1818426110",
     "apple_music_song_url": "https://music.apple.com/us/song/cowgirls-feat-ernest/1818426110",
     "artist": "Morgan Wallen",
@@ -270,6 +350,16 @@
     "song_title": "Santa Tell Me"
   },
   {
+    "apple_music_song_id": "6812477273",
+    "apple_music_song_url": "https://music.apple.com/us/song/flower-in-a-hurricane/6812477273",
+    "artist": "Justice , SZA , King Gizzard & The Lizard Wizard , Tame Impala",
+    "chart": "Global",
+    "chart_date": "2026-12-05",
+    "position": 10,
+    "snapshot_key": "Global:2026-12-05:10",
+    "song_title": "Flower In A Hurricane"
+  },
+  {
     "apple_music_song_id": "1802103970",
     "apple_music_song_url": "https://music.apple.com/us/song/im-the-problem/1802103970",
     "artist": "Morgan Wallen",
@@ -298,6 +388,16 @@
     "position": 84,
     "snapshot_key": "Global:2026-11-28:84",
     "song_title": "Into You"
+  },
+  {
+    "apple_music_song_id": "282658482",
+    "apple_music_song_url": "https://music.apple.com/us/song/last-christmas/282658482",
+    "artist": "Wham!",
+    "chart": "USA",
+    "chart_date": "2026-12-10",
+    "position": 48,
+    "snapshot_key": "USA:2026-12-10:48",
+    "song_title": "Last Christmas"
   },
   {
     "apple_music_song_id": "1440841382",
@@ -338,6 +438,16 @@
     "position": 35,
     "snapshot_key": "USA:2026-11-17:35",
     "song_title": "Don't We"
+  },
+  {
+    "apple_music_song_id": "1621119447",
+    "apple_music_song_url": "https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447",
+    "artist": "Future",
+    "chart": "USA",
+    "chart_date": "2026-12-06",
+    "position": 41,
+    "snapshot_key": "USA:2026-12-06:41",
+    "song_title": "WAIT FOR U (feat. Drake & Tems)"
   },
   {
     "apple_music_song_id": "6763091996",
@@ -388,115 +498,5 @@
     "position": 74,
     "snapshot_key": "USA:2026-11-20:74",
     "song_title": "Mr. Brightside"
-  },
-  {
-    "apple_music_song_id": "1440760661",
-    "apple_music_song_url": "https://music.apple.com/us/song/leave-you-alone-feat-ne-yo/1440760661",
-    "artist": "Jeezy",
-    "chart": "USA",
-    "chart_date": "2026-12-03",
-    "position": 91,
-    "snapshot_key": "USA:2026-12-03:91",
-    "song_title": "Leave You Alone (feat. Ne-Yo)"
-  },
-  {
-    "apple_music_song_id": "1017055092",
-    "apple_music_song_url": "https://music.apple.com/us/song/stick-talk/1017055092",
-    "artist": "Future",
-    "chart": "USA",
-    "chart_date": "2026-11-18",
-    "position": 37,
-    "snapshot_key": "USA:2026-11-18:37",
-    "song_title": "Stick Talk"
-  },
-  {
-    "apple_music_song_id": "1884403093",
-    "apple_music_song_url": "https://music.apple.com/us/song/boston/1884403093",
-    "artist": "STELLA LEFTY",
-    "chart": "Global",
-    "chart_date": "2026-11-23",
-    "position": 41,
-    "snapshot_key": "Global:2026-11-23:41",
-    "song_title": "Boston"
-  },
-  {
-    "apple_music_song_id": "1657869492",
-    "apple_music_song_url": "https://music.apple.com/us/song/snooze/1657869492",
-    "artist": "SZA",
-    "chart": "USA",
-    "chart_date": "2026-11-30",
-    "position": 63,
-    "snapshot_key": "USA:2026-11-30:63",
-    "song_title": "Snooze"
-  },
-  {
-    "apple_music_song_id": "6793862983",
-    "apple_music_song_url": "https://music.apple.com/us/song/yes-tokyo-feat-super-dragon-sakurashimeji-one-n-only/6793862983",
-    "artist": "EBiDAN Ebisu Gakuen Boys Club , chotokkyu , M!LK , GNJB",
-    "chart": "Global",
-    "chart_date": "2026-11-28",
-    "position": 21,
-    "snapshot_key": "Global:2026-11-28:21",
-    "song_title": "Yes! Tokyo (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)"
-  },
-  {
-    "apple_music_song_id": "6817260751",
-    "apple_music_song_url": "https://music.apple.com/us/song/musubi/6817260751",
-    "artist": "Ayumu Imazu",
-    "chart": "Global",
-    "chart_date": "2026-11-26",
-    "position": 18,
-    "snapshot_key": "Global:2026-11-26:18",
-    "song_title": "musubi"
-  },
-  {
-    "apple_music_song_id": "1450330686",
-    "apple_music_song_url": "https://music.apple.com/us/song/thank-u-next/1450330686",
-    "artist": "Ariana Grande",
-    "chart": "Global",
-    "chart_date": "2026-11-30",
-    "position": 88,
-    "snapshot_key": "Global:2026-11-30:88",
-    "song_title": "thank u, next"
-  },
-  {
-    "apple_music_song_id": "1529510489",
-    "apple_music_song_url": "https://music.apple.com/us/song/power-trip-feat-miguel/1529510489",
-    "artist": "J. Cole",
-    "chart": "Global",
-    "chart_date": "2026-11-22",
-    "position": 94,
-    "snapshot_key": "Global:2026-11-22:94",
-    "song_title": "Power Trip (feat. Miguel)"
-  },
-  {
-    "apple_music_song_id": "1802103977",
-    "apple_music_song_url": "https://music.apple.com/us/song/just-in-case/1802103977",
-    "artist": "Morgan Wallen",
-    "chart": "USA",
-    "chart_date": "2026-11-24",
-    "position": 47,
-    "snapshot_key": "USA:2026-11-24:47",
-    "song_title": "Just In Case"
-  },
-  {
-    "apple_music_song_id": "6831506154",
-    "apple_music_song_url": "https://music.apple.com/us/song/ya-hit-feat-drake-travis-scott-loe-shimmy/6831506154",
-    "artist": "Future",
-    "chart": "USA",
-    "chart_date": "2026-11-18",
-    "position": 42,
-    "snapshot_key": "USA:2026-11-18:42",
-    "song_title": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)"
-  },
-  {
-    "apple_music_song_id": "6788211810",
-    "apple_music_song_url": "https://music.apple.com/us/song/brand-new/6788211810",
-    "artist": "Mrs. GREEN APPLE",
-    "chart": "Global",
-    "chart_date": "2026-11-17",
-    "position": 90,
-    "snapshot_key": "Global:2026-11-17:90",
-    "song_title": "Brand New"
   }
 ]

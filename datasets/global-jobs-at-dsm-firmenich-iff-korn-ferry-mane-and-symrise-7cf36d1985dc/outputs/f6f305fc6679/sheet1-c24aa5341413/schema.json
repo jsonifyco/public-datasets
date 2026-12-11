@@ -1,0 +1,70 @@
+[
+  {
+    "name": "ApplicationURL",
+    "type": "text"
+  },
+  {
+    "name": "City",
+    "type": "text"
+  },
+  {
+    "name": "Company",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "DescriptionStatus",
+    "type": "text"
+  },
+  {
+    "name": "Function",
+    "type": "text"
+  },
+  {
+    "name": "JobDescription",
+    "type": "text"
+  },
+  {
+    "name": "JobDescriptionHTML",
+    "type": "text"
+  },
+  {
+    "name": "JobID",
+    "type": "text"
+  },
+  {
+    "name": "JobTitle",
+    "type": "text"
+  },
+  {
+    "name": "Language",
+    "type": "text"
+  },
+  {
+    "name": "RequisitionNumber",
+    "type": "text"
+  },
+  {
+    "name": "RetrievedAtUTC",
+    "type": "text"
+  },
+  {
+    "name": "Source order",
+    "type": "integer"
+  },
+  {
+    "name": "SourceClassification",
+    "type": "text"
+  },
+  {
+    "name": "SourceTotal",
+    "type": "integer"
+  },
+  {
+    "name": "WorkMode",
+    "type": "text"
+  }
+]

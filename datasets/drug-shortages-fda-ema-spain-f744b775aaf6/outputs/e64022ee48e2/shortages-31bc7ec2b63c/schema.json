@@ -1,0 +1,74 @@
+[
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "region",
+    "type": "text"
+  },
+  {
+    "name": "source_record_id",
+    "type": "text"
+  },
+  {
+    "name": "medicine_name",
+    "type": "text"
+  },
+  {
+    "name": "active_substance",
+    "type": "text"
+  },
+  {
+    "name": "dosage_form",
+    "type": "text"
+  },
+  {
+    "name": "company_name",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "shortage_reason",
+    "type": "text"
+  },
+  {
+    "name": "therapeutic_category",
+    "type": "text"
+  },
+  {
+    "name": "notes",
+    "type": "text"
+  },
+  {
+    "name": "start_date",
+    "type": "text"
+  },
+  {
+    "name": "expected_end_date",
+    "type": "text"
+  },
+  {
+    "name": "source_updated_date",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "last_seen_at",
+    "type": "text"
+  }
+]

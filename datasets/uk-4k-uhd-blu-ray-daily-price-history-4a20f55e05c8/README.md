@@ -8,7 +8,7 @@ UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displaye
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-10T09:03:01.645456Z
+- Last published: 2026-12-11T09:02:32.568559Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## UK 4K UHD Blu\-ray Price History / price\_history
 
-2,640 total rows · 50 sampled · Output revision 22
-Published: 2026-12-10T09:03:01.645456Z · Producing pipeline version: 1
+2,783 total rows · 50 sampled · Output revision 23
+Published: 2026-12-11T09:02:32.568559Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/1468933064cd/price-history-3b9b0d17ff6d/schema.json)
 

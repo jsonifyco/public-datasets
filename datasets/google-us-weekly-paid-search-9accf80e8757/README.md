@@ -6,7 +6,7 @@ Google US paid search dataset covering text ads and Shopping listings\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/google-us-weekly-paid-search-9accf80e8757?action=get) — CSV or JSON · Email required
 
-- Refresh: weekly
+- Refresh: On demand
 - Active pipeline version: 4
 - Last published: 2026-12-04T17:57:05.520561Z
 

@@ -8,7 +8,7 @@ Podcast chart data from Apple Podcasts, Spotify and YouTube, with rankings, publ
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-11-30T09:37:25.862509Z
+- Last published: 2026-12-07T09:23:56.610999Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US Podcast Chart Ranking History / rankings
 
-800 total rows · 50 sampled · Output revision 2
-Published: 2026-11-30T09:37:25.862509Z · Producing pipeline version: 1
+1,200 total rows · 50 sampled · Output revision 3
+Published: 2026-12-07T09:23:56.610999Z · Producing pipeline version: 1
 
 [CSV sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.csv) · [JSON sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.json) · [Schema](outputs/38759da90c69/rankings-2b6d9737bd5e/schema.json)
 
 | chart\_name | episode\_count | first\_seen\_date | latest\_episode\_date | platform | primary\_category | publisher | rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | None | 74 |
+| Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | None | 26 |
 | Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Comedy | None | 90 |
 | Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Society And Culture | None | 82 |
-| Top Shows \(US\) | 5 | 2026\-11\-26 | 2026\-11\-24 | Apple Podcasts | Society &amp; Culture | New York Times Opinion | 44 |
-| Top Podcasts \(US\) | 303 | 2026\-11\-26 | 2026\-11\-28 | Spotify | None | None | 170 |
+| Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | Smosh | 16 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

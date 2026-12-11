@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-10T17:24:33.390495Z
+- Last published: 2026-12-11T17:21:33.085240Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-82,507 total rows · 50 sampled · Output revision 20
-Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
+86,655 total rows · 50 sampled · Output revision 21
+Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
@@ -60,8 +60,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-4,500 total rows · 50 sampled · Output revision 20
-Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
+4,800 total rows · 50 sampled · Output revision 21
+Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
@@ -108,8 +108,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-4,500 total rows · 50 sampled · Output revision 20
-Published: 2026-12-10T17:24:33.390495Z · Producing pipeline version: 4
+4,800 total rows · 50 sampled · Output revision 21
+Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 

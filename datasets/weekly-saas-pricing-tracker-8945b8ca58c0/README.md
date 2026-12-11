@@ -8,7 +8,7 @@ SaaS pricing data for public plans from Notion, Slack, Zoom, Canva, HubSpot, Asa
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T08:05:47.953306Z
+- Last published: 2026-12-07T08:06:49.921465Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## SaaS Pricing History / prices
 
-206 total rows · 50 sampled · Output revision 4
-Published: 2026-11-30T08:05:47.953306Z · Producing pipeline version: 2
+260 total rows · 50 sampled · Output revision 5
+Published: 2026-12-07T08:06:49.921465Z · Producing pipeline version: 2
 
 [CSV sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.json) · [Schema](outputs/e71016acd6f7/prices-fe81f9390ffe/schema.json)
 
 | billing\_unit | captured\_at | headline\_limit | is\_contact\_sales | plan\_name | price\_annual\_billing\_usd\_per\_month | price\_monthly\_billing\_usd | pricing\_page\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| flat | 2026\-12\-07T08:00:58\.648505\+00:00 | Starts at 50 seats | False | Enterprise | 1250 | None | [https://calendly\.com/pricing](<https://calendly.com/pricing>) |
+| per user | 2026\-12\-07T08:00:58\.648505\+00:00 | 10 GB cloud storage per user | False | Pro | 14\.16 | 16\.99 | [https://www\.zoom\.com/en/pricing/](<https://www.zoom.com/en/pricing/>) |
 | seat | 2026\-11\-30T08:01:05\.036703\+00:00 | 3,000 AI credits / month | False | Pro | 19 | 24 | [https://monday\.com/pricing](<https://monday.com/pricing>) |
 | Full seat | 2026\-11\-16T22:01:16\.418716\+00:00 | 3,000 AI credits/mo | False | Professional | 16 | 20 | [https://www\.figma\.com/pricing/](<https://www.figma.com/pricing/>) |
-| flat | 2026\-11\-23T08:00:21\.860942\+00:00 | Free for up to 2 users\. | False | Free | 0 | 0 | [https://www\.hubspot\.com/pricing/sales](<https://www.hubspot.com/pricing/sales>) |
-| per seat / month | 2026\-11\-16T22:01:16\.418716\+00:00 | None | False | Plus | 10 | 12 | [https://www\.notion\.com/pricing](<https://www.notion.com/pricing>) |
-| None | 2026\-11\-23T08:00:21\.860942\+00:00 | 25 videos | False | Starter | 0 | 0 | [https://www\.loom\.com/pricing](<https://www.loom.com/pricing>) |
+| None | 2026\-12\-07T08:00:58\.648505\+00:00 | 99\.95% uptime SLA | True | Enterprise | None | None | [https://www\.loom\.com/pricing](<https://www.loom.com/pricing>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

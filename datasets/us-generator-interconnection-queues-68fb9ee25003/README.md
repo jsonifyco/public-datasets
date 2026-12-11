@@ -8,7 +8,7 @@ Published generator interconnection queue records from CAISO, NYISO and BPA in o
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T10:01:47.332478Z
+- Last published: 2026-12-07T10:01:11.686142Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US generator interconnection queues / requests
 
-3,520 total rows · 50 sampled · Output revision 5
-Published: 2026-11-30T10:01:47.332478Z · Producing pipeline version: 2
+3,520 total rows · 50 sampled · Output revision 6
+Published: 2026-12-07T10:01:11.686142Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.csv) · [JSON sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.json) · [Schema](outputs/1602d1c4c5ce/requests-ec72420df5df/schema.json)
 
 | capacity\_mw | county | first\_seen\_date | fuel\_type | interconnection\_customer | operator | point\_of\_interconnection | project\_name |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 450 | SAN BERNARDINO | 2026\-11\-14 | Solar | None | CAISO | BLM West\-Kramer 230kV line | DESERT GARNET PV |
-| 200 | Deschutes, Klamath or Lake | 2026\-11\-14 | Solar; Battery | None | BPA | LaPine 230kV Substation | None |
-| 600 | Douglas | 2026\-11\-14 | Biofuel | None | BPA | BPA's Gardiner 115 kV Substation or Tahkenitch 115 kV Substation\. | None |
-| 102 | MADERA | 2026\-11\-14 | Battery; Solar | None | CAISO | Borden Substation 70kV | LOTUS 2 SOLAR FARM |
-| 1 | Deschutes | 2026\-11\-14 | Water | Three Sisters Irrigation District | BPA | 68000 Hwy 20 W, Bend, OR  97701 | Sisters Irrigation Hydro Project |
+| 250 | SAN BERNARDINO | 2026\-11\-14 | Solar | None | CAISO | Mohave switchyard | AJ SOLAR ENERGY |
+| 200 | FRESNO | 2026\-11\-14 | Solar; Battery | None | CAISO | Tranquility 230 kV | LUNA VALLEY SOLAR |
+| 200 | CONTRA COSTA | 2026\-11\-14 | Battery | None | CAISO | Contra Costa Substation 230 kV | TOLEDO STORAGE |
+| 620 | Morrow | 2026\-11\-14 | Natural Gas | National Energy &amp; Gas Transmission, Inc\. | BPA | Coyote Springs loop on the McNary/Slatt 500 kV line | National Energy and Gas Tx |
+| 1150 | FRESNO | 2026\-11\-14 | Battery; Solar | None | CAISO | Manning\-Midway 500kV Line | DARDEN |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

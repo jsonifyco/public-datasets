@@ -1,20 +1,5 @@
 checked_at,published_at,release_age_days,release_id,release_name,release_notes,release_url,repository,repository_url,source_url,tool,use_case,version
-2026-12-10T08:00:32.742802+00:00,2026-12-09T08:33:42Z,0,474881137,n8n@3.5.5,"## [3.5.5](https://github.com/n8n-io/n8n/compare/n8n@3.5.4...n8n@3.5.5) (2026-12-09)
-
-
-### Bug Fixes
-
-* **editor:** Collapse resolved rules in the migration report by default ([#46704](https://github.com/n8n-io/n8n/issues/46704)) ([b8b1d2b](https://github.com/n8n-io/n8n/commit/b8b1d2b636d09dd1d0bfa3ce3300ff340ff376d6))
-* **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46554](https://github.com/n8n-io/n8n/issues/46554)) ([315e9bc](https://github.com/n8n-io/n8n/commit/315e9bc24e911181373fb504e0af3d7693056181))
-* **editor:** Show resolved rules in their own section of the migration report ([#46640](https://github.com/n8n-io/n8n/issues/46640)) ([1e9b4de](https://github.com/n8n-io/n8n/commit/1e9b4decf717c5f1600b6ae89031013ec5442892))
-* **OpenAI Chat Model Node:** Update default model to gpt-6.1-terra ([#46603](https://github.com/n8n-io/n8n/issues/46603)) ([d80f056](https://github.com/n8n-io/n8n/commit/d80f056aa8e6576b82f673b872c311040d2d6228))
-
-<!-- This is an auto-generated description by cubic. -->
-<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46819?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46819?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46819&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
-<!-- End of auto-generated description by cubic. -->
-
-",https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.5.5
-2026-12-10T08:00:32.704031+00:00,2026-12-10T05:56:55Z,0,450176584,Release v2.8.0 🌈,"## ⚠️ Important Upgrade Notes
+2026-12-11T08:00:31.582775+00:00,2026-12-10T05:56:55Z,1,450176584,Release v2.8.0 🌈,"## ⚠️ Important Upgrade Notes
 
 <aside>
 ⚠️
@@ -47,7 +32,7 @@ MongoDB datasources now block connections to the hosts and addresses used by App
 
 - **Helm with the MongoDB operator:** with the bundled operator, the Mongo init container now takes its image from the same values as the MongoDB pod, unless you set `initContainer.mongodb.image`. For a private registry, set only `mongodbOperator.community.mongodb.repo`. ([#42722](https://github.com/appsmithorg/appsmith/pull/42722))
 - **Helm local storage:** with `persistence.localStorage` enabled, set `persistence.localCluster` to a non-empty list of node hostnames. The chart's schema validation now accepts that list. ([#42745](https://github.com/appsmithorg/appsmith/pull/42745))",https://github.com/appsmithorg/appsmith/releases/tag/v2.8.0,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.8.0
-2026-12-10T08:00:32.801298+00:00,2026-12-09T13:22:17Z,0,475224498,v4.5.0,"## What's Changed
+2026-12-11T08:00:31.466541+00:00,2026-12-09T13:22:17Z,1,475224498,v4.5.0,"## What's Changed
 * Merge Cloud changes back to master by @budibase-release-bot[bot] in https://github.com/Budibase/budibase/pull/20156
 * [#19957] Support restricted table views as agent tools by @melohagan in https://github.com/Budibase/budibase/pull/20104
 * Reload grid after bulk deleting every loaded row by @Dylanbbs in https://github.com/Budibase/budibase/pull/20148
@@ -106,3 +91,10 @@ MongoDB datasources now block connections to the hosts and addresses used by App
 * @gavinhenderson made their first contribution in https://github.com/Budibase/budibase/pull/20189
 
 **Full Changelog**: https://github.com/Budibase/budibase/compare/v4.2.0...v4.5.0",https://github.com/Budibase/budibase/releases/tag/v4.5.0,Budibase/budibase,https://github.com/Budibase/budibase,https://api.github.com/repos/Budibase/budibase/releases/latest,Budibase,Low-code business apps and operational workflows,v4.5.0
+2026-12-11T08:00:31.516624+00:00,2026-12-10T08:42:07Z,0,476379188,n8n@3.5.6,"## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)
+
+<!-- This is an auto-generated description by cubic. -->
+<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46984?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46984&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
+<!-- End of auto-generated description by cubic. -->
+
+",https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.5.6

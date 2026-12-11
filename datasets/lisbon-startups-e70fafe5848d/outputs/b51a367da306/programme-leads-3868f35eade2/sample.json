@@ -1,458 +1,76 @@
 [
   {
     "ai_tag": false,
-    "description": "We envision a world where remote work empowers people to live healthier, more balanced lives. By transforming everyday cafes into inspiring workspaces, we bridge the gap between productivity and well-being, fostering a culture of flexibility, creativity, and connection.",
+    "description": "A CleoCare, uma startup portuguesa do sector da saúde, está a redefinir a forma como as mulheres abordam a saúde da mama com uma solução e uma aplicação inteligentes e domésticas concebidas para tornar a deteção precoce mais fácil, rápida e acessível. O objetivo é ajudar as mulheres a sentirem-se mais capacitadas e informadas sobre a sua saúde mamária.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Badge",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Professional Services"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:8805cdea2b197df5fd"
-    ],
-    "source_sector_labels": [
-      "Food Tech",
-      "Work Tech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "872d8d0025d11a83eddb4f09",
-    "website": "https://badgeapp.co",
-    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": "Orbon Cloud offers S3-compatible cloud storage with no egress or API fees and one predictable price per product. It is designed to complement existing cloud stacks, with self-managing replication and fault tolerance.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Gaimin",
+    "name": "CleoCare",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [
-      "Company name GAIMIN does not match the described Orbon Cloud storage offering; offering taken from the descriptions.",
-      "Website/source identity mismatch requires review; existing description retained",
-      "Both descriptions describe Orbon Cloud, not Gaimin; classified the described offering."
+      "Public location claim could not be verified on its cited page; retained as a lead"
     ],
     "sector_tags": [
-      "Enterprise Software"
+      "Hardware & IoT",
+      "Health & Biotech"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:83d31632895b667323"
-    ],
-    "source_sector_labels": [
-      "Cloudtech & DevOps"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "46d8f2fabe942a831d1282f9",
-    "website": "https://gaimin.cloud",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Online 3D printing platform offering PLA filaments, a premium library of ready-to-print 3D models, AI-powered design tools (STL AI), and practical 3D printing courses (STLACADEMY).",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Stlflix",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Education",
-      "Retail & E-commerce",
-      "AI"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:167dcdd5665cd9368f"
-    ],
-    "source_sector_labels": [
-      "Company website: AI/ML product",
-      "Entertainment"
-    ],
-    "source_urls": [
-      "https://stlflix.com",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "50ec592cd1505224d6134336",
-    "website": "https://stlflix.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "AI is reshaping every industry and every role. We're building intelligent tools that anyone can use — regardless of technical skill or budget — so ordinary people and small businesses aren't left behind.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Insinto",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "AI",
-      "Enterprise Software"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:b773a1066690d1fdd9"
-    ],
-    "source_sector_labels": [
-      "Cloudtech & DevOps",
-      "Company website: AI/ML product",
-      "EdTech",
-      "Work Tech"
-    ],
-    "source_urls": [
-      "https://insinto.ai",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "fb62f9cd839a6359f39f309d",
-    "website": "https://insinto.ai",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "AI meeting notetaker and automation platform that records, transcribes and summarizes online, hybrid and in-person meetings, with AI chat, team collaboration, conversation analytics, voice agents, meeting skills and API integrations.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "MeetGeek",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "AI",
-      "Data & Analytics",
-      "Enterprise Software"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:0b7c2b9b613799dcfb"
-    ],
-    "source_sector_labels": [
-      "AI",
-      "Company website: AI/ML product"
-    ],
-    "source_urls": [
-      "https://meetgeek.ai",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "b089d2e9c5877314042e274a",
-    "website": "https://meetgeek.ai",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "A data-driven platform that makes ESG investment more efficient The company operates in the financial software sector, targeting asset managers, investment funds, and investment bank managers with a specialized focus on Environmental, Social, and Governance (ESG) criteria. Lynxai has developed a Software as a Service (SaaS) platform designed to streamline ESG-focused investing. The core of its business is to provide a data-driven tool that helps financial professionals construct and manage ESG portfolios. The platform aggregates vast amounts of data from diverse sources, including non-financial reports, news, social media, and other big data sources, to offer both quantitative and qualitative insights. This allows clients to align their investment portfolios with specific ESG standards, financial performance targets, and risk tolerance in an efficient manner. Revenue is generated through subscriptions to this platform. The company's product, Lynxai Vision, utilizes AI and machine learning to process and analyze unstructured data, such as human language in reports and online forums. Key features include real-time data monitoring for trends and red flags, cross-validation of sources to identify potential greenwashing, and customizable data filtering based on a client's unique standards. Lynxai also offers a module called Lynxai RCR, which assists with regulatory compliance and automates the reporting process. The platform has received backing from investors including the Luxembourg House of Financial Technology and Alchemist Accelerator.",
-    "founded_year": 2021,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/2264",
-        "year": 2021
-      }
-    ],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Lisbon, Lisbon, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Lynxai",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Data & Analytics",
-      "Fintech",
-      "AI"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:2264"
-    ],
-    "source_sector_labels": [
-      "AI Applications",
-      "Analytics",
-      "Climate Fintech",
-      "Climate Tech",
-      "Core AI",
-      "Fintech",
-      "Sustainable Development Goals"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/2264"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "e17c01fd5298c4ccdf7eaad7",
-    "website": "https://lynxai.tech",
-    "website_check_note": "Site responded but supplied too little business content.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "unreachable"
-  },
-  {
-    "ai_tag": false,
-    "description": "Online video advertising and monetization platform for publishers and advertisers, offering InStream and OutStream video monetization, video ad formats (Video Slider, Floating, Interstitial, Inpage), ad frequency management, and an analytics dashboard.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Viads Advertising",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Marketing & Media"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:964f13f10f000d564b"
-    ],
-    "source_sector_labels": [
-      "AdTech/Martech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "2cee83a0c26cb02f28633909",
-    "website": "https://viads.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "Sensi is the way to empower musicians to deliver remarkable music performances by building adaptable tools Sensi Systems operates in the music technology market, offering innovative solutions for musicians and producers. The company's flagship product, Sensi M, is a modular Bluetooth MIDI controller designed to enhance musical expressivity. Sensi M features customizable interfaces and pressure-sensitive modules, allowing users to configure the device to their specific needs. The product is versatile, enabling musicians to attach it to instruments or use it standalone. Sensi M is particularly beneficial for those who want to enrich their synth lines without the hassle of additional cables. The company's business model revolves around the sale of these modular units and related accessories, generating revenue through direct sales and potentially through firmware updates and custom configurations. Sensi Systems primarily serves individual musicians, music producers, and studios looking for advanced, adaptable MIDI solutions. The market for such products is growing, driven by the increasing demand for innovative music production tools.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Rua da Prata, 80, Lisbon, Lisbon 1100-420 Lisboa, PT"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Sensi",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Hardware & IoT"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:135"
-    ],
-    "source_sector_labels": [
-      "Hard Tech",
-      "Music",
-      "Musical Instruments"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/135"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "d4583b715164d6d50d023292",
-    "website": "https://sensisystems.com",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": "Curatd is a booking platform for private wellness coaching. Yoga, strength, breathwork, pilates, recovery, and more. We deliver it to people and businesses, wherever they want it.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Curatd",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Sports & Fitness"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:0f2b566487cda83de3"
-    ],
-    "source_sector_labels": [
-      "Fitness",
-      "HealthTech",
-      "WellTech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "bdeef35f39ee805ea169416f",
-    "website": "https://curatd.eu",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Get More Brain has gained significant market traction and a roster of high-profile clients for its SaaS platform, which fuses generative AI with an intuitive knowledge management and learning technology platform.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Get More Brain",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Education",
-      "Enterprise Software"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:99d21309bb6f5fdd5c"
-    ],
-    "source_sector_labels": [
-      "Company website: AI/ML product",
-      "EdTech"
-    ],
-    "source_urls": [
-      "https://about.getmorebrain.com",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "5c4043674535944ecc10ba21",
-    "website": "https://about.getmorebrain.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Velocity - Lisboa.app is a groundbreaking platform that merges advanced AI technology with the vibrant urban life of Lisbon.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Velocity - Lisboa.app",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Vague description; AI claim is promotional wording with limited product detail.",
-      "Vague offering; AI claim appears only in source description with no website product detail."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:85d987f13c31ecde9d"
-    ],
-    "source_sector_labels": [
-      "AdTech/Martech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "ab4a3f904367b6de7084e420",
-    "website": null,
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "none"
-  },
-  {
-    "ai_tag": false,
-    "description": null,
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Web Summit Lisbon 2026 listing gives Lisbon"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Phylaris",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No description available, so the business offering cannot be determined.",
-      "No website or source description provided; insufficient business detail."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Web Summit Lisbon 2026:85114"
+      "Casa do Impacto:cleocare",
+      "NOVA spin-offs:post-8532"
     ],
     "source_sector_labels": [],
     "source_urls": [
-      "https://attend.websummit.com/lis26/company/85114"
+      "https://casadoimpacto.scml.pt/comunidade/residentes/",
+      "https://novainnovation.unl.pt/glooma/"
     ],
     "sources": [
-      "Web Summit Lisbon 2026"
+      "Casa do Impacto",
+      "NOVA spin-offs"
     ],
-    "startup_id": "7d8d380864f0ab2fedfe0409",
-    "website": "https://phylaris.pt",
-    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "startup_id": "15d882ecbd6b17a0526f9be7",
+    "website": "https://cleocare.pt",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "A simple way to start accepting crypto iVendPay is a fintech company specializing in cryptocurrency Point of Sale (PoS) solutions. The company provides a platform that supports multiple cryptocurrencies, allowing merchants to accept a diverse range of digital currencies for their products and services. This service is designed to simplify payment processes, eliminate exchange rates, and reach new customers globally. iVendPay serves a variety of clients, including e-commerce businesses, physical retail stores, and vending machine operators. The company operates in the global cryptocurrency market and leverages a business model that charges a small fee for crypto processing, ranging from 0.2% to 1%, with the option to reduce fees using their proprietary IVPAY token. Revenue is generated through these transaction fees and the sale of their PoS devices and software integrations. The platform also offers e-commerce plugins for easy integration, a user-friendly interface for managing transactions, and Restful API integration to meet diverse business needs.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Avenida Duque de Loulé, Coração de Jesus, Santo António, Lisbon, 1050-093, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "ivendPay",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Blockchain & Crypto",
+      "Fintech"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:4035"
+    ],
+    "source_sector_labels": [
+      "Fintech"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/4035"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "c10be51c30551f9a4a2ad268",
+    "website": "https://ivpay.io",
+    "website_check_note": null,
     "website_checked_date": "2026-11-24",
     "website_status": "dead"
   },
@@ -492,205 +110,60 @@
   },
   {
     "ai_tag": false,
-    "description": "Mobile additive manufacturing for military supply chains Distributed Additive Manufacturing (DAM.works) is a consortium focused on the digital transformation of military logistics through the implementation of deployable advanced manufacturing systems. The core of their offering is the Deployable Advanced Manufacturing (DAM) System, which integrates mobile mini-factories equipped with metal and polymer 3D printers with a centrally managed, encrypted 3D model database. This allows for the on-demand, real-time production of spare parts and operational components directly at the point of use, whether in static or deployed environments. The business model addresses critical vulnerabilities in traditional, centralized supply chains, which are susceptible to disruptions from geopolitical tensions, natural disasters, and other events. By moving from a \"make-ship-store-use\" model to a digital \"design-send-print-use\" flow, DAM converts physical inventory into digital files and shipping logistics into data transmission. This approach aims to eliminate equipment downtime, significantly reduce repair times, and provide logistical independence and cost savings. The system is designed using technologies and solutions exclusively from NATO member states and South Korea. The company serves the defense sector, working to develop qualified digital model repositories for key military platforms. For instance, they are actively qualifying parts for the M1 Abrams and M113 vehicles. Their team has experience working with the USMC's Advanced Manufacturing Operations Cell (AMOC), which manages a large network of 3D printers. Beyond defense, the system is designed to support critical infrastructure sectors, including railways, energy, automotive, fire services, and airports. To manage the workflow and secure intellectual property, the company utilizes 3YOURMIND software to handle design data between engineering centers and points of demand.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Rua Bela Vista, Murtal, Parede, Carcavelos e Parede, Cascais, Lisbon, 2775-079, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Cascais",
-    "name": "Distributed Additive Manufacturing",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Enterprise Software",
-      "Hardware & IoT"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:10025"
-    ],
-    "source_sector_labels": [
-      "Additive Manufacturing",
-      "Defence",
-      "Robotics",
-      "Supply Chain Management"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/10025"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "e53ecff7458583d677e4104f",
-    "website": "https://dam.works",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
     "description": null,
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Carbus",
-    "observed_date": "2026-11-23",
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Amadora, Lisbon, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Amadora",
+    "name": "B-Found",
+    "observed_date": "2026-11-24",
     "possible_duplicate": false,
     "quality_notes": [
-      "No description supplied; insufficient business detail.",
       "No description available; insufficient business detail."
     ],
     "sector_tags": [
       "Other / Unclear"
     ],
     "source_ids": [
-      "ULisboa:Carbus"
+      "Startup Portugal ecosystem:1407"
     ],
     "source_sector_labels": [],
     "source_urls": [
-      "https://www.ulisboa.pt/info/empresas-incubadas"
+      "https://ecossistema.startupportugal.com/startups-scaleups/1407"
     ],
     "sources": [
-      "ULisboa"
+      "Startup Portugal ecosystem"
     ],
-    "startup_id": "ebbc1e6ef2ee2ca38fff8ae6",
-    "website": null,
-    "website_check_note": null,
+    "startup_id": "1c9fda2adf6e4075ed3829aa",
+    "website": "https://b-found.pt",
+    "website_check_note": "Site responded but supplied too little business content.",
     "website_checked_date": "2026-11-24",
-    "website_status": "none"
-  },
-  {
-    "ai_tag": false,
-    "description": null,
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Harlow",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No description supplied; insufficient business detail.",
-      "No description available."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "ULisboa:Harlow"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://www.ulisboa.pt/info/empresas-incubadas"
-    ],
-    "sources": [
-      "ULisboa"
-    ],
-    "startup_id": "d4512d70b4c09d5ba835af1c",
-    "website": null,
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "none"
+    "website_status": "unreachable"
   },
   {
     "ai_tag": true,
-    "description": "Global mobility infrastructure platform for law firms, relocation agencies and in-house mobility teams, providing shared relocation journeys, document management, time tracking and invoicing, calendar scheduling, and automated form and document generation.",
+    "description": "Pack is an AI change management platform that shows companies which skills their people have today, which skills are missing, and what capabilities are needed to achieve their strategic goals. It helps organisations develop the talent they already have, reduce hiring and training costs, and make sure every role builds the capabilities the business needs.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Talent Journey",
+    "name": "Pack",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
-      "Enterprise Software",
-      "Professional Services"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:675bcc772b404b2739"
-    ],
-    "source_sector_labels": [
-      "Company website: AI/ML product",
-      "HRtech"
-    ],
-    "source_urls": [
-      "https://talentjourney.tech",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "5eff28f0e732e3e08c779927",
-    "website": "https://talentjourney.tech",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "Digital health platform for care orchestration, offering customisable patient journeys, telehealth and a white-label suite of 50+ apps with an open API for health insurers, providers, pharma companies, national health systems and labs.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Knok Healthcare",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Enterprise Software",
-      "Health & Biotech"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:03f409acb22dd59790"
-    ],
-    "source_sector_labels": [
-      "HealthTech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "843343e45cbf7c4bed6df69b",
-    "website": "https://knokcare.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "PeerBie is an AI-native work platform. Teams run projects, tasks, chat, meetings and workflows in one place, with Lucy, an AI chief of staff, built in: she joins meetings, turns them into tasks with owners and deadlines, follows up, and briefs everyone each morning. AI employees connect to 80+ tools. One codebase ships branded apps for companies, schools (Mesem) and municipalities (Bücep), plus Lucy as a personal app on iOS and Android, in 12 languages, Google-verified.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "PeerBie",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
+      "Data & Analytics",
       "Enterprise Software",
       "AI"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:b324f4a813fe03b054"
+      "Unicorn Factory portfolio:4862f447f2c7f272fa"
     ],
     "source_sector_labels": [
       "AI",
@@ -698,290 +171,41 @@
       "Work Tech"
     ],
     "source_urls": [
-      "https://peerbie.com",
+      "https://the-pack.ai",
       "https://unicornfactorylisboa.com/portfolio/"
     ],
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "8e67a509eb034ae259562de5",
-    "website": "https://peerbie.com",
+    "startup_id": "4bf60027c3c67de90b8ff42f",
+    "website": "https://the-pack.ai",
     "website_check_note": "Reused recent live website observation.",
     "website_checked_date": "2026-11-24",
     "website_status": "live"
   },
   {
     "ai_tag": false,
-    "description": "A digital feedback tool for companies, with a special focus on the performance of employees who interact with their customers The company has secured seed funding from institutional investors, including Portugal Ventures and Startup Lisboa, in a round completed on October 14, 2019. The firm offers a Software-as-a-Service (SaaS) platform focused on customer and employee retention. This business model provides automated and customized customer satisfaction software that allows clients to tailor surveys and dashboards to their specific branding and operational processes. Revenue is generated through subscriptions to its platform, with potential for additional income from customization and integration services. Classihy targets a range of industries, including food and beverage, real estate, and automotive. The core product is a platform designed to gather intuitive and humanized feedback. For customer retention, it features a fully customizable survey design with multi-channel support and advanced logic. A comprehensive analytics dashboard provides key metrics such as Customer Satisfaction Index (CSI), Customer Satisfaction (CSAT), and Net Promoter Score (NPS), along with AI-powered sentiment analysis and automatic review analysis. The system also includes a complaint management module with customizable workflows. For employee retention, the tool facilitates real-time feedback loops between employees and managers and supports performance tracking. Early adopters of the platform have reported a 30% increase in customer satisfaction scores within the first quarter of use.",
-    "founded_year": 2019,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/200",
-        "year": 2019
-      }
-    ],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Rua da Prata 80, Lisbon, PT"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Classihy",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Data & Analytics",
-      "Enterprise Software"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:200"
-    ],
-    "source_sector_labels": [
-      "Enterprise Software",
-      "Managed Review",
-      "Woman Founder"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/200"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "fa0fad9086b81d0890dbbf48",
-    "website": "https://classihy.work",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": true,
-    "description": "SupaDupa provides brands and agencies with an AI-powered platform to discover niche creators.",
+    "description": "CO2offset is a SaaS solution that automatically measures the carbon captured in forests in a cheap, fast and reliable way.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "SupaDupa",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No website description; AI claim appears only in source description, so AI is unverified and set false."
-    ],
-    "sector_tags": [
-      "Data & Analytics",
-      "Marketing & Media"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:526194e79c2a411adc"
-    ],
-    "source_sector_labels": [
-      "AdTech/Martech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "6c6b3750b1d76d694964017b",
-    "website": "https://supadupa.gg",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "GiGzy is a platform for booking artists and entertainers for public and private events. Clients can compare artist profiles, ratings and prices, and artists can manage bookings, schedules and payments.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "GiGzy",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Enterprise Software",
-      "Marketing & Media"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:8da56d7656457b2b29"
-    ],
-    "source_sector_labels": [
-      "Company website: AI/ML product",
-      "Entertainment",
-      "Food Tech"
-    ],
-    "source_urls": [
-      "https://gigzy.pt/support/",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "86aa64e94e7ccd4887f331f4",
-    "website": "https://gigzy.pt",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "FantasyROI Sports Analytics is a SaaS platform that helps high-stakes fantasy sports players track, analyze & improve their return on investment across multiple leagues & platforms. It centralizes entry fees, results, and advanced performance metrics into one dashboard, providing actionable insights, automated reporting, and benchmarking tools. Our mission is to make serious fantasy players more profitable and data-driven while giving them a clearer picture of their overall portfolio & results.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "FantasyROI Sports Analytics",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Data & Analytics",
-      "Sports & Fitness",
-      "AI"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:a4edca9216a7a0b9c7"
-    ],
-    "source_sector_labels": [
-      "Big Data / Data / Analytics",
-      "Company website: AI/ML product",
-      "Entertainment",
-      "SportsTech"
-    ],
-    "source_urls": [
-      "https://fantasyroi.io",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "90b6ecc4cbf8871f8df35ed0",
-    "website": "https://fantasyroi.io",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Climate risk and resilience intelligence platform for real estate portfolios. It assesses, reports and improves the resilience of buildings and infrastructure, offering digital passports, what-if climate scenarios, audit-ready sustainability reporting, and API and data infrastructure.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Our Watch Leads",
+    "name": "CO2offset",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
       "Climate & Energy",
-      "Data & Analytics",
-      "Real Estate & Construction"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:8c0e2fecdbc89cc481"
-    ],
-    "source_sector_labels": [
-      "Company website: AI/ML product",
-      "PropTech"
-    ],
-    "source_urls": [
-      "https://owlplaces.com",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "338ee0fe678f71158a6d5090",
-    "website": "https://owlplaces.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "A social media platform that automates social publishing and the discovery of information through a range of web applications The company provided a tool designed to streamline and automate the process of sharing content across a variety of social media applications. The service enabled users to construct publishing workflows that could be initiated by email, instant messages, or integrations with third-party applications. This allowed for seamless content distribution to multiple destinations, including platforms like Evernote, FriendFeed, Flickr, and Twitter. A central feature was a unified activity stream, which provided users with a contextual overview of their publishing actions. In 2010, Tarpipe secured an undisclosed amount of seed funding from Seed Capital. The company operated in the social media management market, targeting individuals and businesses looking to simplify their online publishing efforts. On October 17, 2012, Tarpipe was acquired by Nubera, the company behind the GetApp software marketplace, for an undisclosed sum. Following the acquisition, the Tarpipe service was integrated and relaunched as CloudWork.",
-    "founded_year": 2008,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/3366",
-        "year": 2008
-      }
-    ],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Praça de Alvalade, São João de Brito, Campo Grande, Alvalade, Lisbon, 1700-035, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Tarpipe",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Historical service acquired by Nubera and relaunched as CloudWork; current status unclear."
-    ],
-    "sector_tags": [
       "Enterprise Software",
-      "Marketing & Media"
+      "AI"
     ],
     "source_ids": [
-      "Startup Portugal ecosystem:3366"
+      "Unicorn Factory portfolio:031a650ddaa442aec8"
     ],
     "source_sector_labels": [
-      "Automated Process",
-      "Automated Technology",
-      "Media",
-      "Publisher Tools",
-      "Publishing",
-      "Social"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/3366"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "c1e617c3619171f9dd82955f",
-    "website": "https://tarpipe.com",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": "FanCollex (formerly Splink) offers interactive collectables and experiences for sports fans to connect with their favorite clubs. Its augmented reality technology helps teams monetize their fan base more effectively.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "FanCollex",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Public location claim could not be verified on its cited page; retained as a lead"
-    ],
-    "sector_tags": [
-      "Marketing & Media",
-      "Sports & Fitness"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:051e69fbf519e1f1bd"
-    ],
-    "source_sector_labels": [
-      "SportsTech"
+      "CleanTech"
     ],
     "source_urls": [
       "https://unicornfactorylisboa.com/portfolio/"
@@ -989,139 +213,835 @@
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "acd680eda49580c4add315ef",
-    "website": "https://besplink.com",
+    "startup_id": "78f59366f9ba23b1afa27893",
+    "website": "https://co2offset.ai",
     "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
     "website_checked_date": "2026-11-24",
     "website_status": "unreachable"
   },
   {
     "ai_tag": true,
-    "description": "Clustie (formerly FULLVENUE) is a data and AI company reshaping how e-commerce brands grow. It specializes in AI-powered audience segmentation and personalization at scale, turning fragmented data into predictable business outcomes: higher ROAS, lower CAC, and stronger customer loyalty.",
-    "founded_year": 2020,
+    "description": "Through advanced AI and Photonics, iLoF is collecting massive amounts of data to build a digital library of biomarkers and biological profiles, bringing together world-class physicists, biologists, and data scientists to get life-saving personalized treatments to patients faster.",
+    "founded_year": 2019,
     "founded_year_conflict": null,
     "founded_year_evidence": [
       {
-        "quote": "Our journey began in 2020 as FULLVENUE",
+        "quote": "2019 Founded Awarded EIT Health WildCard winner",
         "source": "Company website",
-        "url": "https://clustie.ai/about",
-        "year": 2020
+        "url": "https://ilof.tech/about",
+        "year": 2019
       }
     ],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Clustie",
+    "name": "iLoF",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
       "Data & Analytics",
-      "Marketing & Media",
-      "Retail & E-commerce",
+      "Health & Biotech",
       "AI"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:3a2c6c3ecc918b560d"
+      "Unicorn Factory portfolio:f92054864c9411e7cb"
     ],
     "source_sector_labels": [
-      "AI",
-      "AdTech/Martech",
-      "Company website: AI/ML product"
+      "Company website: AI/ML product",
+      "Medtech"
     ],
     "source_urls": [
-      "https://clustie.ai",
+      "https://ilof.tech",
       "https://unicornfactorylisboa.com/portfolio/"
     ],
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "7f1de9a3bf52efa368000f7a",
-    "website": "https://clustie.ai",
+    "startup_id": "f7074515c52bcca2a7e2042d",
+    "website": "https://ilof.tech",
     "website_check_note": "Reused recent live website observation.",
     "website_checked_date": "2026-11-24",
     "website_status": "live"
   },
   {
-    "ai_tag": false,
-    "description": "Offering tailored solutions for wind turbine blade operations and maintenance BladeInsight, founded in 2015, is a pioneering company in the wind energy sector, specializing in the inspection and maintenance of wind turbine blades. The company leverages advanced technology, including autonomous drones, to collect high-quality data on the condition of wind turbine blades. This data is then analyzed using their proprietary Sardo O&M (Operations and Maintenance) management platform, which provides actionable insights for asset management. BladeInsight primarily serves clients in the wind energy industry, including leading industry players around the world. Their market is the renewable energy sector, specifically focusing on wind turbine maintenance and optimization. The business model revolves around providing a comprehensive solution for wind turbine blade inspections and maintenance, which includes both external and internal inspections. By using autonomous drones, BladeInsight ensures reliable and repeatable data collection, covering 100% of the blade surface with best-in-class image quality. The company makes money by offering its integrated inspection and data analytics services to wind farm operators and maintenance companies. Clients benefit from the ability to track damage progression over time, compare damages, assess priorities, and act decisively on critical issues. This leads to more efficient and effective asset management, ultimately optimizing maintenance budgets and extending the lifespan of wind turbine blades. In summary, BladeInsight combines powerful technology with deep blade expertise to deliver tailored solutions for wind turbine blade operations and maintenance. Their innovative approach not only improves inspection processes but also enables continuous, comprehensive asset management, ensuring the long-term efficiency and reliability of wind energy assets.",
-    "founded_year": 2015,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/2482",
-        "year": 2015
-      }
-    ],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Taguspark - Parque de Ciência e Tecnologia, Porto Salvo, Oeiras, Lisbon, 2740-122, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Oeiras",
-    "name": "BladeInsight",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Climate & Energy",
-      "Data & Analytics"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:2482"
-    ],
-    "source_sector_labels": [
-      "Climate Tech",
-      "DT and LS",
-      "Drones",
-      "EIT Ecosystem",
-      "EIT InnoEnergy",
-      "Energy",
-      "Hard Tech",
-      "Horizon Europe",
-      "Industrial Drones",
-      "Industrial Robotics",
-      "Industrial Technology",
-      "Infrastructure Services",
-      "Renewable Energy",
-      "Robotics",
-      "Sustainable Development Goals",
-      "Wind Energy"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/2482"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "200377939b0afd1118626a42",
-    "website": "https://bladeinsight.com",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "unreachable"
-  },
-  {
-    "ai_tag": false,
-    "description": "Clarapy Therapeutics is a digital platform revolutionizing mental health care by breaking down physical and time barriers through our proprietary video system and personalized resources designed specifically for mental health care.",
+    "ai_tag": true,
+    "description": "Online survivorship support platform offering personalized guidance, evidence-based tools and programs, 24/7 support, and a community for cancer survivors, plus scalable survivorship support for organizations.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Clarapy Therapeutics",
+    "name": "The After Cancer",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Health & Biotech",
+      "Social Impact"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:dc07979c174074e4fb"
+    ],
+    "source_sector_labels": [
+      "Company website: AI/ML product",
+      "HealthTech"
+    ],
+    "source_urls": [
+      "https://theaftercancer.com",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "524b3043d631ce28b55b87b7",
+    "website": "https://theaftercancer.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Blog sobre as regras do voleibol da NCAA, abordando jogabilidade, pontuação, conduta dos jogadores, arbitragem, interpretações de regras e notícias de voleibol.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Portugalfestivalawards.Pt",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Name suggests festival awards, but both descriptions describe a volleyball rules blog; retained with uncertainty about its business model.",
+      "Name suggests a festival awards site, but both descriptions describe a volleyball rules blog; retained as uncertain."
+    ],
+    "sector_tags": [
+      "Marketing & Media",
+      "Sports & Fitness"
+    ],
+    "source_ids": [
+      "Labs Lisboa:post-307"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://labslisboa.pt/startups/"
+    ],
+    "sources": [
+      "Labs Lisboa"
+    ],
+    "startup_id": "cde477069c48c5bf1aa886ca",
+    "website": "https://portugalfestivalawards.pt",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": null,
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Lisbon, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Mobwiser",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "No description available to classify."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:2067"
+    ],
+    "source_sector_labels": [
+      "Education"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/2067"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "f69fa717f3d06ce36cacee18",
+    "website": "https://mobwiser.com",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "Investors receive hundreds of pitches a month and reply to a fraction. Replied reads each one, scores it against the fund's thesis, and drafts a reply in the partner's voice. Currently in pilot with our first funds.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Replied",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Data & Analytics",
+      "Enterprise Software",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:4e686cee486fc30c03"
+    ],
+    "source_sector_labels": [
+      "Company website: AI/ML product",
+      "Work Tech"
+    ],
+    "source_urls": [
+      "https://getreplied.io",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "44731ecb52963a9301629c5b",
+    "website": "https://getreplied.io",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "Software development services (custom development, outsourced teams, rapid prototyping) and SaaS products, including a messaging platform for customer communications and Naimi.ai AI customer support agents.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Brandy IM",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Enterprise Software",
+      "Professional Services",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:6ccc02de2bebd424fc"
+    ],
+    "source_sector_labels": [
+      "AdTech/Martech",
+      "Company website: AI/ML product",
+      "Work Tech"
+    ],
+    "source_urls": [
+      "https://brandy.im",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "3edb57fc3dcda89b8f59a507",
+    "website": "https://brandy.im",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Hotels know how much water and energy they consume, but rarely where, when or why. Noytrall combines non-invasive IoT monitoring with real-time analytics to provide room-level visibility, detect waste and support more efficient operations. Our guest app closes the loop by turning consumption data into personalized insights, challenges and rewards, helping hotels engage guests in reducing their environmental impact.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Noytrall",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Climate & Energy",
+      "Data & Analytics",
+      "Hardware & IoT"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:f2c2ece39e7f7b50b7"
+    ],
+    "source_sector_labels": [
+      "CleanTech",
+      "IoT",
+      "PropTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "3b6b6443c20d29647b4b5c39",
+    "website": "https://noytrall.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "App for millennials that get distracted by their phone",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Av. Casal Ribeiro 28, Lisbon, Lisbon 1000-092, PT"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Tiger Time",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Only a brief audience description; the product is unclear."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:3687"
+    ],
+    "source_sector_labels": [
+      "App"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/3687"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "49bc0edeba326aa7662aaa71",
+    "website": "https://tigertime.io",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": true,
+    "description": "ORNA is a Toronto-based company that offers a turn-key cyber incident management solution. It won over 80 customers in its first year, delivering instant ROI, cross-functional AI-enhanced playbooks, and an incident response hub with 200+ integrations.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Orna",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Cybersecurity",
+      "Enterprise Software",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:26c1e6a3674a2bd237"
+    ],
+    "source_sector_labels": [
+      "AI",
+      "Company website: AI/ML product",
+      "Cybersecurity"
+    ],
+    "source_urls": [
+      "https://orna.app",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "67afc6a8f621f34a99cee296",
+    "website": "https://orna.app",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Reswapp transforms pre-loved apparel resale through technology.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Reswapp",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Very short description; technology-enabled resale platform implied but details are limited.",
+      "Sparse description claiming technology-enabled resale; retained as uncertain rather than excluded as retail-only.",
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Fashion",
+      "Retail & E-commerce"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:f230102e176465c26a"
+    ],
+    "source_sector_labels": [
+      "Fashion"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "3369580dd41e04afe38d5f43",
+    "website": "https://reswapp.me",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": "Tripaya is the first travel search engine that changes the way people plan their travels. Just tell how much you want to spend, and we’ll tell where to go, with flight and hotel included. It’s the easiest and fastest way to search for a travel. Tripaya offers an innovative and useful online experience, so you can find your perfect destination in just a couple of clicks.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Tripaya",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Travel & Hospitality"
+    ],
+    "source_ids": [
+      "Labs Lisboa:post-327"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://labslisboa.pt/startups/"
+    ],
+    "sources": [
+      "Labs Lisboa"
+    ],
+    "startup_id": "437b57b76ca2db22bfd05186",
+    "website": "https://tripaya.com",
+    "website_check_note": "Website returned a domain parking or sale page.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "parked"
+  },
+  {
+    "ai_tag": false,
+    "description": "Climate Positive Meat verifies climate positive meat farmers with its satellite technology platform and connects their products with consumers through a combination of network creation, marketing and education.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Climate Positive Meat",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [
       "Public location claim could not be verified on its cited page; retained as a lead"
     ],
     "sector_tags": [
-      "Health & Biotech"
+      "Climate & Energy",
+      "Data & Analytics",
+      "Food & Agriculture"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:beed8a4f3cdd0e27fd"
+      "Unicorn Factory portfolio:b3c95dd1c65fe4bd30"
     ],
     "source_sector_labels": [
+      "CleanTech",
+      "SpaceTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "34041de62a66943a7b93e8cb",
+    "website": "https://climatepositivemeat.com",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "At https://inductiva.ai/, we are working on ways of applying Machine Learning techniques to help solving challenges in fundamental sciences, such as Mathematics, Physics or Chemistry.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Inductiva.ai",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "AI",
+      "Data & Analytics"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:3e76c39391d48f14ff"
+    ],
+    "source_sector_labels": [
+      "Interface/Infrastructure"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "805dc73cd7f3b8b9c5b2dcd8",
+    "website": "https://inductiva.ai",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Earhart Solution is a blockchain-powered approach that reinvents aeronautical traceability through blockchain-secure record keeping",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Lisbon, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Earhart Solution",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Blockchain & Crypto",
+      "Space & Aerospace"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:2485"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/2485"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "cbe3214c1788e63240b0527e",
+    "website": "https://earhart.dev",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "build.ing is reshaping the construction industry by offering full architecture, engineering, and sustainability solutions powered by AI and ML.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Build.Ing",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Professional Services",
+      "Real Estate & Construction"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:8f2845e1842fa62ff5"
+    ],
+    "source_sector_labels": [
+      "CleanTech",
+      "PropTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "241efdcc545255024357ef6d",
+    "website": "https://build-ing.app",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": false,
+    "description": "The Way Right For Air Quality",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Lisbon, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Innovair",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Insufficient business detail; source is only a tagline."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:4509"
+    ],
+    "source_sector_labels": [
+      "Energy",
+      "Home Living"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/4509"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "0496b87f30edc2f29f346b50",
+    "website": "https://innovair.pt",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": "Off-grid cabins in hidden natural locations across Portugal, each fully equipped with bathroom, kitchen, BBQ and bed, within about 2 hours of Lisbon.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Hiide Cabins",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Travel & Hospitality"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:eeef472fb191256bd2"
+    ],
+    "source_sector_labels": [
+      "Travel Tech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "eabe2ecfbefe490f52c7d8bd",
+    "website": "https://hiidecabins.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "A revolutionary simple way to book a football field and pay for it with virtually no hassle The company was established with the goal of revolutionizing the way people interact with digital platforms, focusing on creating seamless user experiences. In its early days, Field.pt faced the typical challenges of a startup, including securing initial funding and building a talented team. However, the founders' determination and clear vision attracted the attention of several angel investors, leading to a successful seed funding round that provided the necessary capital to develop their first product. As Field.pt grew, it caught the eye of major tech players in the industry. This led to a significant milestone in the company's journey—a strategic partnership with a leading global technology firm. This partnership not only provided Field.pt with additional resources and expertise but also expanded its reach into international markets. Field.pt's innovative approach and commitment to excellence eventually led to a major acquisition offer from a prominent multinational corporation. The acquisition marked a new chapter for Field.pt, allowing it to scale its operations and enhance its product offerings on a global scale. Today, Field.pt stands as a testament to the power of innovation and strategic partnerships in the tech industry. The company's journey from a small startup to a key player in the digital landscape serves as an inspiration to aspiring entrepreneurs worldwide.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Maria Cristina, 55A, Rua de São Sebastião da Pedreira, São Sebastião da Pedreira, Campo Pequeno, Avenidas Novas, Lisbon, 1050-206, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Field",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Fintech",
+      "Sports & Fitness"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:3444"
+    ],
+    "source_sector_labels": [
+      "ESA",
+      "Esa Bic",
+      "Space Tech",
+      "Sports"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/3444"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "0ce596f2162535bc896aa36c",
+    "website": "https://getfield.app",
+    "website_check_note": "Site responded but supplied too little business content.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": true,
+    "description": "Pitaia replaces the entire stack with one AI-native storefront. Every creator gets a personal store and an embedded AI agent called Pita that drafts the products, writes the copy, builds the launch plan, and handles ongoing operations, marketing, and content. If a creator can record a Reel, they can run a business. Average creator goes from idea to live store in under 30 minutes.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Pitaia.me",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Marketing & Media",
+      "Retail & E-commerce",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:dc3cc40392e3fa08f0"
+    ],
+    "source_sector_labels": [
+      "Company website: AI/ML product",
+      "EdTech",
+      "Social"
+    ],
+    "source_urls": [
+      "https://pitaia.me",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "fc04159ebfec09b0d6a79039",
+    "website": "https://pitaia.me",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Indoor positioning systems for Industry 4.0 applications Indoor 4.0 specializes in indoor geolocation technologies tailored for Industry 4.0 environments. The company provides solutions that enable the precise tracking of people, equipment, and products within enclosed spaces where GPS is unavailable. This is achieved through various wireless technologies such as Bluetooth, Wi-Fi, Ultra-Wideband (UWB), and Radio-Frequency Identification (RFID) tags. The firm's offerings are designed to enhance operational performance, maximize security, and improve productivity for its clients. By implementing these systems, businesses can optimize management and maintenance operations. The technology has broad applications across various sectors, including factories, warehouses, airports, and healthcare facilities. Use cases include asset tracking, predictive maintenance, and ensuring worker safety by monitoring key health and safety indicators. The business model focuses on providing the hardware (sensors) and software platforms that allow companies to collect and analyze real-time data, thereby enabling smarter, data-driven decisions. This approach supports the creation of 'digital twins'—virtual models of physical assets—that can be used for simulation and optimization.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Rua Retiro dos Pacatos, Rio de Mouro Velho, Moncorvo de Cima, Rio de Mouro, Sintra, Lisbon, 2635-008, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Sintra",
+    "name": "Indoor 4.0",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Data & Analytics",
+      "Hardware & IoT"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:3786"
+    ],
+    "source_sector_labels": [
+      "EIT Ecosystem",
+      "Horizon Europe",
+      "Industrial Analytics",
+      "Industrial Connectivity",
+      "Industrial Technology",
+      "Logistics Tech",
+      "Manufacturing",
+      "Manufacturing Tech",
+      "Tracking and Visibility",
+      "Transportation"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/3786"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "d6fe0b67eac4c9c401ff608e",
+    "website": "https://indoor40.com",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": null,
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Av. da Liberdade 36, Lisboa, PT"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Up To Start",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "No website or source description provided, so the offering cannot be determined."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:469"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/469"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "4898493401220e48bfc22c37",
+    "website": "https://uptostart.com",
+    "website_check_note": "Website responded with a loading or redirect shell; checking rendered business content.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": "Curatd is a booking platform for private wellness coaching. Yoga, strength, breathwork, pilates, recovery, and more. We deliver it to people and businesses, wherever they want it.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Curatd",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Sports & Fitness"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:0f2b566487cda83de3"
+    ],
+    "source_sector_labels": [
+      "Fitness",
       "HealthTech",
       "WellTech"
     ],
@@ -1131,501 +1051,47 @@
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "6b686b8d4eed7616501db6b8",
-    "website": "https://clarapy-therapeutics.com",
+    "startup_id": "bdeef35f39ee805ea169416f",
+    "website": "https://curatd.eu",
     "website_check_note": "Reused recent live website observation.",
     "website_checked_date": "2026-11-24",
     "website_status": "live"
   },
   {
-    "ai_tag": true,
-    "description": "Plataforma de gestión Visual Core para el sector agroalimentario que reúne datos de campo, costes, trazabilidad, cuaderno de campo, sensores, satélite y avisos, con validación humana de procesos sensibles.",
-    "founded_year": 2014,
+    "ai_tag": false,
+    "description": "Our mission is to deliver tools and technology that to enable Hospitality and Entertainment Industry to deliver the best experience for customers.",
+    "founded_year": null,
     "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "quote": "Fundada en 2014, suma más de una década de trayectoria en su transformación digital",
-        "source": "Company website",
-        "url": "https://visualnacert.com",
-        "year": 2014
-      }
-    ],
+    "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "VisualNACert",
+    "name": "SmartToday",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
-    "quality_notes": [],
+    "quality_notes": [
+      "Generic description of hospitality and entertainment tools; the Food Tech label is not supported.",
+      "Only a generic mission statement is available; the specific product is unclear.",
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
     "sector_tags": [
-      "Data & Analytics",
       "Enterprise Software",
-      "Food & Agriculture"
+      "Travel & Hospitality"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:ce5e0acdeb27cda7f1"
+      "Unicorn Factory portfolio:5cfcd0767ae977e79d"
     ],
     "source_sector_labels": [
-      "AI",
-      "Company website: AI/ML product",
       "Food Tech"
     ],
     "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/",
-      "https://visualnacert.com"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "b895dcd4c1037b877f829bad",
-    "website": "https://visualnacert.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "Focuses on the three possible cleaning actions: washing, sweeping and vacuuming",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Rua Dona Filipa de Lencastre, Amadora, Venteira, Amadora, Lisbon, 2700-001, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Amadora",
-    "name": "Triplemaqui",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Very brief description; the product or service is unclear."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:3458"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/3458"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "477541f83d8ec89f66642f7b",
-    "website": "https://triplemaqui.pt",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": null,
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Skin Soul",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No business description available.",
-      "No description available; name alone gives insufficient business detail."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Labs Lisboa:post-398"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://labslisboa.pt/startups/"
-    ],
-    "sources": [
-      "Labs Lisboa"
-    ],
-    "startup_id": "e259fc949c657622cc627729",
-    "website": "https://skinsoultech.squarespace.com",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "AI-powered route planner for safe cycling navigation CycleAI is a technology company headquartered in Lisbon, Portugal, that develops solutions to enhance cycling safety. the firm aims to make cycling safer by focusing on users' perception of safety. The company's core product is an AI-enabled platform that functions as a route planner for cyclists and other micromobility users. The platform provides users with the safest, fastest, and most balanced routes based on their preferences. This is powered by their proprietary AI model, \"Bikeable,\" which analyzes images to generate safety scores and create detailed safety maps for cities. The technology relies on crowdsourced data, including a \"Hotspot Map\" and a \"Perception Poll,\" to train its machine learning algorithms and reflect real-world user experiences of road safety. CycleAI's platform is available as a web application, with a mobile version planned. The business operates in the B2C information services sector and has received investment from entities such as EIT KIC Urban Mobility and Unicorn Factory Lisboa.",
-    "founded_year": 2020,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/2068",
-        "year": 2020
-      }
-    ],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Lisbon, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "CycleAI",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "AI",
-      "Transport & Logistics"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:2068"
-    ],
-    "source_sector_labels": [
-      "AI Applications",
-      "Core AI",
-      "EIT Ecosystem",
-      "EIT Health",
-      "Horizon Europe",
-      "Traffic Management",
-      "Transportation"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/2068"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "1ca0389b4086e15003f9fb68",
-    "website": "https://cycleai.net",
-    "website_check_note": "Website responded with a loading or redirect shell; checking rendered business content.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "unreachable"
-  },
-  {
-    "ai_tag": true,
-    "description": "Brands&Ninjas is a retail intelligence startup that bridges the gap between brands and the reality on store shelves. We combine crowdsourced data collection through our community of field auditors — our Ninjas — with machine learning algorithms that process and enrich brands’ internal sales, inventory, and marketing data. Our solution transforms these datasets into predictive insights, personalized alerts, and actionable dashboards to prevent stockouts, optimize demand planning, and ensure flawless retail execution.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Brands&Ninjas",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Data & Analytics",
-      "Retail & E-commerce",
-      "AI"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:68e55408ef608958c7"
-    ],
-    "source_sector_labels": [
-      "Big Data / Data / Analytics",
-      "Company website: AI/ML product",
-      "RetailTech",
-      "Supply Chain & Logistics"
-    ],
-    "source_urls": [
-      "https://brandsandninjas.com",
       "https://unicornfactorylisboa.com/portfolio/"
     ],
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "84abcb6e11a44b1b92b5b2d4",
-    "website": "https://brandsandninjas.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Agentic AI orchestration infrastructure that turns social media purchase intent into settled transactions, connecting creators, merchants, and banking partners through automated demand validation, product orchestration, commerce execution, and identity verification.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Gyst",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "AI",
-      "Fintech",
-      "Retail & E-commerce"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:53ace1de5478142e7b"
-    ],
-    "source_sector_labels": [
-      "AdTech/Martech",
-      "Company website: AI/ML product"
-    ],
-    "source_urls": [
-      "https://letsgyst.com",
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "4e272e949d698657d77a5c87",
-    "website": "https://letsgyst.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "ValuesCo transforms digital advertising into participatory collective action campaigns, generating measurable impact outcomes and fostering community engagement for brands, nonprofits, and media publishers.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "ValuesCo",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Marketing & Media",
-      "Social Impact"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:40719e3dbb8ea29388"
-    ],
-    "source_sector_labels": [
-      "AdTech/Martech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "c6a92da20ae1ab7a5597ba05",
-    "website": "https://values.co",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "The Project SmartForest aims to develop applications for owners of forest parks, for real-time monitoring of their property. Through a network of low-cost sensors we intend to anticipate the environmental conditions conducive to the occurrence of fires and to detect them at the beggining.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Smart Forest",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Climate & Energy",
-      "Hardware & IoT"
-    ],
-    "source_ids": [
-      "Labs Lisboa:post-376"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://labslisboa.pt/startups/"
-    ],
-    "sources": [
-      "Labs Lisboa"
-    ],
-    "startup_id": "80e6c71c72b81894279944fc",
-    "website": "https://smartforest.pt",
-    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": "Carries an investment strategy aimed at the establishment of a leader in the Portuguese dental care industry 32 Senses operates as a specialized postgraduate training provider within the Portuguese dental care industry, with a strategic goal of becoming a leading private institution for advanced dental education in Portugal. [1, The company, targets dental professionals, including dentists, stomatologists, laboratory technicians, and dental assistants, who are seeking to enhance their skills across various dental specializations. The core of their business is offering a range of short and long-duration postgraduate courses. These programs combine theoretical knowledge with practical, hands-on workshops, utilizing modern infrastructure and technology. The curriculum covers advanced topics such as implantology, digital workflows in implant dentistry, and specialized techniques like the Immediate Dentoalveolar Restoration, . Revenue is generated through fees for these educational programs. To ensure a high standard of education, 32 Senses collaborates with a team of nationally and internationally recognized resident and guest lecturers. A key partnership is with Loma Linda University, which provides certification for some of the courses, adding significant value and recognition to the qualifications earned by participants. This association, along with commercial partnerships for technological support, allows the academy to provide training that incorporates the latest innovations in the dental field. The company also operates a clinic, 32 Senses Advanced Oral Care, .",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Rua Manuela Porto, Carnide, Lisbon, 1600-532, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "32 Senses",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Education",
-      "Health & Biotech"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:2651"
-    ],
-    "source_sector_labels": [
-      "Hard Tech",
-      "Health"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/2651"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "5789b6cd031a0c35d3bfca65",
-    "website": "https://32sensesgroup.pt",
-    "website_check_note": null,
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": null,
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Prio Vialonga, Rua Primeiro de Maio, Granja, Póvoa de Santa Iria, Vila Franca de Xira, Lisbon, 2625-607, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Vila Franca de Xira",
-    "name": "Powersil",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No description available; sector cannot be determined."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:3516"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/3516"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "4011d9860a42e6714ab88822",
-    "website": "https://powersil.pt",
-    "website_check_note": "Site responded but supplied too little business content.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "unreachable"
-  },
-  {
-    "ai_tag": false,
-    "description": "Aims to partner with great companies that want to disrupt the market",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [
-      "Startup Portugal ecosystem address: Lisbon, Lisbon, Portugal"
-    ],
-    "location_status": "Site not reachable; fewer than two independent sources",
-    "municipality": "Lisboa",
-    "name": "Darefor",
-    "observed_date": "2026-11-24",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Description gives insufficient business detail about the offering."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Startup Portugal ecosystem:197"
-    ],
-    "source_sector_labels": [
-      "Marketing"
-    ],
-    "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/197"
-    ],
-    "sources": [
-      "Startup Portugal ecosystem"
-    ],
-    "startup_id": "30148483d9a2ab115c85afc3",
-    "website": "https://darefor.xyz",
-    "website_check_note": "Site responded but supplied too little business content.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "unreachable"
-  },
-  {
-    "ai_tag": false,
-    "description": null,
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "eMOVEL",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "No business description available.",
-      "No description available; name alone gives insufficient business detail."
-    ],
-    "sector_tags": [
-      "Other / Unclear"
-    ],
-    "source_ids": [
-      "Labs Lisboa:post-380"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://labslisboa.pt/startups/"
-    ],
-    "sources": [
-      "Labs Lisboa"
-    ],
-    "startup_id": "1f05bca48389007279189418",
-    "website": "https://emovel.pt",
-    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "dead"
-  },
-  {
-    "ai_tag": false,
-    "description": "MUBR.app is a social network related to music interests.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Mubr",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Marketing & Media"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:b044b8734a3ccd1f29"
-    ],
-    "source_sector_labels": [
-      "Entertainment"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "7fa25e9c8ea2895e01430dde",
-    "website": "https://mubr.app",
+    "startup_id": "38503b0daba4ba83b3624453",
+    "website": "https://guffo.co",
     "website_check_note": "Reused recent live website observation.",
     "website_checked_date": "2026-11-24",
     "website_status": "live"
@@ -1669,254 +1135,562 @@
     "website_status": "live"
   },
   {
-    "ai_tag": true,
-    "description": "Cooper Pet Care is a mobile-first pet care platform made for pet parents of today that comes with an AI symptom checker, televet consultations, and best-in-class pet insurance.",
+    "ai_tag": false,
+    "description": "Shake is a technology company building the management layer for online reviews, offering both a SaaS platform as well as multiple data APIs.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Cooper Pet Care",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Website describes pet food subscriptions while the source describes pet health services and AI symptom checking; offerings conflict, so the health tag is retained but unverified."
-    ],
-    "sector_tags": [
-      "Food & Agriculture",
-      "Health & Biotech",
-      "Retail & E-commerce"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:a4effe995332544384"
-    ],
-    "source_sector_labels": [
-      "InsurTech",
-      "PetTech"
-    ],
-    "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "63d953ba64a5ae9546c32155",
-    "website": "https://cooperpetcare.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "Empowering e-commerce growth with intelligent AI agents that orchestrate seamless multi-channel sales and streamline complex operations, transforming manual workflows into autonomous, scalable, and high-performance business engines.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Poleepo",
+    "name": "Shake",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
+      "Data & Analytics",
       "Enterprise Software",
-      "Retail & E-commerce"
+      "Marketing & Media"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:49b9764479577d5c94"
+      "Unicorn Factory portfolio:50d22da6c0d4799bb1"
     ],
     "source_sector_labels": [
-      "AI",
-      "Company website: AI/ML product",
-      "Retail Tech",
-      "Supply Chain & Logistics"
+      "Interface/Infrastructure",
+      "Work Tech"
     ],
     "source_urls": [
-      "https://poleepo.cloud",
       "https://unicornfactorylisboa.com/portfolio/"
     ],
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "599058a51a4ebe5bd7bf7016",
-    "website": "https://poleepo.cloud",
-    "website_check_note": "Reused recent live website observation.",
+    "startup_id": "883831475ba7b3859c6c7eec",
+    "website": "https://shake.io",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
     "website_checked_date": "2026-11-24",
-    "website_status": "live"
+    "website_status": "unreachable"
   },
   {
     "ai_tag": false,
-    "description": "Tram Grid, a fast charger for electric vehicles that ‘feeds’ from the overhead networks of the electric / trains to generate energy.",
+    "description": "Providing software and consulting services and solutions to multiple markets TheApp3 is a technology company that specializes in providing real-time data insights and hard copy reports to businesses. Operating in the data analytics market, TheApp3 serves a diverse range of clients including small businesses, large enterprises, and financial institutions. The company's core product is an application that aggregates and analyzes business performance metrics, offering users actionable insights to drive decision-making. The business model is subscription-based, where clients pay a recurring fee to access the platform and its features. Revenue is generated through these subscriptions as well as from premium features and customized reporting services. TheApp3 aims to empower businesses by transforming raw data into meaningful insights, thereby enhancing operational efficiency and strategic planning.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Tram Grid",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [
-      "Public location claim could not be verified on its cited page; retained as a lead"
-    ],
-    "sector_tags": [
-      "Climate & Energy",
-      "Transport & Logistics"
-    ],
-    "source_ids": [
-      "Labs Lisboa:post-341"
-    ],
-    "source_sector_labels": [],
-    "source_urls": [
-      "https://labslisboa.pt/startups/"
-    ],
-    "sources": [
-      "Labs Lisboa"
-    ],
-    "startup_id": "803232e3bac70e6572f5e83e",
-    "website": "https://bigsmartcities.com",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": false,
-    "description": "Leverages the power of A.I. to calculate millions of planning possibilities and get the best path to deliver work as a team, considering all variables and constraints that exist Planless operates as a business-to-business software-as-a-service (SaaS) provider in the project and work management sector. Founded in 2018 and headquartered in Lisbon, Portugal, the company targets teams of all sizes across a variety of industries, including software development, marketing, and event management. The firm generates revenue through a subscription-based model. The core of the company's offering is a work management platform that utilizes an artificial intelligence-driven predictive engine. This engine automates the planning process by calculating task allocation based on team member skills, availability, and project deadlines. Instead of manual task assignment, managers define the skills required for tasks and the skills possessed by their team members. The platform then automatically assigns tasks to the most suitable employee. Whenever a change occurs, such as a shift in deadlines or priorities, the engine recalculates and instantly adjusts the plan to maintain an optimized workflow. This ensures that resources are allocated at their full capacity without being overloaded. The platform provides a comprehensive view of projects and tasks, offering features like Kanban boards, Gantt charts, real-time analytics, and reporting tools to monitor progress. It serves as a centralized hub for all project-related details, including document sharing and team discussions. Clients can import tasks from CSV files and integrate the software with other collaboration tools like Slack. For managers, the system offers simulation capabilities, allowing them to model the impact of new hires or projects on existing plans, which supports data-driven decision-making rather than relying on estimations. Planless participated in an accelerator program in early 2021, securing $122,000 in funding.",
-    "founded_year": 2018,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [
-      {
-        "source": "Startup Portugal ecosystem",
-        "url": "https://ecossistema.startupportugal.com/startups-scaleups/3608",
-        "year": 2018
-      }
-    ],
     "location_evidence": [
-      "Startup Portugal ecosystem address: Avenida David Mourao-Ferreira 14 8A, Lisboa, Lisboa 1750-204, PT"
+      "Startup Portugal ecosystem address: Rua Manuela Porto, Carnide, Lisbon, 1600-532, Portugal"
     ],
     "location_status": "Site not reachable; fewer than two independent sources",
     "municipality": "Lisboa",
-    "name": "Planless",
+    "name": "The App3",
     "observed_date": "2026-11-24",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
+      "Data & Analytics",
       "Enterprise Software"
     ],
     "source_ids": [
-      "Startup Portugal ecosystem:3608"
+      "Startup Portugal ecosystem:3636"
     ],
-    "source_sector_labels": [],
+    "source_sector_labels": [
+      "Hard Tech",
+      "Health",
+      "Open Source"
+    ],
     "source_urls": [
-      "https://ecossistema.startupportugal.com/startups-scaleups/3608"
+      "https://ecossistema.startupportugal.com/startups-scaleups/3636"
     ],
     "sources": [
       "Startup Portugal ecosystem"
     ],
-    "startup_id": "12c4d5da9a492d2e6f47b22a",
-    "website": "https://planless.com",
+    "startup_id": "9e539e362779a12b825e6b60",
+    "website": "https://theapp3.com",
     "website_check_note": null,
     "website_checked_date": "2026-11-24",
     "website_status": "dead"
   },
   {
     "ai_tag": true,
-    "description": "Smart collections technology platform offering account-level collection scoring, phone contactability optimization, collection prioritization, automated data processing, and Power BI reporting for financial recovery.",
+    "description": "Cozecare is the first mental health ecosystem with continuous support. For patients, we provide personalized, daily treatment. For enterprises, we manage employee well-being through anonymous predictive insights and proactive support. For therapists, our platform streamlines clinical workflows, automates note-taking, and predicts potential risks through advanced AI.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Wks",
+    "name": "Cozecare",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
-      "Data & Analytics",
-      "Fintech"
+      "Health & Biotech"
     ],
     "source_ids": [
-      "Unicorn Factory portfolio:076821ee1b159a1182"
+      "Unicorn Factory portfolio:12a495bf2e3b66868a"
     ],
     "source_sector_labels": [
-      "Big Data / Data / Analytics",
-      "Company website: AI/ML product",
-      "Fintech",
-      "InsurTech"
+      "HealthTech",
+      "WellTech"
     ],
     "source_urls": [
-      "https://unicornfactorylisboa.com/portfolio/",
-      "https://wkslab.tech"
-    ],
-    "sources": [
-      "Unicorn Factory portfolio"
-    ],
-    "startup_id": "309960d1ad697ca31270d9bd",
-    "website": "https://wkslab.tech",
-    "website_check_note": "Reused recent live website observation.",
-    "website_checked_date": "2026-11-24",
-    "website_status": "live"
-  },
-  {
-    "ai_tag": true,
-    "description": "ORNA is a Toronto-based company that offers a turn-key cyber incident management solution. It won over 80 customers in its first year, delivering instant ROI, cross-functional AI-enhanced playbooks, and an incident response hub with 200+ integrations.",
-    "founded_year": null,
-    "founded_year_conflict": null,
-    "founded_year_evidence": [],
-    "location_evidence": [],
-    "location_status": "Lisbon programme member; location unconfirmed",
-    "municipality": null,
-    "name": "Orna",
-    "observed_date": "2026-11-23",
-    "possible_duplicate": false,
-    "quality_notes": [],
-    "sector_tags": [
-      "Cybersecurity",
-      "Enterprise Software",
-      "AI"
-    ],
-    "source_ids": [
-      "Unicorn Factory portfolio:26c1e6a3674a2bd237"
-    ],
-    "source_sector_labels": [
-      "AI",
-      "Company website: AI/ML product",
-      "Cybersecurity"
-    ],
-    "source_urls": [
-      "https://orna.app",
       "https://unicornfactorylisboa.com/portfolio/"
     ],
     "sources": [
       "Unicorn Factory portfolio"
     ],
-    "startup_id": "67afc6a8f621f34a99cee296",
-    "website": "https://orna.app",
+    "startup_id": "7a423ca0e369077e957bea13",
+    "website": "https://cozecare.com",
     "website_check_note": "Reused recent live website observation.",
     "website_checked_date": "2026-11-24",
     "website_status": "live"
   },
   {
     "ai_tag": false,
-    "description": "Magnar is the most convenient way to order food. A new type of user experience can be felt on both iOS and Android apps and food ordering is currently available in Lisbon.",
+    "description": "Providing the hospitals the opportunity to analyse the microbiota of its patients, bearing the goal to facilitate the clinician work by better orientation of therapeutics of his patients",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Avenidas Novas, Lisbon, 1050-115, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Gut Feeling Analytica Portugal",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Health & Biotech"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:889"
+    ],
+    "source_sector_labels": [
+      "Biotechnology",
+      "DT and LS",
+      "EIT Ecosystem",
+      "EIT Health",
+      "Hard Tech",
+      "Health",
+      "Health Diagnostics",
+      "Horizon Europe",
+      "Innostars Awards (EIT Health)",
+      "Innostars Awards 2020 (EIT Health)",
+      "Microbiology",
+      "Nutrition",
+      "Patient Care",
+      "Tech for Hospitals and Clinics"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/889"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "c15d5eb6747737e6f0ad2483",
+    "website": "https://gutfeeling.pt",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "Knowledge recommendation platform leveraging AI to make unstructured company information accessible.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Wavi is headquartered in Lisbon, Portugal. | https://pitchbook.com/profiles/company/597330-46"
+    ],
+    "location_status": "Lisbon presence confirmed by public company evidence",
+    "municipality": "Lisboa",
+    "name": "Wavi",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Data & Analytics",
+      "Enterprise Software",
+      "AI"
+    ],
+    "source_ids": [
+      "Public company evidence:https://pitchbook.com/profiles/company/597330-46",
+      "Unicorn Factory portfolio:c725d2a851bae39686"
+    ],
+    "source_sector_labels": [
+      "Big Data / Data / Analytics"
+    ],
+    "source_urls": [
+      "https://pitchbook.com/profiles/company/597330-46",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Public company evidence",
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "08e107ecbbab31acf97c50fc",
+    "website": "https://wavi.ai",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "SmashPro / Imortal creates an extension of yourself and allow your audience to engage with your AI.",
     "founded_year": null,
     "founded_year_conflict": null,
     "founded_year_evidence": [],
     "location_evidence": [],
     "location_status": "Lisbon programme member; location unconfirmed",
     "municipality": null,
-    "name": "Magnar",
+    "name": "SmashPro / Imortal",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Very short description; offering is an audience-engagement extension of the user's AI.",
+      "Source description is too vague to identify the product; AI claim is from source only, not website.",
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Other / Unclear",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:f24c16da11ac8cf5cf"
+    ],
+    "source_sector_labels": [
+      "Big Data / Data / Analytics",
+      "Entertainment"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "bc8f816870dbf1ff7f3eee54",
+    "website": "https://imortal.ai",
+    "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": false,
+    "description": "Gottaspace is on a mission to transform parcel delivery & returns with community spirit, by unlocking underused space creating meaningful opportunity for a whole community of stakeholders, in a convenient, cost-efficient, and sustainable manner.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Gottaspace",
     "observed_date": "2026-11-23",
     "possible_duplicate": false,
     "quality_notes": [],
     "sector_tags": [
+      "Real Estate & Construction",
+      "Transport & Logistics"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:80c20534c73110aebc"
+    ],
+    "source_sector_labels": [
+      "CleanTech",
+      "Home and Personal"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "3dbd645cc71c796fc3e13710",
+    "website": "https://gottaspace.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "Ernit is a behavior-change gifting platform that lets people offer meaningful experiences as rewards for achieving personal goals. We combine AI-driven motivation with a real-world marketplace of partner experiences.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Ernit",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "No website description; AI-driven motivation claim is source-only and unverified."
+    ],
+    "sector_tags": [
+      "Marketing & Media",
       "Retail & E-commerce"
     ],
     "source_ids": [
-      "Labs Lisboa:post-337"
+      "Unicorn Factory portfolio:75c4cf662ecb831d6e"
+    ],
+    "source_sector_labels": [
+      "WellTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "7c1a49893a5b0ec529ebe62d",
+    "website": "https://ernit.app",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": null,
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Prio Vialonga, Rua Primeiro de Maio, Granja, Póvoa de Santa Iria, Vila Franca de Xira, Lisbon, 2625-607, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Vila Franca de Xira",
+    "name": "Powersil",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "No description available; sector cannot be determined."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:3516"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/3516"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "4011d9860a42e6714ab88822",
+    "website": "https://powersil.pt",
+    "website_check_note": "Site responded but supplied too little business content.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": true,
+    "description": "Plataforma de automação de WhatsApp com API Oficial e Coexistência, oferecendo agente de IA, CRM, gestão de grupos e integrações com Hotmart, Eduzz e Kiwify.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Sendfy",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Enterprise Software",
+      "Marketing & Media",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:d504f497c3c819f834"
+    ],
+    "source_sector_labels": [
+      "Big Data / Data / Analytics",
+      "Company website: AI/ML product"
+    ],
+    "source_urls": [
+      "https://sendfy.app",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "3aa88289d0e3346f63ad94a5",
+    "website": "https://sendfy.app",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Online tool that gives researchers structured feedback on the content, structure and coherence of scientific manuscripts, without writing the text for them.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Kirigami",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Education",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:d4fc003242cc71f16f"
+    ],
+    "source_sector_labels": [
+      "EdTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "06a508d3bbeb4166493b4ad3",
+    "website": "https://kirigami.ai",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "Secretarium provides confidential computing infrastructure through Klave, a platform for building and deploying private, verifiable applications. Use cases include key management, tokenisation, custody, and secure multiparty data collaboration.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Secretarium",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Cybersecurity",
+      "Enterprise Software",
+      "Fintech"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:096fe659a85fdd587b"
+    ],
+    "source_sector_labels": [
+      "Company website: AI/ML product",
+      "Cybersecurity"
+    ],
+    "source_urls": [
+      "https://secretarium.com",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "cf395d5c1c6181f4dc7b3f74",
+    "website": "https://secretarium.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "Finanz is a financial education app that helps users understand how finance and markets work through educational content, simple explanations, quizzes and learning paths. It does not offer financial services, investment tools or personalized advice.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Finanz",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Education",
+      "Fintech"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:5b0a533f75ccbab6d5"
+    ],
+    "source_sector_labels": [
+      "Company website: AI/ML product",
+      "EdTech",
+      "Fintech"
+    ],
+    "source_urls": [
+      "https://finanzapp.io",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "f4e2ee731ad9dbb13a490917",
+    "website": "https://finanzapp.io",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "DocBay Search a unique alternative to OpenEvidence, which left the EU in 2026. Free for physicians. Retrieval modes: - Open Questions: clinical questions in natural language, cited sources - Search Literature: 47M articles (PubMed and sources) - Rare Diseases: symptom-based differential, Bayesian likelihood ratios We also do AI scanning of voice biomarkers to do early detection of Parkinson and Alzheimer... Check us out: https://www.youtube.com/watch?v=vp1eEjn5nnQ",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "DocBay",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "No website description; AI voice-biomarker claim is source-only and unverified on the own site."
+    ],
+    "sector_tags": [
+      "Data & Analytics",
+      "Health & Biotech"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:97747862a456dcb06a"
+    ],
+    "source_sector_labels": [
+      "HealthTech"
+    ],
+    "source_urls": [
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "5ee3051be8de101344c7dc85",
+    "website": "https://docbay.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Mentform is a virtual mentoring platform with the objective of helping students to get in touch with the corporate world.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Mentorm",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Education",
+      "Enterprise Software"
+    ],
+    "source_ids": [
+      "Labs Lisboa:post-315"
     ],
     "source_sector_labels": [],
     "source_urls": [
@@ -1925,9 +1699,207 @@
     "sources": [
       "Labs Lisboa"
     ],
-    "startup_id": "32af90f403af4bda9f1445b8",
-    "website": "https://magnarpp.com",
+    "startup_id": "57bdc78ec6c1b99dd63d1fd4",
+    "website": "https://mentform.com",
     "website_check_note": "Browser retry could not reach the site; not evidence of closure.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "dead"
+  },
+  {
+    "ai_tag": true,
+    "description": "Fardo is your strategic radar for brand visibility in AI. We monitor how ChatGPT, Gemini, Perplexity and other models talk about your company, then turn those insights into concrete actions so your brand becomes the default answer in AI-driven buying journeys.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Fardo",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Measures brand visibility in AI assistants; no explicit AI/ML functionality in the product is described."
+    ],
+    "sector_tags": [
+      "Data & Analytics",
+      "Marketing & Media"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:45fb22dbece133b5d8"
+    ],
+    "source_sector_labels": [
+      "Big Data / Data / Analytics",
+      "Company website: AI/ML product"
+    ],
+    "source_urls": [
+      "https://heyfardo.com",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "f46e09ce6f88243b2fe575ff",
+    "website": "https://heyfardo.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": true,
+    "description": "Marketing monitoring service that continuously watches connected marketing data sources, including Google Analytics, Google Ads, Google Search Console, Google Business Profile, Facebook Ads Manager and Instagram. It detects significant changes against the business's own history and explains likely causes, with an AI assistant for querying connected data.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [],
+    "location_status": "Lisbon programme member; location unconfirmed",
+    "municipality": null,
+    "name": "Raveki",
+    "observed_date": "2026-11-23",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Public location claim could not be verified on its cited page; retained as a lead"
+    ],
+    "sector_tags": [
+      "Data & Analytics",
+      "Marketing & Media",
+      "AI"
+    ],
+    "source_ids": [
+      "Unicorn Factory portfolio:42e18429e9004da4ec"
+    ],
+    "source_sector_labels": [
+      "AdTech/Martech",
+      "Company website: AI/ML product"
+    ],
+    "source_urls": [
+      "https://raveki.com",
+      "https://unicornfactorylisboa.com/portfolio/"
+    ],
+    "sources": [
+      "Unicorn Factory portfolio"
+    ],
+    "startup_id": "a04c8274419ea7d77d01ddef",
+    "website": "https://raveki.com",
+    "website_check_note": "Reused recent live website observation.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "live"
+  },
+  {
+    "ai_tag": false,
+    "description": "Designs develops and produces urban furniture solutions that aim to promote the bicycle as a means of transport, leisure, or sport",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Rua Cruz de Popa, Cruz da Popa, Abuxarda, Alcabideche, Cascais, Lisbon, 2645-449, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Cascais",
+    "name": "Biciway",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [],
+    "sector_tags": [
+      "Transport & Logistics"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:3035"
+    ],
+    "source_sector_labels": [
+      "Transportation"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/3035"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "1d5f2fc4479c618dceb75120",
+    "website": "https://biciway.eu",
+    "website_check_note": null,
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": null,
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Cascais, Lisbon, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Cascais",
+    "name": "Bubbaleads",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Insufficient business detail."
+    ],
+    "sector_tags": [
+      "Other / Unclear"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:2490"
+    ],
+    "source_sector_labels": [],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/2490"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "4cfdacbf70b344a09384f083",
+    "website": "https://bubbaleads.com",
+    "website_check_note": "Site responded but supplied too little business content.",
+    "website_checked_date": "2026-11-24",
+    "website_status": "unreachable"
+  },
+  {
+    "ai_tag": false,
+    "description": "Delivering smart end-to-end beer keg tracking and monitoring solutions Konvoy offers an advanced keg tracking solution that integrates the Katch IoT device with the Konvoy Cloud platform, enabling real-time monitoring of keg location and temperature without the need for manual scanning. This system provides actionable insights to enhance the efficiency of keg fleet management, addressing common challenges in the industry. The Katch device is designed for durability, offering a battery life exceeding seven years, and is available at a cost-effective rate starting from $0.75 per fill. By minimizing keg losses, increasing utilization rates, streamlining operational processes, and ensuring product quality through temperature monitoring, Konvoy's solution supports businesses in optimizing their supply chains and delivering fresh products to customers.",
+    "founded_year": null,
+    "founded_year_conflict": null,
+    "founded_year_evidence": [],
+    "location_evidence": [
+      "Startup Portugal ecosystem address: Calçada do Duque, Santa Justa, Santa Maria Maior, Lisbon, 1200-155, Portugal"
+    ],
+    "location_status": "Site not reachable; fewer than two independent sources",
+    "municipality": "Lisboa",
+    "name": "Onalytics",
+    "observed_date": "2026-11-24",
+    "possible_duplicate": false,
+    "quality_notes": [
+      "Name suggests Onalytics, but the source describes Konvoy keg tracking; no own-website description to confirm the offering."
+    ],
+    "sector_tags": [
+      "Food & Agriculture",
+      "Hardware & IoT",
+      "Transport & Logistics"
+    ],
+    "source_ids": [
+      "Startup Portugal ecosystem:2893"
+    ],
+    "source_sector_labels": [
+      "Alcohol",
+      "Beer",
+      "Beverage",
+      "Food",
+      "Industrial Technology",
+      "Logistics Tech",
+      "Tracking and Visibility",
+      "Woman Founder"
+    ],
+    "source_urls": [
+      "https://ecossistema.startupportugal.com/startups-scaleups/2893"
+    ],
+    "sources": [
+      "Startup Portugal ecosystem"
+    ],
+    "startup_id": "61465f211feedbf2d5c4dc6c",
+    "website": "https://onalytics.tech",
+    "website_check_note": null,
     "website_checked_date": "2026-11-24",
     "website_status": "dead"
   }

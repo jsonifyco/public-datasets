@@ -7,8 +7,8 @@ US data center facility and campus listings from Datacenters\.com, with source\-
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-data-centers-five-state-sample-dfb1295a7834?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 11
-- Last published: 2026-11-30T08:35:50.821641Z
+- Active pipeline version: 13
+- Last published: 2026-12-08T08:43:39.404818Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US Data Centers • Five\-State Sample / facilities
 
-125 total rows · 50 sampled · Output revision 9
-Published: 2026-11-30T08:35:50.821641Z · Producing pipeline version: 11
+125 total rows · 50 sampled · Output revision 10
+Published: 2026-12-08T08:43:39.404818Z · Producing pipeline version: 13
 
 [CSV sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.csv) · [JSON sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.json) · [Schema](outputs/128b421e373a/facilities-3c5ca5554a2f/schema.json)
 
 | capacity\_scope | checked\_at | city | directory\_power\_capacity\_mw | facility\_name | opened\_or\_announced\_year | operator | power\_capacity\_mw |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| source conflict: campus: The 10\.0 MW figure describes power access for the 351,000\-square\-foot Cleveland data center campus\. The power section reports more than 10 MW of utility power for the same site\. Source quotation: It has access to 10\.0 MW of power\. \| The Illuminating Company \(a FirstEnergy Company\) provides the Cleveland data center with more than 10 MWs of redundant, reliable and affordable power \(average annual costs per kWh of less than $0\.06\) from diverse substations\.\. Facility capacity withheld pending corroboration\. | 2026\-11\-30T08:18:10\.633424\+00:00 | Cleveland | 10 | Cleveland Data Center | None | H5 Data Centers | None |
-| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:17:54\.927349\+00:00 | Atlanta | None | Atlanta Data Center | None | DSM | None |
-| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:18:43\.960111\+00:00 | Ashburn | None | 20945 Loudoun County Pkwy | None | Amazon AWS | None |
-| facility: The Equinix AT1 Atlanta IBX Data Center has access to 4\.0 MW of power\. | 2026\-11\-30T08:17:50\.831118\+00:00 | Atlanta | 4 | AT1 Atlanta IBX Data Center | None | Equinix | 4 |
-| not shown: no supported total power capacity on the directory page | 2026\-11\-30T08:17:43\.105707\+00:00 | Phoenix | None | Phoenix 2 Data Center | None | Lumen | None |
+| not shown: no supported total power capacity on the directory page | 2026\-12\-07T08:17:16\.167060\+00:00 | Cleveland | None | DataBank CLE1 Data Center | None | DataBank | None |
+| not shown: no supported total power capacity on the directory page | 2026\-12\-07T08:16:51\.567038\+00:00 | Tempe | None | PHX01 Data Center | None | Stellar Technologies Inc\. | None |
+| planned total: Published 120\.0 MW for the ASH1 Ashburn facility; passage 6 describes the 120 MW capacity as future \('is bringing'\), while passage 3 says it 'has access to 120\.0 MW'\. No conflicting capacity figure\. | 2026\-12\-08T08:19:27\.078749\+00:00 | Ashburn | 120 | ASH1 Ashburn Data Center | None | Cologix | 120 |
+| facility: Passage 3 states the facility has access to 6\.0 MW of power; no conflicting capacity figures are given\. | 2026\-12\-07T08:16:57\.892450\+00:00 | Atlanta | 6 | Atlanta 1 Data Center | None | Lumen | 6 |
+| facility: Published 1\.0 MW is stated for the single Upper Arlington data center: 'It has access to 1\.0 MW of power\.' | 2026\-12\-07T08:17:19\.300449\+00:00 | Columbus | 1 | Columbus \- Upper Arlington Data Center | None | Expedient | 1 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -120,6 +120,8 @@ flowchart LR
 - 2026-11-17T16:33:05.729173Z: v9: Recognize another explicit facility\-total wording so CIN3 capacity is withheld on its 1 versus 1\.7 MW source conflict\.
 - 2026-11-23T08:44:47.863925Z: v10: The weekly refresh now retries unreadable answers during opening and announcement date research\. It still requires the same source evidence before saving a date\.
 - 2026-11-23T09:13:56.678174Z: v11: Corrected opening\-event classification and added a check for directory capacity exceeding an explicitly stated facility maximum\. Conflicting capacity stays blank while the original directory figure is preserved\.
+- 2026-12-07T08:16:22.735642Z: v12: The capacity check can now continue when the extraction includes an extra empty note\.
+- 2026-12-08T08:17:23.555526Z: v13: Ignore extra blank capacity fields\.
 
 ## Recorded repairs
 
@@ -132,6 +134,15 @@ flowchart LR
 - 2026-11-23T09:08:04.243607Z: no change
 - 2026-11-23T09:20:34.486955Z: repaired
 - 2026-11-23T09:21:26.334018Z: repaired
+- 2026-12-07T08:13:11.586502Z: no change
+- 2026-12-07T08:13:37.251397Z: repaired
+- 2026-12-07T08:14:15.037796Z: no change
+- 2026-12-07T08:16:29.690961Z: repaired
+- 2026-12-07T08:18:12.680713Z: no change
+- 2026-12-07T08:20:08.693949Z: repair failed
+- 2026-12-08T08:14:38.972962Z: no change
+- 2026-12-08T08:17:32.710814Z: repaired
+- 2026-12-08T08:44:27.651222Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-data-centers-five-state-sample-dfb1295a7834?action=get) — CSV or JSON · Email required
 

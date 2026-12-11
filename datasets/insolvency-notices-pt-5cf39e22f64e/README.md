@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 12
-- Last published: 2026-12-04T13:19:07.361570Z
+- Last published: 2026-12-10T06:19:17.042328Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-185 total rows · 50 sampled · Output revision 33
-Published: 2026-12-04T13:19:07.361570Z · Producing pipeline version: 12
+249 total rows · 50 sampled · Output revision 39
+Published: 2026-12-10T06:19:17.042328Z · Producing pipeline version: 12
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Porto | Prazo não identificado no documento | 221678379 | Pessoa singular | None | 6318/23\.7T8VNG | 2026\-12\-03 | Outro |
-| Porto | Prazo identificado no documento | 194879976 | Pessoa singular | 30 dias; o prazo para a reclamação de créditos começa a correr finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. | 9461/26\.7T8VNG | 2026\-11\-30 | declaração de insolvência |
-| Lisboa | Não verificado: documento indisponível | 241677521 | Pessoa singular | None | 17966/22\.2T8SNT | 2026\-12\-03 | Outro |
-| Lisboa | Prazo não identificado no documento | 195886097 | Pessoa singular | None | 14040/26\.6T8SNT | 2026\-12\-02 | Outro |
-| Porto | Prazo não identificado no documento | 223605417 | Pessoa singular | None | 2808/26\.8T8STS | 2026\-11\-30 | Outro |
+| Porto | Prazo não identificado no documento | 245241418 | Pessoa singular | None | 1953/26\.4T8STS | 2026\-12\-09 | Outro |
+| Lisboa | Prazo não identificado no documento | 219540705 | Pessoa singular | None | 12907/26\.0T8SNT | 2026\-12\-04 | encerramento |
+| Lisboa | Prazo não identificado no documento | 508189837 | Empresa | None | 18094/21\.3T8LSB | 2026\-12\-09 | Outro |
+| Lisboa | Prazo não identificado no documento | 516001329 | Empresa | None | 8965/25\.3T8LSB | 2026\-12\-07 | encerramento |
+| Lisboa | Prazo não identificado no documento | 181862484 | Pessoa singular | None | 3194/19\.8T8VFX | 2026\-12\-04 | encerramento |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-185 total rows · 50 sampled · Output revision 33
-Published: 2026-12-04T13:19:07.361570Z · Producing pipeline version: 12
+249 total rows · 50 sampled · Output revision 39
+Published: 2026-12-10T06:19:17.042328Z · Producing pipeline version: 12
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | claims\_deadline | court | debtor\_name | debtor\_nif | debtor\_type | district | insolvency\_administrator | notice\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 30 dias, contados a partir do termo da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\) | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | Luis Manuel Esteves Faustino de Sa Barge | 226029360 | individual | Porto | Elisabete Gonçalves Pereira | declaração de insolvência |
-| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 6 | Fernando Cruz | 202093948 | individual | Porto | Miguel Ribas Fernandes | other |
-| None | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 1 | Fernanda Aparecida Da Silva | 293480940 | individual | Porto | Jorge Manuel Lapa Simões | other |
-| None | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 6 | Maria Erene Vieira Marinho | 111188539 | individual | Porto | Maria Isabel Mendes Gaspar | other |
-| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 2 | Natália Pereira dos Santos Prates | 246994835 | individual | Lisboa | Carla Daniela Gomes de Macedo Fernandes Peres | other |
+| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 3 | Marcos André Madeira Afonso | 216450063 | individual | Lisboa | Ana Patrícia Röseler Soares de Oliveira | encerramento |
+| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 4 | Tiago Alexandre dos Santos Esteves | 262188562 | individual | Lisboa | Armando Rocha Gonçalves | other |
+| None | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 4 | Jorge Tiago Domingues de Sousa | 231883234 | individual | Porto | Romão Manuel Claro Nunes | encerramento |
+| None | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Antonio Mario da Silva Magalhaes; Rosa Maria Sousa Costa Magalhães, | 168424320; 168424339 | individual | Porto | Paulo Manuel Araújo da Silva Alves | other |
+| None | Sintra \- Tribunal Judicial da Comarca de Lisboa Oeste / Juízo de Comércio de Sintra \- Juiz 3 | Rui Horácio Oliveira Moreira dos Santos | 236612964 | individual | Lisboa | Jorge Manuel Lapa Simões | other |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -167,6 +167,9 @@ flowchart LR
 - 2026-12-04T12:58:16.171667Z: no change
 - 2026-12-04T13:09:20.184968Z: repaired
 - 2026-12-04T13:22:39.541487Z: repaired
+- 2026-12-08T07:24:42.020744Z: no change
+- 2026-12-08T07:25:02.115507Z: repaired
+- 2026-12-08T07:26:44.839297Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 

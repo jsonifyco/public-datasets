@@ -80,6 +80,22 @@
     "size": "50ml"
   },
   {
+    "advertised_discount_pct": 14,
+    "brand": "Anua",
+    "capture_date": "2026-12-11",
+    "capture_time": "2026-12-11T09:01:39+00:00",
+    "currency": "USD",
+    "current_price": 19.69,
+    "in_stock": true,
+    "list_price": 23,
+    "observation_key": "2026-12-11|Amazon US|anua_heartleaf_77_soothing_toner_250ml",
+    "product": "Heartleaf 77% Soothing Toner",
+    "product_key": "anua_heartleaf_77_soothing_toner_250ml",
+    "product_url": "https://www.amazon.com/dp/B08CMS8P67",
+    "retailer": "Amazon US",
+    "size": "250ml"
+  },
+  {
     "advertised_discount_pct": 25,
     "brand": "Torriden",
     "capture_date": "2026-12-06",
@@ -334,6 +350,22 @@
     "product_url": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582",
     "retailer": "YesStyle",
     "size": "50ml"
+  },
+  {
+    "advertised_discount_pct": 25,
+    "brand": "COSRX",
+    "capture_date": "2026-12-11",
+    "capture_time": "2026-12-11T09:02:39+00:00",
+    "currency": "USD",
+    "current_price": 18.75,
+    "in_stock": true,
+    "list_price": 25,
+    "observation_key": "2026-12-11|YesStyle|cosrx_advanced_snail_96_mucin_power_essence_100ml",
+    "product": "Advanced Snail 96 Mucin Power Essence",
+    "product_key": "cosrx_advanced_snail_96_mucin_power_essence_100ml",
+    "product_url": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695",
+    "retailer": "YesStyle",
+    "size": "100ml"
   },
   {
     "advertised_discount_pct": 10,
@@ -592,6 +624,22 @@
     "size": "50ml"
   },
   {
+    "advertised_discount_pct": 18,
+    "brand": "Skin1004",
+    "capture_date": "2026-12-11",
+    "capture_time": "2026-12-11T09:03:00+00:00",
+    "currency": "USD",
+    "current_price": 17.95,
+    "in_stock": null,
+    "list_price": 22,
+    "observation_key": "2026-12-11|Olive Young Global|skin1004_madagascar_centella_ampoule_100ml",
+    "product": "Madagascar Centella Ampoule",
+    "product_key": "skin1004_madagascar_centella_ampoule_100ml",
+    "product_url": "https://global.oliveyoung.com/product/detail?prdtNo=GA250127893",
+    "retailer": "Olive Young Global",
+    "size": "100ml"
+  },
+  {
     "advertised_discount_pct": 25,
     "brand": "Torriden",
     "capture_date": "2026-12-09",
@@ -749,54 +797,6 @@
     "product_key": "anua_peach_70_niacinamide_serum_30ml",
     "product_url": "https://www.amazon.com/dp/B0BT7KY271",
     "retailer": "Amazon US",
-    "size": "30ml"
-  },
-  {
-    "advertised_discount_pct": null,
-    "brand": "Anua",
-    "capture_date": "2026-12-04",
-    "capture_time": "2026-12-04T09:09:00+00:00",
-    "currency": "USD",
-    "current_price": 21.85,
-    "in_stock": true,
-    "list_price": null,
-    "observation_key": "2026-12-04|Amazon US|anua_niacinamide_10_txa_4_serum_30ml",
-    "product": "Niacinamide 10% + TXA 4% Serum",
-    "product_key": "anua_niacinamide_10_txa_4_serum_30ml",
-    "product_url": "https://www.amazon.com/dp/B0CLLV2T1P",
-    "retailer": "Amazon US",
-    "size": "30ml"
-  },
-  {
-    "advertised_discount_pct": null,
-    "brand": "Anua",
-    "capture_date": "2026-11-30",
-    "capture_time": "2026-11-30T09:13:36+00:00",
-    "currency": "USD",
-    "current_price": 18.7,
-    "in_stock": null,
-    "list_price": 22,
-    "observation_key": "2026-11-30|Stylevana|anua_peach_70_niacinamide_serum_30ml",
-    "product": "Peach 70 Niacinamide Serum",
-    "product_key": "anua_peach_70_niacinamide_serum_30ml",
-    "product_url": "https://www.stylevana.com/en_US/anua-peach-70-niacin-serum-30ml23897.html",
-    "retailer": "Stylevana",
-    "size": "30ml"
-  },
-  {
-    "advertised_discount_pct": null,
-    "brand": "Anua",
-    "capture_date": "2026-11-22",
-    "capture_time": "2026-11-22T09:01:34+00:00",
-    "currency": "USD",
-    "current_price": 18.7,
-    "in_stock": true,
-    "list_price": 22,
-    "observation_key": "2026-11-22|Stylevana|anua_peach_70_niacinamide_serum_30ml",
-    "product": "Peach 70 Niacinamide Serum",
-    "product_key": "anua_peach_70_niacinamide_serum_30ml",
-    "product_url": "https://www.stylevana.com/en_US/anua-peach-70-niacin-serum-30ml23897.html",
-    "retailer": "Stylevana",
     "size": "30ml"
   }
 ]

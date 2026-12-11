@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Bid totals for highway construction lettings from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
+Highway construction bid totals from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/dot-bid-tabs-246bcfb75e89?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-03T08:04:04.550305Z
+- Last published: 2026-12-10T08:03:41.498766Z
 
 ## The brief
 
-> I need this data: Bid totals for highway construction lettings from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
+> I need this data: Highway construction bid totals from Washington, New Jersey, Alabama, South Dakota, Florida and Colorado DOTs, with bidder names and, where published, rank and engineer's estimate\.
 
 Summary from the public dataset description.
 
 ## DOT Bid Tabs / bids
 
-3,649 total rows · 50 sampled · Output revision 5
-Published: 2026-12-03T08:04:04.550305Z · Producing pipeline version: 2
+3,707 total rows · 50 sampled · Output revision 6
+Published: 2026-12-10T08:03:41.498766Z · Producing pipeline version: 2
 
 [CSV sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.csv) · [JSON sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.json) · [Schema](outputs/bcb74a8aba47/bids-afd5201312cc/schema.json)
 
 | agency | award\_status | bid\_amount | bid\_rank | bidder\_count | bidder\_name | contract\_id | county |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | South Dakota Department of Transportation | None | 974594\.86 | None | None | Lehtola Builders, Inc\. | 09MQ | Spink |
+| Florida Department of Transportation | Non\-Winning Bid | 180750\.2 | 3 | None | H &amp; R PAVING, INC\. | E6Q61\-R0 | MIAMI\-DADE |
 | Florida Department of Transportation | Non\-Winning Bid | 3099405\.21 | 5 | None | ECONOLITE SYSTEMS, INC\. | E7V15 | PINELLAS |
 | South Dakota Department of Transportation | None | 3631739\.8 | None | None | BITUMINOUS PAVING, INC\. | 06R5 | Hutchinson, Turner |
-| Florida Department of Transportation | Non\-Winning Bid | 105967564\.67 | 4 | None | LEAD ENGINEERING CONTRACTORS, LLC | E8V64 | BROWARD |
-| South Dakota Department of Transportation | None | 666491\.85 | None | None | MIDWEST CONTRACTING, LLC | 09MR | Grant |
+| Florida Department of Transportation | Non\-Winning Bid | 402280\.8 | 7 | None | EARTH VIEW, LLC | E6Q60\-R0 | MIAMI\-DADE |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

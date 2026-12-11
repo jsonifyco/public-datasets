@@ -7,8 +7,8 @@ Console price observations with condition, sale status, model\-matching details,
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 7
-- Last published: 2026-11-30T09:48:16.490150Z
+- Active pipeline version: 8
+- Last published: 2026-12-07T09:52:51.636554Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## European console resale prices / prices
 
-788 total rows · 50 sampled · Output revision 6
-Published: 2026-11-30T09:48:16.490150Z · Producing pipeline version: 7
+892 total rows · 50 sampled · Output revision 7
+Published: 2026-12-07T09:52:51.636554Z · Producing pipeline version: 8
 
 [CSV sample](outputs/100624b69213/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/100624b69213/prices-fe81f9390ffe/sample.json) · [Schema](outputs/100624b69213/prices-fe81f9390ffe/schema.json)
 
@@ -102,6 +102,7 @@ flowchart LR
 - 2026-11-16T09:45:58.715209Z: v5: Mark missing PS5 prices from Back Market Spain, France, Italy, the Netherlands and Portugal explicitly unavailable, alongside Germany, so other markets can update\.
 - 2026-11-23T09:46:01.174735Z: v6: Restored Wallapop PS5 discovery and Amazon console buying options for each country, including prices that were previously missed\.
 - 2026-11-30T09:39:07.666905Z: v7: Dutch console searches prioritize advertised asking prices and verify them on the individual listing\.
+- 2026-12-07T09:42:58.728108Z: v8: Wallapop Spain now reads PlayStation 5 listing links directly from the marketplace category, including image\-only cards\. Prices are still checked on individual listing pages\.
 
 ## Recorded repairs
 
@@ -123,6 +124,13 @@ flowchart LR
 - 2026-11-30T09:22:41.484164Z: no change
 - 2026-11-30T09:39:30.047596Z: repaired
 - 2026-11-30T09:48:49.155636Z: repaired
+- 2026-12-07T09:29:05.022564Z: no change
+- 2026-12-07T09:29:37.691933Z: repaired
+- 2026-12-07T09:29:46.836367Z: repaired
+- 2026-12-07T09:39:11.534548Z: no change
+- 2026-12-07T09:41:56.505548Z: repaired
+- 2026-12-07T09:43:08.446214Z: repaired
+- 2026-12-07T09:53:54.648843Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 

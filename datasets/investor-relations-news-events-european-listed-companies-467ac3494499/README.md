@@ -7,8 +7,8 @@ Investor relations news, financial events, and company coverage for the STOXX Eu
 [Get the full dataset for free](https://www.jsonify.com/datasets/investor-relations-news-events-european-listed-companies-467ac3494499?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 21
-- Last published: 2026-12-10T21:37:55.306428Z
+- Active pipeline version: 31
+- Last published: 2026-12-11T19:06:23.332282Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## European investor relations news and events / News
 
-5,753 total rows · 50 sampled · Output revision 18
-Published: 2026-12-10T21:37:55.278257Z · Producing pipeline version: 21
+5,954 total rows · 50 sampled · Output revision 27
+Published: 2026-12-11T19:06:23.314285Z · Producing pipeline version: 31
 
 [CSV sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.json) · [Schema](outputs/5fe0935f4fe3/news-69752f2313b2/schema.json)
 
@@ -27,9 +27,9 @@ Published: 2026-12-10T21:37:55.278257Z · Producing pipeline version: 21
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | \[\] | [https://otp\.tools\.investis\.com/clients/uk/taylor\_wimpey1/rns/regulatory\-story\.aspx?cid=229&amp;newsid=2121231](<https://otp.tools.investis.com/clients/uk/taylor_wimpey1/rns/regulatory-story.aspx?cid=229&amp;newsid=2121231>) | \[\] | en | No unambiguous full release PDF could be selected; Substantive release text was not available | None | None | unavailable |
 | \[\] | [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en-GB&amp;companycode=services>) | \[\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://tools\.euroland\.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en\-GB&amp;companycode=services](<https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8183454&amp;lang=en-GB&amp;companycode=services>) | partial |
-| \[\] | [https://otp\.tools\.investis\.com/clients/uk/barclays1/rns/regulatory\-story\.aspx?cid=68&amp;newsid=2110647](<https://otp.tools.investis.com/clients/uk/barclays1/rns/regulatory-story.aspx?cid=68&amp;newsid=2110647>) | \[\] | en | No unambiguous full release PDF could be selected; Substantive release text was not available | None | None | unavailable |
+| \[\] | [https://otp\.tools\.investis\.com/clients/uk/kerry\_group2/rns/regulatory\-story\.aspx?cid=769&amp;newsid=2120432](<https://otp.tools.investis.com/clients/uk/kerry_group2/rns/regulatory-story.aspx?cid=769&amp;newsid=2120432>) | \[\] | en | No unambiguous full release PDF could be selected; Substantive release text was not available | None | None | unavailable |
+| \[\] | [https://otp\.tools\.investis\.com/clients/uk/barclays1/rns/regulatory\-story\.aspx?cid=68&amp;newsid=2122228](<https://otp.tools.investis.com/clients/uk/barclays1/rns/regulatory-story.aspx?cid=68&amp;newsid=2122228>) | \[\] | en | None | html | [https://otp\.tools\.investis\.com/clients/uk/barclays1/rns/regulatory\-story\.aspx?cid=68&amp;newsid=2122228](<https://otp.tools.investis.com/clients/uk/barclays1/rns/regulatory-story.aspx?cid=68&amp;newsid=2122228>) | complete |
 | \[\] | [https://www\.orange\.com/en/press\-release/information\-sur\-les\-operations\-effectuees\-dans\-le\-cadre\-dun\-programme\-de\-rachat\-dactions\-hors\-contrat\-de\-liquidite\-517594\-517594](<https://www.orange.com/en/press-release/information-sur-les-operations-effectuees-dans-le-cadre-dun-programme-de-rachat-dactions-hors-contrat-de-liquidite-517594-517594>) | \[\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://www\.orange\.com/en/press\-release/information\-sur\-les\-operations\-effectuees\-dans\-le\-cadre\-dun\-programme\-de\-rachat\-dactions\-hors\-contrat\-de\-liquidite\-517594\-517594](<https://www.orange.com/en/press-release/information-sur-les-operations-effectuees-dans-le-cadre-dun-programme-de-rachat-dactions-hors-contrat-de-liquidite-517594-517594>) | partial |
-| \[\] | [https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>) | \[\{"url": "[https://www\.endeavourmining\.com/download\_file/view/ea174acd\-c35b\-42cb\-a8df\-246b88ba77b3/](<https://www.endeavourmining.com/download_file/view/ea174acd-c35b-42cb-a8df-246b88ba77b3/>)", "label": "PDF Press Release", "source\_url": "[https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>)"}\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://www\.endeavourmining\.com/news\-and\-media/news/endeavour\-reports\-access\-ramp\-subsidence\-mana\-mine/](<https://www.endeavourmining.com/news-and-media/news/endeavour-reports-access-ramp-subsidence-mana-mine/>) | partial |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -73,8 +73,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## European investor relations news and events / Events
 
-3,328 total rows · 50 sampled · Output revision 18
-Published: 2026-12-10T21:37:55.278257Z · Producing pipeline version: 21
+3,395 total rows · 50 sampled · Output revision 27
+Published: 2026-12-11T19:06:23.314285Z · Producing pipeline version: 31
 
 [CSV sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.json) · [Schema](outputs/5fe0935f4fe3/events-8d14f6e72de8/schema.json)
 
@@ -112,8 +112,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## European investor relations coverage / Coverage
 
-600 total rows · 50 sampled · Output revision 17
-Published: 2026-12-10T21:37:55.306428Z · Producing pipeline version: 21
+600 total rows · 50 sampled · Output revision 26
+Published: 2026-12-11T19:06:23.332282Z · Producing pipeline version: 31
 
 [CSV sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.json) · [Schema](outputs/6bd88740f6ce/coverage-523487a5de21/schema.json)
 
@@ -156,16 +156,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## STOXX Europe 600 constituent directory / main
 
-600 total rows · 50 sampled · Output revision 18
-Published: 2026-12-10T21:37:55.286425Z · Producing pipeline version: 21
+600 total rows · 50 sampled · Output revision 27
+Published: 2026-12-11T19:06:23.319856Z · Producing pipeline version: 31
 
 [CSV sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.json) · [Schema](outputs/d11f632f0c73/main-0d6e4079e367/schema.json)
 
 | company | country | discovery\_evidence\_at | discovery\_status | events\_stale | events\_urls | events\_verified\_at | identifier\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| STELLANTIS | IT | 2026\-11\-21 | Verified | False | \["[https://www\.stellantis\.com/en/investors](<https://www.stellantis.com/en/investors>)", "[https://www\.stellantis\.com/en/investors/reporting/quarterly\-results\-materials](<https://www.stellantis.com/en/investors/reporting/quarterly-results-materials>)", "[https://www\.stellantis\.com/en/investors/events\-and\-presentations](<https://www.stellantis.com/en/investors/events-and-presentations>)", "[https://www\.stellantis\.com/en/investors/events/stellantis\-investor\-day\-2026](<https://www.stellantis.com/en/investors/events/stellantis-investor-day-2026>)"\] | None | None |
 | Naturgy Energy Group | ES | 2026\-11\-21 | Verified | False | \["[https://www\.naturgy\.com/en/shareholders\-and\-investors/financial\-information/quarterly\-results/](<https://www.naturgy.com/en/shareholders-and-investors/financial-information/quarterly-results/>)", "[https://www\.naturgy\.com/en/shareholders\-and\-investors/the\-company/financial\-calendar/](<https://www.naturgy.com/en/shareholders-and-investors/the-company/financial-calendar/>)", "[https://www\.naturgy\.com/en/shareholders\-and\-investors/financial\-information/](<https://www.naturgy.com/en/shareholders-and-investors/financial-information/>)"\] | None | None |
 | DE LONGHI | IT | 2026\-11\-02 | Verified | False | \["[https://www\.delonghigroup\.com/en/investor/financial\-calendar](<https://www.delonghigroup.com/en/investor/financial-calendar>)", "[https://www\.delonghigroup\.com/en/investor/investing\-de\-longhi\-group](<https://www.delonghigroup.com/en/investor/investing-de-longhi-group>)"\] | 2026\-11\-23 | Verified |
+| NESTLE | CH | 2026\-11\-02 | [https://www\.nestle\.com/investors/pressreleases](<https://www.nestle.com/investors/pressreleases>): Access blocked: HTTP 403 | False | \["[https://www\.nestle\.com/media/mediaeventscalendar](<https://www.nestle.com/media/mediaeventscalendar>)", "[https://www\.nestle\.com/media/mediaeventscalendar/allevents/2026\-full\-year\-results](<https://www.nestle.com/media/mediaeventscalendar/allevents/2026-full-year-results>)", "[https://www\.nestle\.com/media/mediaeventscalendar/allevents/agm\-2027](<https://www.nestle.com/media/mediaeventscalendar/allevents/agm-2027>)", "[https://www\.nestle\.com/media/mediaeventscalendar/allevents/2027\-three\-month\-sales](<https://www.nestle.com/media/mediaeventscalendar/allevents/2027-three-month-sales>)", "[https://www\.nestle\.com/media/mediaeventscalendar/allevents/2026\-nine\-month\-sales](<https://www.nestle.com/media/mediaeventscalendar/allevents/2026-nine-month-sales>)"\] | None | Verified |
 | BIOMERIEUX | FR | 2026\-11\-02 | Verified | False | \["[https://www\.biomerieux\.com/corp/en/investors/calendar\-\-\-contact\.html](<https://www.biomerieux.com/corp/en/investors/calendar---contact.html>)", "[https://www\.biomerieux\.com/corp/en/investors\.html](<https://www.biomerieux.com/corp/en/investors.html>)"\] | 2026\-11\-22 | Verified |
 | SCHNEIDER ELECTRIC | FR | 2026\-11\-21 | Verified | False | \["[https://www\.se\.com/ww/en/about\-us/investor\-relations/financial\-calendar\-and\-events](<https://www.se.com/ww/en/about-us/investor-relations/financial-calendar-and-events>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/individual\-shareholders/annual\-general\-meeting](<https://www.se.com/ww/en/about-us/investor-relations/individual-shareholders/annual-general-meeting>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/capital\-markets\-day](<https://www.se.com/ww/en/about-us/investor-relations/capital-markets-day>)", "[https://www\.se\.com/ww/en/about\-us/investor\-relations/](<https://www.se.com/ww/en/about-us/investor-relations/>)"\] | None | Verified |
 
@@ -311,6 +311,16 @@ flowchart LR
 - 2026-12-10T16:04:00.820264Z: v19: Follow numbered release archives for Capgemini, CD Projekt, Banco Sabadell and Frontline; support PDF\-only cards and keep the matched quarterly spreadsheet as an attachment\.
 - 2026-12-10T17:05:34.901810Z: v20: Follow public investor news archive pages for seven Drupal issuers, preserving page numbers when the publisher links back to the archive root\.
 - 2026-12-10T21:28:50.799586Z: v21: Repair numbered archive traversal, verify release details, reconcile matching copies and publish separate verified and unresolved news counts\.
+- 2026-12-11T10:31:07.209136Z: v22: Improved five company archives and corrected the Sartorius spreadsheet and duplicate Holcim event\.
+- 2026-12-11T11:22:59.685586Z: v23: Check additional official archives for eleven issuers and extract the webcast and reporting dates from Amadeus regulatory notices\.
+- 2026-12-11T14:48:47.664564Z: v24: The Investis archives now follow their ordinary next\-page controls when needed\. The collection checks matching regulatory filings directly for their published time, full text and tables before merging new material\.
+- 2026-12-11T15:58:16.180630Z: v25: The Sweco and Valeo press readers now follow their public next links and verify the reporting window\. Valeo events with no announced time no longer inherit a calendar widget placeholder\.
+- 2026-12-11T16:12:12.655584Z: v26: The Volvo Group press archive now reads releases directly from its dated listing and checks an older page to confirm the reporting window\. Releases still go through article verification before merge\.
+- 2026-12-11T16:15:56.675978Z: v27: The Volvo Group press archive reads dated releases through the reporting window\. Matching quarterly\-results announcements shown on the investor homepage and official event page are counted once\.
+- 2026-12-11T17:36:55.467025Z: v28: Six press archives now follow public next links through the reporting window, including both Safran pressrooms\. Matching Heidelberg conference entries and UCB event recording links are counted once\.
+- 2026-12-11T18:01:48.059348Z: v29: The repair recovers an issuer\-linked Bridgepoint meeting notice and Burberry’s public results summary\. It continues to look for wider official archives when the primary listing is unavailable\.
+- 2026-12-11T18:34:08.344345Z: v30: Recover Porsche and Vonovia releases through their public EQS feeds\. Correct confirmed listing dates and combine verified duplicate copies\.
+- 2026-12-11T19:03:10.215936Z: v31: Follow official Nordnet and Mowi news archive pages through the date cutoff\. Allow a targeted news refresh to retain the saved Events table\.
 
 ## Recorded repairs
 

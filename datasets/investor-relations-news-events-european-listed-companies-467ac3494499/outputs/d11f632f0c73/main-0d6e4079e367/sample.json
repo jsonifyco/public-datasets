@@ -1,40 +1,5 @@
 [
   {
-    "company": "STELLANTIS",
-    "country": "IT",
-    "discovery_evidence_at": "2026-11-21",
-    "discovery_status": "Verified",
-    "events_stale": false,
-    "events_urls": [
-      "https://www.stellantis.com/en/investors",
-      "https://www.stellantis.com/en/investors/reporting/quarterly-results-materials",
-      "https://www.stellantis.com/en/investors/events-and-presentations",
-      "https://www.stellantis.com/en/investors/events/stellantis-investor-day-2026"
-    ],
-    "events_verified_at": null,
-    "identifier_status": null,
-    "identity_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
-    "identity_verified_at": null,
-    "ir_url": "https://www.stellantis.com/en/investors",
-    "isin": "NL00150001Q9",
-    "isin_source_date": null,
-    "isin_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
-    "lei": "549300LKT9PW7ZIBDF31",
-    "lei_source_url": "https://api.gleif.org/api/v1/lei-records?filter%5Bisin%5D=NL00150001Q9",
-    "membership_date": "2026-11-02",
-    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
-    "news_stale": false,
-    "news_urls": [
-      "https://www.stellantis.com/en/news/press-releases",
-      "https://www.stellantis.com/en/investors"
-    ],
-    "news_verified_at": null,
-    "ric": "STLAM.MI",
-    "ticker": "STLAM",
-    "ticker_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
-    "verified_at": null
-  },
-  {
     "company": "Naturgy Energy Group",
     "country": "ES",
     "discovery_evidence_at": "2026-11-21",
@@ -102,6 +67,44 @@
     "ticker": "DLG",
     "ticker_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
     "verified_at": "2026-11-30"
+  },
+  {
+    "company": "NESTLE",
+    "country": "CH",
+    "discovery_evidence_at": "2026-11-02",
+    "discovery_status": "https://www.nestle.com/investors/pressreleases: Access blocked: HTTP 403",
+    "events_stale": false,
+    "events_urls": [
+      "https://www.nestle.com/media/mediaeventscalendar",
+      "https://www.nestle.com/media/mediaeventscalendar/allevents/2026-full-year-results",
+      "https://www.nestle.com/media/mediaeventscalendar/allevents/agm-2027",
+      "https://www.nestle.com/media/mediaeventscalendar/allevents/2027-three-month-sales",
+      "https://www.nestle.com/media/mediaeventscalendar/allevents/2026-nine-month-sales"
+    ],
+    "events_verified_at": null,
+    "identifier_status": "Verified",
+    "identity_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
+    "identity_verified_at": "2026-12-01",
+    "ir_url": "https://www.nestle.com/investors",
+    "isin": "CH0038863350",
+    "isin_source_date": null,
+    "isin_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
+    "lei": "KY37LUS27QQX7BB93L28",
+    "lei_source_url": "https://api.gleif.org/api/v1/lei-records/KY37LUS27QQX7BB93L28",
+    "membership_date": "2026-11-02",
+    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
+    "news_stale": false,
+    "news_urls": [
+      "https://www.nestle.com/investors/pressreleases",
+      "https://www.nestle.com/media/news-archive",
+      "https://www.nestle.com/media/news",
+      "https://www.nestle.com/media/pressreleases"
+    ],
+    "news_verified_at": null,
+    "ric": "NESN.S",
+    "ticker": "NESN",
+    "ticker_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
+    "verified_at": "2026-12-01"
   },
   {
     "company": "BIOMERIEUX",
@@ -1312,44 +1315,6 @@
     "verified_at": "2026-12-01"
   },
   {
-    "company": "BARCLAYS",
-    "country": "GB",
-    "discovery_evidence_at": "2026-11-02",
-    "discovery_status": "Verified",
-    "events_stale": false,
-    "events_urls": [
-      "https://home.barclays/investor-relations/reports-and-events/financial-calendar/",
-      "https://home.barclays/investor-relations/reports-and-events/financial-results/",
-      "https://home.barclays/investor-relations/reports-and-events/general-meetings/",
-      "https://home.barclays/investor-relations/fixed-income-investors/fixed-income-news-and-presentations/fixed-income-events-and-presentations/",
-      "https://home.barclays/investor-relations/"
-    ],
-    "events_verified_at": null,
-    "identifier_status": "Verified",
-    "identity_source_url": "https://data.fca.org.uk/artefacts/FIRDS/FULINS_E_20261128_01of01.zip",
-    "identity_verified_at": "2026-11-30",
-    "ir_url": "https://home.barclays/investor-relations/",
-    "isin": "GB0031348658",
-    "isin_source_date": "2026-11-28",
-    "isin_source_url": "https://data.fca.org.uk/artefacts/FIRDS/FULINS_E_20261128_01of01.zip",
-    "lei": "213800LBQA1Y9L22JB70",
-    "lei_source_url": "https://api.gleif.org/api/v1/lei-records/213800LBQA1Y9L22JB70",
-    "membership_date": "2026-11-02",
-    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
-    "news_stale": false,
-    "news_urls": [
-      "https://home.barclays/investor-relations/investor-news/",
-      "https://home.barclays/investor-relations/investor-news/regulatory-news/",
-      "https://home.barclays/news/press-releases/",
-      "https://home.barclays/investor-relations/"
-    ],
-    "news_verified_at": null,
-    "ric": "BARC.L",
-    "ticker": "BARC",
-    "ticker_source_url": "https://docs.londonstockexchange.com/reports/instruments/Instrument%20list.xlsx",
-    "verified_at": "2026-11-30"
-  },
-  {
     "company": "SWEDBANK",
     "country": "SE",
     "discovery_evidence_at": "2026-11-21",
@@ -1384,44 +1349,39 @@
     "verified_at": "2026-12-01"
   },
   {
-    "company": "NEXI SPA",
-    "country": "IT",
+    "company": "DR ING HC F PORSCHE PREF.",
+    "country": "DE",
     "discovery_evidence_at": "2026-11-02",
     "discovery_status": "Verified",
-    "events_stale": true,
+    "events_stale": false,
     "events_urls": [
-      "https://www.nexigroup.com/en/investor-relations/",
-      "https://www.nexigroup.com/en/investor-relations/financial-calendar/",
-      "https://www.nexigroup.com/en/investor-relations/results-and-reports/conferences/",
-      "https://www.nexigroup.com/en/investor-relations/capital-markets-day/",
-      "https://www.nexigroup.com/en/group/governance/shareholders-meetings/",
-      "https://www.nexigroup.com/en/investor-relations/overview/"
+      "https://investorrelations.porsche.com/en/calendar",
+      "https://investorrelations.porsche.com/en/calendar/cmd-2026",
+      "https://investorrelations.porsche.com/en/q3-2026-report",
+      "https://investorrelations.porsche.com/"
     ],
-    "events_verified_at": "2026-11-28",
-    "identifier_status": "Issuer equity found",
-    "identity_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
+    "events_verified_at": "2026-11-22",
+    "identifier_status": null,
+    "identity_source_url": "https://live.deutsche-boerse.com/equity/porsche-ag-vz",
     "identity_verified_at": null,
-    "ir_url": "https://www.nexigroup.com/en/investor-relations/",
-    "isin": "IT0005366767",
+    "ir_url": "https://investorrelations.porsche.com/",
+    "isin": "DE000PAG9113",
     "isin_source_date": null,
-    "isin_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
-    "lei": "5493000P70CQRQG8SN85",
-    "lei_source_url": "https://api.gleif.org/api/v1/lei-records/5493000P70CQRQG8SN85",
+    "isin_source_url": "https://live.deutsche-boerse.com/equity/porsche-ag-vz",
+    "lei": "529900EWEX125AULXI58",
+    "lei_source_url": "https://api.gleif.org/api/v1/lei-records?filter%5Bisin%5D=DE000PAG9113",
     "membership_date": "2026-11-02",
     "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
     "news_stale": false,
     "news_urls": [
-      "https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-results/2026/quarter-3-2026/",
-      "https://www.nexigroup.com/en/media-relations/press-releases/",
-      "https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-press-releases/",
-      "https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-results/",
-      "https://www.nexigroup.com/en/investor-relations/overview/"
+      "https://investorrelations.porsche.com/en/financial-information/news-and-ad-hoc-announcements",
+      "https://investorrelations.porsche.com/"
     ],
-    "news_verified_at": "2026-11-28",
-    "ric": "NEXII.MI",
-    "ticker": "NEXI",
-    "ticker_source_url": "https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock&initialLetter=&fe_type=csv&fe_decimal_separator=.&fe_date_format=d/m/Y",
-    "verified_at": "2026-12-01"
+    "news_verified_at": "2026-11-22",
+    "ric": "P911_p.DE",
+    "ticker": "P911",
+    "ticker_source_url": "https://live.deutsche-boerse.com/equity/porsche-ag-vz",
+    "verified_at": null
   },
   {
     "company": "BASF",
@@ -1638,41 +1598,6 @@
     "verified_at": "2026-11-30"
   },
   {
-    "company": "PEARSON",
-    "country": "GB",
-    "discovery_evidence_at": "2026-11-02",
-    "discovery_status": "Verified",
-    "events_stale": false,
-    "events_urls": [
-      "https://plc.pearson.com/en-GB/investors/performance/financial-calendar",
-      "https://plc.pearson.com/en-GB/investors/performance/latest-annual-results",
-      "https://plc.pearson.com/en-GB/investors/performance/results-reports-presentations",
-      "https://plc.pearson.com/en-GB/investors"
-    ],
-    "events_verified_at": null,
-    "identifier_status": null,
-    "identity_source_url": "https://www.londonstockexchange.com/stock/PSON/pearson-plc",
-    "identity_verified_at": null,
-    "ir_url": "https://plc.pearson.com/en-GB/investors",
-    "isin": "GB0006776081",
-    "isin_source_date": null,
-    "isin_source_url": "https://www.londonstockexchange.com/stock/PSON/pearson-plc",
-    "lei": "2138004JBXWWJKIURC57",
-    "lei_source_url": "https://api.gleif.org/api/v1/lei-records?filter%5Bisin%5D=GB0006776081",
-    "membership_date": "2026-11-02",
-    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
-    "news_stale": false,
-    "news_urls": [
-      "https://plc.pearson.com/en-GB/investors/performance/regulatory-news",
-      "https://plc.pearson.com/en-GB/investors"
-    ],
-    "news_verified_at": null,
-    "ric": "PSON.L",
-    "ticker": "PSON",
-    "ticker_source_url": "https://www.londonstockexchange.com/stock/PSON/pearson-plc",
-    "verified_at": null
-  },
-  {
     "company": "ENTAIN",
     "country": "GB",
     "discovery_evidence_at": "2026-11-02",
@@ -1738,6 +1663,71 @@
     "ric": "ENAG.MC",
     "ticker": "ENG",
     "ticker_source_url": "https://www.bolsasymercados.es/es/bme-exchange/mercados-y-cotizaciones/acciones/ficha.enagas-es0130960018.html",
+    "verified_at": "2026-11-30"
+  },
+  {
+    "company": "BRITISH AMERICAN TOBACCO",
+    "country": "GB",
+    "discovery_evidence_at": "2026-11-02",
+    "discovery_status": "https://www.bat.com/investors: Access restricted by the source.",
+    "events_stale": false,
+    "events_urls": [
+      "https://www.bat.com/investors"
+    ],
+    "events_verified_at": null,
+    "identifier_status": null,
+    "identity_source_url": "https://www.londonstockexchange.com/en/quote/equity/BATS/british-american-tobacco-plc",
+    "identity_verified_at": null,
+    "ir_url": "https://www.bat.com/investors",
+    "isin": "GB0002875804",
+    "isin_source_date": null,
+    "isin_source_url": "https://www.londonstockexchange.com/en/quote/equity/BATS/british-american-tobacco-plc",
+    "lei": "213800FKA5MF17RJKT63",
+    "lei_source_url": "https://api.gleif.org/api/v1/lei-records?filter%5Bisin%5D=GB0002875804",
+    "membership_date": "2026-11-02",
+    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
+    "news_stale": false,
+    "news_urls": [
+      "https://www.bat.com/investors"
+    ],
+    "news_verified_at": null,
+    "ric": "BATS.L",
+    "ticker": "BATS",
+    "ticker_source_url": "https://www.londonstockexchange.com/en/quote/equity/BATS/british-american-tobacco-plc",
+    "verified_at": null
+  },
+  {
+    "company": "EMS-CHEMIE HLDG",
+    "country": "CH",
+    "discovery_evidence_at": "2026-11-02",
+    "discovery_status": "Verified",
+    "events_stale": false,
+    "events_urls": [
+      "https://www.ems-group.com/en/investors/calendar/",
+      "https://www.ems-group.com/en/media/calendar/",
+      "https://www.ems-group.com/en/investors/financial-/-media-information/ad-hoc-communications/"
+    ],
+    "events_verified_at": "2026-11-25",
+    "identifier_status": "Verified",
+    "identity_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
+    "identity_verified_at": "2026-11-30",
+    "ir_url": "https://www.ems-group.com/en/investors/financial-/-media-information/ad-hoc-communications/",
+    "isin": "CH0016440353",
+    "isin_source_date": null,
+    "isin_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
+    "lei": "529900G1XFTGSE0DIX60",
+    "lei_source_url": "https://api.gleif.org/api/v1/lei-records/529900G1XFTGSE0DIX60",
+    "membership_date": "2026-11-02",
+    "membership_source_url": "https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv",
+    "news_stale": false,
+    "news_urls": [
+      "https://www.ems-group.com/en/investors/financial-/-media-information/all-announcements/",
+      "https://www.ems-group.com/en/investors/financial-/-media-information/ad-hoc-communications/"
+    ],
+    "news_verified_at": "2026-11-25",
+    "ric": "EMSN.S",
+    "ticker": "EMSN",
+    "ticker_source_url": "https://www.six-group.com/sheldon/equity_issuers/v1/equity_issuers.csv",
     "verified_at": "2026-11-30"
   }
 ]

@@ -23,6 +23,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-10T09:04:50.269345+00:00",
+    "card": "Lugia V Silver Tempest Alt Art 186/195 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/kHsAAeSwkn9rDky~/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/kHsAAeSwkn9rDky~/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/920204090640",
+    "listing_format": "buy it now",
+    "listing_title": "Lugia V (Alternate Full Art) 186/195 Swsh12: Sword & Shield - Silver Tempest...",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-10T09:04:50.269345+00:00|Lugia V Silver Tempest Alt Art 186/195 | raw|920204090640",
+    "search_query": "Lugia V 186/195 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.47,
+    "shipping_text": "$5.47",
+    "sold_date": "2026-12-08",
+    "sold_price": 330
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-12-04T09:01:16.373411+00:00",
     "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
     "condition": "New (Other)",
@@ -67,6 +89,50 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-06T09:00:53.355513+00:00",
+    "card": "Charizard Base Set Unlimited 4/102 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/LCQAAeSwq1NrB1yl/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/LCQAAeSwq1NrB1yl/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/147697990727",
+    "listing_format": "auction",
+    "listing_title": "Wizards of the Coast Charizard Base Set 4/102 Unlimited Rare 120 HP",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-06T09:00:53.355513+00:00|Charizard Base Set Unlimited 4/102 | raw|147697990727",
+    "search_query": "Charizard 4/102 Unlimited -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.65,
+    "shipping_text": "$6.65",
+    "sold_date": "2026-12-02",
+    "sold_price": 365
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-06T09:00:53.355513+00:00",
+    "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/3LUAAeSwA8drE6vL/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/3LUAAeSwA8drE6vL/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/960276312138",
+    "listing_format": "buy it now",
+    "listing_title": "Pokémon 2024 SSP EN Pikachu ex Special Illustration Rare 238/191 PSA 10",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-06T09:00:53.355513+00:00|Pikachu ex Surging Sparks SIR 238/191 | PSA 10|960276312138",
+    "search_query": "Pikachu ex 238/191 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 7.58,
+    "shipping_text": "$7.58",
+    "sold_date": "2026-12-05",
+    "sold_price": 522.94
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-28T09:01:18.239502+00:00",
     "card": "Magikarp Paldea Evolved Illustration Rare 203/193 | raw",
     "condition": "Pre-Owned",
@@ -86,6 +152,28 @@
     "shipping_text": "$6.65",
     "sold_date": "2026-11-26",
     "sold_price": 240
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-09T09:01:07.128973+00:00",
+    "card": "Blastoise ex 151 SIR 200/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/2wkAAeSwwQ9rCiWD/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/2wkAAeSwwQ9rCiWD/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/206731492067",
+    "listing_format": "auction",
+    "listing_title": "2023 POKEMON SV 151 #200/165 BLASTOISE EX SPECIAL ILLUSTRATION RARE",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-09T09:01:07.128973+00:00|Blastoise ex 151 SIR 200/165 | raw|206731492067",
+    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 12.28,
+    "shipping_text": "$12.28",
+    "sold_date": "2026-12-05",
+    "sold_price": 121.04
   },
   {
     "best_offer_accepted": null,
@@ -155,6 +243,50 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-07T09:03:15.120158+00:00",
+    "card": "Gengar VMAX Fusion Strike Alt Art 271/264 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/yfEAAeSw711rEHSw/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/yfEAAeSw711rEHSw/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/880172222987",
+    "listing_format": "buy it now",
+    "listing_title": "Gengar VMAX 271/264 Fusion Strike Secret Rare Alt Art Holo Pokemon LP",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-07T09:03:15.120158+00:00|Gengar VMAX Fusion Strike Alt Art 271/264 | raw|880172222987",
+    "search_query": "Gengar VMAX 271/264 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 0,
+    "shipping_text": "$0",
+    "sold_date": "2026-12-02",
+    "sold_price": 579
+  },
+  {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-09T09:01:07.128973+00:00",
+    "card": "Mew ex Paldean Fates SIR 232/091 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/khwAAeSwhpdrECZW/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/khwAAeSwhpdrECZW/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/407405109543",
+    "listing_format": "best offer accepted",
+    "listing_title": "Pokemon Mew ex 232/091 Paldean Fates SIR Bubble Mew Holo Near Mint",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-09T09:01:07.128973+00:00|Mew ex Paldean Fates SIR 232/091 | raw|407405109543",
+    "search_query": "Mew ex 232/091 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.65,
+    "shipping_text": "$6.65",
+    "sold_date": "2026-12-05",
+    "sold_price": 750
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-12-01T09:01:27.210610+00:00",
     "card": "Lugia V Silver Tempest Alt Art 186/195 | raw",
     "condition": "Pre-Owned",
@@ -196,6 +328,28 @@
     "shipping_text": "$5.65",
     "sold_date": "2026-11-25",
     "sold_price": 250.51
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-06T09:00:53.355513+00:00",
+    "card": "Charizard ex 151 SIR 199/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/B-AAAeSwgP5rEZhm/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/B-AAAeSwgP5rEZhm/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/168902744464",
+    "listing_format": "buy it now",
+    "listing_title": "2023 Pokemon TCG Charizard ex SV 151 #199/165 SIR Full Art Holo English",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-06T09:00:53.355513+00:00|Charizard ex 151 SIR 199/165 | raw|168902744464",
+    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.5,
+    "shipping_text": "$6.50",
+    "sold_date": "2026-12-04",
+    "sold_price": 300
   },
   {
     "best_offer_accepted": null,
@@ -243,6 +397,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-05T09:11:15.621707+00:00",
+    "card": "Mew ex Paldean Fates SIR 232/091 | raw",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/TyMAAeSwnEBrCaGi/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/TyMAAeSwnEBrCaGi/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/940127200616",
+    "listing_format": "auction",
+    "listing_title": "Mew ex 232/091 SV: Paldean Fates Holo",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-05T09:11:15.621707+00:00|Mew ex Paldean Fates SIR 232/091 | raw|940127200616",
+    "search_query": "Mew ex 232/091 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.57,
+    "shipping_text": "$5.57",
+    "sold_date": "2026-12-04",
+    "sold_price": 555
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-22T09:00:16.283481+00:00",
     "card": "Lugia V Silver Tempest Alt Art 186/195 | raw",
     "condition": "Pre-Owned",
@@ -262,6 +438,28 @@
     "shipping_text": "$5.65",
     "sold_date": "2026-11-18",
     "sold_price": 469
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-06T09:00:53.355513+00:00",
+    "card": "Charizard ex 151 SIR 199/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/hsQAAeSwQa5rCebP/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/hsQAAeSwQa5rCebP/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/267856502276",
+    "listing_format": "auction",
+    "listing_title": "Charizard ex 2023 Scarlet & Violet 151 SIR Full Art Holo 199/165 330 HP",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-06T09:00:53.355513+00:00|Charizard ex 151 SIR 199/165 | raw|267856502276",
+    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.65,
+    "shipping_text": "$6.65",
+    "sold_date": "2026-12-04",
+    "sold_price": 260
   },
   {
     "best_offer_accepted": true,
@@ -331,6 +529,50 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-08T09:02:16.355598+00:00",
+    "card": "Blastoise ex 151 SIR 200/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/BRIAAeSw6mZrDxX2/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/BRIAAeSw6mZrDxX2/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/820422697237",
+    "listing_format": "buy it now",
+    "listing_title": "The Pokémon Company Blastoise ex 200/165 SV 151 Ultra Rare Full Art Holo EN",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-08T09:02:16.355598+00:00|Blastoise ex 151 SIR 200/165 | raw|820422697237",
+    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.23,
+    "shipping_text": "$6.23",
+    "sold_date": "2026-12-05",
+    "sold_price": 100
+  },
+  {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-07T09:03:15.120158+00:00",
+    "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/WiMAAeSwhDlq-Prj/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/WiMAAeSwhDlq-Prj/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/137802980058",
+    "listing_format": "best offer accepted",
+    "listing_title": "Pokemon TCG Pikachu ex 238/191 Surging Sparks SIR and Alolan SIR PSA 10",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-07T09:03:15.120158+00:00|Pikachu ex Surging Sparks SIR 238/191 | PSA 10|137802980058",
+    "search_query": "Pikachu ex 238/191 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.63,
+    "shipping_text": "$5.63",
+    "sold_date": "2026-12-01",
+    "sold_price": 270
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-25T09:01:00.785634+00:00",
     "card": "Glaceon VMAX Evolving Skies Alt Art 209/203 | PSA 10",
     "condition": "New (Other)",
@@ -353,6 +595,28 @@
   },
   {
     "best_offer_accepted": true,
+    "captured_at": "2026-12-07T09:03:15.120158+00:00",
+    "card": "Mew ex Paldean Fates SIR 232/091 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/RlkAAeSwHQtrDsbs/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/RlkAAeSwHQtrDsbs/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/366851797175",
+    "listing_format": "best offer accepted",
+    "listing_title": "Mew ex 232/091 SV: Paldean Fates Holo",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-07T09:03:15.120158+00:00|Mew ex Paldean Fates SIR 232/091 | raw|366851797175",
+    "search_query": "Mew ex 232/091 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.47,
+    "shipping_text": "$5.47",
+    "sold_date": "2026-12-04",
+    "sold_price": 699
+  },
+  {
+    "best_offer_accepted": true,
     "captured_at": "2026-12-04T09:01:16.373411+00:00",
     "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
     "condition": "Pre-Owned",
@@ -372,6 +636,28 @@
     "shipping_text": "$6.90",
     "sold_date": "2026-11-27",
     "sold_price": 224.99
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-05T09:11:15.621707+00:00",
+    "card": "Magikarp Paldea Evolved Illustration Rare 203/193 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/aEkAAeSwpxZrCtUI/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/aEkAAeSwpxZrCtUI/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/377684093133",
+    "listing_format": "buy it now",
+    "listing_title": "Pokémon TCG Magikarp EN Illustration Rare Full Art Holo 203/193 Basic 30HP",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-05T09:11:15.621707+00:00|Magikarp Paldea Evolved Illustration Rare 203/193 | raw|377684093133",
+    "search_query": "Magikarp 203/193 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.57,
+    "shipping_text": "$5.57",
+    "sold_date": "2026-12-01",
+    "sold_price": 315
   },
   {
     "best_offer_accepted": true,
@@ -441,6 +727,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-09T09:01:07.128973+00:00",
+    "card": "Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/PNIAAeSwXVNrEdGx/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/PNIAAeSwXVNrEdGx/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/377700986702",
+    "listing_format": "buy it now",
+    "listing_title": "Pokemon TCG Arceus Vstar GG70/GG70 Crown Zenith Galarian Gallery NM",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-09T09:01:07.128973+00:00|Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw|377700986702",
+    "search_query": "Arceus VSTAR GG70/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.5,
+    "shipping_text": "$6.50",
+    "sold_date": "2026-12-04",
+    "sold_price": 129.99
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-23T09:00:30.057543+00:00",
     "card": "Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw",
     "condition": "Pre-Owned",
@@ -482,6 +790,28 @@
     "shipping_text": "$6.00",
     "sold_date": "2026-11-03",
     "sold_price": 435
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-09T09:01:07.128973+00:00",
+    "card": "Giratina V Lost Origin Alt Art 186/196 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/vtUAAeSw-Xtq~Rdm/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/vtUAAeSw-Xtq~Rdm/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/366828902048",
+    "listing_format": "auction",
+    "listing_title": "Pokemon 2022 Giratina V 186/196 Alt Art Lost Origin GEM MINT PSA 10",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-09T09:01:07.128973+00:00|Giratina V Lost Origin Alt Art 186/196 | PSA 10|366828902048",
+    "search_query": "Giratina V 186/196 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.57,
+    "shipping_text": "$5.57",
+    "sold_date": "2026-11-28",
+    "sold_price": 2750
   },
   {
     "best_offer_accepted": null,
@@ -550,6 +880,50 @@
     "sold_price": 89.95
   },
   {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-05T09:11:15.621707+00:00",
+    "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/H8oAAeSwzexqxpJd/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/H8oAAeSwzexqxpJd/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/800769372778",
+    "listing_format": "best offer accepted",
+    "listing_title": "2021 POKEMON FUSION STRIKE 270/264 ESPEON VMAX ALT ART PSA 10",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-05T09:11:15.621707+00:00|Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10|800769372778",
+    "search_query": "Espeon VMAX 270/264 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 14.05,
+    "shipping_text": "$14.05",
+    "sold_date": "2026-11-16",
+    "sold_price": 772.91
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-08T09:02:16.355598+00:00",
+    "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/7HUAAeSwf85rCc10/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/7HUAAeSwf85rCc10/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/137968277837",
+    "listing_format": "buy it now",
+    "listing_title": "2024 POKEMON GRENINJA EX TWILIGHT MASQUERADE SPECIAL ILLUSTRATION #214/167! MINT",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-08T09:02:16.355598+00:00|Greninja ex Twilight Masquerade SIR 214/167 | raw|137968277837",
+    "search_query": "Greninja ex 214/167 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 8.8,
+    "shipping_text": "$8.80",
+    "sold_date": "2026-12-01",
+    "sold_price": 225
+  },
+  {
     "best_offer_accepted": null,
     "captured_at": "2026-11-30T09:01:12.087150+00:00",
     "card": "Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw",
@@ -570,6 +944,28 @@
     "shipping_text": "$16.03",
     "sold_date": "2026-11-16",
     "sold_price": 65.48
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-09T09:01:07.128973+00:00",
+    "card": "Gengar VMAX Fusion Strike Alt Art 271/264 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/stQAAeSwiTtrDMnN/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/stQAAeSwiTtrDMnN/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/307309361871",
+    "listing_format": "auction",
+    "listing_title": "Pokemon TCG Gengar VMAX 271/264 Fusion Strike Secret Rare Holo Full Art 2021 EN",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-09T09:01:07.128973+00:00|Gengar VMAX Fusion Strike Alt Art 271/264 | raw|307309361871",
+    "search_query": "Gengar VMAX 271/264 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.23,
+    "shipping_text": "$6.23",
+    "sold_date": "2026-12-06",
+    "sold_price": 600
   },
   {
     "best_offer_accepted": null,
@@ -661,6 +1057,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-05T09:11:15.621707+00:00",
+    "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/oAgAAeSwGkdq5RLu/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/oAgAAeSwGkdq5RLu/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/287692896278",
+    "listing_format": "auction",
+    "listing_title": "Pokemon Espeon Vmax Fusion Strike 270/264 Secret Rare Full Alt Art PSA 10",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-05T09:11:15.621707+00:00|Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10|287692896278",
+    "search_query": "Espeon VMAX 270/264 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 12.99,
+    "shipping_text": "$12.99",
+    "sold_date": "2026-11-08",
+    "sold_price": 595
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-12-03T09:01:12.826481+00:00",
     "card": "Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw",
     "condition": "Pre-Owned",
@@ -680,423 +1098,5 @@
     "shipping_text": "$5.73",
     "sold_date": "2026-11-29",
     "sold_price": 129.99
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-01T09:01:27.210610+00:00",
-    "card": "Sylveon VMAX Evolving Skies Alt Art 212/203 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/MaAAAeSwf09rCPr~/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/MaAAAeSwf09rCPr~/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/267855807630",
-    "listing_format": "buy it now",
-    "listing_title": "Pokemon Sylveon Vmax Evolving Skies 212/203 Secret Rare PSA 10 Gem Mint",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-01T09:01:27.210610+00:00|Sylveon VMAX Evolving Skies Alt Art 212/203 | PSA 10|267855807630",
-    "search_query": "Sylveon VMAX 212/203 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 6.65,
-    "shipping_text": "$6.65",
-    "sold_date": "2026-11-30",
-    "sold_price": 499.99
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-12-03T09:01:12.826481+00:00",
-    "card": "Charizard Base Set Unlimited 4/102 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/rXcAAeSwN-9rA5Ml/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/rXcAAeSwN-9rA5Ml/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/366831286216",
-    "listing_format": "best offer accepted",
-    "listing_title": "Charizard 4/102 Holo Rare Base Set Unlimited 1999 WOTC Pokemon Card HP",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-12-03T09:01:12.826481+00:00|Charizard Base Set Unlimited 4/102 | raw|366831286216",
-    "search_query": "Charizard 4/102 Unlimited -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-24",
-    "sold_price": 269
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-12-04T09:01:16.373411+00:00",
-    "card": "Mew ex Paldean Fates SIR 232/091 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/mBkAAeSwIOlrC3Zs/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/mBkAAeSwIOlrC3Zs/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/377685341434",
-    "listing_format": "best offer accepted",
-    "listing_title": "Mew ex 232/091 SV: Paldean Fates Holo",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-12-04T09:01:16.373411+00:00|Mew ex Paldean Fates SIR 232/091 | raw|377685341434",
-    "search_query": "Mew ex 232/091 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-29",
-    "sold_price": 700
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-21T09:00:15.394499+00:00",
-    "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/HbgAAeSw66Fq9GF0/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/HbgAAeSw66Fq9GF0/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/307277457625",
-    "listing_format": "auction",
-    "listing_title": "Greninja ex 214/167 Sv06: Twilight Masquerade Holo",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-11-21T09:00:15.394499+00:00|Greninja ex Twilight Masquerade SIR 214/167 | raw|307277457625",
-    "search_query": "Greninja ex 214/167 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.65,
-    "shipping_text": "$5.65",
-    "sold_date": "2026-11-14",
-    "sold_price": 194.5
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-03T09:01:12.826481+00:00",
-    "card": "Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/OkkAAeSwpfNrCLYh/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/OkkAAeSwpfNrCLYh/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/820403010432",
-    "listing_format": "buy it now",
-    "listing_title": "Mewtwo VSTAR Gg44/Gg70 Swsh: Crown Zenith: Galarian Gallery Holo NM",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-03T09:01:12.826481+00:00|Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw|820403010432",
-    "search_query": "Mewtwo VSTAR GG44/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 31.62,
-    "shipping_text": "$31.62",
-    "sold_date": "2026-11-30",
-    "sold_price": 222.26
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-25T09:01:00.785634+00:00",
-    "card": "Venusaur ex 151 SIR 198/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/GnsAAeSwEi9qfLpe/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/GnsAAeSwEi9qfLpe/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/358918582035",
-    "listing_format": "buy it now",
-    "listing_title": "Venusaur ex 198/165 Scarlet & Violet 151 Special Illustration Rare Full Art Holo",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-25T09:01:00.785634+00:00|Venusaur ex 151 SIR 198/165 | raw|358918582035",
-    "search_query": "Venusaur ex 198/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 6.19,
-    "shipping_text": "$6.19",
-    "sold_date": "2026-11-24",
-    "sold_price": 89
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-24T09:00:36.835363+00:00",
-    "card": "Leafeon VMAX Evolving Skies Alt Art 205/203 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/CagAAeSwdpBq8SPI/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/CagAAeSwdpBq8SPI/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/198782242036",
-    "listing_format": "auction",
-    "listing_title": "PSA 10 2021 Pokemon TCG English Evolving Skies Leafeon VMAX AA 205/203",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-11-24T09:00:36.835363+00:00|Leafeon VMAX Evolving Skies Alt Art 205/203 | PSA 10|198782242036",
-    "search_query": "Leafeon VMAX 205/203 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.65,
-    "shipping_text": "$5.65",
-    "sold_date": "2026-11-15",
-    "sold_price": 430
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-23T09:00:30.057543+00:00",
-    "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/BkUAAeSwmaFq52Yv/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/BkUAAeSwmaFq52Yv/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/287697191864",
-    "listing_format": "buy it now",
-    "listing_title": "Greninja ex 214/167 Twilight Masquerade Pokemon Holofoil NM",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-23T09:00:30.057543+00:00|Greninja ex Twilight Masquerade SIR 214/167 | raw|287697191864",
-    "search_query": "Greninja ex 214/167 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-07",
-    "sold_price": 246.88
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-25T09:01:00.785634+00:00",
-    "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/RmoAAeSwM89qit~g/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/RmoAAeSwM89qit~g/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/287676213152",
-    "listing_format": "auction",
-    "listing_title": "Pokemon Espeon Vmax Fusion Strike 270/264 Secret Rare Full Alt Art PSA 10",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-11-25T09:01:00.785634+00:00|Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10|287676213152",
-    "search_query": "Espeon VMAX 270/264 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 12.99,
-    "shipping_text": "$12.99",
-    "sold_date": "2026-11-01",
-    "sold_price": 555
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-12-02T09:00:58.968162+00:00",
-    "card": "Charizard ex 151 SIR 199/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/gwQAAeSwY7JrDLRD/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/gwQAAeSwY7JrDLRD/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/840177078532",
-    "listing_format": "best offer accepted",
-    "listing_title": "The Pokémon Company Charizard ex 199/165 SV 151 SIR Full Art Holo English",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-12-02T09:00:58.968162+00:00|Charizard ex 151 SIR 199/165 | raw|840177078532",
-    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 6.65,
-    "shipping_text": "$6.65",
-    "sold_date": "2026-11-30",
-    "sold_price": 306.16
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-27T09:01:32.784698+00:00",
-    "card": "Charizard ex 151 SIR 199/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/N5kAAeSwffhq-ff0/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/N5kAAeSwffhq-ff0/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/800921353605",
-    "listing_format": "buy it now",
-    "listing_title": "The Pokémon Company Charizard ex 199/165 Sv: Scarlet & Violet 151 Holo SIR",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-27T09:01:32.784698+00:00|Charizard ex 151 SIR 199/165 | raw|800921353605",
-    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.73,
-    "shipping_text": "$5.73",
-    "sold_date": "2026-11-24",
-    "sold_price": 325
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-12-01T09:01:27.210610+00:00",
-    "card": "Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/QU0AAeSwrlBq~1az/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/QU0AAeSwrlBq~1az/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/840145948402",
-    "listing_format": "best offer accepted",
-    "listing_title": "Pikachu VMAX 188/185 Vivid Voltage Secret Rare Holo Full Art VMAX⚡️✨",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-12-01T09:01:27.210610+00:00|Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw|840145948402",
-    "search_query": "Pikachu VMAX 188/185 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 25.13,
-    "shipping_text": "$25.13",
-    "sold_date": "2026-11-20",
-    "sold_price": 145.49
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-11-28T09:01:18.239502+00:00",
-    "card": "Gengar VMAX Fusion Strike Alt Art 271/264 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/0qgAAeSw0KJq7pgr/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/0qgAAeSw0KJq7pgr/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/860120664035",
-    "listing_format": "best offer accepted",
-    "listing_title": "Pokemon TCG Gengar VMAX Alt Art Secret Rare Holo Swsh 271/264 Fusion Strike NM/M",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-11-28T09:01:18.239502+00:00|Gengar VMAX Fusion Strike Alt Art 271/264 | raw|860120664035",
-    "search_query": "Gengar VMAX 271/264 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.63,
-    "shipping_text": "$5.63",
-    "sold_date": "2026-11-18",
-    "sold_price": 925
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-02T09:00:58.968162+00:00",
-    "card": "Venusaur ex 151 SIR 198/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/3psAAeSwcuNq~HiI/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/3psAAeSwcuNq~HiI/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/206708308359",
-    "listing_format": "buy it now",
-    "listing_title": "Venusaur ex 198/165 Special Illustration Rare 151 Holo Near Mint",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-02T09:00:58.968162+00:00|Venusaur ex 151 SIR 198/165 | raw|206708308359",
-    "search_query": "Venusaur ex 198/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-28",
-    "sold_price": 91.99
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-01T09:01:27.210610+00:00",
-    "card": "Mew ex Paldean Fates SIR 232/091 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/-ooAAeSwClhq4lJr/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/-ooAAeSwClhq4lJr/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/117536966185",
-    "listing_format": "auction",
-    "listing_title": "Pokemon Mew ex 232/091 Paldean Fates SIR Bubble Mew Holo Near Mint",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-12-01T09:01:27.210610+00:00|Mew ex Paldean Fates SIR 232/091 | raw|117536966185",
-    "search_query": "Mew ex 232/091 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 9.35,
-    "shipping_text": "$9.35",
-    "sold_date": "2026-11-29",
-    "sold_price": 660
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-20T09:00:13.614396+00:00",
-    "card": "Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/7RwAAeSwgFlq1ZPN/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/7RwAAeSwgFlq1ZPN/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/377581290858",
-    "listing_format": "auction",
-    "listing_title": "2020 Pokémon Pikachu VMAX 188/185 Vivid Voltage Secret Rare Rainbow",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-11-20T09:00:13.614396+00:00|Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw|377581290858",
-    "search_query": "Pikachu VMAX 188/185 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 7.4,
-    "shipping_text": "$7.40",
-    "sold_date": "2026-10-25",
-    "sold_price": 115
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-25T09:01:00.785634+00:00",
-    "card": "Blastoise ex 151 SIR 200/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/D0QAAeSwHUNq~K23/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/D0QAAeSwHUNq~K23/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/407370289312",
-    "listing_format": "auction",
-    "listing_title": "Pokemon Company Blastoise ex 200/165 SV 151 SIR Full Art Holo EN 2023reprint",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-11-25T09:01:00.785634+00:00|Blastoise ex 151 SIR 200/165 | raw|407370289312",
-    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 15,
-    "shipping_text": "$15.00",
-    "sold_date": "2026-11-24",
-    "sold_price": 47
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-20T09:00:13.614396+00:00",
-    "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/E5wAAeSwHtxq~J25/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/E5wAAeSwHtxq~J25/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/327461727645",
-    "listing_format": "buy it now",
-    "listing_title": "Pokemon PSA 10 Surging Sparks Special Illustration Rare Pikachu EX 238/191",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-20T09:00:13.614396+00:00|Pikachu ex Surging Sparks SIR 238/191 | PSA 10|327461727645",
-    "search_query": "Pikachu ex 238/191 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-17",
-    "sold_price": 699.99
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-22T09:00:16.283481+00:00",
-    "card": "Blastoise ex 151 SIR 200/165 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/aFsAAeSwD6Jq8298/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/aFsAAeSwD6Jq8298/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/960179716930",
-    "listing_format": "buy it now",
-    "listing_title": "Blastoise ex 200/165 SV Scarlet & Violet 151 Ultra Rare Full Art Holo English NM",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-22T09:00:16.283481+00:00|Blastoise ex 151 SIR 200/165 | raw|960179716930",
-    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 25.24,
-    "shipping_text": "$25.24",
-    "sold_date": "2026-11-18",
-    "sold_price": 120.37
   }
 ]

@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 12
-- Last published: 2026-12-10T06:19:17.042328Z
+- Last published: 2026-12-11T06:15:00.745443Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-249 total rows · 50 sampled · Output revision 39
-Published: 2026-12-10T06:19:17.042328Z · Producing pipeline version: 12
+182 total rows · 50 sampled · Output revision 40
+Published: 2026-12-11T06:15:00.745443Z · Producing pipeline version: 12
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Porto | Prazo não identificado no documento | 245241418 | Pessoa singular | None | 1953/26\.4T8STS | 2026\-12\-09 | Outro |
-| Lisboa | Prazo não identificado no documento | 219540705 | Pessoa singular | None | 12907/26\.0T8SNT | 2026\-12\-04 | encerramento |
-| Lisboa | Prazo não identificado no documento | 508189837 | Empresa | None | 18094/21\.3T8LSB | 2026\-12\-09 | Outro |
-| Lisboa | Prazo não identificado no documento | 516001329 | Empresa | None | 8965/25\.3T8LSB | 2026\-12\-07 | encerramento |
-| Lisboa | Prazo não identificado no documento | 181862484 | Pessoa singular | None | 3194/19\.8T8VFX | 2026\-12\-04 | encerramento |
+| Lisboa | Prazo identificado no documento | 271225149 | Pessoa singular | O prazo para a reclamação de créditos foi fixado em 30 dias, contados após finda a dilação de 5 dias, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | 19773/26\.4T8SNT | 2026\-12\-09 | declaração de insolvência |
+| Porto | Prazo identificado no documento | 517579685 | Empresa | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias \(duração indicada como "\_\_20\_\_" no anúncio\)\. Os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, contada da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | 3235/26\.2T8STS | 2026\-12\-07 | declaração de insolvência |
+| Lisboa | Prazo não identificado no documento | 514074361 | Empresa | None | 3029/26\.5T8SNT | 2026\-12\-07 | encerramento |
+| Porto | Prazo não identificado no documento | 510667082 | Empresa | None | 2410/26\.4T8STS | 2026\-12\-07 | Outro |
+| Lisboa | Prazo não identificado no documento | 211023140 | Pessoa singular | None | 12907/26\.0T8LSB | 2026\-12\-10 | Outro |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-249 total rows · 50 sampled · Output revision 39
-Published: 2026-12-10T06:19:17.042328Z · Producing pipeline version: 12
+182 total rows · 50 sampled · Output revision 40
+Published: 2026-12-11T06:15:00.745443Z · Producing pipeline version: 12
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | claims\_deadline | court | debtor\_name | debtor\_nif | debtor\_type | district | insolvency\_administrator | notice\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 3 | Marcos André Madeira Afonso | 216450063 | individual | Lisboa | Ana Patrícia Röseler Soares de Oliveira | encerramento |
-| None | Comarca de Lisboa Norte \- Vila Franca de Xira / Juízo de Comércio de Vila Franca de Xira \- Juiz 4 | Tiago Alexandre dos Santos Esteves | 262188562 | individual | Lisboa | Armando Rocha Gonçalves | other |
-| None | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 4 | Jorge Tiago Domingues de Sousa | 231883234 | individual | Porto | Romão Manuel Claro Nunes | encerramento |
-| None | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Antonio Mario da Silva Magalhaes; Rosa Maria Sousa Costa Magalhães, | 168424320; 168424339 | individual | Porto | Paulo Manuel Araújo da Silva Alves | other |
-| None | Sintra \- Tribunal Judicial da Comarca de Lisboa Oeste / Juízo de Comércio de Sintra \- Juiz 3 | Rui Horácio Oliveira Moreira dos Santos | 236612964 | individual | Lisboa | Jorge Manuel Lapa Simões | other |
+| None | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Nuno Filipe Soares Bastos | 262638916 | individual | Porto | Maria Teresa Martins Revês | other |
+| None | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 5 | Irene Conceição Pinto Brito | 113497210 | individual | Lisboa | Américo Fernandes de Almeida Torrinha | other |
+| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 1 | Patrícia Raquel Delgado Marques | 254186920 | individual | Porto | Rui Nunes Dias da Silva | other |
+| None | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 5 | Ana Paula Pinto Pinheiro | 188599754 | individual | Porto | Vasco Lopes Azevedo | other |
+| 30 dias, contados a partir do termo da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | Verónica Raquel Teixeira Lemos | 262646099 | individual | Porto | Leonardo de Deus Correia Gonçalves | declaração de insolvência |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

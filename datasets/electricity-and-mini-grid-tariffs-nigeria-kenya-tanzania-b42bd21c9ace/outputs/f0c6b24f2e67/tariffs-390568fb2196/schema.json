@@ -1,0 +1,146 @@
+[
+  {
+    "name": "amount_local",
+    "type": "double precision"
+  },
+  {
+    "name": "amount_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "applicability",
+    "type": "text"
+  },
+  {
+    "name": "band",
+    "type": "text"
+  },
+  {
+    "name": "charge_type",
+    "type": "text"
+  },
+  {
+    "name": "checked_date",
+    "type": "text"
+  },
+  {
+    "name": "conditions",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "customer_class",
+    "type": "text"
+  },
+  {
+    "name": "decision_reference",
+    "type": "text"
+  },
+  {
+    "name": "demand_charge",
+    "type": "double precision"
+  },
+  {
+    "name": "demand_charge_unit",
+    "type": "text"
+  },
+  {
+    "name": "demand_charge_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "effective_date",
+    "type": "text"
+  },
+  {
+    "name": "effective_until",
+    "type": "text"
+  },
+  {
+    "name": "energy_charge",
+    "type": "double precision"
+  },
+  {
+    "name": "energy_charge_local",
+    "type": "double precision"
+  },
+  {
+    "name": "energy_charge_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "fixed_service_charge",
+    "type": "double precision"
+  },
+  {
+    "name": "fixed_service_charge_local",
+    "type": "double precision"
+  },
+  {
+    "name": "fixed_service_charge_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "fx_date",
+    "type": "text"
+  },
+  {
+    "name": "fx_source_url",
+    "type": "text"
+  },
+  {
+    "name": "local_currency",
+    "type": "text"
+  },
+  {
+    "name": "local_currency_per_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "operator_project",
+    "type": "text"
+  },
+  {
+    "name": "published_amount",
+    "type": "double precision"
+  },
+  {
+    "name": "regulator",
+    "type": "text"
+  },
+  {
+    "name": "service_area",
+    "type": "text"
+  },
+  {
+    "name": "source_page",
+    "type": "integer"
+  },
+  {
+    "name": "source_quote",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "tariff_subtype",
+    "type": "text"
+  },
+  {
+    "name": "tariff_type",
+    "type": "text"
+  },
+  {
+    "name": "unit",
+    "type": "text"
+  }
+]

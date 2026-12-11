@@ -1,0 +1,112 @@
+[
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-09-25",
+    "note": "The end of the published issue was not confirmed. Verified notices are retained; later pages may contain other approvals. This issue is not recorded as completely checked.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-25/171/eng@2026-09-25",
+    "status": "Gazette issue completeness not verified",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-10-29",
+    "note": "The end of the published issue was not confirmed. Verified notices are retained; later pages may contain other approvals. This issue is not recorded as completely checked.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-10-29/189/eng@2026-10-29",
+    "status": "Gazette issue completeness not verified",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-11-19",
+    "note": "Public issue text could not be checked for tariff decisions; no absence of approvals is inferred.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-11-19/206/eng@2026-11-19",
+    "status": "Gazette issue check incomplete",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-09-21",
+    "note": "The end of the published issue was not confirmed. Verified notices are retained; later pages may contain other approvals. This issue is not recorded as completely checked.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-21/167/eng@2026-09-21",
+    "status": "Gazette issue completeness not verified",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "register",
+    "note": "The public listing did not expose a qualifying tariff decision in the inspected entries. This does not establish that no approvals exist.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://www.epra.go.ke/electricity-tariff-registers",
+    "status": "no qualifying document located",
+    "tariff_type": "grid retail"
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "TZ",
+    "document_title": "The Electricity (Development of Small Power Projects ) Rules 2025_GN 640 31 Oct, 2025",
+    "note": "No approved rate schedule with verifiable terms was found in the accessible text.",
+    "regulator": "EWURA",
+    "source_page": null,
+    "source_url": "https://www.ewura.go.tz/uploads/documents/en-1763702729-The%20Electricity%20%28Development%20of%20Small%20Power%20Projects%20%29%20Rules%202025_GN%20640.pdf",
+    "status": "no approved schedule found",
+    "tariff_type": "mini-grid"
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-12-01",
+    "note": "Public issue text could not be checked for tariff decisions; no absence of approvals is inferred.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-12-01/214/eng@2026-12-01",
+    "status": "Gazette issue check incomplete",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "NG",
+    "document_title": "To download tariff calculator, Click here",
+    "note": "This link is a notice or model resource. No applicable published charges were verified here.",
+    "regulator": "NERC",
+    "source_page": null,
+    "source_url": "https://nerc.gov.ng/resources/Regulations/Mini-Grid-MYTO-Model-2021/?Itemid=591",
+    "status": "no standalone tariff table confirmed",
+    "tariff_type": "mini-grid"
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-09-23",
+    "note": "The end of the published issue was not confirmed. Verified notices are retained; later pages may contain other approvals. This issue is not recorded as completely checked.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-23/169/eng@2026-09-23",
+    "status": "Gazette issue completeness not verified",
+    "tariff_type": null
+  },
+  {
+    "checked_date": "2026-12-09",
+    "country": "KE",
+    "document_title": "Kenya Gazette 2026-10-30",
+    "note": "The end of the published issue was not confirmed. Verified notices are retained; later pages may contain other approvals. This issue is not recorded as completely checked.",
+    "regulator": "EPRA",
+    "source_page": null,
+    "source_url": "https://new.kenyalaw.org/akn/ke/officialGazette/2026-10-30/191/eng@2026-10-30",
+    "status": "Gazette issue completeness not verified",
+    "tariff_type": null
+  }
+]

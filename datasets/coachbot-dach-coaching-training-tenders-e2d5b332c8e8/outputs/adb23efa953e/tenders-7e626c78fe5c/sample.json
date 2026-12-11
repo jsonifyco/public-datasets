@@ -1,0 +1,950 @@
+[
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "65300000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25877440&noticeVersion=1",
+    "published_date": "2026-10-01",
+    "short_description": "Training on the construction of large photovoltaic (PV) projects.",
+    "title": "Formation sur la construction des projets PV de grande taille",
+    "title_en": "Training on the construction of large-scale PV projects"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit, Regionales Einkaufszentrum Nord",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "80400000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=81e13dcb-38c8-4be3-96d9-c0e2e6d55fbc&noticeVersion=01",
+    "published_date": "2026-11-10",
+    "short_description": "Design and delivery of activation and occupational integration measures, \"individual coaching for rehabilitation/severely disabled\" under § 45(1) Sentence 1 SGB III, for about 12 places in the Hannover Employment Agency district.",
+    "title": "REZ NORD 45ind AA Hannover",
+    "title_en": "Coaching services"
+  },
+  {
+    "buyer": "Ärztekammer für Wien",
+    "category": "e-learning",
+    "country": "AT",
+    "cpv_codes": [
+      "72000000",
+      "80000000",
+      "80320000",
+      "80420000",
+      "80520000",
+      "80530000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-10-23",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/663380-2026",
+    "published_date": "2026-09-25",
+    "short_description": "This tender seeks a cooperation partner to provide a streaming platform with medical education and continuing education content. The service is aimed at physicians in Vienna and other target groups.",
+    "title": "Kooperation – Aus- und Fortbildungsservice für Ärztinnen und Ärzte in Wien in Form einer Streaming-Plattform",
+    "title_en": "Cooperation – continuing education service for physicians in Vienna in the form of a streaming platform"
+  },
+  {
+    "buyer": "Die Autobahn GmbH des Bundes",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80500000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25966602&noticeVersion=2",
+    "published_date": "2026-11-12",
+    "short_description": "Procurement for support in training road safety auditors (Verkehrssicherheitsauditoren).",
+    "title": "Unterstützung bei der Ausbildung von Verkehrssicherheitsauditoren",
+    "title_en": "Support for the training of road safety auditors"
+  },
+  {
+    "buyer": "BVC Behörde für Finanzen und Bezirke",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79414000",
+      "79430000",
+      "79633000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-12-08",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/774414-2026",
+    "published_date": "2026-11-06",
+    "short_description": "Framework for personnel development consulting for Hamburg Service, covering conflict and crisis intervention (Lot 1) and change management and organisational development (Lot 2). Pricing is a day rate per consultant, with travel and administrative costs included in the calculation.",
+    "title": "Beratungsdienstleistungen zur Personalentwicklung im Hamburg Service",
+    "title_en": "Consulting services for personnel development at Hamburg Service"
+  },
+  {
+    "buyer": "Landratsamt Bautzen",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25907270&noticeVersion=1",
+    "published_date": "2026-10-09",
+    "short_description": "A six-month job centre measure under SGB II, with an extension option, for up to 10 employable benefit recipients aged 25–62 facing health, psychosocial or motivational barriers. It centres on movement-oriented activation and holistic coaching, with 15–30 weekly hours per participant in Bautzen.",
+    "title": "Jobcentermaßnahme „Stark in den Alltag – Impulse für Ihren Weg“",
+    "title_en": "Job centre measure \"Strong in Everyday Life – Impulses for Your Path\""
+  },
+  {
+    "buyer": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen Anhalt (LISA)",
+    "category": "e-learning",
+    "country": "DE",
+    "cpv_codes": [],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25983794&noticeVersion=1",
+    "published_date": "2026-10-30",
+    "short_description": "Procurement of access to a digital learning environment, including teaching materials, introduction and ongoing support, for 20 secondary Startchancen schools in Saxony-Anhalt. The tender is a public procurement run by the Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt (LISA).",
+    "title": "Beschaffung von Zugängen für Digitale Lernumgebung",
+    "title_en": "Procurement of access to digital learning environment"
+  },
+  {
+    "buyer": "Staatsbetrieb Sächsische Informatik Dienste",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "72000000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bc8132be-d7c0-4b49-86fa-14749b8e57be&noticeVersion=01",
+    "published_date": "2026-10-11",
+    "short_description": "A framework agreement for external support on using and further developing VIS.SAX in Saxony's authorities. Lot 3 covers training services, including planning and delivering training remotely and on site, training multipliers, and training specific user groups such as registrars.",
+    "title": "Rahmenvereinbarung für externe Dienstleistungen zur Unterstützung der Behörden bei der Anwendung von VIS.SAX",
+    "title_en": "Framework agreement for external services supporting authorities in applying VIS.SAX"
+  },
+  {
+    "buyer": "BAPersBw I 1.5.2.3 Team Beschaffung BFD/ZAW",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80000000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6599a4c9-55d3-4eec-9bba-f0fc18c1dfd8&noticeVersion=01",
+    "published_date": "2026-10-01",
+    "short_description": "Framework contract for a basic mechatronics qualification covering theory and practice per the \"Basisbefähigung Mechatronik\" curriculum, plus fundamentals for the \"Elektrofachkraft für festgelegte Tätigkeiten\" qualification and the EU A1/A3 drone competence certificate. Term 01.01.2027–31.12.2030 with an option to extend by up to 2 years; up to 4 call-offs per year, each lasting about 6 months; single item, no lot division.",
+    "title": "ZAW - Basisbefähigung Mechatronik in Trollenhagen | PL 117",
+    "title_en": "ZAW - Basic Mechatronics Qualification in Trollenhagen | PL 117"
+  },
+  {
+    "buyer": "Salzlandkreis",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25951186&noticeVersion=1",
+    "published_date": "2026-10-21",
+    "short_description": "Measure for people with significant barriers to employment and social-education support needs, aimed at personal stabilisation and social integration. It prepares participants through outreach social work and trust-building for school or vocational education, training or employment.",
+    "title": "Jobcenter Salzlandkreis, Maßnahme - Brücken bauen -",
+    "title_en": "Jobcenter Salzlandkreis, Measure - Building Bridges -"
+  },
+  {
+    "buyer": "Stadt Schwelm",
+    "category": "e-learning",
+    "country": "DE",
+    "cpv_codes": [
+      "48000000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25870226&noticeVersion=1",
+    "published_date": "2026-09-29",
+    "short_description": "Provision and implementation of a cloud-based learning management system with e-trainings for up to 400 user licences. The scope includes an administration-specific e-training portfolio and maintenance, updates and further development of the system.",
+    "title": "Einrichtung eines digitalen Lernmanagementsystems inkl. E-Trainings bzw. E-Learning",
+    "title_en": "Setup of a digital learning management system incl. e-trainings or e-learning"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit Regionales Einkaufszentrum Bayern (mit Zuständigkeit für Bayern und Sachsen)",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "80400000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-24",
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a085bf60-d9f0-42cc-885b-0bccb93159bb&noticeVersion=1",
+    "published_date": "2026-10-19",
+    "short_description": "Design and delivery of an individual event coaching measure under § 16(1) SGB II in conjunction with § 45(1) SGB III for approximately 50 participant places in the Jobcenter Würzburg Stadt district.",
+    "title": "REZ Bayern_45ind_Jobcenter Würzburg Stadt",
+    "title_en": "REZ Bayern_45ind_Job Center Würzburg City"
+  },
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79400000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=85eda154-7466-496d-ada3-6e010f7c0ac1&noticeVersion=01",
+    "published_date": "2026-11-06",
+    "short_description": "GIZ procurement for the design and delivery of training on consulting roles and consulting competencies for staff via the AIZ corporate academy, in German, Spanish, French and Portuguese, for the contract term. The contractor is to provide a team lead and a trainer pool.",
+    "title": "10058639-Durchführung und Weiterentwicklung von Trainings im Themenfeld Beratungsrollen und Beratungskompetenzen der AIZ (Los 2 Deutsch, Französisch, Spanisch, Portugiesisch)",
+    "title_en": "10058639-Implementation and Further Development of Trainings in the Field of Consulting Roles and Consulting Competencies of the AIZ (Lot 2 German, French, Spanish, Portuguese)"
+  },
+  {
+    "buyer": "Landkreis Anhalt-Bitterfeld",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26068702&noticeVersion=1",
+    "published_date": "2026-11-21",
+    "short_description": "Public tender by Landkreis Anhalt-Bitterfeld for the KommMit activation and occupational reintegration measure in Köthen (Anhalt). Planned start is 01.02.2027 with an initial allocation of 5 participants, 10 places to be kept available over the term, and an execution period from 01.02.2027 to 31.01.2028.",
+    "title": "Maßnahmen zur Aktivierung und beruflichen Eingliederung KommMit für den Standort Köthen (Anhalt)",
+    "title_en": "Activation and occupational integration measure KommMit for the Köthen (Anhalt) site"
+  },
+  {
+    "buyer": "Zukunft - Umwelt - Gesellschaft gGmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80522000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25929930&noticeVersion=1",
+    "published_date": "2026-10-15",
+    "short_description": "Procurement of in-house further training courses labelled RV Inhouse-Weiterbildungen.",
+    "title": "RV Inhouse-Weiterbildungen",
+    "title_en": "RV in-house further training courses"
+  },
+  {
+    "buyer": "Landkreis Havelland - Der Landrat -",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79951000",
+      "80000000",
+      "80310000",
+      "80500000",
+      "80521000",
+      "80522000",
+      "80570000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25903684&noticeVersion=1",
+    "published_date": "2026-10-08",
+    "short_description": "The procurement covers planning and delivering school projects to strengthen pupils' competencies within the state programme \"Türöffner: Zukunft-Beruf 2022\". The supplied text contains no further details.",
+    "title": "Planung und Durchführung von Schulprojekten zur Kompetenzstärkung der Schülerinnen und Schüler im Rahmen des Landesprogramms &quot;Türöffner: Zukunft-Beruf 2022&quot;",
+    "title_en": "Planning and implementation of school projects to strengthen students' competencies under the state programme \"Türöffner: Zukunft-Beruf 2022\""
+  },
+  {
+    "buyer": "AOK Rheinland/Hamburg - Die Gesundheitskasse",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "79998000"
+    ],
+    "currency": "EUR",
+    "deadline_date": "2028-12-31",
+    "estimated_value": 87500,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/822976-2026",
+    "published_date": "2026-11-26",
+    "short_description": "AOK Rheinland/Hamburg plans to build a pool of qualified coaches, via an open-house admission procedure, for individual support and development of its managers at all levels. The service covers demand-based one-to-one coaching sessions, delivered in person or digitally.",
+    "title": "Externes Coaching für Führungskräfte der AOK Rheinland/Hamburg",
+    "title_en": "External coaching for managers of AOK Rheinland/Hamburg"
+  },
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "72000000",
+      "72220000",
+      "80000000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-05",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/687948-2026",
+    "published_date": "2026-10-06",
+    "short_description": "Set-up and management of a short-term expert pool supporting the DigiTVET project in Jordan's technical and vocational education and training (TVET). Services include learning and teaching offers with selected TVET providers and competence development for educators and management staff.",
+    "title": "10009622-Short-term expert pool for technical advice in the field of digitalisation and TVET in Jordan",
+    "title_en": "10009622-Short-term expert pool for technical advice in the field of digitalisation and TVET in Jordan"
+  },
+  {
+    "buyer": "VBL. Versorgungsanstalt des Bundes und der Länder",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "48000000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=90882c4c-1497-4184-a1d8-f8055982c61d&noticeVersion=01",
+    "published_date": "2026-09-24",
+    "short_description": "The procurement covers acquiring and introducing general test data management software for VBL's SAP landscape, to provide GDPR-compliant, anonymized test data and integrate with SAP ECC, SAP CRM and SAP S/4HANA. Training measures and additional service days for support are described as an essential part of the contract.",
+    "title": "Software für das Testdatenmanagement",
+    "title_en": "Software for test data management"
+  },
+  {
+    "buyer": "Medizinische Universität Lausitz - Carl Thiem KdöR",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80511000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25862742&noticeVersion=1",
+    "published_date": "2026-09-26",
+    "short_description": "Procurement for practical fire safety instruction for MUL-CT employees, classified under CPV 80511000 (staff training services).",
+    "title": "Praktische Brandschutzunterweisung Mitarbeiter der MUL-CT",
+    "title_en": "Practical Fire Safety Instruction for MUL-CT Staff"
+  },
+  {
+    "buyer": "Landkreis Hildesheim",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80410000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2958cbcc-e3b9-436c-ad4c-63aa1eb02db7&noticeVersion=01",
+    "published_date": "2026-10-08",
+    "short_description": "Landkreis Hildesheim is procuring a general continuing education programme for childcare providers (Kindertagespflegepersonen), QHB qualification courses, and an additional inclusion qualification course. Detailed requirements are set out in the respective service specification.",
+    "title": "Vergabe von Kursen für die Kindertagespflege",
+    "title_en": "Awarding of courses for child day care providers"
+  },
+  {
+    "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+    "category": "e-learning",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25913000&noticeVersion=2",
+    "published_date": "2026-10-27",
+    "short_description": "Procurement to buy or rent e-learning content that is already fully developed. The supplied description contains only the title wording for this purchase.",
+    "title": "Kauf oder Miete von bereits fertig erstellten E-Learning-Inhalten",
+    "title_en": "Purchase or rental of ready-made e-learning content"
+  },
+  {
+    "buyer": "ÜSTRA Hannoversche Verkehrsbetriebe Aktiengesellschaft",
+    "category": "e-learning",
+    "country": "DE",
+    "cpv_codes": [
+      "22459000",
+      "48000000",
+      "48218000",
+      "48781000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26062406&noticeVersion=1",
+    "published_date": "2026-11-19",
+    "short_description": "Procurement for 100 additional agent licenses for the existing Jira Service Management Cloud Enterprise setup, with licenses running until 01.02.2029. The offer must also include a training environment with learning videos for the new users, described as a mandatory part of the offer.",
+    "title": "100 Lizenzen für Atlassian Jira Service Management Cloud Enterprise Version",
+    "title_en": "100 licenses for Atlassian Jira Service Management Cloud Enterprise version"
+  },
+  {
+    "buyer": "Landkreis Anhalt-Bitterfeld",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26059526&noticeVersion=1",
+    "published_date": "2026-11-19",
+    "short_description": "A public tender by Landkreis Anhalt-Bitterfeld for a 12-month JobStart activation and labour integration measure in Köthen (Anhalt). The measure runs in groups of 10 participant places, with up to 40 participants, and an optional increase of 10 places may be agreed in writing.",
+    "title": "Maßnahme zur Aktivierung und beruflichen Eingliederung JobStart Standort Köthen",
+    "title_en": "Measure for activation and occupational integration 'JobStart' location Köthen"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit Regionales Einkaufszentrum Bayern (mit Zuständigkeit für Bayern und Sachsen)",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "80400000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-10",
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=38c5b4b5-cf08-4533-b0bc-39081dfe61e0&noticeVersion=1",
+    "published_date": "2026-10-05",
+    "short_description": "Design and delivery of the individual \"Eventcoaching\" measure under §45(1)(1) SGB III for 150 participant places in the Aschaffenburg Employment Agency district, a jobseeker coaching programme.",
+    "title": "REZ Bayern_45ind_AA Aschaffenburg",
+    "title_en": "REZ Bayern_45ind_AA Aschaffenburg (individual measure under §45 SGB III)"
+  },
+  {
+    "buyer": "DRV Bund Einkaufsmanagement",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80400000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=38af2f94-f569-4d09-9f4f-5d947ab2020d&noticeVersion=01",
+    "published_date": "2026-11-11",
+    "short_description": "Procurement for training courses on fire-protection systems, including sprinkler system responsible persons (CEA 4001 / DIN EN 12845), extinguishing gas system maintenance, smoke and heat extraction systems, and fire damper maintenance and inspection. The source also references fire-protection education under MLAR, MLÜAR, ETB, BetrV and TRBS 1203.",
+    "title": "Bildungsleistung- Brandschutz",
+    "title_en": "Educational services – fire protection"
+  },
+  {
+    "buyer": "NRW.BANK AöR",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79632000",
+      "79633000",
+      "79998000",
+      "80400000",
+      "80511000",
+      "80522000",
+      "80530000",
+      "80532000",
+      "80570000"
+    ],
+    "currency": null,
+    "deadline_date": "2027-01-18",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/854547-2026",
+    "published_date": "2026-12-09",
+    "short_description": "NRW.BANK seeks providers, on an as-needed basis, to design and deliver internal training on topics including personnel development, specialist subjects, and leadership and methodological competence. The title identifies Lot 5 as AI application competence within a framework agreement that is expected to include 13 lots, with bidders able to apply for several lots.",
+    "title": "Personalentwicklung: Training in der NRW.BANK, Los 5: KI-Anwendungskompetenz",
+    "title_en": "Personnel development: Training at NRW.BANK, Lot 5: AI application competence"
+  },
+  {
+    "buyer": "Gemeinsame Kommunale Datenzentrale Recklinghausen",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "72261000",
+      "72268000",
+      "80420000",
+      "80522000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-10-05",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/637493-2026",
+    "published_date": "2026-09-16",
+    "short_description": "Procurement of a framework agreement for an awareness measure to raise awareness of and train staff on information security. The source lists CPV codes including e-learning services (80420000).",
+    "title": "EU-weite Ausschreibung über die Beschaffung einer Rahmenvereinbarung für eine Awareness-Maßnahme",
+    "title_en": "EU-wide tender for a framework agreement for an awareness measure"
+  },
+  {
+    "buyer": "Charité - Universitätsmedizin Berlin",
+    "category": "leadership development",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028038&noticeVersion=1",
+    "published_date": "2026-11-12",
+    "short_description": "Charité - Universitätsmedizin Berlin is tendering a framework agreement for designing and delivering a leadership development programme. Special requirements under the Berlin Public Procurement Act (BerlAVG) apply, and further details are in the tender documents on the Charité procurement platform.",
+    "title": "Rahmenvereinbarung für die Konzeption und Durchführung Führungskräfteentwicklungsprogramm",
+    "title_en": "Framework agreement for the design and delivery of a leadership development programme"
+  },
+  {
+    "buyer": "Stadt Solingen",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "80530000",
+      "85312300",
+      "85312320"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26086590&noticeVersion=1",
+    "published_date": "2026-11-26",
+    "short_description": "Design and delivery of a measure under §16f SGB II for jobseekers facing health and psychosocial barriers to employment. It combines health stabilisation, psychosocial support, individual coaching, group offers, possible workplace trials and a health navigation function.",
+    "title": "FiB 2027 - Fit in Beschäftigung",
+    "title_en": "FiB 2027 - Fit in Employment"
+  },
+  {
+    "buyer": "Landwirtschaftsschule Luisenhof",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "77000000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25930074&noticeVersion=1",
+    "published_date": "2026-10-15",
+    "short_description": "Procurement of further training (Weiterbildung) in plant protection, as stated in the supplied title and description.",
+    "title": "Weiterbildung im Pflanzenschutz",
+    "title_en": "Further training in plant protection"
+  },
+  {
+    "buyer": "Deutscher Akademischer Austauschdienst e. V.",
+    "category": "e-learning",
+    "country": "DE",
+    "cpv_codes": [
+      "72000000"
+    ],
+    "currency": "EUR",
+    "deadline_date": "2026-11-26",
+    "estimated_value": 1000000,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/744366-2026",
+    "published_date": "2026-10-27",
+    "short_description": "Framework contract for maintaining and further developing the DAAD's Moodle learning platform, which hosts four areas for digital offers. It also covers user management, monitoring and evaluation, and training and advice for DAAD and user groups; web hosting is excluded.",
+    "title": "Betreuung und Weiterentwicklung einer Moodle-Plattform für digitale Angebote des DAAD",
+    "title_en": "Maintenance and further development of a Moodle platform for DAAD digital offers"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit, Regionales Einkaufszentrum BB/SAT",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "80400000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=815ad071-dd14-4740-b9bc-c2be62fd5608&noticeVersion=01",
+    "published_date": "2026-09-24",
+    "short_description": "Design and delivery of activation and occupational integration measures, namely individual coaching under § 45(1) sentence 1 of Book III of the Social Code (SGB III), for approximately 6,966 coaching hours in the REZ BBSAT region. The service is for the Employment Agency Berlin Nord.",
+    "title": "REZ BBSAT 45ind Einzelcoaching Agentur für Arbeit Berlin Nord",
+    "title_en": "REZ BBSAT 45ind Individual Coaching, Employment Agency Berlin Nord"
+  },
+  {
+    "buyer": "Landesdirektion Sachsen",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79635000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5076feb2-ab76-4983-b833-74fc19020ccb&noticeVersion=01",
+    "published_date": "2026-11-13",
+    "short_description": "The contract covers designing and running online training for selection jurors and developing brain teasers, plus support from a DIN 33430-licensed specialist for the selection procedure. It also includes assisting the client with the second stage of selection for medical and dental study admission in winter semesters 2027/2028 and 2028/2029.",
+    "title": "Auswahlverfahren zur sächsischen Landarztquote und zur sächsischen Landzahnarztquote",
+    "title_en": "Selection procedure for the Saxon rural general practitioner quota and rural dentist quota"
+  },
+  {
+    "buyer": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80580000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-10-20",
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=31bd7770-f924-42d7-ba5f-fbea7aa9b08e&noticeVersion=1",
+    "published_date": "2026-09-21",
+    "short_description": "A framework agreement running 2.5 years for German language courses, with up to 75 courses in total. The estimated quantity is also the maximum quantity.",
+    "title": "Rahmenvereinbarung Deutschkurse",
+    "title_en": "Framework agreement German courses"
+  },
+  {
+    "buyer": "Ministerium für Arbeit, Gesundheit und Soziales NRW",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "73000000",
+      "85140000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=30982c3b-d418-4f07-b150-ae6df9dbd087&noticeVersion=01",
+    "published_date": "2026-09-24",
+    "short_description": "Planning, implementation and rollout of an exercise series in North Rhine-Westphalia to strengthen crisis and emergency resilience in healthcare for clinics and adjacent supply sectors. It includes qualified risk analyses, training and competence development, and staff and live exercises.",
+    "title": "Planung, Durchführung sowie Implementierung einer Übungsreihe zur Stärkung der Krisen- und Notfallresilienz in der Gesundheitsversorgung von Kliniken, etc.",
+    "title_en": "Planning, implementation and rollout of an exercise series to strengthen crisis and emergency resilience in healthcare provision of clinics, etc."
+  },
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "77230000",
+      "77231400"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f9c5bf79-38ed-42e9-aa21-64eea40316b2&noticeVersion=01",
+    "published_date": "2026-10-16",
+    "short_description": "Capacity building of technical field staff to implement Indonesia's updated National Forest Inventory methodology (2025-2030) in the FORCLIME project area, including Central Sulawesi, Papua, South West Papua and South Papua.",
+    "title": "10024519-Capacity building and support for National Forest Inventory in Indonesia",
+    "title_en": "10024519-Capacity building and support for National Forest Inventory in Indonesia"
+  },
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80561000",
+      "85000000",
+      "85320000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-23",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/750836-2026",
+    "published_date": "2026-10-29",
+    "short_description": "Contractor to implement Outputs 2 and 3 of the SRHEYW project in Tanzania, which aim to empower young people to make informed sexual and reproductive health choices. The work includes four work packages, among them youth empowerment through school-based and out-of-school programmes, in Tanga Region from July 2026 to June 2029.",
+    "title": "10032371 - Strengthening reproductive health and empowerment of young women",
+    "title_en": "Strengthening reproductive health and empowerment of young women"
+  },
+  {
+    "buyer": "Engagement Global gGmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79951000",
+      "80000000",
+      "80310000",
+      "80400000",
+      "80522000",
+      "98100000",
+      "98200000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26024312&noticeVersion=1",
+    "published_date": "2026-11-11",
+    "short_description": "Procurement for speakers to provide content support for the ENSA programme 2027, as stated in the source title and description. The associated CPV codes cover education and adult education services.",
+    "title": "Referierende für die inhaltliche Begleitung im ENSA-Programm 2027",
+    "title_en": "Speakers for content support in the ENSA programme 2027"
+  },
+  {
+    "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "98300000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25908314&noticeVersion=1",
+    "published_date": "2026-10-09",
+    "short_description": "The procurement covers designing and delivering targeted training sessions for designated MLSP staff who work on the ESF+/EaSI NCP function. The source identifies it under CPV code 98300000.",
+    "title": "10052971 - Design and delivery of targeted training sessions for the designated MLSP staff involved in the ESF+/EaSI NCP function",
+    "title_en": "10052971 - Design and delivery of targeted training sessions for the designated MLSP staff involved in the ESF+/EaSI NCP function"
+  },
+  {
+    "buyer": "BAPersBw I 1.5.2.3 Team Beschaffung BFD/ZAW",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80000000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-10-21",
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=63e048f1-985a-4633-9bcb-078e28241783&noticeVersion=1",
+    "published_date": "2026-10-06",
+    "short_description": "A four-day, practice-focused online training course certifying participants at the Foundation and Practitioner levels of the AI Project Governance Framework, with two certification exams in English. It targets military personnel with technical, IT or business degrees and prior project work experience, and the course is scheduled for 09.11.2026 to 12.11.2026.",
+    "title": "IM - AI PROJECT GOVERNANCE FRAMEWORK (AIPGF) (FOUNDATION & PRACTITIONER CERTIFICATION) - Online",
+    "title_en": "IM - AI Project Governance Framework (AIPGF) (Foundation & Practitioner Certification) - Online"
+  },
+  {
+    "buyer": "Otto-von-Guericke-Universität Magdeburg, Abt. Beschaffung, Zahlstelle (K13)",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80000000",
+      "80510000",
+      "80580000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-10-14",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/638444-2026",
+    "published_date": "2026-09-16",
+    "short_description": "Open-house procurement for German as a foreign language courses at CEFR levels A1 to C2, including the level completion exams for international students of OVGU. Each lot covers lesson preparation and delivery, follow-up, documentation, and the conduct and evaluation of the level exam.",
+    "title": "Open-House-Verfahren - Durchführung von Sprachkursen (Deutsch als Fremdsprache)",
+    "title_en": "Open-house procedure - implementation of language courses (German as a foreign language)"
+  },
+  {
+    "buyer": "BAPersBw I 1.5.2.3 Team Beschaffung BFD/ZAW",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80000000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-04",
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e92edaaf-41d2-49f1-95a1-d2a5b8e7edbf&noticeVersion=1",
+    "published_date": "2026-10-07",
+    "short_description": "Comprehensive online Six Sigma Green Belt training according to ASQ, based on the current ASQ Certified Six Sigma Green Belt Body of Knowledge; project work is not part of the measure. It is a framework agreement running from 22.02.2027 to 31.12.2029 with an option to extend by up to 2 years, with one call-off planned per year, and lot splitting is not possible.",
+    "title": "IM - Six Sigma Green Belt (nach ASQ) - Online",
+    "title_en": "IM - Six Sigma Green Belt (according to ASQ) - Online"
+  },
+  {
+    "buyer": "Die Autobahn GmbH des Bundes",
+    "category": "leadership development",
+    "country": "DE",
+    "cpv_codes": [
+      "79998000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-12-07",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/778934-2026",
+    "published_date": "2026-11-09",
+    "short_description": "External facilitation of approximately 281 team dialogues for managers following leadership feedback, split into three lots: Niederlassung West (about 101), Niederlassung Südwest (about 82) and Zentrale (about 98).",
+    "title": "Führungskräftefeedback - Teamdialog mit externer Moderation",
+    "title_en": "Leadership feedback - team dialogue with external moderation"
+  },
+  {
+    "buyer": "Eigenbetrieb für Arbeit - Jobcenter Saalekreis",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033294&noticeVersion=1",
+    "published_date": "2026-11-13",
+    "short_description": "Activation and labour-market integration measure for SGB II jobseekers who need support with digital media and applications. The Saalekreis Jobcenter plans 10 participant places from 01.04.2027 to 31.03.2028.",
+    "title": "Digitale Wege - Coaching und Unterstützung für Arbeit und Alltag - Halle",
+    "title_en": "Digital Paths - Coaching and Support for Work and Everyday Life - Halle"
+  },
+  {
+    "buyer": "Landkreis Anhalt-Bitterfeld",
+    "category": "coaching",
+    "country": "DE",
+    "cpv_codes": [
+      "50",
+      "51",
+      "55",
+      "66",
+      "70",
+      "71",
+      "75",
+      "77",
+      "79",
+      "80",
+      "85",
+      "90",
+      "92",
+      "98"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26023808&noticeVersion=1",
+    "published_date": "2026-11-11",
+    "short_description": "A public tender by Landkreis Anhalt-Bitterfeld for a 12-month JobStart activation and labour integration measure in Köthen (Anhalt). The measure runs in groups of 10 participant places, with up to 40 participants, and an optional increase of 10 places may be agreed in writing.",
+    "title": "Maßnahme zur Aktivierung und beruflichen Eingliederung JobStart Standort Köthen",
+    "title_en": "Measure for activation and occupational integration 'JobStart' location Köthen"
+  },
+  {
+    "buyer": "Kulturveranstaltungen des Bundes in Berlin GmbH (KBB GmbH)",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "73220000",
+      "79414000",
+      "79998000"
+    ],
+    "currency": null,
+    "deadline_date": null,
+    "estimated_value": null,
+    "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25979564&noticeVersion=1",
+    "published_date": "2026-10-29",
+    "short_description": "A framework agreement (Rahmenvereinbarung) covering personnel and organisational development. The source gives only this title and the associated CPV codes, so the specific scope is not described.",
+    "title": "RV Personal- und Organisationsentwicklung",
+    "title_en": "Framework agreement: Personnel and Organisational Development"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit, Regionales Einkaufszentrum Nord",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80530000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-25",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/756848-2026",
+    "published_date": "2026-11-02",
+    "short_description": "Design and delivery of the accompanied workplace-based training measure \"Begleitete betriebliche Ausbildung für Menschen mit besonderem Förderbedarf (bbA plus)\" under § 117 SGB III, for approximately 8 places in the Bremen-Bremerhaven employment agency district.",
+    "title": "REZ NORD bbA AA Bremen-Bremerhaven",
+    "title_en": "Supported workplace vocational training – Bremen-Bremerhaven"
+  },
+  {
+    "buyer": "Bundesagentur für Arbeit, Regionales Einkaufszentrum NRW",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "80530000"
+    ],
+    "currency": null,
+    "deadline_date": "2026-11-25",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/748856-2026",
+    "published_date": "2026-10-28",
+    "short_description": "Design and delivery of accompanied in-company vocational training (bbA) under § 117 SGB III for people with special support needs, for approximately 9 places for Module 2 of the Siegen Employment Agency in the REZ NRW area.",
+    "title": "REZ NRW bbA AA Siegen",
+    "title_en": "Supported workplace vocational training – Siegen"
+  },
+  {
+    "buyer": "Bundesamt für Logistik und Mobilität",
+    "category": "training & L&D",
+    "country": "DE",
+    "cpv_codes": [
+      "79951000",
+      "80522000"
+    ],
+    "currency": null,
+    "deadline_date": "2027-01-15",
+    "estimated_value": null,
+    "notice_url": "https://ted.europa.eu/de/notice/-/detail/854141-2026",
+    "published_date": "2026-12-09",
+    "short_description": "Conception, delivery and ongoing development of a training programme on road safety for municipal practitioners, aimed at transferring specialist expertise to end users and networking the relevant actors in road safety. The programme is agreed with the contracting authority.",
+    "title": "Planung, Durchführung und Weiterentwicklung einer Fortbildungsreihe in der kommunalen Verkehrssicherheitsarbeit innerhalb des Mobilitätsforums Bund",
+    "title_en": "Planning, implementation and further development of a training series on municipal road safety work within the Federal Mobility Forum"
+  }
+]

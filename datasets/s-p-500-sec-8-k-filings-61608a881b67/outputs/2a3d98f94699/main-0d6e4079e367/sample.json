@@ -324,6 +324,18 @@
     "ticker": "VST"
   },
   {
+    "accession_number": "0001140361-26-047026",
+    "cik": "0000100517",
+    "company": "United Airlines Holdings",
+    "filed_date": "2026-12-04",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/0001140361-26-047026-index.html",
+    "form": "8-K",
+    "item_descriptions": "Entry into a Material Definitive Agreement; Material Modification to Rights of Security Holders; Financial Statements and Exhibits",
+    "items": "1.01, 3.03, 9.01",
+    "report_date": "2026-12-04",
+    "ticker": "UAL"
+  },
+  {
     "accession_number": "0001104659-26-127273",
     "cik": "0000001800",
     "company": "Abbott Laboratories",
@@ -552,6 +564,30 @@
     "ticker": "MCD"
   },
   {
+    "accession_number": "0000310158-26-000257",
+    "cik": "0000310158",
+    "company": "Merck & Co.",
+    "filed_date": "2026-12-04",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.html",
+    "form": "8-K",
+    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers",
+    "items": "5.02",
+    "report_date": "2026-12-01",
+    "ticker": "MRK"
+  },
+  {
+    "accession_number": "0001193125-26-483686",
+    "cik": "0001002047",
+    "company": "NetApp",
+    "filed_date": "2026-12-01",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.html",
+    "form": "8-K",
+    "item_descriptions": "Results of Operations and Financial Condition; Financial Statements and Exhibits",
+    "items": "2.02, 9.01",
+    "report_date": "2026-12-01",
+    "ticker": "NTAP"
+  },
+  {
     "accession_number": "0000878927-26-000035",
     "cik": "0000878927",
     "company": "Old Dominion",
@@ -562,41 +598,5 @@
     "items": "2.03, 9.01",
     "report_date": "2026-11-17",
     "ticker": "ODFL"
-  },
-  {
-    "accession_number": "0001065088-26-000205",
-    "cik": "0001065088",
-    "company": "eBay Inc.",
-    "filed_date": "2026-10-22",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/0001065088-26-000205-index.html",
-    "form": "8-K",
-    "item_descriptions": "Results of Operations and Financial Condition; Costs Associated with Exit or Disposal Activities",
-    "items": "2.02, 2.05",
-    "report_date": "2026-10-20",
-    "ticker": "EBAY"
-  },
-  {
-    "accession_number": "0001193125-26-467771",
-    "cik": "0000749251",
-    "company": "Gartner",
-    "filed_date": "2026-11-19",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/749251/000119312526467771/0001193125-26-467771-index.html",
-    "form": "8-K",
-    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
-    "items": "5.02, 9.01",
-    "report_date": "2026-11-16",
-    "ticker": "IT"
-  },
-  {
-    "accession_number": "0001628280-26-068202",
-    "cik": "0001280452",
-    "company": "Monolithic Power Systems",
-    "filed_date": "2026-10-29",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/0001628280-26-068202-index.html",
-    "form": "8-K",
-    "item_descriptions": "Results of Operations and Financial Condition; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
-    "items": "2.02, 5.02, 9.01",
-    "report_date": "2026-10-27",
-    "ticker": "MPWR"
   }
 ]

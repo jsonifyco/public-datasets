@@ -1,4 +1,4 @@
-# DOT Lettings: Upcoming Highway Construction Bids Across State DOTs
+# DOT Lettings: Highway Construction Bids Across State DOTs
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
@@ -8,7 +8,7 @@ DOT lettings from 11 state DOTs in one table: advertised highway construction co
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-11-30T07:05:04.486014Z
+- Last published: 2026-12-07T07:04:53.729709Z
 
 ## The brief
 
@@ -18,17 +18,17 @@ Summary from the public dataset description.
 
 ## Upcoming DOT construction lettings / lettings
 
-235 total rows · 50 sampled · Output revision 6
-Published: 2026-11-30T07:05:04.486014Z · Producing pipeline version: 2
+305 total rows · 50 sampled · Output revision 7
+Published: 2026-12-07T07:04:53.729709Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.csv) · [JSON sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.json) · [Schema](outputs/c1a683da98b9/lettings-33ae7094861a/schema.json)
 
 | bid\_due\_date | contract\_id | county | description | district\_or\_region | estimate\_high | estimate\_low | first\_seen\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| None | 176\-46A00 | Boone, McHenry | Miscellaneous Bridges in Boone and McHenry Counties \- Replacement of structures on Capron Road, Denny Road, Mill Road, County Line Road and Streit Road crossing over Piscasaw Creek\. Bunker Hill Road in McHenry County \- Replacement of the structures over Drainage Ditch and Rush Creek\. | Region 2, District 2 | None | None | 2026\-12\-07 |
 | None | 10171 | Gregory, Tripp | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | None | None | None | 2026\-11\-18 |
 | None | T1950 | POLK | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | 01 | None | None | 2026\-11\-18 |
-| None | 262259 | LOGAN COUNTY | FD05 071 0068 014\-016 : BOWLING GREEN ROAD \(US 68\) \(MP 14\.095\) BEGIN AT US 68X/US 79 EXTENDING EAST TO 37 FEET EAST OF CORNERSTONE PL/OAK HILL ROAD \(MP 15\.380\), A DISTANCE OF 1\.28 MILES\. PAVEMENT \(WITH ALTERNATES\)\. | None | None | None | 2026\-11\-23 |
-| 2026\-12\-15 | 22756 | Idaho &amp; Adams County | FY27 D2 BRIDGE REPAIRS | 2 | None | None | 2026\-11\-18 |
+| 2026\-12\-09 | R\-46520\-A | Various | TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | LaPorte District | None | None | 2026\-11\-18 |
 | None | 9973 | Jackson | Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | None | None | None | 2026\-11\-18 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.

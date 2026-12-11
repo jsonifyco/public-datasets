@@ -1,0 +1,74 @@
+[
+  {
+    "name": "conditions",
+    "type": "text"
+  },
+  {
+    "name": "countries",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "last_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "phase",
+    "type": "text"
+  },
+  {
+    "name": "registered_date",
+    "type": "text"
+  },
+  {
+    "name": "registry",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "secondary_ids",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "sponsor",
+    "type": "text"
+  },
+  {
+    "name": "sponsor_type",
+    "type": "text"
+  },
+  {
+    "name": "start_date",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "study_type",
+    "type": "text"
+  },
+  {
+    "name": "target_enrollment",
+    "type": "double precision"
+  },
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "trial_id",
+    "type": "text"
+  }
+]

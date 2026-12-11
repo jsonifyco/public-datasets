@@ -8,7 +8,7 @@ Published prevailing wage rates for public works in California, Washington, Miss
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-03T09:00:02.971768Z
+- Last published: 2026-12-08T06:50:36.582412Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Prevailing wage rates \(US states\) / rates
 
-57,746 total rows · 50 sampled · Output revision 8
-Published: 2026-12-03T09:00:02.971768Z · Producing pipeline version: 2
+63,569 total rows · 50 sampled · Output revision 9
+Published: 2026-12-08T06:50:36.582412Z · Producing pipeline version: 2
 
 [CSV sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.csv) · [JSON sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.json) · [Schema](outputs/209ff3a0d0d7/rates-ff24aad2c015/schema.json)
 
 | basic\_hourly\_rate\_usd | classification | county\_or\_area | determination\_id | effective\_date | expiration\_date | first\_seen\_date | fringe\_benefits\_hourly\_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 41\.32 | Certified Welder \(certification required for DOT or ABS specified welding work\) | Niagara | 12\-276B\-Gen | 2026\-07\-01 | None | 2026\-11\-24 | 26\.35 |
-| 60\.16 | Curing Concrete | Cowlitz | None | 2026\-09\-02 | None | 2026\-11\-12 | 26\.02 |
-| None | Heavy Construction: Operating Engineer | Wayne | Annual Wage Order No\. 33 | 2026\-05\-29 | None | 2026\-11\-12 | None |
-| 47\.98 | Group D: Hazardous waste removal work on a State and/or Federally designated waste site where relevant State and/or Federal regulations require employees to use or wear required forms of personal protection; also applies for the shift when an employee is required to wear a half or full face replaceable cartridge respirator for more than two hours during product application | Broome, Chemung, Cortland, Schuyler, Steuben, Tioga, Tompkins; Chenango: Entire County except the Townships of Sherburne, Columbus, and New Berlin; Delaware: Only the Townships of Sidney, Masonville, Walton, Tompkins, Deposit, Hancock and Colchester | 2\-785T | 2026\-07\-01 | None | 2026\-11\-17 | 28\.01 |
-| 62\.82 | Mosaic &amp; Terrazzo Mechanic | Queens | 9\-7/3 | 2026\-07\-01 | None | 2026\-11\-24 | 43\.54 |
+| 35\.18 | Sheet Metal Worker — $1\.00 per hour additional for work at 50 feet or more on boatswains chair, swing \(of any type\), picks and plank\. When shift work is mandated in the job specification or by the contracting agency: 15% premium if the majority of hours are worked between 3:30 PM and 1:00 AM; 20% premium if the majority of hours are worked between 11:00 PM and 9:00 AM\. | Chautauqua | 3\-112\-Jamestown | 2026\-07\-01 | None | 2026\-12\-03 | 26\.85 |
+| None | Building Construction: Operating Engineer \- Group II | Bollinger | Annual Wage Order No\. 33 | 2026\-05\-29 | None | 2026\-11\-12 | None |
+| 44\.05 | Tree Trimmer \(High Voltage Line Clearance\) | San Joaquin | C\-TT\-2025\-2 | 2025\-09\-01 | 2026\-05\-31 | 2026\-12\-08 | None |
+| 65\.81 | Group A — Crane, Crawler Backhoe; railroad catenary installation and maintenance, third rail installation, bonding of rails, pipe type cable and fiber optic cable installation | Delaware | 6\-1249a | 2026\-07\-01 | None | 2026\-11\-17 | 32\.91 |
+| 49\.3 | Group VI\-B \- Utility Man | Putnam, Westchester; southern part of Dutchess County as defined in the source | 8\-137B | 2026\-07\-01 | None | 2026\-11\-17 | 34\.42 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

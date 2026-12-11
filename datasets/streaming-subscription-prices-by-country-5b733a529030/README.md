@@ -7,8 +7,8 @@ Netflix, Disney\+, Max, Apple TV\+ and more: streaming plan prices by country fr
 [Get the full dataset for free](https://www.jsonify.com/datasets/streaming-subscription-prices-by-country-5b733a529030?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 40
-- Last published: 2026-11-30T20:48:40.076736Z
+- Active pipeline version: 41
+- Last published: 2026-12-07T20:51:44.428058Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Streaming subscription prices / prices
 
-7,111 total rows · 47 sampled · Output revision 41
-Published: 2026-11-30T20:48:40.076736Z · Producing pipeline version: 39
+7,116 total rows · 47 sampled · Output revision 42
+Published: 2026-12-07T20:51:44.428058Z · Producing pipeline version: 41
 
 [CSV sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.json) · [Schema](outputs/eb6e054729e9/prices-fe81f9390ffe/schema.json)
 
@@ -137,6 +137,7 @@ flowchart LR
 - 2026-11-23T11:14:28.908433Z: v38: Fixed updates stopping when official website search results include a page title\. Price and country checks remain unchanged\.
 - 2026-11-25T08:21:02.265398Z: v39: Corrected local monthly prices and advertising labels for the reported HBO Max, Disney\+ and Apple TV markets\. Apple TV in India is marked as included with iCloud\+\.
 - 2026-12-02T14:29:28.865655Z: v40: Restore UK Max and German Paramount\+ monthly pricing from official local pages\.
+- 2026-12-07T14:47:21.093293Z: v41: Read oversized search results separately when identifying an official streaming site\.
 
 ## Recorded repairs
 
@@ -154,6 +155,9 @@ flowchart LR
 - 2026-11-30T09:45:55.034040Z: no change
 - 2026-11-30T09:46:09.141997Z: repaired
 - 2026-11-30T20:49:23.010604Z: repaired
+- 2026-12-07T14:44:00.158648Z: no change
+- 2026-12-07T14:47:28.802823Z: repaired
+- 2026-12-07T20:52:43.301439Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/streaming-subscription-prices-by-country-5b733a529030?action=get) — CSV or JSON · Email required
 

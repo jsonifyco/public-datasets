@@ -306,6 +306,15 @@
     "posting_count": 38
   },
   {
+    "board_url": "https://jobs.ashbyhq.com/openai",
+    "capture_date": "2026-12-11T09:01:02.046011+00:00",
+    "company": "OpenAI",
+    "complete": true,
+    "note": null,
+    "platform": "Ashby",
+    "posting_count": 901
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/databricks",
     "capture_date": "2026-11-23T09:10:07.650156+00:00",
     "company": "Databricks",
@@ -439,14 +448,5 @@
     "note": null,
     "platform": "Greenhouse",
     "posting_count": 137
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/duolingo",
-    "capture_date": "2026-11-30T09:07:07.438615+00:00",
-    "company": "Duolingo",
-    "complete": true,
-    "note": null,
-    "platform": "Greenhouse",
-    "posting_count": 54
   }
 ]

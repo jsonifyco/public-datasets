@@ -1,0 +1,78 @@
+[
+  {
+    "name": "place_city",
+    "type": "text"
+  },
+  {
+    "name": "place_state",
+    "type": "text"
+  },
+  {
+    "name": "naics_code",
+    "type": "text"
+  },
+  {
+    "name": "psc_code",
+    "type": "text"
+  },
+  {
+    "name": "nigp_code",
+    "type": "text"
+  },
+  {
+    "name": "set_aside",
+    "type": "text"
+  },
+  {
+    "name": "estimated_value_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "notice_id",
+    "type": "text"
+  },
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "agency",
+    "type": "text"
+  },
+  {
+    "name": "notice_type",
+    "type": "text"
+  },
+  {
+    "name": "posted_date",
+    "type": "text"
+  },
+  {
+    "name": "response_deadline",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "notice_url",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "last_seen_at",
+    "type": "text"
+  }
+]

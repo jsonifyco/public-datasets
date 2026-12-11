@@ -1,51 +1,51 @@
 area,area_type,eia_series_id,price_usd_per_gallon,product,source_url,week_date
-U.S.,national,EMD_EPD2D_PTE_NUS_DPG,6.127,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_NUS_W.xls,2026-11-09
-New England (PADD 1A),PADD region,EMD_EPD2D_PTE_R1X_DPG,5.716,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-08-24
-Cleveland,city,EMM_EPMR_PTE_YCLE_DPG,4.197,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YCLE_W.xls,2026-08-03
-West Coast (PADD 5),PADD region,EMM_EPMR_PTE_R50_DPG,5.417,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls,2026-10-26
-Houston,city,EMM_EPMR_PTE_Y44HO_DPG,3.817,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y44HO_W.xls,2026-05-11
-U.S.,national,EMM_EPMR_PTE_NUS_DPG,4.123,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_NUS_W.xls,2026-04-13
-Lower Atlantic (PADD 1C),PADD region,EMD_EPD2D_PTE_R1Z_DPG,5.378,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Z_W.xls,2026-11-23
-Rocky Mountain (PADD 4),PADD region,EMD_EPD2D_PTE_R40_DPG,5.555,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-08-31
+East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,3.613,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2026-01-12
+Central Atlantic (PADD 1B),PADD region,EMM_EPMR_PTE_R1Y_DPG,2.967,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls,2026-02-16
+San Francisco,city,EMM_EPMR_PTE_Y05SF_DPG,5.235,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls,2026-03-09
+East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,6.268,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2026-09-21
+East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,5.394,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2026-05-25
+San Francisco,city,EMM_EPMR_PTE_Y05SF_DPG,6.055,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls,2026-05-25
+New York City,city,EMM_EPMR_PTE_Y35NY_DPG,4.407,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y35NY_W.xls,2026-09-21
+Central Atlantic (PADD 1B),PADD region,EMD_EPD2D_PTE_R1Y_DPG,5.84,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls,2026-08-24
+Boston,city,EMM_EPMR_PTE_YBOS_DPG,2.86,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2026-01-05
+California,state,EMM_EPMR_PTE_SCA_DPG,5.2,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-07-13
+Denver,city,EMM_EPMR_PTE_YDEN_DPG,2.454,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YDEN_W.xls,2026-02-02
+Gulf Coast (PADD 3),PADD region,EMM_EPMR_PTE_R30_DPG,3.003,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls,2026-12-07
+Massachusetts,state,EMM_EPMR_PTE_SMA_DPG,3.724,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SMA_W.xls,2026-11-23
+Seattle,city,EMM_EPMR_PTE_Y48SE_DPG,5.449,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y48SE_W.xls,2026-04-20
+New England (PADD 1A),PADD region,EMM_EPMR_PTE_R1X_DPG,3.952,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-06-22
+Massachusetts,state,EMM_EPMR_PTE_SMA_DPG,4.253,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SMA_W.xls,2026-09-14
 East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,3.856,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2025-11-17
-West Coast (PADD 5),PADD region,EMD_EPD2D_PTE_R50_DPG,6.033,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls,2026-08-10
-Denver,city,EMM_EPMR_PTE_YDEN_DPG,3.692,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YDEN_W.xls,2026-04-13
-Lower Atlantic (PADD 1C),PADD region,EMD_EPD2D_PTE_R1Z_DPG,5.953,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Z_W.xls,2026-09-28
-Gulf Coast (PADD 3),PADD region,EMM_EPMR_PTE_R30_DPG,2.397,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls,2026-01-19
+Rocky Mountain (PADD 4),PADD region,EMD_EPD2D_PTE_R40_DPG,5.412,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-04-06
+San Francisco,city,EMM_EPMR_PTE_Y05SF_DPG,5.447,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls,2026-11-09
 East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,3.785,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2025-12-01
-Los Angeles,city,EMM_EPMR_PTE_Y05LA_DPG,6.165,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05LA_W.xls,2026-09-28
-Central Atlantic (PADD 1B),PADD region,EMD_EPD2D_PTE_R1Y_DPG,4.03,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls,2026-02-16
-Houston,city,EMM_EPMR_PTE_Y44HO_DPG,3.343,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y44HO_W.xls,2026-07-13
-East Coast (PADD 1),PADD region,EMD_EPD2D_PTE_R10_DPG,5.535,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2026-03-30
-West Coast less California,PADD region,EMD_EPD2D_PTE_R5XCA_DPG,6.659,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2026-10-19
-Chicago,city,EMM_EPMR_PTE_YORD_DPG,4.897,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YORD_W.xls,2026-10-26
-San Francisco,city,EMM_EPMR_PTE_Y05SF_DPG,5.699,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls,2026-11-02
-Texas,state,EMM_EPMR_PTE_STX_DPG,3.779,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_STX_W.xls,2026-10-12
-East Coast (PADD 1),PADD region,EMM_EPMR_PTE_R10_DPG,2.912,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2025-11-10
-Washington,state,EMM_EPMR_PTE_SWA_DPG,4.522,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SWA_W.xls,2026-03-09
-New England (PADD 1A),PADD region,EMD_EPD2D_PTE_R1X_DPG,5.22,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-07-06
-Rocky Mountain (PADD 4),PADD region,EMM_EPMR_PTE_R40_DPG,3.956,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-07-20
-Seattle,city,EMM_EPMR_PTE_Y48SE_DPG,5.412,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y48SE_W.xls,2026-08-31
-California,state,EMD_EPD2D_PTE_SCA_DPG,8.076,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-11-02
-California,state,EMD_EPD2D_PTE_SCA_DPG,6.87,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-03-23
-Lower Atlantic (PADD 1C),PADD region,EMM_EPMR_PTE_R1Z_DPG,3.961,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Z_W.xls,2026-04-06
-Rocky Mountain (PADD 4),PADD region,EMM_EPMR_PTE_R40_DPG,2.662,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-02-23
-Miami,city,EMM_EPMR_PTE_YMIA_DPG,3.854,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YMIA_W.xls,2026-08-17
-West Coast (PADD 5),PADD region,EMD_EPD2D_PTE_R50_DPG,4.128,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls,2026-01-05
-Florida,state,EMM_EPMR_PTE_SFL_DPG,3.982,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SFL_W.xls,2026-10-12
-Boston,city,EMM_EPMR_PTE_YBOS_DPG,4.266,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2026-09-14
-West Coast less California,PADD region,EMD_EPD2D_PTE_R5XCA_DPG,3.766,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2025-12-22
-West Coast (PADD 5),PADD region,EMD_EPD2D_PTE_R50_DPG,6.709,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls,2026-11-23
-West Coast (PADD 5),PADD region,EMD_EPD2D_PTE_R50_DPG,4.376,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls,2026-02-09
-Florida,state,EMM_EPMR_PTE_SFL_DPG,4.282,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SFL_W.xls,2026-09-28
-Miami,city,EMM_EPMR_PTE_YMIA_DPG,4.097,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YMIA_W.xls,2026-06-01
+New England (PADD 1A),PADD region,EMM_EPMR_PTE_R1X_DPG,3.79,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-03-30
+California,state,EMM_EPMR_PTE_SCA_DPG,5.853,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-06-01
 Minnesota,state,EMM_EPMR_PTE_SMN_DPG,4.344,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SMN_W.xls,2026-05-18
-Seattle,city,EMM_EPMR_PTE_Y48SE_DPG,5.312,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y48SE_W.xls,2026-08-17
-Chicago,city,EMM_EPMR_PTE_YORD_DPG,4.422,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YORD_W.xls,2026-06-08
+Boston,city,EMM_EPMR_PTE_YBOS_DPG,3.511,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2026-03-16
+West Coast less California,PADD region,EMD_EPD2D_PTE_R5XCA_DPG,5.905,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2026-05-11
+Washington,state,EMM_EPMR_PTE_SWA_DPG,5.377,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SWA_W.xls,2026-10-12
+California,state,EMD_EPD2D_PTE_SCA_DPG,7.733,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-11-16
+Central Atlantic (PADD 1B),PADD region,EMM_EPMR_PTE_R1Y_DPG,4.064,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls,2026-11-16
+Massachusetts,state,EMM_EPMR_PTE_SMA_DPG,3.95,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SMA_W.xls,2026-08-17
+Chicago,city,EMM_EPMR_PTE_YORD_DPG,2.913,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YORD_W.xls,2026-01-19
+California,state,EMM_EPMR_PTE_SCA_DPG,5.187,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-11-30
+California,state,EMM_EPMR_PTE_SCA_DPG,5.245,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-06-29
+Denver,city,EMM_EPMR_PTE_YDEN_DPG,2.842,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YDEN_W.xls,2026-03-02
+Cleveland,city,EMM_EPMR_PTE_YCLE_DPG,2.752,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YCLE_W.xls,2026-02-02
+East Coast (PADD 1),PADD region,EMM_EPMR_PTE_R10_DPG,2.912,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls,2025-11-10
+Gulf Coast (PADD 3),PADD region,EMD_EPD2D_PTE_R30_DPG,5.754,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls,2026-09-07
+Boston,city,EMM_EPMR_PTE_YBOS_DPG,3.994,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2026-06-22
+Rocky Mountain (PADD 4),PADD region,EMM_EPMR_PTE_R40_DPG,4.51,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-09-21
+Rocky Mountain (PADD 4),PADD region,EMD_EPD2D_PTE_R40_DPG,3.539,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-02-09
+Seattle,city,EMM_EPMR_PTE_Y48SE_DPG,4.688,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y48SE_W.xls,2026-03-09
+West Coast less California,PADD region,EMD_EPD2D_PTE_R5XCA_DPG,5.623,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2026-08-03
+West Coast less California,PADD region,EMD_EPD2D_PTE_R5XCA_DPG,3.766,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2025-12-22
+Gulf Coast (PADD 3),PADD region,EMD_EPD2D_PTE_R30_DPG,3.248,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls,2026-01-19
+New England (PADD 1A),PADD region,EMD_EPD2D_PTE_R1X_DPG,6.517,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-09-21
+New York City,city,EMM_EPMR_PTE_Y35NY_DPG,2.72,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y35NY_W.xls,2026-01-26
+California,state,EMD_EPD2D_PTE_SCA_DPG,6.713,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SCA_W.xls,2026-06-15
+New England (PADD 1A),PADD region,EMD_EPD2D_PTE_R1X_DPG,5.759,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls,2026-03-23
+Rocky Mountain (PADD 4),PADD region,EMM_EPMR_PTE_R40_DPG,2.662,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls,2026-02-23
 Boston,city,EMM_EPMR_PTE_YBOS_DPG,2.933,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2025-12-08
-Los Angeles,city,EMM_EPMR_PTE_Y05LA_DPG,4.277,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05LA_W.xls,2026-02-09
 Gulf Coast (PADD 3),PADD region,EMD_EPD2D_PTE_R30_DPG,3.214,diesel,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls,2025-12-22
-New York City,city,EMM_EPMR_PTE_Y35NY_DPG,4.092,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y35NY_W.xls,2026-04-27
-West Coast less California,PADD region,EMM_EPMR_PTE_R5XCA_DPG,5.08,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R5XCA_W.xls,2026-06-01
-Washington,state,EMM_EPMR_PTE_SWA_DPG,5.16,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_SWA_W.xls,2026-03-23
-Boston,city,EMM_EPMR_PTE_YBOS_DPG,3.367,regular gasoline,https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YBOS_W.xls,2026-03-09

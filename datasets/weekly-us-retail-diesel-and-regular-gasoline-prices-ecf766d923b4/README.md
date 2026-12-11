@@ -1,35 +1,35 @@
-# EIA data: US gas and diesel price dataset, refreshed weekly
+# EIA data: US gas and diesel price dataset
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Weekly US retail regular gasoline and diesel prices from the EIA\. Export to CSV, Excel or Google Sheets\.
+US retail regular gasoline and diesel prices from the EIA\. Export to CSV, Excel or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/weekly-us-retail-diesel-and-regular-gasoline-prices-ecf766d923b4?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-02T06:00:38.702092Z
+- Last published: 2026-12-09T06:01:01.550310Z
 
 ## The brief
 
-> I need this data: Weekly US retail regular gasoline and diesel prices from the EIA\. Export to CSV, Excel or Google Sheets\.
+> I need this data: US retail regular gasoline and diesel prices from the EIA\. Export to CSV, Excel or Google Sheets\.
 
 Summary from the public dataset description.
 
 ## EIA weekly retail fuel prices / prices
 
-2,280 total rows · 50 sampled · Output revision 8
-Published: 2026-12-02T06:00:38.702092Z · Producing pipeline version: 1
+2,320 total rows · 50 sampled · Output revision 9
+Published: 2026-12-09T06:01:01.550310Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.json) · [Schema](outputs/a71484658f80/prices-fe81f9390ffe/schema.json)
 
 | area | area\_type | eia\_series\_id | price\_usd\_per\_gallon | product | source\_url | week\_date |
 | --- | --- | --- | --- | --- | --- | --- |
-| U\.S\. | national | EMD\_EPD2D\_PTE\_NUS\_DPG | 6\.127 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_NUS\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_NUS_W.xls>) | 2026\-11\-09 |
-| New England \(PADD 1A\) | PADD region | EMD\_EPD2D\_PTE\_R1X\_DPG | 5\.716 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R1X\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1X_W.xls>) | 2026\-08\-24 |
-| Cleveland | city | EMM\_EPMR\_PTE\_YCLE\_DPG | 4\.197 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_YCLE\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_YCLE_W.xls>) | 2026\-08\-03 |
-| West Coast \(PADD 5\) | PADD region | EMM\_EPMR\_PTE\_R50\_DPG | 5\.417 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R50\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls>) | 2026\-10\-26 |
-| Houston | city | EMM\_EPMR\_PTE\_Y44HO\_DPG | 3\.817 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y44HO\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y44HO_W.xls>) | 2026\-05\-11 |
+| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 3\.613 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-01\-12 |
+| Central Atlantic \(PADD 1B\) | PADD region | EMM\_EPMR\_PTE\_R1Y\_DPG | 2\.967 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R1Y\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls>) | 2026\-02\-16 |
+| San Francisco | city | EMM\_EPMR\_PTE\_Y05SF\_DPG | 5\.235 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y05SF\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls>) | 2026\-03\-09 |
+| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 6\.268 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-09\-21 |
+| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 5\.394 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-05\-25 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

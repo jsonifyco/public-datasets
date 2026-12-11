@@ -1,0 +1,162 @@
+[
+  {
+    "name": "legal_form",
+    "type": "text"
+  },
+  {
+    "name": "team_size_named",
+    "type": "integer"
+  },
+  {
+    "name": "managing_directors",
+    "type": "text"
+  },
+  {
+    "name": "managing_directors_count",
+    "type": "integer"
+  },
+  {
+    "name": "open_jobs_count",
+    "type": "text"
+  },
+  {
+    "name": "b2b_evidence",
+    "type": "text"
+  },
+  {
+    "name": "firm_score",
+    "type": "integer"
+  },
+  {
+    "name": "employee_count_range",
+    "type": "text"
+  },
+  {
+    "name": "team_names",
+    "type": "jsonb"
+  },
+  {
+    "name": "open_job_titles",
+    "type": "jsonb"
+  },
+  {
+    "name": "legal_source_url",
+    "type": "text"
+  },
+  {
+    "name": "legal_quote",
+    "type": "text"
+  },
+  {
+    "name": "practitioners_source_url",
+    "type": "text"
+  },
+  {
+    "name": "practitioners_quote",
+    "type": "text"
+  },
+  {
+    "name": "team_source_url",
+    "type": "text"
+  },
+  {
+    "name": "team_quote",
+    "type": "text"
+  },
+  {
+    "name": "jobs_source_url",
+    "type": "text"
+  },
+  {
+    "name": "jobs_quote",
+    "type": "text"
+  },
+  {
+    "name": "directors_source_url",
+    "type": "text"
+  },
+  {
+    "name": "directors_quote",
+    "type": "text"
+  },
+  {
+    "name": "management_source_url",
+    "type": "text"
+  },
+  {
+    "name": "management_quote",
+    "type": "text"
+  },
+  {
+    "name": "b2b_source_url",
+    "type": "text"
+  },
+  {
+    "name": "b2b_quote",
+    "type": "text"
+  },
+  {
+    "name": "plural_source_url",
+    "type": "text"
+  },
+  {
+    "name": "plural_quote",
+    "type": "text"
+  },
+  {
+    "name": "band_source_url",
+    "type": "text"
+  },
+  {
+    "name": "band_quote",
+    "type": "text"
+  },
+  {
+    "name": "company_name",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "size_signal",
+    "type": "text"
+  },
+  {
+    "name": "size_source_url",
+    "type": "text"
+  },
+  {
+    "name": "coaching_focus",
+    "type": "jsonb"
+  },
+  {
+    "name": "target_clients",
+    "type": "text"
+  },
+  {
+    "name": "digital_ai_signal",
+    "type": "text"
+  },
+  {
+    "name": "digital_ai_evidence_quote",
+    "type": "text"
+  },
+  {
+    "name": "digital_ai_evidence_url",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  }
+]

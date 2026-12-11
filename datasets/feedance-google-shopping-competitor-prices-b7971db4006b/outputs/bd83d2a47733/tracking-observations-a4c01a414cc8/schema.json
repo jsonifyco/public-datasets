@@ -1,5 +1,9 @@
 [
   {
+    "name": "http_responses",
+    "type": "jsonb"
+  },
+  {
     "name": "product",
     "type": "jsonb"
   },

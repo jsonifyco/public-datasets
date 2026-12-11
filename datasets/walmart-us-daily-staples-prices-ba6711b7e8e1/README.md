@@ -8,7 +8,7 @@ Walmart\.com product\-page price observations for grocery and household staples,
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-04T09:02:29.068968Z
+- Last published: 2026-12-10T09:04:20.506295Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Walmart US staples price history / price\_history
 
-400 total rows · 50 sampled · Output revision 10
-Published: 2026-12-04T09:02:29.068968Z · Producing pipeline version: 1
+640 total rows · 50 sampled · Output revision 16
+Published: 2026-12-10T09:04:20.506295Z · Producing pipeline version: 1
 
 [CSV sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/schema.json)
 

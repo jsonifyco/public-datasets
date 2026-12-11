@@ -8,7 +8,7 @@ A combined table of building permits from Chicago, New York City, Los Angeles, S
 
 - Refresh: weekly
 - Active pipeline version: 6
-- Last published: 2026-12-03T06:16:26.547014Z
+- Last published: 2026-12-10T06:14:51.634134Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## US building permits / permits
 
-41,288 total rows · 50 sampled · Output revision 22
-Published: 2026-12-03T06:16:26.547014Z · Producing pipeline version: 6
+47,665 total rows · 50 sampled · Output revision 23
+Published: 2026-12-10T06:14:51.634134Z · Producing pipeline version: 6
 
 [CSV sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.json) · [Schema](outputs/c9ef3e98e123/permits-f9b6938a67e1/schema.json)
 
@@ -29,7 +29,7 @@ Published: 2026-12-03T06:16:26.547014Z · Producing pipeline version: 6
 | Austin | TX | 2026\-137244 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 2\. | 500 E 3RD ST |
 | Austin | TX | 2026\-137245 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 3\. | 500 E 3RD ST |
 | Austin | TX | 2026\-137246 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 4\. | 500 E 3RD ST |
-| Chicago | IL | 101084976 | 2026\-10\-28 | PERMIT \- NEW CONSTRUCTION | None | DDS 2019 CBC\. NEW CONSTRUCTION, FULL BUILDING PERMIT FOR A 2 STORY BUILDING WITH A MEZZANINE AND NO BASEMENT AS PER PLANS\. OCCUPANCY GROUPS A\-1, A\-3, B, M, S\-1 AND S\-2\. \(NON\-SEPARATED\)\.TYPE 1\-B CONSTRUCTION\. CAISSONS ONLY PERMIT \#101074704\. FOUNDATION\-SUPERSTRUCTURE PERMIT \#101077786\. CONSULTANT REVIEWER: V3 COMPANIES OF IL | 1904 W ADAMS ST |
+| New York | NY | B00450211\-I1\-MS | 2026\-12\-08 | Mechanical Systems | Mechanical Systems | Interior removal &amp; build out for HVAC system &amp; related piping as shown on drawings\. Full EN package filed in BIS, application \# 340725941\.  No change in use, egress or occupancy\. | 210 JORALEMON STREET |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -1,0 +1,82 @@
+[
+  {
+    "coverage_status": "Checked",
+    "employer": "Capgemini",
+    "employer_type": "IT services",
+    "open_roles_count": 97,
+    "top_cities": "Aguascalientes (93); Guadalajara (4)",
+    "top_functions": "IT & Software (29); Manufacturing (3); Operations (3); Quality (3); Sales (2)"
+  },
+  {
+    "coverage_status": "Checked",
+    "employer": "Mercado Libre",
+    "employer_type": "retail",
+    "open_roles_count": 73,
+    "top_cities": "Ciudad de México (56); Guadalajara (9); Monterrey (3); Cancún (1); Mérida (1)",
+    "top_functions": "Shipping (25); Facilities & Maintenance (12); Sales (8); Operations (6); Engineering (4)"
+  },
+  {
+    "coverage_status": "Checked",
+    "employer": "HSBC México",
+    "employer_type": "bank",
+    "open_roles_count": 25,
+    "top_cities": "Tijuana (4); Guadalajara (3); Monterrey (3); Reynosa (3); Zapopan (3)",
+    "top_functions": "Sales (7); Customer Service (1)"
+  },
+  {
+    "coverage_status": "Partial",
+    "employer": "Nestlé México",
+    "employer_type": "manufacturing",
+    "open_roles_count": 47,
+    "top_cities": "Ciudad de México (19); Silao (9); Cuautitlán (7); Toluca (4); Guadalajara JAL (3)",
+    "top_functions": "Sales (5); Facilities & Maintenance (4); Engineering (3); Marketing (3); Administration (1)"
+  },
+  {
+    "coverage_status": "Partial",
+    "employer": "DHL",
+    "employer_type": "logistics",
+    "open_roles_count": 116,
+    "top_cities": "Ciudad de México (21); Cuautitlán Izcalli (21); Monterrey (9); Tlaquepaque (8); Guadalajara (6)",
+    "top_functions": "Operations (53); Logistics & Supply Chain (29); Sales (5); Facilities & Maintenance (4); Human Resources (4)"
+  },
+  {
+    "coverage_status": "Checked",
+    "employer": "Walmart de México",
+    "employer_type": "retail",
+    "open_roles_count": 62,
+    "top_cities": "Ciudad de México (23); Silao (22); Cuautitlán Izcalli (2); Guadalupe (2); San Pedro Tlaquepaque (2)",
+    "top_functions": "Logistics & Supply Chain (25); Finance & Accounting (8); Human Resources (5); Customer Service (4); Quality (4)"
+  },
+  {
+    "coverage_status": "Checked",
+    "employer": "Continental",
+    "employer_type": "manufacturing",
+    "open_roles_count": 3,
+    "top_cities": "San Luis Potosí (2); Centro Sur, Santiago de Querétaro (1)",
+    "top_functions": "Logistics & Supply Chain (1); Manufacturing (1); Purchasing (1)"
+  },
+  {
+    "coverage_status": "no verifiable public dated listings",
+    "employer": "Atento",
+    "employer_type": "BPO",
+    "open_roles_count": null,
+    "top_cities": null,
+    "top_functions": null
+  },
+  {
+    "coverage_status": "Checked",
+    "employer": "Nu México",
+    "employer_type": "bank",
+    "open_roles_count": 9,
+    "top_cities": "Ciudad de México (9)",
+    "top_functions": "IT & Software (2); Marketing (1); Product (1)"
+  },
+  {
+    "coverage_status": "Partial",
+    "employer": "Siemens",
+    "employer_type": "manufacturing",
+    "open_roles_count": 17,
+    "top_cities": "Santa Catarina (6); Santiago de Queretaro (6); Ciudad de México (4); Ciudad Juárez (1)",
+    "top_functions": "Engineering (5); Logistics & Supply Chain (5); Manufacturing (3); Finance & Accounting (1); Project Management (1)"
+  }
+]

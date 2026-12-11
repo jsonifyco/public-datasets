@@ -1,0 +1,50 @@
+[
+  {
+    "name": "job_title",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "employer",
+    "type": "text"
+  },
+  {
+    "name": "job_url",
+    "type": "text"
+  },
+  {
+    "name": "employer_type",
+    "type": "text"
+  },
+  {
+    "name": "job_function",
+    "type": "text"
+  },
+  {
+    "name": "posted_date",
+    "type": "text"
+  },
+  {
+    "name": "salary_stated",
+    "type": "text"
+  },
+  {
+    "name": "scraped_at",
+    "type": "text"
+  },
+  {
+    "name": "seniority",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "work_mode",
+    "type": "text"
+  }
+]

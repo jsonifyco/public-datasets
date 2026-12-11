@@ -1,0 +1,11 @@
+coverage_status,employer,employer_type,open_roles_count,top_cities,top_functions
+Checked,Capgemini,IT services,97,Aguascalientes (93); Guadalajara (4),IT & Software (29); Manufacturing (3); Operations (3); Quality (3); Sales (2)
+Checked,Mercado Libre,retail,73,Ciudad de México (56); Guadalajara (9); Monterrey (3); Cancún (1); Mérida (1),Shipping (25); Facilities & Maintenance (12); Sales (8); Operations (6); Engineering (4)
+Checked,HSBC México,bank,25,Tijuana (4); Guadalajara (3); Monterrey (3); Reynosa (3); Zapopan (3),Sales (7); Customer Service (1)
+Partial,Nestlé México,manufacturing,47,Ciudad de México (19); Silao (9); Cuautitlán (7); Toluca (4); Guadalajara JAL (3),Sales (5); Facilities & Maintenance (4); Engineering (3); Marketing (3); Administration (1)
+Partial,DHL,logistics,116,Ciudad de México (21); Cuautitlán Izcalli (21); Monterrey (9); Tlaquepaque (8); Guadalajara (6),Operations (53); Logistics & Supply Chain (29); Sales (5); Facilities & Maintenance (4); Human Resources (4)
+Checked,Walmart de México,retail,62,Ciudad de México (23); Silao (22); Cuautitlán Izcalli (2); Guadalupe (2); San Pedro Tlaquepaque (2),Logistics & Supply Chain (25); Finance & Accounting (8); Human Resources (5); Customer Service (4); Quality (4)
+Checked,Continental,manufacturing,3,"San Luis Potosí (2); Centro Sur, Santiago de Querétaro (1)",Logistics & Supply Chain (1); Manufacturing (1); Purchasing (1)
+no verifiable public dated listings,Atento,BPO,,,
+Checked,Nu México,bank,9,Ciudad de México (9),IT & Software (2); Marketing (1); Product (1)
+Partial,Siemens,manufacturing,17,Santa Catarina (6); Santiago de Queretaro (6); Ciudad de México (4); Ciudad Juárez (1),Engineering (5); Logistics & Supply Chain (5); Manufacturing (3); Finance & Accounting (1); Project Management (1)

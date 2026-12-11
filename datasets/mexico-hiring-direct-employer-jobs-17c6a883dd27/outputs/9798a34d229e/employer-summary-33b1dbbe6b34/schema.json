@@ -1,0 +1,26 @@
+[
+  {
+    "name": "coverage_status",
+    "type": "text"
+  },
+  {
+    "name": "employer",
+    "type": "text"
+  },
+  {
+    "name": "employer_type",
+    "type": "text"
+  },
+  {
+    "name": "open_roles_count",
+    "type": "integer"
+  },
+  {
+    "name": "top_cities",
+    "type": "text"
+  },
+  {
+    "name": "top_functions",
+    "type": "text"
+  }
+]

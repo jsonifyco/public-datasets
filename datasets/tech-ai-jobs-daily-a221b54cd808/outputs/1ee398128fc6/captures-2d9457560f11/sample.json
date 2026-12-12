@@ -63,6 +63,15 @@
     "posting_count": 390
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/discord",
+    "capture_date": "2026-12-12T09:01:07.184377+00:00",
+    "company": "Discord",
+    "complete": true,
+    "note": null,
+    "platform": "Greenhouse",
+    "posting_count": 28
+  },
+  {
     "board_url": "https://jobs.ashbyhq.com/supabase",
     "capture_date": "2026-12-01T15:18:28.114862+00:00",
     "company": "Supabase",
@@ -414,6 +423,15 @@
     "posting_count": 143
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/cloudflare",
+    "capture_date": "2026-12-12T09:01:07.184377+00:00",
+    "company": "Cloudflare",
+    "complete": true,
+    "note": null,
+    "platform": "Greenhouse",
+    "posting_count": 553
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/scaleai",
     "capture_date": "2026-11-30T09:07:07.438615+00:00",
     "company": "Scale AI",
@@ -430,23 +448,5 @@
     "note": null,
     "platform": "Ashby",
     "posting_count": 173
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/airbnb",
-    "capture_date": "2026-12-02T09:00:14.556158+00:00",
-    "company": "Airbnb",
-    "complete": true,
-    "note": null,
-    "platform": "Greenhouse",
-    "posting_count": 188
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/figma",
-    "capture_date": "2026-12-02T09:00:14.556158+00:00",
-    "company": "Figma",
-    "complete": true,
-    "note": null,
-    "platform": "Greenhouse",
-    "posting_count": 137
   }
 ]

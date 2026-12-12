@@ -14,7 +14,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Quiet Signal: Adaptive AI Radar](datasets/quiet-signal-adaptive-ai-radar-0350ad57cf5b/) | 13 | On demand | 2026-11-09T09:16:44.334767Z |
 | [DACH Coaching Companies](datasets/dach-coaching-companies-036620ce72e4/) | 16 | On demand | 2026-12-10T20:02:39.963307Z |
 | [Online Businesses for Sale](datasets/online-businesses-for-sale-058b5903d847/) | 216 | weekly | 2026-12-07T08:01:07.831019Z |
-| [Olive Young, YesStyle and Stylevana data: K\-beauty price dataset](datasets/k-beauty-daily-price-tracker-05b714f9dbe0/) | 675 | daily | 2026-12-11T09:05:50.312705Z |
+| [Olive Young, YesStyle and Stylevana data: K\-beauty price dataset](datasets/k-beauty-daily-price-tracker-05b714f9dbe0/) | 714 | daily | 2026-12-12T09:08:11.881807Z |
 | [Hacker News AI Story Tags](datasets/hacker-news-ai-067aaaf184ae/) | 30 | On demand | 2026-11-09T09:11:23.908539Z |
 | [Job Postings and Stated Salaries](datasets/job-postings-and-stated-salaries-09031248db8e/) | 454 | On demand | 2026-11-10T23:01:24.664973Z |
 | [Boutique Coaching and Training AI Prospects](datasets/boutique-coaching-training-ai-prospects-0a537d4f4470/) | 1 | On demand | 2026-12-04T23:59:47.673139Z |
@@ -64,7 +64,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [STOXX Europe 600 Investor Relations News and Events](datasets/investor-relations-news-events-european-listed-companies-467ac3494499/) | 10,549 | weekly | 2026-12-11T19:06:23.332282Z |
 | [Prevailing Wage Rates: California, Washington, Missouri and New York](datasets/prevailing-wage-rates-us-states-47b2aa83a625/) | 63,569 | weekly | 2026-12-08T06:50:36.582412Z |
 | [LEGO vs Compatible Bricks: Marketplace Price and Promotion Data](datasets/lego-vs-compatible-bricks-11-11-promo-snapshot-499dcb3b47ae/) | 12,209 | On demand | 2026-11-30T12:32:08.933300Z |
-| [HMV and Rarewaves data: UK 4K Blu\-ray price dataset](datasets/uk-4k-uhd-blu-ray-daily-price-history-4a20f55e05c8/) | 2,783 | daily | 2026-12-11T09:02:32.568559Z |
+| [HMV and Rarewaves data: UK 4K Blu\-ray price dataset](datasets/uk-4k-uhd-blu-ray-daily-price-history-4a20f55e05c8/) | 2,928 | daily | 2026-12-12T09:03:58.339350Z |
 | [Travel eSIM Plans and Prices](datasets/aviso-travel-esim-price-tracker-4a8066232783/) | 81,050 | On demand | 2026-11-09T06:46:39.091556Z |
 | [Law Firm Events](datasets/law-firm-events-4c408bd04e11/) | 25 | On demand | 2026-12-11T09:12:07.139752Z |
 | [Lisbon and Porto Home Listings and Prices](datasets/habita-review-lisbon-and-porto-homes-4c9bbbd1ad17/) | 1,473 | On demand | 2026-11-09T08:11:43.911185Z |
@@ -72,10 +72,10 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [DOT Lettings: Highway Construction Bids Across State DOTs](datasets/upcoming-us-dot-construction-lettings-556d79272f4f/) | 305 | weekly | 2026-12-07T07:04:53.729709Z |
 | [Yacht Charter Fleet Listings and Prices](datasets/yacht-charter-fleet-sample-55a14b2e14c3/) | 270 | On demand | 2026-11-10T11:15:01.714669Z |
 | [Portugal2030 Grant Notices](datasets/portugal2030-grants-59ddd491d0c8/) | 1,531 | weekly | 2026-12-07T09:09:52.961279Z |
-| [Bart Torvik data: NCAA D1 men's basketball team stats dataset](datasets/ncaa-division-i-men-s-basketball-advanced-stats-2026-27-5a06355b5589/) | 9,855 | daily | 2026-12-11T10:00:43.233135Z |
+| [Bart Torvik data: NCAA D1 men's basketball team stats dataset](datasets/ncaa-division-i-men-s-basketball-advanced-stats-2026-27-5a06355b5589/) | 10,220 | daily | 2026-12-12T10:01:10.510455Z |
 | [Streaming Subscription Prices by Country: Official Plans](datasets/streaming-subscription-prices-by-country-5b733a529030/) | 7,116 | weekly | 2026-12-07T20:51:44.428058Z |
 | [AI Company Job Postings Data](datasets/ai-company-job-postings-5bae5dc811a8/) | 6,228 | weekly | 2026-12-07T07:02:05.098328Z |
-| [Low\-Code Release Radar: n8n, Appsmith and Budibase Releases](datasets/low-code-release-radar-5bde4a6e1482/) | 3 | daily | 2026-12-11T08:00:36.514564Z |
+| [Low\-Code Release Radar: n8n, Appsmith and Budibase Releases](datasets/low-code-release-radar-5bde4a6e1482/) | 3 | daily | 2026-12-12T08:01:05.369711Z |
 | [Portugal Insolvency Notices](datasets/insolvency-notices-pt-5cf39e22f64e/) | 364 | daily | 2026-12-11T06:15:00.745443Z |
 | [Jivamukti Yoga Barcelona Team and Instagram Directory](datasets/jivamukti-barcelona-team-instagram-5f425fa222f9/) | 8 | On demand | 2026-10-23T15:24:45.459748Z |
 | [Dutch Supermarket Prices and Matched Products](datasets/dutch-supermarket-prices-and-matched-products-5ff5cc5432bd/) | 3,083 | On demand | 2026-11-13T16:02:24.087625Z |
@@ -84,7 +84,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [TikTok and YouTube Shorts Posts with Music Credits](datasets/social-posts-and-music-credits-618da9615d86/) | 25 | On demand | 2026-10-21T14:32:02.901284Z |
 | [Meta Quest App Catalogue and Charts](datasets/meta-quest-catalogue-and-charts-64282414adae/) | 13,060 | On demand | 2026-11-08T04:48:01.869925Z |
 | [Interconnection Queue Data: CAISO, NYISO and BPA](datasets/us-generator-interconnection-queues-68fb9ee25003/) | 3,520 | weekly | 2026-12-07T10:01:11.686142Z |
-| [Google Shopping Catalog Discovery](datasets/feedance-google-shopping-catalog-discovery-68fe77c792b8/) | 150 | daily | 2026-12-11T05:03:36.899575Z |
+| [Google Shopping Catalog Discovery](datasets/feedance-google-shopping-catalog-discovery-68fe77c792b8/) | 150 | daily | 2026-12-12T05:03:44.643975Z |
 | [Big Tech Investor News](datasets/weekly-big-tech-investor-news-6a32209e5191/) | 34 | weekly | 2026-12-07T09:17:39.648824Z |
 | [Paris Supermarket Prices and Product Catalogue](datasets/supermarket-products-in-paris-6bb96540e5f9/) | 174,200 | On demand | 2026-11-12T21:39:00.849257Z |
 | [Louis Vuitton Neverfull Prices by Country](datasets/louis-vuitton-neverfull-prices-by-country-6bce6c1fc1cf/) | 24 | On demand | 2026-11-09T09:25:41.805200Z |
@@ -93,14 +93,14 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Data Centre Planning and Permit Records](datasets/data-centre-planning-and-permit-records-sample-6fcb53dc7b71/) | 264 | On demand | 2026-11-13T15:57:56.750866Z |
 | [FDA 510\(k\) Database: Clearance Decisions](datasets/fda-510-k-clearance-decisions-77a1978440d2/) | 3,586 | weekly | 2026-12-09T06:01:15.527403Z |
 | [Srixon Golf Ball Prices in France](datasets/srixon-golf-ball-prices-france-780021c9d370/) | 77 | On demand | 2026-11-09T08:05:37.744570Z |
-| [Global Jobs at Five Employers](datasets/global-jobs-at-dsm-firmenich-iff-korn-ferry-mane-and-symrise-7cf36d1985dc/) | 982 | On demand | 2026-12-11T10:16:58.275530Z |
+| [Global Jobs at Five Employers](datasets/global-jobs-at-dsm-firmenich-iff-korn-ferry-mane-and-symrise-7cf36d1985dc/) | 980 | On demand | 2026-12-12T05:55:52.135376Z |
 | [Last\-Minute Booking\.com Hotel Rates](datasets/241-travel-last-minute-booking-com-hotel-rates-8055aed53e5f/) | 240 | On demand | 2026-11-09T06:14:08.519161Z |
 | [FDA, EMA and Infarmed GMP Guidance and Warning Letters](datasets/fda-ema-and-infarmed-gmp-guidance-and-warning-letters-8099814fc1b9/) | 414 | On demand | 2026-11-30T12:55:15.076223Z |
 | [Unicorn Factory Lisboa Startup Portfolio: Websites, Taglines and Pricing](datasets/unicorn-factory-lisboa-startup-portfolio-81b2a4675212/) | 502 | On demand | 2026-10-12T15:41:47.150674Z |
 | [Lisbon Coffee Brands at Street Venues](datasets/coffee-brand-on-the-street-lisbon-poc-823f5bfb06bb/) | 810 | On demand | 2026-11-04T02:32:30.185539Z |
-| [Apple Music data: Top 100 USA and Global chart dataset](datasets/apple-music-daily-top-100-usa-global-8347b78d13d6/) | 5,000 | daily | 2026-12-11T10:00:46.060480Z |
+| [Apple Music data: Top 100 USA and Global chart dataset](datasets/apple-music-daily-top-100-usa-global-8347b78d13d6/) | 5,200 | daily | 2026-12-12T10:01:12.834113Z |
 | [Spanish Residential Electricity and Gas Tariffs](datasets/spanish-residential-tariffs-851b0827e2d1/) | 103 | On demand | 2026-11-11T20:42:25.162441Z |
-| [Newegg, Memory Express and B&amp;H hard drive price\-per\-TB dataset](datasets/large-hdd-price-per-tb-history-858f85896f25/) | 2,754 | daily | 2026-12-11T09:04:49.372772Z |
+| [Newegg, Memory Express and B&amp;H hard drive price\-per\-TB dataset](datasets/large-hdd-price-per-tb-history-858f85896f25/) | 2,945 | daily | 2026-12-12T09:03:35.600672Z |
 | [Spain Public\-Safety Signals](datasets/spain-public-safety-signals-mentelejos-demo-85c1f9170c06/) | 3,939 | On demand | 2026-11-09T11:05:24.629643Z |
 | [Latin American Jobs from Employer Career Sites](datasets/latam-jobs-from-employer-career-sites-868f069a7b8b/) | 1,628 | On demand | 2026-12-07T21:50:30.973376Z |
 | [Google Shopping Competitor Prices by SKU](datasets/google-shopping-competitor-prices-by-sku-de-uk-tr-881884b155d9/) | 878 | On demand | 2026-11-13T15:56:14.663648Z |
@@ -114,13 +114,13 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Portugal Food and Drink Venues with Photos](datasets/portugal-food-and-drink-venues-with-photos-9943f1952c47/) | 6,314 | On demand | 2026-11-12T05:07:43.947520Z |
 | [Google US Paid Search](datasets/google-us-weekly-paid-search-9accf80e8757/) | 1,060 | On demand | 2026-12-04T17:57:05.520561Z |
 | [SGF Global \| Mexico Developer Sample](datasets/sgf-global-mexico-developer-sample-9b38a4e8777e/) | 80 | On demand | 2026-12-09T16:29:35.783889Z |
-| [eBay sold listings data: Pokémon card prices dataset](datasets/ebay-us-pok-mon-sold-listings-9c1de2dcf5cc/) | 24,110 | daily | 2026-12-11T09:08:23.238767Z |
+| [eBay sold listings data: Pokémon card prices dataset](datasets/ebay-us-pok-mon-sold-listings-9c1de2dcf5cc/) | 25,013 | daily | 2026-12-12T09:07:20.762201Z |
 | [Vancouver Tee Times and Golf Course Prices](datasets/golf-vancouver-courses-available-tee-times-9decbad0c781/) | 2,897 | On demand | 2026-11-02T15:13:21.865652Z |
 | [Turo Classic and Exotic Car Rentals](datasets/turo-classic-and-exotic-car-rentals-9f51f87bf45b/) | 60 | On demand | 2026-11-13T15:58:41.083512Z |
 | [EU and National Legal Acts](datasets/eu-and-national-legal-acts-a0597b835d9f/) | 300 | On demand | 2026-11-16T10:32:46.914250Z |
 | [Official UK timber price indices](datasets/uk-timber-prices-a13dc3d4da8a/) | 406 | On demand | 2026-12-02T12:04:31.716083Z |
 | [AI Lab Research Feed](datasets/ai-lab-research-feed-a1cdaf829fb3/) | 40 | On demand | 2026-10-14T11:41:35.348891Z |
-| [Tech company careers data: AI and tech job postings dataset](datasets/tech-ai-jobs-daily-a221b54cd808/) | 160,077 | daily | 2026-12-11T09:02:02.003455Z |
+| [Tech company careers data: AI and tech job postings dataset](datasets/tech-ai-jobs-daily-a221b54cd808/) | 166,778 | daily | 2026-12-12T09:02:21.984485Z |
 | [Brazil State Public Security Secretaries](datasets/brazil-state-public-security-secretaries-a3af258992e0/) | 27 | On demand | 2026-11-13T16:00:08.719539Z |
 | [Supermarket Franchise Keyword and AI Prompt Volumes](datasets/supermarket-franchise-keyword-and-ai-prompt-volumes-a3f8157e871e/) | 16 | On demand | 2026-10-31T11:20:11.061198Z |
 | [KLM Public Developments Tracker](datasets/klm-public-developments-tracker-acce4cc9d302/) | 144 | On demand | 2026-11-28T11:13:48.978980Z |
@@ -130,8 +130,8 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Orphan Drug List: FDA, EMA and UK Designations](datasets/orphan-drug-designations-fda-ema-mhra-b0e53b20dac3/) | 11,855 | weekly | 2026-12-11T09:24:06.324874Z |
 | [Electricity and Mini\-Grid Tariffs: Nigeria, Kenya, Tanzania](datasets/electricity-and-mini-grid-tariffs-nigeria-kenya-tanzania-b42bd21c9ace/) | 387 | On demand | 2026-12-09T12:47:20.112598Z |
 | [Indian Buybacks and Share\-Price Returns](datasets/indian-buybacks-and-share-price-returns-b5cc3468e4a1/) | 44 | weekly | 2026-12-07T08:07:22.535806Z |
-| [Google Shopping Competitor Prices](datasets/feedance-google-shopping-competitor-prices-b7971db4006b/) | 13,145 | daily | 2026-12-11T06:17:17.443779Z |
-| [Walmart grocery and household staples price dataset](datasets/walmart-us-daily-staples-prices-ba6711b7e8e1/) | 680 | daily | 2026-12-11T09:04:28.342611Z |
+| [Google Shopping Competitor Prices](datasets/feedance-google-shopping-competitor-prices-b7971db4006b/) | 13,827 | daily | 2026-12-12T06:11:48.959177Z |
+| [Walmart grocery and household staples price dataset](datasets/walmart-us-daily-staples-prices-ba6711b7e8e1/) | 720 | daily | 2026-12-12T09:07:33.107059Z |
 | [Irish Planning Applications and EIA Notices: Energy, Grid and Large Developments](datasets/irish-planning-applications-and-eia-notices-energy-grid-and-bb56b2ca6961/) | 249 | On demand | 2026-11-30T11:25:00.439097Z |
 | [Drilling Permits: Oil and Gas Permits in TX, OK and CO](datasets/us-approved-drilling-permits-bbab01ba75f7/) | 1,932 | weekly | 2026-12-08T07:05:26.387367Z |
 | [Portugal Grocery Scorecard](datasets/portugal-grocery-scorecard-bc2e80013c23/) | 36 | On demand | 2026-12-07T16:26:54.453561Z |
@@ -141,7 +141,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Drama Charts: Top Short Dramas on ReelShort and DramaBox](datasets/short-drama-charts-and-catalogue-c3bee033d5c1/) | 115,809 | On demand | 2026-11-09T18:29:52.456020Z |
 | [RoomReview London Rental Sample](datasets/roomreview-london-postcode-sample-c52c262c0d84/) | 2,042 | On demand | 2026-11-30T15:59:59.562057Z |
 | [Lisbon &amp; Cascais €1M\+ Property Listings](datasets/bonte-filipidis-lisbon-cascais-1m-snapshot-c5f15a05fc46/) | 311 | On demand | 2026-11-30T11:54:15.188638Z |
-| [Vanguard, iShares, BMO and Global X Canadian ETF NAV vs\. market price dataset](datasets/canadian-etf-nav-vs-market-price-c6d99b842056/) | 160 | weekly | 2026-12-10T23:31:15.788527Z |
+| [Vanguard, iShares, BMO and Global X Canadian ETF NAV vs\. market price dataset](datasets/canadian-etf-nav-vs-market-price-c6d99b842056/) | 180 | weekly | 2026-12-11T23:31:38.632815Z |
 | [Trade Show Calendar: US Conference Database](datasets/us-convention-center-b2b-events-c9c108704516/) | 364 | weekly | 2026-12-07T09:16:31.383720Z |
 | [TMview Class 36 Trademarks and Publicly Evidenced Company Websites](datasets/tmview-class-36-brands-and-websites-cabdb479e298/) | 10 | On demand | 2026-10-26T17:23:00.087271Z |
 | [Podcast Data: US Podcast Database \(Apple, Spotify, YouTube\)](datasets/us-podcast-chart-rankings-cb21e3d37859/) | 1,200 | weekly | 2026-12-07T09:23:56.610999Z |
@@ -149,7 +149,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Cattle Market Reports: US Auction Prices by Sale Barn](datasets/us-cattle-market-reports-ccce08fab24b/) | 7,114 | weekly | 2026-12-08T08:00:44.178707Z |
 | [Supermarket Products in Portugal](datasets/supermarket-products-in-portugal-cdef0bbe501d/) | 130,120 | weekly | 2026-12-10T00:40:35.201560Z |
 | [Companies Hiring at Volume in Mexico and Colombia](datasets/companies-hiring-at-volume-in-mexico-and-colombia-ce27fa3ecd4d/) | 2,737 | On demand | 2026-11-17T20:04:35.911297Z |
-| [Airside Transit Visa Rules](datasets/airside-transit-visa-rules-sample-d375a83266c3/) | 205 | daily | 2026-12-11T06:16:33.197761Z |
+| [Airside Transit Visa Rules](datasets/airside-transit-visa-rules-sample-d375a83266c3/) | 205 | daily | 2026-12-12T06:16:44.523886Z |
 | [Deliveroo, Uber Eats and Just Eat Menu Prices in London](datasets/london-delivery-app-venues-and-menus-d603c7022886/) | 6,952,887 | On demand | 2026-11-08T17:42:33.650984Z |
 | [European Sports Camps \| Topsportscamps](datasets/european-sports-camps-topsportscamps-sample-d629fc29f7f3/) | 196 | On demand | 2026-11-09T06:30:10.521922Z |
 | [Construction Bids: Open US Public Construction Bid Notices](datasets/us-open-public-construction-bids-d66a453c1d30/) | 719 | weekly | 2026-12-08T09:21:05.142727Z |
@@ -160,8 +160,8 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [US Data Centers: Virginia, Texas, Arizona, Georgia and Ohio](datasets/us-data-centers-five-state-sample-dfb1295a7834/) | 125 | weekly | 2026-12-08T08:43:39.404818Z |
 | [Calven Competitor Watch](datasets/calven-competitor-watch-dfd2d8d7f7fc/) | 27 | On demand | 2026-10-14T14:39:43.933603Z |
 | [Building Permit Data: Eight US Cities](datasets/us-building-permits-e1c447fbcc9c/) | 47,665 | weekly | 2026-12-10T06:14:51.634134Z |
-| [Amazon\.eg and Noon Egypt price comparison dataset](datasets/amazon-egypt-vs-noon-egypt-daily-prices-e1cc059a7f38/) | 688 | daily | 2026-12-11T09:04:43.651903Z |
-| [DACH Coaching and Training Tenders](datasets/coachbot-dach-coaching-training-tenders-e2d5b332c8e8/) | 318 | daily | 2026-12-11T08:03:55.293672Z |
+| [Amazon\.eg and Noon Egypt price comparison dataset](datasets/amazon-egypt-vs-noon-egypt-daily-prices-e1cc059a7f38/) | 738 | daily | 2026-12-12T09:05:44.984687Z |
+| [DACH Coaching and Training Tenders](datasets/coachbot-dach-coaching-training-tenders-e2d5b332c8e8/) | 310 | daily | 2026-12-12T08:06:28.650495Z |
 | [Agent Framework Releases](datasets/agent-framework-releases-e3721e6bea8a/) | 30 | On demand | 2026-10-14T12:00:31.586928Z |
 | [Texas insurance receiverships and insolvencies: TDI and TPCIGA data](datasets/texas-insurance-company-receiverships-e519ee9a85b0/) | 702 | weekly | 2026-12-07T08:08:10.042831Z |
 | [Leather Backpack Prices: Gusti Leder and Amazon](datasets/leather-backpack-prices-gusti-leder-shop-vs-amazon-de-fr-it-e57e10e2e1b5/) | 56 | On demand | 2026-11-09T08:13:10.547866Z |

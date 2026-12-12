@@ -22,6 +22,7 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-12-09T09:01:07.565273+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,PlatinumMicro,393,,false,,24.5625,true,https://www.newegg.com/p/9SIA2W0K486925
 2026-12-10T09:03:19.183741+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,PlatinumMicro,393,,false,,24.5625,true,https://www.newegg.com/p/9SIA2W0K486925
 2026-12-11T09:01:16.372984+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,PlatinumMicro,393,,false,,24.5625,true,https://www.newegg.com/p/9SIA2W0K486925
+2026-12-12T09:01:11.749731+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,PlatinumMicro,393,,false,,24.5625,true,https://www.newegg.com/p/9SIA2W0K486925
 2026-12-08T09:01:54.768080+00:00,Newegg.com,US,USD,Seagate,ST16000NM002G,Exos,16,internal,refurbished,Server Part Deals,394,,false,,24.625,true,https://www.newegg.com/p/9SIA994JPD8482
 2026-12-07T09:03:00.042250+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-06T09:00:51.353607+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
@@ -30,6 +31,7 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-12-05T09:06:45.825335+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-01T09:01:20.272092+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,399,,false,,24.9375,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-11-30T09:01:18.500693+00:00,B&H Photo,US,USD,WD,WDBWLG0200HBK-NESN,Elements,20,external,,B&H Photo,499.99,879.99,false,,24.9995,true,https://www.bhphotovideo.com/c/product/1719161-REG/wd_wdbwlg0200hbk_nesn_elements_desktop_external_hard.html
+2026-12-12T09:01:11.749731+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,416,,false,,26,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-09T09:01:07.565273+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,425,,false,,26.5625,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-12-08T09:01:54.768080+00:00,Newegg.com,US,USD,Toshiba,MG08ACA16TE,MG,16,internal,refurbished,Server Part Deals,425,,false,,26.5625,true,https://www.newegg.com/p/9SIA994KDM3222
 2026-11-28T08:37:43.586660+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
@@ -47,5 +49,3 @@ capture_time,retailer,country,currency,brand,model,product_line,capacity_tb,driv
 2026-11-30T09:01:18.500693+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,,Newegg.com,547.49,,false,,27.3745,true,https://www.newegg.com/p/9UD22-185-011
 2026-12-02T09:00:27.414125+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,refurbished,Server Part Deals,565,599,false,,28.25,true,https://www.newegg.com/p/9SIA994J1H1054
 2026-11-28T09:01:34.414850+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,refurbished,Server Part Deals,565,599,,,28.25,true,https://www.newegg.com/p/9SIA994J1H1054
-2026-11-29T09:01:05.567700+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,refurbished,Server Part Deals,565,599,false,,28.25,true,https://www.newegg.com/p/9SIA994J1H1054
-2026-11-30T09:01:18.500693+00:00,Newegg.com,US,USD,Seagate,ST20000NM007D,Exos,20,internal,refurbished,Server Part Deals,565,599,false,,28.25,true,https://www.newegg.com/p/9SIA994J1H1054

@@ -8,7 +8,7 @@ eBay US sold listings for Pokémon cards, with displayed sold price, shipping, s
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-12-11T09:08:23.238767Z
+- Last published: 2026-12-12T09:07:20.762201Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-23,570 total rows · 50 sampled · Output revision 29
-Published: 2026-12-11T09:08:23.238767Z · Producing pipeline version: 3
+24,453 total rows · 50 sampled · Output revision 30
+Published: 2026-12-12T09:07:20.762201Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
@@ -58,18 +58,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-540 total rows · 50 sampled · Output revision 29
-Published: 2026-12-11T09:08:23.238767Z · Producing pipeline version: 3
+560 total rows · 50 sampled · Output revision 30
+Published: 2026-12-12T09:07:20.762201Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 
 | best\_offer\_count | captured\_at | card | coverage | currency | max\_sold\_price | median\_sold\_price | min\_sold\_price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | 2026\-12\-12T09:01:11\.229891\+00:00 | Charizard Base Set Unlimited 4/102 \| raw | sale limit reached | USD | 1300 | 334\.995 | 121\.99 |
 | 12 | 2026\-11\-23T09:00:30\.057543\+00:00 | Pikachu ex Surging Sparks SIR 238/191 \| PSA 10 | sale limit reached | USD | 900 | 699\.99 | 520 |
 | 11 | 2026\-12\-03T09:01:12\.826481\+00:00 | Gengar VMAX Fusion Strike Alt Art 271/264 \| raw | sale limit reached | USD | 1500 | 750 | 24 |
 | 10 | 2026\-11\-18T14:35:00\.474031\+00:00 | Pikachu VMAX Vivid Voltage Rainbow 188/185 \| raw | available results exhausted | USD | 265 | 139\.35 | 20 |
 | 14 | 2026\-12\-03T09:01:12\.826481\+00:00 | Magikarp Paldea Evolved Illustration Rare 203/193 \| raw | sale limit reached | USD | 575 | 187\.5 | 38\.32 |
-| 9 | 2026\-11\-22T09:00:16\.283481\+00:00 | Lugia V Silver Tempest Alt Art 186/195 \| raw | sale limit reached | USD | 667\.28 | 409\.15 | 200 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

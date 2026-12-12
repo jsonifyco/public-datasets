@@ -330,6 +330,28 @@
     "sold_price": 250.51
   },
   {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-12T09:01:11.229891+00:00",
+    "card": "Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/kVkAAeSw7JJq9jbO/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/kVkAAeSw7JJq9jbO/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/920231980374",
+    "listing_format": "best offer accepted",
+    "listing_title": "Rayquaza VMAX Secret Rare Alternate Art Holo PSA 10 218/203 Evolving Skies",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-12T09:01:11.229891+00:00|Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10|920231980374",
+    "search_query": "Rayquaza VMAX 218/203 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 14.52,
+    "shipping_text": "$14.52",
+    "sold_date": "2026-12-08",
+    "sold_price": 1750
+  },
+  {
     "best_offer_accepted": null,
     "captured_at": "2026-12-06T09:00:53.355513+00:00",
     "card": "Charizard ex 151 SIR 199/165 | raw",
@@ -614,6 +636,28 @@
     "shipping_text": "$5.47",
     "sold_date": "2026-12-04",
     "sold_price": 699
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-12T09:01:11.229891+00:00",
+    "card": "Charizard ex 151 SIR 199/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/SewAAeSwy2xrGalO/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/SewAAeSwy2xrGalO/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/407422670345",
+    "listing_format": "buy it now",
+    "listing_title": "The Pokémon Company Charizard ex 199/165 Pokemon 151 SIR Holo EN 2023 330HP",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-12T09:01:11.229891+00:00|Charizard ex 151 SIR 199/165 | raw|407422670345",
+    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.65,
+    "shipping_text": "$6.65",
+    "sold_date": "2026-12-10",
+    "sold_price": 290
   },
   {
     "best_offer_accepted": true,
@@ -1054,49 +1098,5 @@
     "shipping_text": "$11.63",
     "sold_date": "2026-11-28",
     "sold_price": 220
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-05T09:11:15.621707+00:00",
-    "card": "Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/oAgAAeSwGkdq5RLu/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/oAgAAeSwGkdq5RLu/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/287692896278",
-    "listing_format": "auction",
-    "listing_title": "Pokemon Espeon Vmax Fusion Strike 270/264 Secret Rare Full Alt Art PSA 10",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-12-05T09:11:15.621707+00:00|Espeon VMAX Fusion Strike Alt Art 270/264 | PSA 10|287692896278",
-    "search_query": "Espeon VMAX 270/264 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 12.99,
-    "shipping_text": "$12.99",
-    "sold_date": "2026-11-08",
-    "sold_price": 595
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-03T09:01:12.826481+00:00",
-    "card": "Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/K5oAAeSww0JrDMqu/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/K5oAAeSww0JrDMqu/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/920199684982",
-    "listing_format": "buy it now",
-    "listing_title": "Pokemon Pikachu VMAX 188/185 Vivid Voltage Secret Rare Full Art Holo TCG English",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-03T09:01:12.826481+00:00|Pikachu VMAX Vivid Voltage Rainbow 188/185 | raw|920199684982",
-    "search_query": "Pikachu VMAX 188/185 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 5.73,
-    "shipping_text": "$5.73",
-    "sold_date": "2026-11-29",
-    "sold_price": 129.99
   }
 ]

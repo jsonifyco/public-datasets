@@ -1,38 +1,24 @@
 checked_at,published_at,release_age_days,release_id,release_name,release_notes,release_url,repository,repository_url,source_url,tool,use_case,version
-2026-12-11T08:00:31.582775+00:00,2026-12-10T05:56:55Z,1,450176584,Release v2.8.0 🌈,"## ⚠️ Important Upgrade Notes
+2026-12-12T08:00:59.678281+00:00,2026-12-11T15:11:56Z,0,476351740,Release v2.8.1 🌈,"## ⚠️ Important Upgrade Notes
 
 <aside>
 ⚠️
 
-**Breaking change: apps that query Appsmith's platform MongoDB will stop working after this upgrade.**
+**Breaking change: apps that query Appsmith's platform MongoDB will stop working after this upgrade.** MongoDB datasources now block connections to Appsmith's platform MongoDB hosts and addresses, regardless of database or port. ([#42742](https://github.com/appsmithorg/appsmith/pull/42742))
 
-MongoDB datasources now block connections to the hosts and addresses used by Appsmith's own MongoDB on every installation type, regardless of the database name or port. Existing apps that use these connections will no longer be able to run those queries. ([#42742](https://github.com/appsmithorg/appsmith/pull/42742))
-
-**To restore access, only if you understand and accept the security risks:**
-
-1. Set `APPSMITH_DISABLE_MONGODB_SSRF_FILTER=true` in your Appsmith instance's environment configuration.
-2. Restart Appsmith to apply the setting, then test the affected datasource and queries.
-
-**Security risk:** this setting disables the MongoDB server-side request forgery (SSRF) filter for the instance. MongoDB datasources can then reach **any address the Appsmith server can reach**, including internal services. Enable it only if you accept this broader access.
+To restore access, set `APPSMITH_DISABLE_MONGODB_SSRF_FILTER=true` and restart Appsmith. This disables the SSRF filter and lets MongoDB datasources reach any address the server can, including internal services. Use it only if you accept that security risk. For details, see [Monitor App Usage](https://docs.appsmith.com/build-apps/how-to-guides/usage-app).
 
 </aside>
 
-## 🔐 Security
+- **For EE users, bundled Keycloak upgrade:** Appsmith EE v2.8.1 upgrades the bundled Keycloak to 26.8.2, which no longer includes the brotli4j library, so image scans no longer report CVE-2026-111497. **Back up Keycloak's database before you upgrade.** A rollback to an earlier version needs that backup restored first. Without it, SAML sign-in through Keycloak fails.",https://github.com/appsmithorg/appsmith/releases/tag/v2.8.1,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.8.1
+2026-12-12T08:00:59.614328+00:00,2026-12-10T08:42:07Z,1,476379188,n8n@3.5.6,"## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)
 
-- **REST API and GraphQL credentials:** a datasource with authentication, headers, query parameters or the signature setting now needs a fixed scheme, host and port in its URL, and an action whose path or pagination URL leaves them fails. Set the final URL, such as the https one, in the datasource, because a redirect to another origin is followed without the datasource's authentication, headers and signature. ([#42743](https://github.com/appsmithorg/appsmith/pull/42743))
-- **MongoDB query values:** with smart BSON substitution on and strict values off, a bound string now stays one string value, unless the whole value is one literal such as `ObjectId(""…"")`. ([#42625](https://github.com/appsmithorg/appsmith/pull/42625))
-- **Dependencies:** dependency updates fix 35 known vulnerabilities. ([#42690](https://github.com/appsmithorg/appsmith/pull/42690), [#42730](https://github.com/appsmithorg/appsmith/pull/42730), [#42735](https://github.com/appsmithorg/appsmith/pull/42735))
+<!-- This is an auto-generated description by cubic. -->
+<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46984?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46984&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
+<!-- End of auto-generated description by cubic. -->
 
-## 🛠️ Reliability
-
-- **MCP server:** when MCP can't reach Redis or MongoDB at startup, it now retries without restarting, and its log names the failing connection. When MCP Server isn't set up, MCP stays idle: it opens no Redis or MongoDB connection and keeps the container healthy. ([#42723](https://github.com/appsmithorg/appsmith/pull/42723), [#42724](https://github.com/appsmithorg/appsmith/pull/42724))
-- **Google Sheets:** queries on a sheet whose name contains `&` now work. ([#42387](https://github.com/appsmithorg/appsmith/pull/42387))
-
-## 🔧 Git, Deployment & Configuration
-
-- **Helm with the MongoDB operator:** with the bundled operator, the Mongo init container now takes its image from the same values as the MongoDB pod, unless you set `initContainer.mongodb.image`. For a private registry, set only `mongodbOperator.community.mongodb.repo`. ([#42722](https://github.com/appsmithorg/appsmith/pull/42722))
-- **Helm local storage:** with `persistence.localStorage` enabled, set `persistence.localCluster` to a non-empty list of node hostnames. The chart's schema validation now accepts that list. ([#42745](https://github.com/appsmithorg/appsmith/pull/42745))",https://github.com/appsmithorg/appsmith/releases/tag/v2.8.0,appsmithorg/appsmith,https://github.com/appsmithorg/appsmith,https://api.github.com/repos/appsmithorg/appsmith/releases/latest,Appsmith,"Internal tools, admin panels and database frontends",v2.8.0
-2026-12-11T08:00:31.466541+00:00,2026-12-09T13:22:17Z,1,475224498,v4.5.0,"## What's Changed
+",https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.5.6
+2026-12-12T08:00:59.575315+00:00,2026-12-09T13:22:17Z,2,475224498,v4.5.0,"## What's Changed
 * Merge Cloud changes back to master by @budibase-release-bot[bot] in https://github.com/Budibase/budibase/pull/20156
 * [#19957] Support restricted table views as agent tools by @melohagan in https://github.com/Budibase/budibase/pull/20104
 * Reload grid after bulk deleting every loaded row by @Dylanbbs in https://github.com/Budibase/budibase/pull/20148
@@ -91,10 +77,3 @@ MongoDB datasources now block connections to the hosts and addresses used by App
 * @gavinhenderson made their first contribution in https://github.com/Budibase/budibase/pull/20189
 
 **Full Changelog**: https://github.com/Budibase/budibase/compare/v4.2.0...v4.5.0",https://github.com/Budibase/budibase/releases/tag/v4.5.0,Budibase/budibase,https://github.com/Budibase/budibase,https://api.github.com/repos/Budibase/budibase/releases/latest,Budibase,Low-code business apps and operational workflows,v4.5.0
-2026-12-11T08:00:31.516624+00:00,2026-12-10T08:42:07Z,0,476379188,n8n@3.5.6,"## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)
-
-<!-- This is an auto-generated description by cubic. -->
-<a href=""https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""><img alt=""View guided diff"" src=""https://www.cubic.dev/buttons/review-in-cubic-light.svg""></picture></a> <a href=""https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46984?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46984&source=description"" target=""_blank"" rel=""noopener noreferrer"" data-no-image-dialog=""true""><picture><source media=""(prefers-color-scheme: dark)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg""><source media=""(prefers-color-scheme: light)"" srcset=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""><img alt=""Turn on auto-fix"" src=""https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg""></picture></a>
-<!-- End of auto-generated description by cubic. -->
-
-",https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6,n8n-io/n8n,https://github.com/n8n-io/n8n,https://api.github.com/repos/n8n-io/n8n/releases/latest,n8n,Workflow automation and integrations,n8n@3.5.6

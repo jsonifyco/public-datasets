@@ -40,6 +40,16 @@
     "song_title": "E85"
   },
   {
+    "apple_music_song_id": "6842594067",
+    "apple_music_song_url": "https://music.apple.com/us/song/party-with-the-boys/6842594067",
+    "artist": "Don Toliver",
+    "chart": "USA",
+    "chart_date": "2026-12-12",
+    "position": 20,
+    "snapshot_key": "USA:2026-12-12:20",
+    "song_title": "Party With The Boys"
+  },
+  {
     "apple_music_song_id": "1485796558",
     "apple_music_song_url": "https://music.apple.com/us/song/like-its-christmas/1485796558",
     "artist": "Jonas Brothers",
@@ -218,6 +228,16 @@
     "position": 68,
     "snapshot_key": "USA:2026-11-21:68",
     "song_title": "I Had Some Help (feat. Morgan Wallen)"
+  },
+  {
+    "apple_music_song_id": "6818209989",
+    "apple_music_song_url": "https://music.apple.com/us/song/solar-eclipse/6818209989",
+    "artist": "Drake , Don Toliver",
+    "chart": "Global",
+    "chart_date": "2026-12-12",
+    "position": 73,
+    "snapshot_key": "Global:2026-12-12:73",
+    "song_title": "Solar Eclipse"
   },
   {
     "apple_music_song_id": "1742830149",
@@ -430,6 +450,16 @@
     "song_title": "Man I Need"
   },
   {
+    "apple_music_song_id": "1440098017",
+    "apple_music_song_url": "https://music.apple.com/us/song/snowman/1440098017",
+    "artist": "Sia",
+    "chart": "USA",
+    "chart_date": "2026-12-12",
+    "position": 83,
+    "snapshot_key": "USA:2026-12-12:83",
+    "song_title": "Snowman"
+  },
+  {
     "apple_music_song_id": "1802104400",
     "apple_music_song_url": "https://music.apple.com/us/song/dont-we/1802104400",
     "artist": "Morgan Wallen",
@@ -468,35 +498,5 @@
     "position": 32,
     "snapshot_key": "USA:2026-11-25:32",
     "song_title": "Sum 2 Prove"
-  },
-  {
-    "apple_music_song_id": "6792884088",
-    "apple_music_song_url": "https://music.apple.com/us/song/nicole-kidman/6792884088",
-    "artist": "ADÉLA",
-    "chart": "USA",
-    "chart_date": "2026-11-26",
-    "position": 21,
-    "snapshot_key": "USA:2026-11-26:21",
-    "song_title": "Nicole Kidman"
-  },
-  {
-    "apple_music_song_id": "1648587330",
-    "apple_music_song_url": "https://music.apple.com/us/song/in-a-minute/1648587330",
-    "artist": "Lil Baby",
-    "chart": "USA",
-    "chart_date": "2026-11-23",
-    "position": 11,
-    "snapshot_key": "USA:2026-11-23:11",
-    "song_title": "In A Minute"
-  },
-  {
-    "apple_music_song_id": "1526194192",
-    "apple_music_song_url": "https://music.apple.com/us/song/mr-brightside/1526194192",
-    "artist": "The Killers",
-    "chart": "USA",
-    "chart_date": "2026-11-20",
-    "position": 74,
-    "snapshot_key": "USA:2026-11-20:74",
-    "song_title": "Mr. Brightside"
   }
 ]

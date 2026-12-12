@@ -8,7 +8,7 @@ Apple Music Top 100 USA and Global chart dataset with chart position, song, arti
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-11T10:00:46.060480Z
+- Last published: 2026-12-12T10:01:12.834113Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Apple Music Daily Top 100 / daily\_charts
 
-5,000 total rows · 50 sampled · Output revision 26
-Published: 2026-12-11T10:00:46.060480Z · Producing pipeline version: 1
+5,200 total rows · 50 sampled · Output revision 27
+Published: 2026-12-12T10:01:12.834113Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.csv) · [JSON sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.json) · [Schema](outputs/a7335034808b/daily-charts-f8952c615818/schema.json)
 
@@ -29,7 +29,7 @@ Published: 2026-12-11T10:00:46.060480Z · Producing pipeline version: 1
 | USA | 2026\-11\-17 | 75 | Passionfruit | Drake | 1440891494 | [https://music\.apple\.com/us/song/passionfruit/1440891494](<https://music.apple.com/us/song/passionfruit/1440891494>) | USA:2026\-11\-17:75 |
 | Global | 2026\-12\-09 | 100 | Shiwaawase | VAUNDY | 1714599822 | [https://music\.apple\.com/us/song/shiwaawase/1714599822](<https://music.apple.com/us/song/shiwaawase/1714599822>) | Global:2026\-12\-09:100 |
 | Global | 2026\-11\-26 | 74 | E85 | Don Toliver | 1871258330 | [https://music\.apple\.com/us/song/e85/1871258330](<https://music.apple.com/us/song/e85/1871258330>) | Global:2026\-11\-26:74 |
-| Global | 2026\-12\-02 | 32 | Like It's Christmas | Jonas Brothers | 1485796558 | [https://music\.apple\.com/us/song/like\-its\-christmas/1485796558](<https://music.apple.com/us/song/like-its-christmas/1485796558>) | Global:2026\-12\-02:32 |
+| USA | 2026\-12\-12 | 20 | Party With The Boys | Don Toliver | 6842594067 | [https://music\.apple\.com/us/song/party\-with\-the\-boys/6842594067](<https://music.apple.com/us/song/party-with-the-boys/6842594067>) | USA:2026\-12\-12:20 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

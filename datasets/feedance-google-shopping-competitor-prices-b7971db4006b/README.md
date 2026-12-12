@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Google Shopping competitor prices: a published dataset of offers, catalog tracking, coverage checks, and tracking observations\. Offer fields include product, seller, price, availability, and collection\-time details\.
+A published dataset of Google Shopping offers, catalog tracking, coverage checks, and tracking observations\. Offer fields include product, seller, price, availability, and collection\-time details\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/feedance-google-shopping-competitor-prices-b7971db4006b?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 13
-- Last published: 2026-12-11T06:17:17.443779Z
+- Last published: 2026-12-12T06:11:48.959177Z
 
 ## The brief
 
-> I need this data: Google Shopping competitor prices: a published dataset of offers, catalog tracking, coverage checks, and tracking observations\. Offer fields include product, seller, price, availability, and collection\-time details\.
+> I need this data: A published dataset of Google Shopping offers, catalog tracking, coverage checks, and tracking observations\. Offer fields include product, seller, price, availability, and collection\-time details\.
 
 Summary from the public dataset description.
 
 ## Feedance daily catalog tracking / offers
 
-2,751 total rows · 50 sampled · Output revision 7
-Published: 2026-12-11T06:17:17.352756Z · Producing pipeline version: 13
+3,132 total rows · 50 sampled · Output revision 8
+Published: 2026-12-12T06:11:48.884968Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/offers-92ab364e8f43/sample.csv) · [JSON sample](outputs/00238b136811/offers-92ab364e8f43/sample.json) · [Schema](outputs/00238b136811/offers-92ab364e8f43/schema.json)
 
 | availability | condition | country | currency | is\_marketplace\_seller | list\_price | match\_confidence | match\_method |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | in stock | None | DE | EUR | None | None | 0\.96 | gtin |
+| in stock | None | DE | EUR | None | 105\.23 | 0\.96 | gtin |
 | None | None | DE | None | None | None | 0 | None |
-| None | None | DE | None | None | None | 0 | None |
-| in stock | None | TR | TRY | None | None | 0\.96 | mpn |
-| None | None | TR | None | None | None | 0 | None |
+| None | None | GB | None | None | None | 0 | None |
+| in stock | None | DE | EUR | None | None | 0\.96 | gtin |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -60,8 +60,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance daily catalog tracking / checks
 
-1,050 total rows · 50 sampled · Output revision 7
-Published: 2026-12-11T06:17:17.352756Z · Producing pipeline version: 13
+1,200 total rows · 50 sampled · Output revision 8
+Published: 2026-12-12T06:11:48.884968Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/checks-961f787b0cd3/sample.csv) · [JSON sample](outputs/00238b136811/checks-961f787b0cd3/sample.json) · [Schema](outputs/00238b136811/checks-961f787b0cd3/schema.json)
 
@@ -71,7 +71,7 @@ Published: 2026-12-11T06:17:17.352756Z · Producing pipeline version: 13
 | \[\] | 3562585842906811430 | 0 | False | TR | True | 0 | None |
 | \[\] | 2222429311612471561 | 0 | False | GB | False | 0 | None |
 | \[\] | None | 0 | True | GB | False | 0 | None |
-| \[\] | None | 0 | True | DE | False | 0 | None |
+| \[\] | None | 0 | True | TR | False | 0 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -98,8 +98,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance daily catalog tracking / compute
 
-7 total rows · 7 sampled · Output revision 7
-Published: 2026-12-11T06:17:17.352756Z · Producing pipeline version: 13
+8 total rows · 8 sampled · Output revision 8
+Published: 2026-12-12T06:11:48.884968Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/compute-b04a12f6483e/sample.csv) · [JSON sample](outputs/00238b136811/compute-b04a12f6483e/sample.json) · [Schema](outputs/00238b136811/compute-b04a12f6483e/schema.json)
 
@@ -107,9 +107,9 @@ Published: 2026-12-11T06:17:17.352756Z · Producing pipeline version: 13
 | --- | --- | --- | --- | --- |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 11\.283717849999999 | 514\.6592026241124 | 207612 | 2026\-12\-10T06:09:10\.391132\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 15\.185566938 | 987\.3670635558665 | 186788 | 2026\-12\-11T06:16:59\.886389\+00:00 |
+| full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 13\.024685119 | 627\.9344724155962 | 205776 | 2026\-12\-12T06:11:28\.708255\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 20\.320948295 | 694\.9410379864275 | 313708 | 2026\-11\-12T06:12:42\.565152\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 26\.861913948 | 1438\.3384930156171 | 160704 | 2026\-11\-11T21:58:27\.096205\+00:00 |
-| full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 14\.586817009 | 767\.0559947937727 | 197156 | 2026\-12\-08T06:13:19\.659255\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -125,8 +125,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance • Google Shopping competitor prices / tracking\_observations
 
-1,050 total rows · 50 sampled · Output revision 7
-Published: 2026-12-11T06:17:17.443779Z · Producing pipeline version: 13
+1,200 total rows · 50 sampled · Output revision 8
+Published: 2026-12-12T06:11:48.959177Z · Producing pipeline version: 13
 
 [CSV sample](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/sample.csv) · [JSON sample](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/sample.json) · [Schema](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/schema.json)
 

@@ -8,7 +8,7 @@ K\-beauty product price observations from public product pages on Olive Young Gl
 
 - Refresh: daily
 - Active pipeline version: 5
-- Last published: 2026-12-11T09:05:50.312705Z
+- Last published: 2026-12-12T09:08:11.881807Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## K\-beauty Daily Price History / prices
 
-675 total rows · 50 sampled · Output revision 24
-Published: 2026-12-11T09:05:50.312705Z · Producing pipeline version: 5
+714 total rows · 50 sampled · Output revision 25
+Published: 2026-12-12T09:08:11.881807Z · Producing pipeline version: 5
 
 [CSV sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.json) · [Schema](outputs/36aefab1c219/prices-fe81f9390ffe/schema.json)
 
@@ -29,7 +29,7 @@ Published: 2026-12-11T09:05:50.312705Z · Producing pipeline version: 5
 | 14 | COSRX | 2026\-11\-22 | 2026\-11\-22T09:02:28\+00:00 | USD | 18\.8 | True | 22 |
 | None | Torriden | 2026\-12\-02 | 2026\-12\-02T09:07:44\+00:00 | USD | 21\.6 | True | 27 |
 | None | COSRX | 2026\-12\-07 | 2026\-12\-07T09:04:04\+00:00 | USD | 22 | True | None |
-| None | Torriden | 2026\-12\-06 | 2026\-12\-06T09:04:41\+00:00 | USD | 20\.38 | None | 24 |
+| 20 | Anua | 2026\-12\-12 | 2026\-12\-12T09:04:29\+00:00 | USD | 22\.99 | None | 28\.88 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

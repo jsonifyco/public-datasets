@@ -7,8 +7,8 @@ Public coaching, leadership development, training and e\-learning tender notices
 [Get the full dataset for free](https://www.jsonify.com/datasets/coachbot-dach-coaching-training-tenders-e2d5b332c8e8?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 7
-- Last published: 2026-12-11T08:03:55.293672Z
+- Active pipeline version: 8
+- Last published: 2026-12-12T08:06:28.650495Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Coachbot \| DACH Coaching &amp; Training Tenders / Tenders
 
-318 total rows · 50 sampled · Output revision 11
-Published: 2026-12-11T08:03:55.293672Z · Producing pipeline version: 7
+310 total rows · 50 sampled · Output revision 12
+Published: 2026-12-12T08:06:28.650495Z · Producing pipeline version: 8
 
 [CSV sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.csv) · [JSON sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.json) · [Schema](outputs/adb23efa953e/tenders-7e626c78fe5c/schema.json)
 
 | buyer | category | country | cpv\_codes | currency | deadline\_date | estimated\_value | notice\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bundesagentur für Arbeit Regionales Einkaufszentrum Bayern \(mit Zuständigkeit für Bayern und Sachsen\) | coaching | DE | \["80000000"\] | None | 2026\-12\-14 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=70d6b443\-3c67\-4dd2\-afad\-9c1c356738a8&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=70d6b443-3c67-4dd2-afad-9c1c356738a8&amp;noticeVersion=1>) |
-| Stadt Halle \(Saale\), FB Recht, Team Submission | training &amp; L&amp;D | DE | \["80320000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1>) |
-| BAPersBw I 1\.5\.2\.3 Team Beschaffung BFD/ZAW | e\-learning | DE | \["80000000"\] | None | 2026\-11\-11 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=94bfad44\-a316\-45f2\-a9fb\-d99fb475789d&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=94bfad44-a316-45f2-a9fb-d99fb475789d&amp;noticeVersion=1>) |
-| Deutsche Gesellschaft für Internationale Zusammenarbeit \(GIZ\) GmbH | training &amp; L&amp;D | DE | \["79411000", "79411100"\] | None | 2026\-11\-24 | None | [https://ted\.europa\.eu/de/notice/\-/detail/740139\-2026](<https://ted.europa.eu/de/notice/-/detail/740139-2026>) |
-| Eigenbetrieb für Arbeit \- Jobcenter Saalekreis | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26033294&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033294&amp;noticeVersion=1>) |
+| Deutsche Gesellschaft für Internationale Zusammenarbeit \(GIZ\) GmbH | training &amp; L&amp;D | DE | \["79411100"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25844016&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25844016&amp;noticeVersion=1>) |
+| BAPersBw I 1\.5\.2\.3 Team Beschaffung BFD/IM | e\-learning | DE | \["80000000"\] | None | 2026\-12\-17 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=19543d36\-ffa1\-4f3d\-840b\-78fb0f5d6a04&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=19543d36-ffa1-4f3d-840b-78fb0f5d6a04&amp;noticeVersion=1>) |
+| Bundesanstalt für Materialforschung und \-prüfung \(BAM\) | training &amp; L&amp;D | DE | \["80580000"\] | None | 2026\-10\-20 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=31bd7770\-f924\-42d7\-ba5f\-fbea7aa9b08e&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=31bd7770-f924-42d7-ba5f-fbea7aa9b08e&amp;noticeVersion=1>) |
+| Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr | training &amp; L&amp;D | DE | \["80000000", "80500000"\] | None | 2026\-12\-01 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=8af2a0d1\-cfb5\-404a\-9e03\-1f8cb7f2dd92&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=8af2a0d1-cfb5-404a-9e03-1f8cb7f2dd92&amp;noticeVersion=1>) |
+| DRV Bund Einkaufsmanagement | training &amp; L&amp;D | DE | \["80400000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25871858&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25871858&amp;noticeVersion=1>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -96,12 +96,19 @@ flowchart LR
 - 2026-12-08T20:21:16.366037Z: v5: Exclude whole\-procurement cancellations and venue\-only bookings, and preserve the linked notice’s date and source\-backed description\.
 - 2026-12-08T21:33:19.719349Z: v6: Exclude document\-management and administrative software purchases with bundled user instruction while preserving separately advertised training\.
 - 2026-12-08T22:50:07.415724Z: v7: Exclude combined IT development and rollout contracts when the instruction is bundled into implementation\. Retain independently tendered training and e\-learning\.
+- 2026-12-12T07:48:26.576024Z: v8: The update expands verified vocational training codes before checking translations and uses the notice text to clarify ambiguous titles\. Successfully verified English titles are reused on refresh\.
 
 ## Recorded repairs
 
 - 2026-12-08T19:01:56.411512Z: no change
 - 2026-12-08T19:02:05.689498Z: repaired
 - 2026-12-08T19:30:24.245309Z: repaired
+- 2026-12-12T07:43:35.603265Z: no change
+- 2026-12-12T07:43:54.236493Z: repaired
+- 2026-12-12T07:44:45.066714Z: no change
+- 2026-12-12T07:47:20.193602Z: no change
+- 2026-12-12T07:48:33.140607Z: repaired
+- 2026-12-12T08:07:24.401362Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/coachbot-dach-coaching-training-tenders-e2d5b332c8e8?action=get) — CSV or JSON · Email required
 

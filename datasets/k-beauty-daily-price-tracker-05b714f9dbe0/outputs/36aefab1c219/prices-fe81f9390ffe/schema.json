@@ -1,42 +1,22 @@
 [
   {
-    "name": "advertised_discount_pct",
-    "type": "double precision"
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
+    "type": "text"
   },
   {
     "name": "brand",
     "type": "text"
   },
   {
-    "name": "capture_date",
-    "type": "text"
-  },
-  {
-    "name": "capture_time",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "current_price",
-    "type": "double precision"
-  },
-  {
-    "name": "in_stock",
-    "type": "boolean"
-  },
-  {
-    "name": "list_price",
-    "type": "double precision"
-  },
-  {
-    "name": "observation_key",
-    "type": "text"
-  },
-  {
     "name": "product",
+    "type": "text"
+  },
+  {
+    "name": "size",
     "type": "text"
   },
   {
@@ -48,11 +28,31 @@
     "type": "text"
   },
   {
-    "name": "retailer",
+    "name": "currency",
     "type": "text"
   },
   {
-    "name": "size",
+    "name": "observation_key",
+    "type": "text"
+  },
+  {
+    "name": "list_price",
+    "type": "double precision"
+  },
+  {
+    "name": "advertised_discount_pct",
+    "type": "double precision"
+  },
+  {
+    "name": "current_price",
+    "type": "double precision"
+  },
+  {
+    "name": "in_stock",
+    "type": "boolean"
+  },
+  {
+    "name": "capture_time",
     "type": "text"
   }
 ]

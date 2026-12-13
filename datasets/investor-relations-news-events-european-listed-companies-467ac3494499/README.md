@@ -7,8 +7,8 @@ Investor relations news, financial events, and company coverage for the STOXX Eu
 [Get the full dataset for free](https://www.jsonify.com/datasets/investor-relations-news-events-european-listed-companies-467ac3494499?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 31
-- Last published: 2026-12-11T19:06:23.332282Z
+- Active pipeline version: 32
+- Last published: 2026-12-13T15:04:43.541631Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## European investor relations news and events / News
 
-5,954 total rows · 50 sampled · Output revision 27
-Published: 2026-12-11T19:06:23.314285Z · Producing pipeline version: 31
+5,954 total rows · 50 sampled · Output revision 28
+Published: 2026-12-13T15:04:43.505854Z · Producing pipeline version: 32
 
 [CSV sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.json) · [Schema](outputs/5fe0935f4fe3/news-69752f2313b2/schema.json)
 
@@ -73,8 +73,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## European investor relations news and events / Events
 
-3,395 total rows · 50 sampled · Output revision 27
-Published: 2026-12-11T19:06:23.314285Z · Producing pipeline version: 31
+3,425 total rows · 50 sampled · Output revision 28
+Published: 2026-12-13T15:04:43.505854Z · Producing pipeline version: 32
 
 [CSV sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.json) · [Schema](outputs/5fe0935f4fe3/events-8d14f6e72de8/schema.json)
 
@@ -112,8 +112,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## European investor relations coverage / Coverage
 
-600 total rows · 50 sampled · Output revision 26
-Published: 2026-12-11T19:06:23.332282Z · Producing pipeline version: 31
+600 total rows · 50 sampled · Output revision 27
+Published: 2026-12-13T15:04:43.541631Z · Producing pipeline version: 32
 
 [CSV sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.json) · [Schema](outputs/6bd88740f6ce/coverage-523487a5de21/schema.json)
 
@@ -156,8 +156,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## STOXX Europe 600 constituent directory / main
 
-600 total rows · 50 sampled · Output revision 27
-Published: 2026-12-11T19:06:23.319856Z · Producing pipeline version: 31
+600 total rows · 50 sampled · Output revision 28
+Published: 2026-12-13T15:04:43.517065Z · Producing pipeline version: 32
 
 [CSV sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.json) · [Schema](outputs/d11f632f0c73/main-0d6e4079e367/schema.json)
 
@@ -255,6 +255,7 @@ flowchart LR
   n0 --> n6
   n3 --> n6
   n5 --> n7
+  n2 --> n9
   n0 --> n12
   n1 --> n12
   n2 --> n12
@@ -321,6 +322,7 @@ flowchart LR
 - 2026-12-11T18:01:48.059348Z: v29: The repair recovers an issuer\-linked Bridgepoint meeting notice and Burberry’s public results summary\. It continues to look for wider official archives when the primary listing is unavailable\.
 - 2026-12-11T18:34:08.344345Z: v30: Recover Porsche and Vonovia releases through their public EQS feeds\. Correct confirmed listing dates and combine verified duplicate copies\.
 - 2026-12-11T19:03:10.215936Z: v31: Follow official Nordnet and Mowi news archive pages through the date cutoff\. Allow a targeted news refresh to retain the saved Events table\.
+- 2026-12-13T14:58:15.952636Z: v32: Collect dated events from three issuer calendars and their linked archives\. Mark Nordnet’s historical coverage incomplete while retaining its verified announcements\.
 
 ## Recorded repairs
 

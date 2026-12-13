@@ -23,13 +23,13 @@ Published: 2026-12-07T08:08:10.042831Z · Producing pipeline version: 3
 
 [CSV sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.csv) · [JSON sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.json) · [Schema](outputs/d03bd13018e8/receiverships-dec6f28e2698/schema.json)
 
-| company\_name | date\_closed | date\_placed | date\_placed\_source\_url | directory\_date | domicile\_state | line\_of\_business | liquidation\_date |
+| company\_name | date\_closed | date\_placed | line\_of\_business | raw\_status | receivership\_type | source | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| National Benefit Life Ins\. Co\. | 1995\-05\-08 | 1990\-08\-23 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) | None | TX | LAH | None |
-| American Agency Lloyds | 1957\-11\-25 | 1940\-01\-05 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) | None | TX | P&amp;C | None |
-| Mutual Protective Association, et al | 1976\-03\-16 | 1966\-05\-17 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) | None | TX | None | None |
-| Legal Protective Life Ins\. Co\. | 1994\-07\-26 | 1990\-10\-17 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | TX | LAH | None |
-| Lloyds of America Ins\. Co\. | 1992\-01\-24 | 1982\-09\-27 | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) | None | TX | P&amp;C | None |
+| National Benefit Life Ins\. Co\. | 1995\-05\-08 | 1990\-08\-23 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) |
+| American Agency Lloyds | 1957\-11\-25 | 1940\-01\-05 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) |
+| Mutual Protective Association, et al | 1976\-03\-16 | 1966\-05\-17 | None | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) |
+| Legal Protective Life Ins\. Co\. | 1994\-07\-26 | 1990\-10\-17 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) |
+| Lloyds of America Ins\. Co\. | 1992\-01\-24 | 1982\-09\-27 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -40,18 +40,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | company\_name | text |
 | date\_closed | text |
 | date\_placed | text |
-| date\_placed\_source\_url | text |
-| directory\_date | text |
-| domicile\_state | text |
 | line\_of\_business | text |
-| liquidation\_date | text |
-| liquidation\_date\_source\_url | text |
-| matched\_tdi\_case\_key | text |
 | raw\_status | text |
 | receivership\_type | text |
 | source | text |
 | source\_url | text |
 | status | text |
+| date\_placed\_source\_url | text |
+| directory\_date | text |
+| domicile\_state | text |
+| liquidation\_date | text |
+| liquidation\_date\_source\_url | text |
+| matched\_tdi\_case\_key | text |
 | tdi\_case\_key | text |
 | tdi\_match\_status | text |
 

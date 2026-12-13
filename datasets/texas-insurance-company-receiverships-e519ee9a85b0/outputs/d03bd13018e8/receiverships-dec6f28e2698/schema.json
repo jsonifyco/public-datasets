@@ -12,31 +12,7 @@
     "type": "text"
   },
   {
-    "name": "date_placed_source_url",
-    "type": "text"
-  },
-  {
-    "name": "directory_date",
-    "type": "text"
-  },
-  {
-    "name": "domicile_state",
-    "type": "text"
-  },
-  {
     "name": "line_of_business",
-    "type": "text"
-  },
-  {
-    "name": "liquidation_date",
-    "type": "text"
-  },
-  {
-    "name": "liquidation_date_source_url",
-    "type": "text"
-  },
-  {
-    "name": "matched_tdi_case_key",
     "type": "text"
   },
   {
@@ -57,6 +33,30 @@
   },
   {
     "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "date_placed_source_url",
+    "type": "text"
+  },
+  {
+    "name": "directory_date",
+    "type": "text"
+  },
+  {
+    "name": "domicile_state",
+    "type": "text"
+  },
+  {
+    "name": "liquidation_date",
+    "type": "text"
+  },
+  {
+    "name": "liquidation_date_source_url",
+    "type": "text"
+  },
+  {
+    "name": "matched_tdi_case_key",
     "type": "text"
   },
   {

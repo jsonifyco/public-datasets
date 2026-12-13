@@ -48,15 +48,15 @@
     "type": "text"
   },
   {
+    "name": "website_match_note",
+    "type": "text"
+  },
+  {
     "name": "company_website",
     "type": "text"
   },
   {
     "name": "website_evidence_url",
-    "type": "text"
-  },
-  {
-    "name": "website_match_note",
     "type": "text"
   }
 ]

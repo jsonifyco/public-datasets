@@ -49,9 +49,9 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | logo\_url | text |
 | search\_url | text |
 | collected\_at | text |
+| website\_match\_note | text |
 | company\_website | text |
 | website\_evidence\_url | text |
-| website\_match\_note | text |
 
 ## How the pipeline works
 

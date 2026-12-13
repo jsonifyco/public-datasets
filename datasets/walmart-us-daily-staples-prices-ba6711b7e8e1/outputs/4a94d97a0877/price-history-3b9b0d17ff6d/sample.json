@@ -55,6 +55,33 @@
     "was_price": null
   },
   {
+    "brand": "Dawn",
+    "capture_date": "2026-12-13",
+    "capture_time": "2026-12-13T09:01:21.411060Z",
+    "currency": "USD",
+    "current_price": 4.94,
+    "deal_flag": "rollback; reduced price",
+    "fixed_zip": "95829",
+    "fulfillment_context": [
+      "Pickup, today at Sacramento Gerber Rd Supercenter"
+    ],
+    "in_stock": true,
+    "observation_id": "789957368:2026-12-13T09:01:21.411060+00:00",
+    "observed_zip": "95829",
+    "price_context": "Online price for Sacramento, CA 95829; Walmart store 3081",
+    "price_display": "Now $4.94",
+    "price_qualifier": null,
+    "product_name": "Dawn Ultra Dish Soap Liquid, Dishwashing Liquid, Grease Removal, Original, 38oz",
+    "sales_unit": "EACH",
+    "seller": "Walmart.com",
+    "size": "Pack Size: Single; 38oz",
+    "sold_by_walmart": true,
+    "unit_price": "13.0 ¢/fl oz",
+    "url": "https://www.walmart.com/ip/Dawn-Ultra-Dish-Soap-Liquid-Dishwashing-Liquid-Grease-Removal-Original-38oz/789957368?wl13=3081&selectedSellerId=0",
+    "walmart_item_id": "789957368",
+    "was_price": 5.94
+  },
+  {
     "brand": "Great Value",
     "capture_date": "2026-11-30",
     "capture_time": "2026-11-30T09:09:54.076046Z",
@@ -1317,6 +1344,34 @@
     "was_price": null
   },
   {
+    "brand": "Great Value",
+    "capture_date": "2026-12-13",
+    "capture_time": "2026-12-13T09:02:41.083823Z",
+    "currency": "USD",
+    "current_price": 1.22,
+    "deal_flag": "none shown",
+    "fixed_zip": "95829",
+    "fulfillment_context": [
+      "Pickup, today at Sacramento Supercenter",
+      "Delivery from store, today to Sacramento, 95829"
+    ],
+    "in_stock": true,
+    "observation_id": "735585383:2026-12-13T09:02:41.083823+00:00",
+    "observed_zip": "95829",
+    "price_context": "Online price for Sacramento, CA 95829; Walmart store 3081",
+    "price_display": "$1.22",
+    "price_qualifier": null,
+    "product_name": "Great Value Frozen Broccoli Florets Steamable Bag, 12 oz",
+    "sales_unit": "EACH",
+    "seller": "Walmart.com",
+    "size": "12 oz",
+    "sold_by_walmart": true,
+    "unit_price": "10.2 ¢/oz",
+    "url": "https://www.walmart.com/ip/Great-Value-Frozen-Broccoli-Florets-12-oz-Steamable-Bag/735585383?wl13=3081&selectedSellerId=0",
+    "walmart_item_id": "735585383",
+    "was_price": null
+  },
+  {
     "brand": "Ziploc",
     "capture_date": "2026-12-06",
     "capture_time": "2026-12-06T09:02:39.287148Z",
@@ -1343,61 +1398,6 @@
     "unit_price": "4.2 ¢/count",
     "url": "https://www.walmart.com/ip/Ziploc-Sandwich-Bags-For-Food-Storage-School-Supplies-with-EasyGuide-Zipper-100-Count/213417694?wl13=3081&selectedSellerId=0",
     "walmart_item_id": "213417694",
-    "was_price": null
-  },
-  {
-    "brand": "Great Value",
-    "capture_date": "2026-12-09",
-    "capture_time": "2026-12-09T09:03:56.662874Z",
-    "currency": "USD",
-    "current_price": 1.52,
-    "deal_flag": "none shown",
-    "fixed_zip": "95829",
-    "fulfillment_context": [
-      "Pickup not available at Sacramento Gerber Rd Supercenter"
-    ],
-    "in_stock": false,
-    "observation_id": "10315752:2026-12-09T09:03:56.662874+00:00",
-    "observed_zip": null,
-    "price_context": "Online price for Sacramento, CA 95829; Walmart store 3081",
-    "price_display": "$1.52",
-    "price_qualifier": null,
-    "product_name": "Great Value White Sandwich Bread, 20 oz",
-    "sales_unit": "EACH",
-    "seller": "Walmart.com",
-    "size": "20 oz",
-    "sold_by_walmart": true,
-    "unit_price": "7.6 ¢/oz",
-    "url": "https://www.walmart.com/ip/Great-Value-White-Sandwich-Bread-20-oz/10315752?wl13=3081&selectedSellerId=0",
-    "walmart_item_id": "10315752",
-    "was_price": null
-  },
-  {
-    "brand": "Colgate",
-    "capture_date": "2026-11-28",
-    "capture_time": "2026-11-28T09:02:17.640089Z",
-    "currency": "USD",
-    "current_price": 2.12,
-    "deal_flag": "none shown",
-    "fixed_zip": "95829",
-    "fulfillment_context": [
-      "Pickup, today at Sacramento Gerber Rd Supercenter",
-      "Delivery from store, today to Sacramento, 95829"
-    ],
-    "in_stock": true,
-    "observation_id": "49714957:2026-11-28T09:02:17.640089+00:00",
-    "observed_zip": "95829",
-    "price_context": "Online price for Sacramento, CA 95829; Walmart store 3081",
-    "price_display": "$2.12",
-    "price_qualifier": null,
-    "product_name": "Colgate Cavity Protection Fluoride Toothpaste, Great Regular Mint Flavor, 6 oz",
-    "sales_unit": "EACH",
-    "seller": "Walmart.com",
-    "size": "Count: 1; 6 oz",
-    "sold_by_walmart": true,
-    "unit_price": "35.3 ¢/oz",
-    "url": "https://www.walmart.com/ip/Colgate-Cavity-Protection-Toothpaste-with-Fluoride-Minty-Great-Flavor-6-oz-Tube/49714957?wl13=3081&selectedSellerId=0",
-    "walmart_item_id": "49714957",
     "was_price": null
   }
 ]

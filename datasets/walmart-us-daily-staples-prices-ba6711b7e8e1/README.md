@@ -8,7 +8,7 @@ Walmart\.com product\-page price observations for grocery and household staples,
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-12T09:07:33.107059Z
+- Last published: 2026-12-13T09:04:05.425967Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Walmart US staples price history / price\_history
 
-720 total rows · 50 sampled · Output revision 18
-Published: 2026-12-12T09:07:33.107059Z · Producing pipeline version: 1
+760 total rows · 50 sampled · Output revision 19
+Published: 2026-12-13T09:04:05.425967Z · Producing pipeline version: 1
 
 [CSV sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/schema.json)
 
-| brand | capture\_date | capture\_time | currency | current\_price | deal\_flag | fixed\_zip | fulfillment\_context |
+| product\_name | brand | size | walmart\_item\_id | url | deal\_flag | capture\_time | capture\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gain | 2026\-12\-04 | 2026\-12\-04T09:01:14\.955511Z | USD | 15\.94 | none shown | 95829 | \["Pickup not available at Sacramento Gerber Rd Supercenter"\] |
-| Unbranded | 2026\-11\-28 | 2026\-11\-28T09:01:35\.283420Z | USD | 0\.2 | none shown | 95829 | \["Pickup, today at Sacramento Supercenter", "Delivery from store, today to Sacramento, 95829"\] |
-| Great Value | 2026\-11\-30 | 2026\-11\-30T09:09:54\.076046Z | USD | 1\.52 | none shown | 95829 | \["Pickup not available at Sacramento Gerber Rd Supercenter"\] |
-| Great Value | 2026\-11\-26 | 2026\-11\-26T08:19:43\.079564Z | USD | 0\.92 | none shown | 95829 | \["Pickup, tomorrow at Sacramento Supercenter", "Delivery from store, tomorrow to Sacramento, 95829"\] |
-| Quaker | 2026\-11\-26 | 2026\-11\-26T09:02:32\.523921Z | USD | 5\.5 | none shown | 95829 | \["Pickup, tomorrow at Sacramento Gerber Rd Supercenter", "Delivery from store, tomorrow to Sacramento, 95829"\] |
+| Gain Laundry Detergent Liquid with Odor Fighters, Original Scent, 154 fl oz, 107 Loads | Gain | Size: 154 fl oz; 154 fl oz; 107 Loads | 226317458 | [https://www\.walmart\.com/ip/Gain\-Liquid\-Laundry\-Detergent\-Original\-Scent\-107\-Loads\-154\-fl\-oz/226317458?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Gain-Liquid-Laundry-Detergent-Original-Scent-107-Loads-154-fl-oz/226317458?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-12\-04T09:01:14\.955511Z | 2026\-12\-04 |
+| Fresh Banana, Each | Unbranded | Each | 44390948 | [https://www\.walmart\.com/ip/Fresh\-Banana\-Each/44390948?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Fresh-Banana-Each/44390948?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-28T09:01:35\.283420Z | 2026\-11\-28 |
+| Dawn Ultra Dish Soap Liquid, Dishwashing Liquid, Grease Removal, Original, 38oz | Dawn | Pack Size: Single; 38oz | 789957368 | [https://www\.walmart\.com/ip/Dawn\-Ultra\-Dish\-Soap\-Liquid\-Dishwashing\-Liquid\-Grease\-Removal\-Original\-38oz/789957368?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Dawn-Ultra-Dish-Soap-Liquid-Dishwashing-Liquid-Grease-Removal-Original-38oz/789957368?wl13=3081&amp;selectedSellerId=0>) | rollback; reduced price | 2026\-12\-13T09:01:21\.411060Z | 2026\-12\-13 |
+| Great Value White Sandwich Bread, 20 oz | Great Value | 20 oz | 10315752 | [https://www\.walmart\.com/ip/Great\-Value\-White\-Sandwich\-Bread\-20\-oz/10315752?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Great-Value-White-Sandwich-Bread-20-oz/10315752?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-30T09:09:54\.076046Z | 2026\-11\-30 |
+| Great Value Black Beans, 15 oz | Great Value | 15 oz | 10534038 | [https://www\.walmart\.com/ip/Great\-Value\-Black\-Beans\-15\-oz\-Can/10534038?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Great-Value-Black-Beans-15-oz-Can/10534038?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-26T08:19:43\.079564Z | 2026\-11\-26 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| product\_name | text |
 | brand | text |
-| capture\_date | text |
-| capture\_time | text |
-| currency | text |
-| current\_price | double precision |
+| size | text |
+| walmart\_item\_id | text |
+| url | text |
 | deal\_flag | text |
-| fixed\_zip | text |
-| fulfillment\_context | jsonb |
-| in\_stock | boolean |
-| observation\_id | text |
-| observed\_zip | text |
+| capture\_time | text |
+| capture\_date | text |
+| currency | text |
+| seller | text |
 | price\_context | text |
 | price\_display | text |
-| price\_qualifier | text |
-| product\_name | text |
-| sales\_unit | text |
-| seller | text |
-| size | text |
-| sold\_by\_walmart | boolean |
 | unit\_price | text |
-| url | text |
-| walmart\_item\_id | text |
+| observed\_zip | text |
+| sales\_unit | text |
+| current\_price | double precision |
 | was\_price | double precision |
+| in\_stock | boolean |
+| sold\_by\_walmart | boolean |
+| fulfillment\_context | jsonb |
+| observation\_id | text |
+| fixed\_zip | text |
+| price\_qualifier | text |
 
 ## How the pipeline works
 

@@ -1,10 +1,26 @@
 [
   {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
     "name": "brand",
     "type": "text"
   },
   {
-    "name": "capture_date",
+    "name": "size",
+    "type": "text"
+  },
+  {
+    "name": "walmart_item_id",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "deal_flag",
     "type": "text"
   },
   {
@@ -12,35 +28,15 @@
     "type": "text"
   },
   {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
     "name": "currency",
     "type": "text"
   },
   {
-    "name": "current_price",
-    "type": "double precision"
-  },
-  {
-    "name": "deal_flag",
-    "type": "text"
-  },
-  {
-    "name": "fixed_zip",
-    "type": "text"
-  },
-  {
-    "name": "fulfillment_context",
-    "type": "jsonb"
-  },
-  {
-    "name": "in_stock",
-    "type": "boolean"
-  },
-  {
-    "name": "observation_id",
-    "type": "text"
-  },
-  {
-    "name": "observed_zip",
+    "name": "seller",
     "type": "text"
   },
   {
@@ -52,11 +48,11 @@
     "type": "text"
   },
   {
-    "name": "price_qualifier",
+    "name": "unit_price",
     "type": "text"
   },
   {
-    "name": "product_name",
+    "name": "observed_zip",
     "type": "text"
   },
   {
@@ -64,31 +60,35 @@
     "type": "text"
   },
   {
-    "name": "seller",
-    "type": "text"
+    "name": "current_price",
+    "type": "double precision"
   },
   {
-    "name": "size",
-    "type": "text"
+    "name": "was_price",
+    "type": "double precision"
+  },
+  {
+    "name": "in_stock",
+    "type": "boolean"
   },
   {
     "name": "sold_by_walmart",
     "type": "boolean"
   },
   {
-    "name": "unit_price",
+    "name": "fulfillment_context",
+    "type": "jsonb"
+  },
+  {
+    "name": "observation_id",
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "fixed_zip",
     "type": "text"
   },
   {
-    "name": "walmart_item_id",
+    "name": "price_qualifier",
     "type": "text"
-  },
-  {
-    "name": "was_price",
-    "type": "double precision"
   }
 ]

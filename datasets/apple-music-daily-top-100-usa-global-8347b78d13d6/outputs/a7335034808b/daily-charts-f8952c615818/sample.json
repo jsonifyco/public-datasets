@@ -160,6 +160,16 @@
     "song_title": "Be Her"
   },
   {
+    "apple_music_song_id": "1537015680",
+    "apple_music_song_url": "https://music.apple.com/us/song/under-the-mistletoe/1537015680",
+    "artist": "Kelly Clarkson , Brett Eldredge",
+    "chart": "USA",
+    "chart_date": "2026-12-13",
+    "position": 67,
+    "snapshot_key": "USA:2026-12-13:67",
+    "song_title": "Under The Mistletoe"
+  },
+  {
     "apple_music_song_id": "1793663645",
     "apple_music_song_url": "https://music.apple.com/us/song/ordinary/1793663645",
     "artist": "Alex Warren",
@@ -188,6 +198,16 @@
     "position": 68,
     "snapshot_key": "USA:2026-12-09:68",
     "song_title": "Sum 2 Prove"
+  },
+  {
+    "apple_music_song_id": "6794168373",
+    "apple_music_song_url": "https://music.apple.com/us/song/babydoll/6794168373",
+    "artist": "Jamie Miller",
+    "chart": "Global",
+    "chart_date": "2026-12-13",
+    "position": 78,
+    "snapshot_key": "Global:2026-12-13:78",
+    "song_title": "Babydoll"
   },
   {
     "apple_music_song_id": "1440642743",
@@ -330,6 +350,16 @@
     "song_title": "take me home (4 christmas)"
   },
   {
+    "apple_music_song_id": "1530123009",
+    "apple_music_song_url": "https://music.apple.com/us/song/kacey-talk/1530123009",
+    "artist": "YoungBoy Never Broke Again",
+    "chart": "USA",
+    "chart_date": "2026-12-13",
+    "position": 60,
+    "snapshot_key": "USA:2026-12-13:60",
+    "song_title": "Kacey Talk"
+  },
+  {
     "apple_music_song_id": "1450330686",
     "apple_music_song_url": "https://music.apple.com/us/song/thank-u-next/1450330686",
     "artist": "Ariana Grande",
@@ -460,43 +490,13 @@
     "song_title": "Snowman"
   },
   {
-    "apple_music_song_id": "1802104400",
-    "apple_music_song_url": "https://music.apple.com/us/song/dont-we/1802104400",
-    "artist": "Morgan Wallen",
+    "apple_music_song_id": "1657869492",
+    "apple_music_song_url": "https://music.apple.com/us/song/snooze/1657869492",
+    "artist": "SZA",
     "chart": "USA",
-    "chart_date": "2026-11-17",
-    "position": 35,
-    "snapshot_key": "USA:2026-11-17:35",
-    "song_title": "Don't We"
-  },
-  {
-    "apple_music_song_id": "1621119447",
-    "apple_music_song_url": "https://music.apple.com/us/song/wait-for-u-feat-drake-tems/1621119447",
-    "artist": "Future",
-    "chart": "USA",
-    "chart_date": "2026-12-06",
-    "position": 41,
-    "snapshot_key": "USA:2026-12-06:41",
-    "song_title": "WAIT FOR U (feat. Drake & Tems)"
-  },
-  {
-    "apple_music_song_id": "6763091996",
-    "apple_music_song_url": "https://music.apple.com/us/song/i-cant-love-you-anymore/6763091996",
-    "artist": "Ella Langley , Morgan Wallen",
-    "chart": "USA",
-    "chart_date": "2026-11-29",
-    "position": 35,
-    "snapshot_key": "USA:2026-11-29:35",
-    "song_title": "I Can't Love You Anymore"
-  },
-  {
-    "apple_music_song_id": "1534816484",
-    "apple_music_song_url": "https://music.apple.com/us/song/sum-2-prove/1534816484",
-    "artist": "Lil Baby",
-    "chart": "USA",
-    "chart_date": "2026-11-25",
-    "position": 32,
-    "snapshot_key": "USA:2026-11-25:32",
-    "song_title": "Sum 2 Prove"
+    "chart_date": "2026-12-13",
+    "position": 99,
+    "snapshot_key": "USA:2026-12-13:99",
+    "song_title": "Snooze"
   }
 ]

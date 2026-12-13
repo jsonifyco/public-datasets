@@ -8,7 +8,7 @@ UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displaye
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-12T09:03:58.339350Z
+- Last published: 2026-12-13T09:03:22.163435Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK 4K UHD Blu\-ray Price History / price\_history
 
-2,928 total rows · 50 sampled · Output revision 24
-Published: 2026-12-12T09:03:58.339350Z · Producing pipeline version: 1
+3,074 total rows · 50 sampled · Output revision 25
+Published: 2026-12-13T09:03:22.163435Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/1468933064cd/price-history-3b9b0d17ff6d/schema.json)
 
-| advertised\_discount\_pct | advertised\_offer | capture\_date | captured\_at | edition\_note | format | in\_stock | observation\_key |
+| store | title | format | edition\_note | product\_url | store\_product\_id | captured\_at | capture\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | 2026\-12\-01 | 2026\-12\-01T09:05:50\.689651\+00:00 | Dual Format | 4K Ultra HD | True | 2026\-12\-01T09:05:50\.689651\+00:00\|Rarewaves\|5021866029528 |
-| None | None | 2026\-12\-12 | 2026\-12\-12T09:01:40\.732437\+00:00 | Steelbook | 4K Ultra HD | True | 2026\-12\-12T09:01:40\.732437\+00:00\|Rarewaves\|5056719202360 |
-| None | None | 2026\-12\-09 | 2026\-12\-09T09:00:38\.422717\+00:00 | Limited Edition | 4K Ultra HD | True | 2026\-12\-09T09:00:38\.422717\+00:00\|Rarewaves\|5027035029368 |
-| 20 | 20% Off \- Use Code HIDEF20 | 2026\-11\-25 | 2026\-11\-25T09:00:28\.192798\+00:00 | Gremlins | 4K Ultra HD Blu\-ray | False | 2026\-11\-25T09:00:28\.192798\+00:00\|HMV\|591297 |
-| None | None | 2026\-12\-07 | 2026\-12\-07T09:07:55\.932398\+00:00 | Blow Out \- The Criterion Collection | 4K Ultra HD Blu\-ray | False | 2026\-12\-07T09:07:55\.932398\+00:00\|HMV\|334909 |
+| Rarewaves | Memories of Murder | 4K Ultra HD | Dual Format | [https://www\.rarewaves\.com/products/5021866029528\-memories\-of\-murder\-4k\-uhdblu\-ray](<https://www.rarewaves.com/products/5021866029528-memories-of-murder-4k-uhdblu-ray>) | 5021866029528 | 2026\-12\-01T09:05:50\.689651\+00:00 | 2026\-12\-01 |
+| Rarewaves | Star Wars: The Mandalorian and Grogu Limited Edition 4K UHD Steelbook | 4K Ultra HD | Steelbook | [https://www\.rarewaves\.com/products/5056719202360\-star\-wars\-the\-mandalorian\-and\-grogu](<https://www.rarewaves.com/products/5056719202360-star-wars-the-mandalorian-and-grogu>) | 5056719202360 | 2026\-12\-12T09:01:40\.732437\+00:00 | 2026\-12\-12 |
+| Rarewaves | The Apartment Limited Edition | 4K Ultra HD | Limited Edition | [https://www\.rarewaves\.com/products/5027035029368\-the\-apartment\-limited\-edition\-4k\-uhd](<https://www.rarewaves.com/products/5027035029368-the-apartment-limited-edition-4k-uhd>) | 5027035029368 | 2026\-12\-09T09:00:38\.422717\+00:00 | 2026\-12\-09 |
+| HMV | Gremlins | 4K Ultra HD Blu\-ray | Gremlins | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/gremlins](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/gremlins>) | 591297 | 2026\-11\-25T09:00:28\.192798\+00:00 | 2026\-11\-25 |
+| HMV | Blow Out \- The Criterion Collection | 4K Ultra HD Blu\-ray | Blow Out \- The Criterion Collection | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/blow\-out\-the\-criterion\-collection](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/blow-out-the-criterion-collection>) | 334909 | 2026\-12\-07T09:07:55\.932398\+00:00 | 2026\-12\-07 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| advertised\_discount\_pct | double precision |
-| advertised\_offer | text |
-| capture\_date | text |
-| captured\_at | text |
-| edition\_note | text |
-| format | text |
-| in\_stock | boolean |
-| observation\_key | text |
-| price\_gbp | double precision |
-| product\_url | text |
-| rank | integer |
 | store | text |
-| store\_product\_id | text |
 | title | text |
+| format | text |
+| edition\_note | text |
+| product\_url | text |
+| store\_product\_id | text |
+| captured\_at | text |
+| capture\_date | text |
+| observation\_key | text |
 | was\_rrp\_gbp | double precision |
+| advertised\_discount\_pct | double precision |
+| price\_gbp | double precision |
+| advertised\_offer | text |
+| in\_stock | boolean |
+| rank | integer |
 
 ## How the pipeline works
 

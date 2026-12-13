@@ -1,10 +1,10 @@
 [
   {
-    "name": "claims_deadline",
+    "name": "source",
     "type": "text"
   },
   {
-    "name": "court",
+    "name": "notice_type",
     "type": "text"
   },
   {
@@ -20,15 +20,11 @@
     "type": "text"
   },
   {
+    "name": "court",
+    "type": "text"
+  },
+  {
     "name": "district",
-    "type": "text"
-  },
-  {
-    "name": "insolvency_administrator",
-    "type": "text"
-  },
-  {
-    "name": "notice_type",
     "type": "text"
   },
   {
@@ -36,19 +32,23 @@
     "type": "text"
   },
   {
+    "name": "insolvency_administrator",
+    "type": "text"
+  },
+  {
     "name": "published_date",
     "type": "text"
   },
   {
-    "name": "source",
-    "type": "text"
-  },
-  {
-    "name": "summary",
+    "name": "claims_deadline",
     "type": "text"
   },
   {
     "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "summary",
     "type": "text"
   }
 ]

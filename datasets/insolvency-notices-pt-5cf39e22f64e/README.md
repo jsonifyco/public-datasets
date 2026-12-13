@@ -7,7 +7,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
-- Active pipeline version: 12
+- Active pipeline version: 13
 - Last published: 2026-12-11T06:15:00.745443Z
 
 ## The brief
@@ -56,13 +56,13 @@ Published: 2026-12-11T06:15:00.745443Z · Producing pipeline version: 12
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
-| claims\_deadline | court | debtor\_name | debtor\_nif | debtor\_type | district | insolvency\_administrator | notice\_type |
+| source | notice\_type | debtor\_name | debtor\_nif | debtor\_type | court | district | process\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Nuno Filipe Soares Bastos | 262638916 | individual | Porto | Maria Teresa Martins Revês | other |
-| None | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 5 | Irene Conceição Pinto Brito | 113497210 | individual | Lisboa | Américo Fernandes de Almeida Torrinha | other |
-| None | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 1 | Patrícia Raquel Delgado Marques | 254186920 | individual | Porto | Rui Nunes Dias da Silva | other |
-| None | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 5 | Ana Paula Pinto Pinheiro | 188599754 | individual | Porto | Vasco Lopes Azevedo | other |
-| 30 dias, contados a partir do termo da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | Verónica Raquel Teixeira Lemos | 262646099 | individual | Porto | Leonardo de Deus Correia Gonçalves | declaração de insolvência |
+| Citius | other | Nuno Filipe Soares Bastos | 262638916 | individual | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Porto | 1261/23\.2T8VNG |
+| Citius | other | Irene Conceição Pinto Brito | 113497210 | individual | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 5 | Lisboa | 33938/15\.0T8LSB\-E |
+| Citius | other | Patrícia Raquel Delgado Marques | 254186920 | individual | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 1 | Porto | 3053/26\.8T8STS |
+| Citius | other | Ana Paula Pinto Pinheiro | 188599754 | individual | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 5 | Porto | 2500/26\.3T8STS |
+| Citius | declaração de insolvência | Verónica Raquel Teixeira Lemos | 262646099 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | Porto | 9600/26\.8T8VNG |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -70,19 +70,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| claims\_deadline | text |
-| court | text |
+| source | text |
+| notice\_type | text |
 | debtor\_name | text |
 | debtor\_nif | text |
 | debtor\_type | text |
+| court | text |
 | district | text |
-| insolvency\_administrator | text |
-| notice\_type | text |
 | process\_number | text |
+| insolvency\_administrator | text |
 | published\_date | text |
-| source | text |
-| summary | text |
+| claims\_deadline | text |
 | url | text |
+| summary | text |
 
 ## How the pipeline works
 
@@ -132,6 +132,7 @@ flowchart LR
 - 2026-11-24T06:22:41.568152Z: v10: Confirm the debtor from the main case when a court notice separately lists the insolvent person and the estate\. Keep the deadline marked unverified when the notice has no document\.
 - 2026-11-28T06:10:06.146289Z: v11: Recognizes the S\.A\. company designation with a validated corporate tax number\.
 - 2026-12-04T13:09:10.972782Z: v12: The Sintra notice for case 17413/20\.4T8SNT stays in the dataset if Citius can’t find its document\. Its claims deadline is marked unverified\.
+- 2026-12-13T15:20:49.478418Z: v13: Recheck the Santo Tirso document and use the earlier verified wording only if the exact notice returns not found\. Label that exception on both sheets and use a browser if the public search times out\.
 
 ## Recorded repairs
 
@@ -176,6 +177,9 @@ flowchart LR
 - 2026-12-12T06:20:48.422980Z: temporary blocker
 - 2026-12-13T00:43:34.881049Z: no change
 - 2026-12-13T00:53:03.761898Z: temporary blocker
+- 2026-12-13T14:59:10.652705Z: no change
+- 2026-12-13T15:02:33.618130Z: no change
+- 2026-12-13T15:21:04.286709Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 

@@ -174,6 +174,8 @@ flowchart LR
 - 2026-12-12T06:16:33.421052Z: repaired
 - 2026-12-12T06:17:16.841010Z: no change
 - 2026-12-12T06:20:48.422980Z: temporary blocker
+- 2026-12-13T00:43:34.881049Z: no change
+- 2026-12-13T00:53:03.761898Z: temporary blocker
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 

@@ -23,13 +23,13 @@ Published: 2026-12-10T08:03:41.498766Z · Producing pipeline version: 2
 
 [CSV sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.csv) · [JSON sample](outputs/bcb74a8aba47/bids-afd5201312cc/sample.json) · [Schema](outputs/bcb74a8aba47/bids-afd5201312cc/schema.json)
 
-| agency | award\_status | bid\_amount | bid\_rank | bidder\_count | bidder\_name | contract\_id | county |
+| row\_key | state | agency | letting\_date | contract\_id | project\_ids | county | project\_description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| South Dakota Department of Transportation | None | 974594\.86 | None | None | Lehtola Builders, Inc\. | 09MQ | Spink |
-| Florida Department of Transportation | Non\-Winning Bid | 180750\.2 | 3 | None | H &amp; R PAVING, INC\. | E6Q61\-R0 | MIAMI\-DADE |
-| Florida Department of Transportation | Non\-Winning Bid | 3099405\.21 | 5 | None | ECONOLITE SYSTEMS, INC\. | E7V15 | PINELLAS |
-| South Dakota Department of Transportation | None | 3631739\.8 | None | None | BITUMINOUS PAVING, INC\. | 06R5 | Hutchinson, Turner |
-| Florida Department of Transportation | Non\-Winning Bid | 402280\.8 | 7 | None | EARTH VIEW, LLC | E6Q60\-R0 | MIAMI\-DADE |
+| 810c995ed77df43d058483de2c5d1587dc23ad4af0201688fe9dcd45bd38889a | SD | South Dakota Department of Transportation | 2026\-10\-07 | 09MQ | BRO\-B 8058\(34\) | Spink | Structure \(4\-12x12 CIP RCBC\) &amp; Approach Grading |
+| a280ab7ff6aad54fea7c69b51297a670f53c9f40b0ca46a511abf7618f9022d1 | FL | Florida Department of Transportation | 2026\-11\-19 | E6Q61\-R0 | 44603837201 | MIAMI\-DADE | ASPHALT REPAIR MIAMI\-DADE COUNTY \- ROUTINE MAINTENANCE |
+| 97151157c57352f1f4a86d4d27fa5889e3f3c061a48cc36ef19ec498e754c3dd | FL | Florida Department of Transportation | 2026\-11\-04 | E7V15 | 45408415201 | PINELLAS | I\-275/SR 687 \- ITS COMMUNICATION SYSTEM |
+| 793a6f83e33752cb190c9755000a76d100fe0aa315c430b22049e5c735735c0d | SD | South Dakota Department of Transportation | 2026\-10\-07 | 06R5 | NH\-P 0044\(232\)377 | Hutchinson, Turner | Cold Milling, Asphalt Concrete Resurfacing, Modify Intersection, Structure \(10x4 Precast RCBC\) &amp; Pipe Work |
+| 7da98da70f78706eb1a28b58b5dd820d5e59081cd340f1c06a2f6347c2c44203 | FL | Florida Department of Transportation | 2026\-11\-19 | E6Q60\-R0 | 45107737201 | MIAMI\-DADE | DRAINAGE CLEANING MIAMI\-DADE COUNTY \- ROUTINE MAINTENANCE |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agency | text |
-| award\_status | text |
-| bid\_amount | double precision |
-| bid\_rank | double precision |
-| bidder\_count | text |
-| bidder\_name | text |
-| contract\_id | text |
-| county | text |
-| engineer\_estimate | double precision |
-| first\_seen\_date | text |
-| is\_low\_bid | boolean |
-| letting\_date | text |
-| project\_description | text |
-| project\_ids | text |
 | row\_key | text |
-| source\_format | text |
-| source\_url | text |
 | state | text |
+| agency | text |
+| letting\_date | text |
+| contract\_id | text |
+| project\_ids | text |
+| county | text |
+| project\_description | text |
+| bidder\_name | text |
+| bid\_rank | double precision |
+| bid\_amount | double precision |
+| is\_low\_bid | boolean |
+| bidder\_count | text |
+| engineer\_estimate | double precision |
+| award\_status | text |
+| source\_url | text |
+| source\_format | text |
+| first\_seen\_date | text |
 
 ## How the pipeline works
 

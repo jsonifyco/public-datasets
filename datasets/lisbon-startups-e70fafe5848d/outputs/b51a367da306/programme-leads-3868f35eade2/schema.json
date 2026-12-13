@@ -52,12 +52,12 @@
     "type": "jsonb"
   },
   {
-    "name": "possible_duplicate",
-    "type": "boolean"
-  },
-  {
     "name": "observed_date",
     "type": "text"
+  },
+  {
+    "name": "possible_duplicate",
+    "type": "boolean"
   },
   {
     "name": "quality_notes",

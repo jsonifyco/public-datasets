@@ -50,8 +50,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | sources | jsonb |
 | source\_urls | jsonb |
 | source\_ids | jsonb |
-| possible\_duplicate | boolean |
 | observed\_date | text |
+| possible\_duplicate | boolean |
 | quality\_notes | jsonb |
 | founded\_year\_evidence | jsonb |
 | founded\_year\_conflict | text |
@@ -94,8 +94,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | sources | jsonb |
 | source\_urls | jsonb |
 | source\_ids | jsonb |
-| possible\_duplicate | boolean |
 | observed\_date | text |
+| possible\_duplicate | boolean |
 | quality\_notes | jsonb |
 | founded\_year\_evidence | jsonb |
 | founded\_year\_conflict | text |

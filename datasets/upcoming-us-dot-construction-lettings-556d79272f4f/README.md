@@ -23,13 +23,13 @@ Published: 2026-12-07T07:04:53.729709Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.csv) · [JSON sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.json) · [Schema](outputs/c1a683da98b9/lettings-33ae7094861a/schema.json)
 
-| bid\_due\_date | contract\_id | county | description | district\_or\_region | estimate\_high | estimate\_low | first\_seen\_date |
+| state | letting\_date | contract\_id | project\_number | description | county | route | district\_or\_region |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | 176\-46A00 | Boone, McHenry | Miscellaneous Bridges in Boone and McHenry Counties \- Replacement of structures on Capron Road, Denny Road, Mill Road, County Line Road and Streit Road crossing over Piscasaw Creek\. Bunker Hill Road in McHenry County \- Replacement of the structures over Drainage Ditch and Rush Creek\. | Region 2, District 2 | None | None | 2026\-12\-07 |
-| None | 10171 | Gregory, Tripp | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | None | None | None | 2026\-11\-18 |
-| None | T1950 | POLK | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | 01 | None | None | 2026\-11\-18 |
-| 2026\-12\-09 | R\-46520\-A | Various | TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | LaPorte District | None | None | 2026\-11\-18 |
-| None | 9973 | Jackson | Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | None | None | None | 2026\-11\-18 |
+| IL | 2027\-01\-15 | 176\-46A00 | None | Miscellaneous Bridges in Boone and McHenry Counties \- Replacement of structures on Capron Road, Denny Road, Mill Road, County Line Road and Streit Road crossing over Piscasaw Creek\. Bunker Hill Road in McHenry County \- Replacement of the structures over Drainage Ditch and Rush Creek\. | Boone, McHenry | None | Region 2, District 2 |
+| SD | 2026\-11\-18 | 10171 | NH 0018\(261\)263 \(PCN 08G7\) | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | Gregory, Tripp | US18 | None |
+| FL | 2026\-12\-02 | T1950 | 44627415201\(\*\), 45146915201 | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | POLK | SR 563 \(MLK JR AVE\) | 01 |
+| IN | 2026\-12\-09 | R\-46520\-A | 2600003 | TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | Various | None | LaPorte District |
+| SD | 2026\-12\-02 | 9973 | P\-B 0248\(16\)173 \(PCN 06NH\) | Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | Jackson | SD248 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| bid\_due\_date | text |
-| contract\_id | text |
-| county | text |
-| description | text |
-| district\_or\_region | text |
-| estimate\_high | integer |
-| estimate\_low | integer |
-| first\_seen\_date | text |
-| letting\_date | text |
-| project\_number | text |
-| route | text |
-| source\_name | text |
-| source\_url | text |
 | state | text |
-| status | text |
+| letting\_date | text |
+| contract\_id | text |
+| project\_number | text |
+| description | text |
+| county | text |
+| route | text |
+| district\_or\_region | text |
 | work\_type | text |
+| estimate\_low | integer |
+| estimate\_high | integer |
+| bid\_due\_date | text |
+| status | text |
+| source\_url | text |
+| source\_name | text |
+| first\_seen\_date | text |
 
 ## How the pipeline works
 

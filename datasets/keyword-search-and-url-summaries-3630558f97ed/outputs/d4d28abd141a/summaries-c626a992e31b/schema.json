@@ -4,20 +4,20 @@
     "type": "text"
   },
   {
+    "name": "result_title",
+    "type": "text"
+  },
+  {
     "name": "result_url",
     "type": "text"
   },
   {
-    "name": "result_title",
+    "name": "summary",
     "type": "text"
   },
   {
     "name": "search_rank",
     "type": "integer"
-  },
-  {
-    "name": "summary",
-    "type": "text"
   },
   {
     "name": "status",

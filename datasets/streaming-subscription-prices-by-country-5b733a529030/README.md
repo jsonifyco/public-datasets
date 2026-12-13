@@ -18,20 +18,18 @@ Summary from the public dataset description.
 
 ## Streaming subscription prices / prices
 
-7,116 total rows · 47 sampled · Output revision 42
+7,116 total rows · 50 sampled · Output revision 42
 Published: 2026-12-07T20:51:44.428058Z · Producing pipeline version: 41
 
 [CSV sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.json) · [Schema](outputs/eb6e054729e9/prices-fe81f9390ffe/schema.json)
 
-Curated sample from revision 35; saved 2026-10-31T15:52:38.324217Z. This illustrative snapshot does not refresh with the dataset.
-
 | service | monthly\_price | billing\_currency | plan | country\_name | ad\_evidence | ad\_tier | billing\_period |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Apple TV\+ | 9\.99 | EUR | Apple TV monthly subscription | Ireland | no ads | ad\_free | month |
-| Apple TV\+ | 6990 | CLP | Apple TV | Chile | sin anuncios | ad\_free | month |
-| Crunchyroll | 5\.99 | EUR | Fan | Albania | Official product benefit: no\_ads | ad\_free | month |
-| Crunchyroll | 415 | BDT | Ultimate Fan | Bangladesh | Official product benefit: no\_ads | ad\_free | month |
-| Crunchyroll | 95 | MDL | Mega Fan | Moldova | Official product benefit: no\_ads | ad\_free | month |
+| 10 | None | None | None | Australia | None | unknown | None |
+| 3Cat | None | None | None | Spain | None | unknown | None |
+| 3sat | None | None | None | Germany | None | unknown | None |
+| 5 | None | None | None | United Kingdom | None | unknown | None |
+| 7plus | None | None | None | Australia | None | unknown | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

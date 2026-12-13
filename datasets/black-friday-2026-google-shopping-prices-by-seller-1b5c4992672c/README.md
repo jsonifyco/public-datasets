@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-11T17:21:33.085240Z
+- Last published: 2026-12-12T16:03:18.407012Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-86,655 total rows · 50 sampled · Output revision 21
-Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
+91,349 total rows · 50 sampled · Output revision 22
+Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
 | Availability | Category | Condition | Currency | Discount % | Discount badge | GTIN | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| in stock | Beauty | None | EUR | None | None | None | PL7147 |
 | in stock | Toys | None | EUR | None | None | None | 10342 |
 | in stock | Toys | None | EUR | None | None | None | 10313 |
 | in stock | Toys | None | EUR | None | None | None | 10313 |
 | in stock | Fragrance | None | USD | 30\.56 | 30% off | 3614272648425 | None |
-| out of stock | Toys | None | GBP | None | None | None | 42172 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -60,18 +60,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-4,800 total rows · 50 sampled · Output revision 21
-Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
+5,100 total rows · 50 sampled · Output revision 22
+Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
 | Category | Cheapest seller | Coverage status | Currency | GTIN | Lowest price change | Lowest price change % | MPN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gaming | GCC Gamers | partial | GBP | None | 53\.15 | 20\.85 | T300RS |
+| Air fryers | M\-Markt\.com | partial | EUR | None | 48\.5 | 47\.79 | AF300 |
 | Toys | Retired Sets | partial | GBP | None | \-62\.99 | \-39\.87 | 76426 |
 | Headphones | None | partial | GBP | None | None | None | 509266 |
 | Toys | None | found | USD | None | None | None | 75395 |
-| Televisions | Gamingoase\.de | found | EUR | None | 0 | 0 | QE65QN90D |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -108,8 +108,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-4,800 total rows · 50 sampled · Output revision 21
-Published: 2026-12-11T17:21:33.085240Z · Producing pipeline version: 4
+5,100 total rows · 50 sampled · Output revision 22
+Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 

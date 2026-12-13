@@ -20,18 +20,6 @@
     "type": "text"
   },
   {
-    "name": "image_url",
-    "type": "text"
-  },
-  {
-    "name": "image_urls",
-    "type": "jsonb"
-  },
-  {
-    "name": "image_status",
-    "type": "text"
-  },
-  {
     "name": "condition",
     "type": "text"
   },
@@ -122,5 +110,17 @@
   {
     "name": "fx_units_per_eur",
     "type": "double precision"
+  },
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "image_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "image_status",
+    "type": "text"
   }
 ]

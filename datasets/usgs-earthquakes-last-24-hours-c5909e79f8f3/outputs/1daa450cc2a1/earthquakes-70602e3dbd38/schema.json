@@ -1,0 +1,34 @@
+[
+  {
+    "name": "event_id",
+    "type": "text"
+  },
+  {
+    "name": "occurred_utc",
+    "type": "text"
+  },
+  {
+    "name": "latitude",
+    "type": "double precision"
+  },
+  {
+    "name": "longitude",
+    "type": "double precision"
+  },
+  {
+    "name": "depth_km",
+    "type": "double precision"
+  },
+  {
+    "name": "magnitude",
+    "type": "double precision"
+  },
+  {
+    "name": "place",
+    "type": "text"
+  },
+  {
+    "name": "event_url",
+    "type": "text"
+  }
+]

@@ -176,6 +176,28 @@
     "sold_price": 121.04
   },
   {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Magikarp Paldea Evolved Illustration Rare 203/193 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/gS8AAeSw88VrEI2a/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/gS8AAeSw88VrEI2a/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/198840938503",
+    "listing_format": "best offer accepted",
+    "listing_title": "Magikarp 203/193 Illustration Rare Full Art Holo Paldea Evolved 2023 English",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Magikarp Paldea Evolved Illustration Rare 203/193 | raw|198840938503",
+    "search_query": "Magikarp 203/193 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.83,
+    "shipping_text": "$5.83",
+    "sold_date": "2026-12-09",
+    "sold_price": 60
+  },
+  {
     "best_offer_accepted": null,
     "captured_at": "2026-12-03T09:01:12.826481+00:00",
     "card": "Sylveon VMAX Evolving Skies Alt Art 212/203 | PSA 10",
@@ -815,6 +837,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Umbreon VMAX Evolving Skies Alt Art (Moonbreon) 215/203 | PSA 10",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "PSA 10",
+    "image_url": "https://i.ebayimg.com/images/g/cewAAeSwZGpq8d-f/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/cewAAeSwZGpq8d-f/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/287716545201",
+    "listing_format": "auction",
+    "listing_title": "Pokemon Card PSA 10 Umbreon VMAX 215/203 Swsh07 Evolving Skies Holo Moonbreon",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Umbreon VMAX Evolving Skies Alt Art (Moonbreon) 215/203 | PSA 10|287716545201",
+    "search_query": "Umbreon VMAX 215/203 PSA 10 -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 193.82,
+    "shipping_text": "$193.82",
+    "sold_date": "2026-11-29",
+    "sold_price": 3488.94
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-11-29T09:01:08.431085+00:00",
     "card": "Glaceon VMAX Evolving Skies Alt Art 209/203 | PSA 10",
     "condition": "New (Other)",
@@ -881,6 +925,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Blastoise ex 151 SIR 200/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/-NUAAeSw-~pqX~em/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/-NUAAeSw-~pqX~em/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/800385451871",
+    "listing_format": "buy it now",
+    "listing_title": "Blastoise EX 200/165, Scarlet & Violet 151, Holo Special Illustration Rare, NM",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Blastoise ex 151 SIR 200/165 | raw|800385451871",
+    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.23,
+    "shipping_text": "$6.23",
+    "sold_date": "2026-12-09",
+    "sold_price": 99
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-12-01T09:01:27.210610+00:00",
     "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
     "condition": "New (Other)",
@@ -900,6 +966,50 @@
     "shipping_text": "$0",
     "sold_date": "2026-11-17",
     "sold_price": 699.99
+  },
+  {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Venusaur ex 151 SIR 198/165 | raw",
+    "condition": "New (Other)",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/bVgAAeSwv85rA8Q7/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/bVgAAeSwv85rA8Q7/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/960232669493",
+    "listing_format": "best offer accepted",
+    "listing_title": "Venusaur ex 198/165 Sv: Scarlet & Violet 151 Holo",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Venusaur ex 151 SIR 198/165 | raw|960232669493",
+    "search_query": "Venusaur ex 198/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 5.57,
+    "shipping_text": "$5.57",
+    "sold_date": "2026-12-11",
+    "sold_price": 400
+  },
+  {
+    "best_offer_accepted": null,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Charizard ex 151 SIR 199/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/vxkAAeSwARhrEfiq/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/vxkAAeSwARhrEfiq/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/860217575150",
+    "listing_format": "buy it now",
+    "listing_title": "Pokémon TCG Charizard ex 199/165 SV 151 Special Illustration Rare Holo Full Art",
+    "price_basis": "displayed price; offer status unknown",
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Charizard ex 151 SIR 199/165 | raw|860217575150",
+    "search_query": "Charizard ex 199/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.65,
+    "shipping_text": "$6.65",
+    "sold_date": "2026-12-12",
+    "sold_price": 300
   },
   {
     "best_offer_accepted": true,
@@ -988,115 +1098,5 @@
     "shipping_text": "$16.03",
     "sold_date": "2026-11-16",
     "sold_price": 65.48
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-09T09:01:07.128973+00:00",
-    "card": "Gengar VMAX Fusion Strike Alt Art 271/264 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/stQAAeSwiTtrDMnN/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/stQAAeSwiTtrDMnN/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/307309361871",
-    "listing_format": "auction",
-    "listing_title": "Pokemon TCG Gengar VMAX 271/264 Fusion Strike Secret Rare Holo Full Art 2021 EN",
-    "price_basis": "displayed sold price",
-    "row_key": "2026-12-09T09:01:07.128973+00:00|Gengar VMAX Fusion Strike Alt Art 271/264 | raw|307309361871",
-    "search_query": "Gengar VMAX 271/264 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 6.23,
-    "shipping_text": "$6.23",
-    "sold_date": "2026-12-06",
-    "sold_price": 600
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-22T09:00:16.283481+00:00",
-    "card": "Charizard Base Set Unlimited 4/102 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/lOMAAeSwegtq~FnP/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/lOMAAeSwegtq~FnP/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/820365598603",
-    "listing_format": "buy it now",
-    "listing_title": "Charizard 4/102 Base Set Unlimited Holo Rare 1999",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-22T09:00:16.283481+00:00|Charizard Base Set Unlimited 4/102 | raw|820365598603",
-    "search_query": "Charizard 4/102 Unlimited -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-20",
-    "sold_price": 275
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-29T09:01:08.431085+00:00",
-    "card": "Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/lnsAAeSwE2hrChxM/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/lnsAAeSwE2hrChxM/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/168891024274",
-    "listing_format": "buy it now",
-    "listing_title": "Pokémon Mewtwo VSTAR GG44/GG70 Crown Zenith Galarian Gallery Full Art Holo *NM*",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-29T09:01:08.431085+00:00|Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw|168891024274",
-    "search_query": "Mewtwo VSTAR GG44/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 0,
-    "shipping_text": "$0",
-    "sold_date": "2026-11-27",
-    "sold_price": 225
-  },
-  {
-    "best_offer_accepted": true,
-    "captured_at": "2026-12-03T09:01:12.826481+00:00",
-    "card": "Pikachu ex Surging Sparks SIR 238/191 | PSA 10",
-    "condition": "New (Other)",
-    "currency": "USD",
-    "grade": "PSA 10",
-    "image_url": "https://i.ebayimg.com/images/g/TUgAAeSwr9ZrAKtq/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/TUgAAeSwr9ZrAKtq/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/377662782579",
-    "listing_format": "best offer accepted",
-    "listing_title": "pokemon surging sparks pikachu ex 238/191 psa 10",
-    "price_basis": "asking price; accepted offer undisclosed",
-    "row_key": "2026-12-03T09:01:12.826481+00:00|Pikachu ex Surging Sparks SIR 238/191 | PSA 10|377662782579",
-    "search_query": "Pikachu ex 238/191 PSA 10 -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 6.65,
-    "shipping_text": "$6.65",
-    "sold_date": "2026-11-21",
-    "sold_price": 700
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-03T09:01:12.826481+00:00",
-    "card": "Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/OA4AAeSwE6xrCZLy/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/OA4AAeSwE6xrCZLy/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/840170235580",
-    "listing_format": "buy it now",
-    "listing_title": "Mewtwo VSTAR GG44/GG70 Crown Zenith Galarian Gallery Full Art Holo",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-03T09:01:12.826481+00:00|Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw|840170235580",
-    "search_query": "Mewtwo VSTAR GG44/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 11.63,
-    "shipping_text": "$11.63",
-    "sold_date": "2026-11-28",
-    "sold_price": 220
   }
 ]

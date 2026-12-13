@@ -513,6 +513,25 @@
     "window_start": "2026-10-21"
   },
   {
+    "best_offer_count": 14,
+    "captured_at": "2026-12-13T09:02:01.343017+00:00",
+    "card": "Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw",
+    "coverage": "sale limit reached",
+    "currency": "USD",
+    "max_sold_price": 270,
+    "median_sold_price": 207.5,
+    "min_sold_price": 120,
+    "pages_read": 1,
+    "price_basis": "Displayed listing prices, excluding shipping; accepted Best Offer amounts may be lower. Raw condition varies.",
+    "rejected_results": 6,
+    "row_key": "2026-12-13T09:02:01.343017+00:00|Mewtwo VSTAR Crown Zenith Galarian Gallery GG44/GG70 | raw|summary",
+    "sales_count": 50,
+    "search_query": "Mewtwo VSTAR GG44/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "unknown_offer_status_count": 23,
+    "window_end": "2026-12-13",
+    "window_start": "2026-11-13"
+  },
+  {
     "best_offer_count": 10,
     "captured_at": "2026-12-08T09:02:16.355598+00:00",
     "card": "Gengar VMAX Fusion Strike Alt Art 271/264 | raw",
@@ -929,24 +948,5 @@
     "unknown_offer_status_count": 20,
     "window_end": "2026-12-07",
     "window_start": "2026-11-07"
-  },
-  {
-    "best_offer_count": 5,
-    "captured_at": "2026-12-01T09:01:27.210610+00:00",
-    "card": "Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10",
-    "coverage": "sale limit reached",
-    "currency": "USD",
-    "max_sold_price": 2100,
-    "median_sold_price": 1750,
-    "min_sold_price": 305,
-    "pages_read": 1,
-    "price_basis": "Displayed listing prices, excluding shipping; accepted Best Offer amounts may be lower. Raw condition varies.",
-    "rejected_results": 0,
-    "row_key": "2026-12-01T09:01:27.210610+00:00|Rayquaza VMAX Evolving Skies Alt Art 218/203 | PSA 10|summary",
-    "sales_count": 50,
-    "search_query": "Rayquaza VMAX 218/203 PSA 10 -proxy -jumbo -lot -Japanese",
-    "unknown_offer_status_count": 13,
-    "window_end": "2026-12-01",
-    "window_start": "2026-11-01"
   }
 ]

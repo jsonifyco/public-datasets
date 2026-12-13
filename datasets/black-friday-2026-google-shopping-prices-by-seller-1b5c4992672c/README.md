@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-12T16:03:18.407012Z
+- Last published: 2026-12-13T15:52:58.641342Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-91,349 total rows · 50 sampled · Output revision 22
-Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
+96,039 total rows · 50 sampled · Output revision 23
+Published: 2026-12-13T15:52:58.641342Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
 | in stock | Beauty | None | EUR | None | None | None | PL7147 |
 | in stock | Toys | None | EUR | None | None | None | 10342 |
 | in stock | Toys | None | EUR | None | None | None | 10313 |
+| out of stock | Toys | None | EUR | None | None | None | 10343 |
 | in stock | Toys | None | EUR | None | None | None | 10313 |
-| in stock | Fragrance | None | USD | 30\.56 | 30% off | 3614272648425 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -60,8 +60,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-5,100 total rows · 50 sampled · Output revision 22
-Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
+5,400 total rows · 50 sampled · Output revision 23
+Published: 2026-12-13T15:52:58.641342Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
@@ -108,18 +108,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-5,100 total rows · 50 sampled · Output revision 22
-Published: 2026-12-12T16:03:18.407012Z · Producing pipeline version: 4
+5,400 total rows · 50 sampled · Output revision 23
+Published: 2026-12-13T15:52:58.641342Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
 | Category | Complete | Currency | GTIN | MPN | Market | Observed at | Offer count |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Blenders | True | EUR | None | BN800 | Germany | 2026\-12\-03T09:55:43\.513813\+00:00 | 9 |
+| Headphones | False | GBP | None | WH\-CH720N | United Kingdom | 2026\-12\-13T06:06:00\.627293\+00:00 | 17 |
 | Toys | False | EUR | None | 42161 | Germany | 2026\-12\-04T16:31:46\.234100\+00:00 | 59 |
 | Blenders | False | USD | None | BN750 | United States | 2026\-12\-08T10:11:50\.369273\+00:00 | 0 |
 | Beauty | False | USD | None | EH\-NA65 | United States | 2026\-12\-03T10:39:23\.365333\+00:00 | 0 |
-| Toys | False | EUR | None | 42154 | Germany | 2026\-12\-04T16:24:49\.302583\+00:00 | 0 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

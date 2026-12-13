@@ -1,0 +1,62 @@
+[
+  {
+    "name": "row_key",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "state_name",
+    "type": "text"
+  },
+  {
+    "name": "program",
+    "type": "text"
+  },
+  {
+    "name": "drug_class",
+    "type": "text"
+  },
+  {
+    "name": "drug_name",
+    "type": "text"
+  },
+  {
+    "name": "route",
+    "type": "text"
+  },
+  {
+    "name": "pdl_status",
+    "type": "text"
+  },
+  {
+    "name": "status_raw",
+    "type": "text"
+  },
+  {
+    "name": "pa_required",
+    "type": "boolean"
+  },
+  {
+    "name": "criteria_note",
+    "type": "text"
+  },
+  {
+    "name": "effective_date",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "last_seen_at",
+    "type": "text"
+  }
+]

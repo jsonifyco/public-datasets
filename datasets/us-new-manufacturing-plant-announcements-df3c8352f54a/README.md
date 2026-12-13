@@ -23,13 +23,13 @@ Published: 2026-12-09T10:10:15.242250Z · Producing pipeline version: 3
 
 [CSV sample](outputs/ffa86e28bc70/announcements-fe02680f2479/sample.csv) · [JSON sample](outputs/ffa86e28bc70/announcements-fe02680f2479/sample.json) · [Schema](outputs/ffa86e28bc70/announcements-fe02680f2479/schema.json)
 
-| row\_key | state | agency | announcement\_date | company\_name | project\_type | industry | city |
+| agency | announcement\_date | city | company\_name | county | first\_seen\_at | headline | industry |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| b439bc0673efeb78c89b0bbf75f4cc7266c4c9234464eead38502a34885c608d | TN | Tennessee Department of Economic and Community Development | 2026\-11\-24 | C\-Wood Lumber | expansion | Lumber drying and processing | Collinwood |
-| 4d2a1d13803f92b26b10eb2a3157726ee3a68caf60be17512b1f999ede5e7236 | LA | Louisiana Economic Development | 2026\-02\-26 | Akston | new | Biotechnology \(animal health manufacturing\) | Shreveport |
-| 42c3bd38d5dc860ddd1e0c49d6d0625755034259c9351d6178266729060fee9e | LA | Louisiana Economic Development | 2026\-06\-09 | Faith Technologies Incorporated™ | new | Electrical equipment manufacturing | Monroe |
-| fc4a180612e500e0073c30fc78e8e25d6346bee41200edc94d297f6cfc42dbcb | AR | Arkansas Economic Development Commission | 2026\-07\-31 | James &amp; James LLC | new | Hardwood furniture manufacturing | Heber Springs |
-| 03907e31d0464862755e31273407da4cbc96384d5f0454789fa08d1338a5bed0 | TN | Tennessee Department of Economic and Community Development | 2026\-10\-19 | ITT Goulds Pumps | new | pump manufacturing and distribution | Memphis |
+| Tennessee Department of Economic and Community Development | 2026\-11\-24 | Collinwood | C\-Wood Lumber | Wayne County | 2026\-12\-03 09:29:38\.552439\+00:00 | C\-Wood Lumber to Expand Wood Drying Presence in Wayne County | Lumber drying and processing |
+| Louisiana Economic Development | 2026\-02\-26 | Shreveport | Akston | Caddo Parish | 2026\-12\-03 09:29:38\.552439\+00:00 | Akston Chooses Louisiana for Major Life Sciences Manufacturing Expansion | Biotechnology \(animal health manufacturing\) |
+| Louisiana Economic Development | 2026\-06\-09 | Monroe | Faith Technologies Incorporated™ | Ouachita Parish | 2026\-12\-03 09:29:38\.552439\+00:00 | Faith Technologies Incorporated™ to Power Northeast Louisiana Growth With $80\.5 Million Investment | Electrical equipment manufacturing |
+| Arkansas Economic Development Commission | 2026\-07\-31 | Heber Springs | James &amp; James LLC | None | 2026\-12\-03 09:29:38\.552439\+00:00 | James &amp; James Developing State\-of\-the\-Art Manufacturing Facility in Heber Springs, Arkansas | Hardwood furniture manufacturing |
+| Tennessee Department of Economic and Community Development | 2026\-10\-19 | Memphis | ITT Goulds Pumps | Shelby County | 2026\-12\-03 09:29:38\.552439\+00:00 | ITT Goulds Pumps Announces Establishment of Tennessee Manufacturing, Distribution Presence in Shelby County | pump manufacturing and distribution |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| row\_key | text |
-| state | text |
 | agency | text |
 | announcement\_date | text |
-| company\_name | text |
-| project\_type | text |
-| industry | text |
 | city | text |
+| company\_name | text |
 | county | text |
+| first\_seen\_at | text |
+| headline | text |
+| industry | text |
 | investment\_usd | double precision |
 | jobs\_new | double precision |
-| headline | text |
+| project\_type | text |
+| row\_key | text |
 | source\_url | text |
-| first\_seen\_at | text |
+| state | text |
 
 ## How the pipeline works
 

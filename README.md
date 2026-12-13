@@ -29,7 +29,7 @@ Explore the samples below, or [browse the full directory](https://www.jsonify.co
 | [Marktplaats Car Dealers](datasets/marktplaats-car-dealers-16546ec450b2/) | 50 | weekly | 2026-12-07T07:02:31.432647Z |
 | [Mexico Hiring by Employer](datasets/mexico-hiring-direct-employer-jobs-17c6a883dd27/) | 3,929 | On demand | 2026-12-09T18:56:34.843441Z |
 | [On3 college football NIL valuations and deals dataset](datasets/college-football-nil-valuations-and-deals-18d8ca344811/) | 795 | weekly | 2026-12-07T08:09:08.156515Z |
-| [Google Shopping Prices by Seller](datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c/) | 96,255 | daily | 2026-12-11T17:21:33.085240Z |
+| [Google Shopping Prices by Seller](datasets/black-friday-2026-google-shopping-prices-by-seller-1b5c4992672c/) | 101,549 | daily | 2026-12-12T16:03:18.407012Z |
 | [Companies Hiring at Scale in Poland \(50\+ Open Roles\)](datasets/companies-hiring-at-scale-in-poland-50-open-roles-1be11bee1c95/) | 96 | On demand | 2026-11-16T09:36:41.296141Z |
 | [Short\-Drama Shows Dataset](datasets/shows-1e20d1ec8107/) | 25,079 | On demand | 2026-11-02T11:11:52.020991Z |
 | [NFL player stats: 2026 advanced stats \(EPA, CPOE, target share\)](datasets/nfl-2026-weekly-advanced-player-stats-1e767e6ecbc2/) | 2,265 | weekly | 2026-12-08T10:01:24.820725Z |

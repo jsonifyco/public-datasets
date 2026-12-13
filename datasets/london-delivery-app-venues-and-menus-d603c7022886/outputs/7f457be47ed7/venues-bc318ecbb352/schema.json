@@ -42,5 +42,13 @@
   {
     "name": "collected_at",
     "type": "text"
+  },
+  {
+    "name": "canonical_venue_id",
+    "type": "text"
+  },
+  {
+    "name": "venue_match",
+    "type": "jsonb"
   }
 ]

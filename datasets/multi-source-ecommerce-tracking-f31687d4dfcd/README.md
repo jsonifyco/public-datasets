@@ -23,13 +23,13 @@ Published: 2026-11-01T10:50:38.497991Z · Producing pipeline version: 3
 
 [CSV sample](outputs/2131cf58c373/products-0a3e27b8ca81/sample.csv) · [JSON sample](outputs/2131cf58c373/products-0a3e27b8ca81/sample.json) · [Schema](outputs/2131cf58c373/products-0a3e27b8ca81/schema.json)
 
-| availability | brand | category | collected\_at | currency | gtin | image\_url | offer\_context |
+| collected\_at | product\_title | product\_url | rating | availability | brand | category | currency |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IN\_STOCK | Time and Tru | Accessories | 2026\-11\-01T10:37:11\.473083\+00:00 | USD |  | [https://i5\.walmartimages\.com/seo/Time\-Tru\-Women\-s\-Wristwatch\-Silver\-Case\-Black\-Bezel\-Easy\-Read\-Dial\-Silicone\-Strap\-FMDOTT015\_c36e58d5\-92a1\-43a7\-9204\-53b2767c0440\.d5af40f96bd2d707e80c1eca09479285\.jpeg](<https://i5.walmartimages.com/seo/Time-Tru-Women-s-Wristwatch-Silver-Case-Black-Bezel-Easy-Read-Dial-Silicone-Strap-FMDOTT015_c36e58d5-92a1-43a7-9204-53b2767c0440.d5af40f96bd2d707e80c1eca09479285.jpeg>) | \{"price\_lines": \[\{"lineType": "CURRENT\_PRICE", "values": \[\{"key": "PRICE", "value": "13\.98"}\]}\], "fulfillment": \[\{"fulfillment": "DELIVERY", "storeId": "3367", "deliveryDate": "2026\-11\-01T14:00:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "DELIVERY", "storeId": "3367", "deliveryDate": null, "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "PICKUP", "storeId": "3367", "deliveryDate": "2026\-11\-01T14:00:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "PICKUP", "storeId": "3367", "deliveryDate": "2026\-11\-01T16:00:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "DELIVERY", "storeId": "0", "deliveryDate": "2026\-11\-02T22:59:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}\], "condition": null, "source\_selected\_store": "3367"} |
-| IN\_STOCK |  | Beauty | 2026\-11\-01T10:42:22\.253314\+00:00 | USD |  | [https://i5\.walmartimages\.com/seo/L\-Oreal\-Paris\-Revitalift\-Triple\-Power\-Anti\-Aging\-Face\-Moisturizer\-Night\-Cream\-with\-Glycolic\-Acid\-1\-7\-oz\_51bf7baa\-517d\-48a5\-825a\-1e35172ff3c7\.2fd33e196ee7c861621ae662e342da91\.jpeg](<https://i5.walmartimages.com/seo/L-Oreal-Paris-Revitalift-Triple-Power-Anti-Aging-Face-Moisturizer-Night-Cream-with-Glycolic-Acid-1-7-oz_51bf7baa-517d-48a5-825a-1e35172ff3c7.2fd33e196ee7c861621ae662e342da91.jpeg>) | \{"price\_lines": \[\{"lineType": "CURRENT\_PRICE", "values": \[\{"key": "PRICE", "value": "23\.83"}\]}, \{"lineType": "UNIT\_PRICE", "values": \[\{"key": "UNIT\_PRICE", "value": "$14\.02/oz"}\]}\], "fulfillment": \[\{"fulfillment": "DELIVERY", "storeId": "0", "deliveryDate": "2026\-11\-01T21:59:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}\], "condition": null, "source\_selected\_store": "3367"} |
-| add\_to\_cart\_displayed |  | Home | 2026\-11\-01T10:37:18\.057965\+00:00 | USD |  | [https://m\.media\-amazon\.com/images/I/71Xa0fzUiGL\.\_AC\_UL320\_\.jpg](<https://m.media-amazon.com/images/I/71Xa0fzUiGL._AC_UL320_.jpg>) | Limited time deal Price, product page $19\.92 $ 19 \. 92 List: $25\.99 List: $25\.99 $25\.99; Join Prime to get FREE delivery Tue, Nov 3 Or Non\-members get FREE delivery Fri, Nov 6 on $35 of items shipped by Amazon; destination: Update location |
-| IN\_STOCK |  | Kitchen | 2026\-11\-01T10:38:29\.467907\+00:00 | USD |  | [https://i5\.walmartimages\.com/seo/2\-pack\-Mainstays\-7\-Piece\-Non\-Stick\-Aluminium\-Cookware\-Set\-Black\_54c2d377\-c233\-4afd\-b2a4\-7c2795d68941\.2337946d0624b0b298a20657d48afa84\.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF](<https://i5.walmartimages.com/seo/2-pack-Mainstays-7-Piece-Non-Stick-Aluminium-Cookware-Set-Black_54c2d377-c233-4afd-b2a4-7c2795d68941.2337946d0624b0b298a20657d48afa84.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF>) | \{"price\_lines": \[\{"lineType": "CURRENT\_PRICE", "values": \[\{"key": "PRICE", "value": "47\.68"}\]}, \{"lineType": "UNIT\_PRICE", "values": \[\{"key": "UNIT\_PRICE", "value": "$23\.84/ea"}\]}\], "fulfillment": \[\{"fulfillment": "DELIVERY", "storeId": "3367", "deliveryDate": "2026\-11\-01T14:00:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "DELIVERY", "storeId": "3367", "deliveryDate": null, "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "PICKUP", "storeId": "3367", "deliveryDate": "2026\-11\-01T14:00:00\.000Z", "fulfillmentMethods": \["SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}, \{"fulfillment": "DELIVERY", "storeId": "0", "deliveryDate": "2026\-11\-01T21:59:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED", "SCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}\], "condition": null, "source\_selected\_store": "3367"} |
-| IN\_STOCK |  | Tools | 2026\-11\-01T10:46:58\.675121\+00:00 | USD |  | [https://i5\.walmartimages\.com/seo/Boreas\-Cordless\-Drill\-Set\-12V\-Electric\-Drill\-Driver\-42\-Acessories\-Home\-Power\-Drill\-Cordless\-3\-8\-Keyless\-Chuck\-2\-Speed\-18\-1\-Position\-Built\-in\-LED\-Clut\_b1fd8a24\-78ae\-4edd\-b5d9\-deed4d78bccb\.22efbb5afe08497abfbd9746366edba6\.jpeg](<https://i5.walmartimages.com/seo/Boreas-Cordless-Drill-Set-12V-Electric-Drill-Driver-42-Acessories-Home-Power-Drill-Cordless-3-8-Keyless-Chuck-2-Speed-18-1-Position-Built-in-LED-Clut_b1fd8a24-78ae-4edd-b5d9-deed4d78bccb.22efbb5afe08497abfbd9746366edba6.jpeg>) | \{"price\_lines": \[\{"lineType": "CURRENT\_PRICE", "values": \[\{"key": "PRICE", "value": "19\.44"}\]}\], "fulfillment": \[\{"fulfillment": "DELIVERY", "storeId": "0", "deliveryDate": "2026\-11\-02T22:59:00\.000Z", "fulfillmentMethods": \["UNSCHEDULED"\], "fulfillmentBadge": null, "outOfCountryEligible": false}\], "condition": null, "source\_selected\_store": "3367"} |
+| 2026\-11\-01T10:37:11\.473083\+00:00 | Women's Quartz Analog Wristwatch, Black Bezel, Black Silicone Band | [https://www\.walmart\.com/ip/Time\-Tru\-Women\-s\-Wristwatch\-Silver\-Case\-Black\-Bezel\-Easy\-Read\-Dial\-Silicone\-Strap\-FMDOTT015/720782083](<https://www.walmart.com/ip/Time-Tru-Women-s-Wristwatch-Silver-Case-Black-Bezel-Easy-Read-Dial-Silicone-Strap-FMDOTT015/720782083>) | 4\.3 | IN\_STOCK | Time and Tru | Accessories | USD |
+| 2026\-11\-01T10:42:22\.253314\+00:00 | L'Oreal Paris Revitalift Triple Power Anti Aging Face Moisturizer Night Cream with Glycolic Acid, 1\.7 oz | [https://www\.walmart\.com/ip/L\-Oreal\-Paris\-Revitalift\-Triple\-Power\-Anti\-Aging\-Face\-Moisturizer\-Night\-Cream\-with\-Glycolic\-Acid\-1\-7\-oz/18946867350](<https://www.walmart.com/ip/L-Oreal-Paris-Revitalift-Triple-Power-Anti-Aging-Face-Moisturizer-Night-Cream-with-Glycolic-Acid-1-7-oz/18946867350>) | 4\.6 | IN\_STOCK |  | Beauty | USD |
+| 2026\-11\-01T10:37:18\.057965\+00:00 | LED Desk Lamp with Clamp, 17" Stepless Dimming Light, Black 2700K\-6500K, 100 LEDs, 360° Gooseneck, Fits Up to 30" Monitors, Flicker\-Free Lighting for Home Office, Study&amp; Workbench | [https://www\.amazon\.com/dp/B0C4JTPPYY](<https://www.amazon.com/dp/B0C4JTPPYY>) | 4\.5 | add\_to\_cart\_displayed |  | Home | USD |
+| 2026\-11\-01T10:38:29\.467907\+00:00 | \(2 pack\) Mainstays 7\-Piece Nonstick Aluminum Cookware Set, Black | [https://www\.walmart\.com/ip/2\-pack\-Mainstays\-7\-Piece\-Non\-Stick\-Aluminium\-Cookware\-Set\-Black/14956117833](<https://www.walmart.com/ip/2-pack-Mainstays-7-Piece-Non-Stick-Aluminium-Cookware-Set-Black/14956117833>) | None | IN\_STOCK |  | Kitchen | USD |
+| 2026\-11\-01T10:46:58\.675121\+00:00 | DEISNGB Cordless Drill Set, 12V Electric Drill Driver with 42 Acessories, Home Power Drill Cordless with 3/8" Keyless Chuck, 2 Speed, 18\+1 Position, Built\-in LED, Clutch Drill for Home DIY Projects | [https://www\.walmart\.com/ip/Boreas\-Cordless\-Drill\-Set\-12V\-Electric\-Drill\-Driver\-42\-Acessories\-Home\-Power\-Drill\-Cordless\-3\-8\-Keyless\-Chuck\-2\-Speed\-18\-1\-Position\-Built\-in\-LED\-Clut/5034613551](<https://www.walmart.com/ip/Boreas-Cordless-Drill-Set-12V-Electric-Drill-Driver-42-Acessories-Home-Power-Drill-Cordless-3-8-Keyless-Chuck-2-Speed-18-1-Position-Built-in-LED-Clut/5034613551>) | 4\.3 | IN\_STOCK |  | Tools | USD |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,10 +37,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| collected\_at | text |
+| product\_title | text |
+| product\_url | text |
+| rating | double precision |
 | availability | text |
 | brand | text |
 | category | text |
-| collected\_at | text |
 | currency | text |
 | gtin | text |
 | image\_url | text |
@@ -52,9 +55,6 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | price\_type | text |
 | product\_id | text |
 | product\_key | text |
-| product\_title | text |
-| product\_url | text |
-| rating | double precision |
 | rating\_count | integer |
 | rating\_scope | text |
 | reference\_price | double precision |
@@ -67,7 +67,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Amazon reviews demo / reviews
 
-12 total rows · 10 sampled · Output revision 1
+12 total rows · 12 sampled · Output revision 1
 Published: 2026-10-22T14:05:00.788201Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5e58b787efdb/reviews-546410512038/sample.csv) · [JSON sample](outputs/5e58b787efdb/reviews-546410512038/sample.json) · [Schema](outputs/5e58b787efdb/reviews-546410512038/schema.json)

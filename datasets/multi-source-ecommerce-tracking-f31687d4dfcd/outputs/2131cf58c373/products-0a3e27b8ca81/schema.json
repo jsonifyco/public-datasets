@@ -1,5 +1,21 @@
 [
   {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "product_title",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "rating",
+    "type": "double precision"
+  },
+  {
     "name": "availability",
     "type": "text"
   },
@@ -9,10 +25,6 @@
   },
   {
     "name": "category",
-    "type": "text"
-  },
-  {
-    "name": "collected_at",
     "type": "text"
   },
   {
@@ -58,18 +70,6 @@
   {
     "name": "product_key",
     "type": "text"
-  },
-  {
-    "name": "product_title",
-    "type": "text"
-  },
-  {
-    "name": "product_url",
-    "type": "text"
-  },
-  {
-    "name": "rating",
-    "type": "double precision"
   },
   {
     "name": "rating_count",

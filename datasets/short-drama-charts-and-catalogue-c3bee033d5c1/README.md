@@ -23,15 +23,13 @@ Published: 2026-11-09T18:29:52.456020Z · Producing pipeline version: 17
 
 [CSV sample](outputs/a969dcc25198/charts-38edf99fd464/sample.csv) · [JSON sample](outputs/a969dcc25198/charts-38edf99fd464/sample.json) · [Schema](outputs/a969dcc25198/charts-38edf99fd464/schema.json)
 
-Curated sample from revision 15; saved 2026-10-31T15:58:11.497079Z. This illustrative snapshot does not refresh with the dataset.
-
 | app | title | rank | run\_date | country | rail\_raw | view\_basis |
 | --- | --- | --- | --- | --- | --- | --- |
-| reelshort | Mated to My Sworn Enemy | 1 | 2026\-10\-26 | US | Rise to Power | locale\-based; not storefront\-verified |
-| freereels | The Rise of the Lycan Queen | 1 | 2026\-10\-26 | US | RANKING / Annually | locale\-based; not storefront\-verified |
-| freereels | Lycan King: Make the Betrayer Kneel | 1 | 2026\-10\-26 | US | POPULAR | locale\-based; not storefront\-verified |
-| reelshort | Worth the Chase | 1 | 2026\-10\-25 | GB | Coming Soon | locale\-based; not storefront\-verified |
-| dramabox | I'm Nothing but a Mortal \(DUBBED\) | 1 | 2026\-10\-26 | US | VIP | locale\-based; not storefront\-verified |
+| freereels | Patient Zero，Back from the Dead | 1 | 2026\-10\-25 | DE | RANGLISTE / Tag | locale\-based; not storefront\-verified |
+| freereels | Dari Nol ke Lord: Membangun Mech\-ku Sendiri\(Sulih Suara\) | 1 | 2026\-11\-09 | ID | PERINGKAT / Harian | locale\-based; not storefront\-verified |
+| reelshort | The Alpha King's Hated Mate | 1 | 2026\-11\-02 | US | Werewolf 🐺 | locale\-based; not storefront\-verified |
+| reelshort | Ghost Hunter Hotline | 1 | 2026\-11\-09 | US | HOT | locale\-based; not storefront\-verified |
+| reelshort | Menolak Lima Pasangan Wanitaku | 1 | 2026\-10\-26 | ID | KATEGORI | locale\-based; not storefront\-verified |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -49,20 +47,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Short\-drama Android weekly data / coin\_packs
 
-90 total rows · 10 sampled · Output revision 20
+90 total rows · 50 sampled · Output revision 20
 Published: 2026-11-09T18:29:52.456020Z · Producing pipeline version: 17
 
 [CSV sample](outputs/a969dcc25198/coin-packs-44368b8d70e4/sample.csv) · [JSON sample](outputs/a969dcc25198/coin-packs-44368b8d70e4/sample.json) · [Schema](outputs/a969dcc25198/coin-packs-44368b8d70e4/schema.json)
 
-Curated sample from revision 15; saved 2026-10-31T15:58:16.175622Z. This illustrative snapshot does not refresh with the dataset.
-
 | app | run\_date | bonus\_coins | country | currency | pack\_coins | pack\_type | price\_local |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| reelshort | 2026\-10\-26 | 0 | BR | BRL | 100 | one\_off | 5\.49 |
-| reelshort | 2026\-10\-26 | 15 | US | USD | 300 | one\_off | 2\.99 |
+| reelshort | 2026\-11\-02 | 15 | US | USD | 300 | one\_off | 2\.99 |
+| reelshort | 2026\-11\-09 | 2500 | US | USD | 5000 | one\_off | 49\.99 |
+| reelshort | 2026\-10\-26 | 400 | US | USD | 2000 | one\_off | 19\.99 |
 | reelshort | 2026\-10\-26 | 15 | GB | GBP | 300 | one\_off | 2\.69 |
-| reelshort | 2026\-10\-26 | 80 | DE | EUR | 800 | one\_off | 7\.99 |
-| reelshort | 2026\-10\-26 | 100 | US | USD | 1000 | one\_off | 9\.99 |
+| reelshort | 2026\-11\-09 | 100 | US | USD | 1000 | one\_off | 9\.99 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

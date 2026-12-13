@@ -1,11 +1,218 @@
 [
   {
+    "app": "freereels",
+    "country": "DE",
+    "rail_raw": "RANGLISTE / Tag",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Patient Zero，Back from the Dead",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "ID",
+    "rail_raw": "PERINGKAT / Harian",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Dari Nol ke Lord: Membangun Mech-ku Sendiri(Sulih Suara)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
     "app": "reelshort",
     "country": "US",
-    "rail_raw": "Rise to Power",
+    "rail_raw": "Werewolf 🐺",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "The Alpha King's Hated Mate",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "HOT",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Ghost Hunter Hotline",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "ID",
+    "rail_raw": "KATEGORI",
     "rank": 1,
     "run_date": "2026-10-26",
-    "title": "Mated to My Sworn Enemy",
+    "title": "Menolak Lima Pasangan Wanitaku",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "ID",
+    "rail_raw": "Anime",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Aplikasi Bikin Kaya Mendadak",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "New Release",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Supreme",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "🌙7 Werewolf Romances Bound by Fate",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "My Alpha, My Forbidden Fate",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "GB",
+    "rail_raw": "Counterattack",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "Step Back! I'm the Hidden King",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "US",
+    "rail_raw": "NEW",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "Three Alphas Regret Too Late",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "ID",
+    "rail_raw": "PERINGKAT / Tahunan",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "Kebangkitan Ratu Lycan(Sulih Suara)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "New Release",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "God of Wrath",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "🐺Claimed by the Alpha: No Escape",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "The Lycan's Savage Luna",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "US",
+    "rail_raw": "DUBBED",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Dragon Blood Awakens(Dubbed)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "ID",
+    "rail_raw": "Rekomendasi untuk Anda",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Salah Menikah, Berujung Cinta",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "US",
+    "rail_raw": "Live-Action",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Think Again! I'm the Hidden Boss Mom",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "TV SERIES",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Med Spa Life: Atlanta [Original]",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "ID",
+    "rail_raw": "Top Harian",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Tangisan Tiga Saudaraku",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "US",
+    "rail_raw": "Counterattack",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "Step Back! I'm the Hidden King",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "BR",
+    "rail_raw": "NOVO",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Bússola das Profundezas: A Vingança de um Pescador",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "ID",
+    "rail_raw": "PERINGKAT / Bulanan",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Percikan Cinta di Gurun",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "More Recommended",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "The Mafia's Accidental Queen",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "DE",
+    "rail_raw": "RANGLISTE / Tag",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Patient Zero，Back from the Dead",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "US",
+    "rail_raw": "Top Searched",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Left for Dead, Back with a Demon",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
@@ -19,434 +226,227 @@
   },
   {
     "app": "freereels",
-    "country": "US",
-    "rail_raw": "POPULAR",
+    "country": "ID",
+    "rail_raw": "PRIA",
     "rank": 1,
-    "run_date": "2026-10-26",
-    "title": "Lycan King: Make the Betrayer Kneel",
+    "run_date": "2026-11-09",
+    "title": "Sang Permaisuri Menyesal Kehilanganku",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "reelshort",
-    "country": "GB",
-    "rail_raw": "Coming Soon",
-    "rank": 1,
-    "run_date": "2026-10-25",
-    "title": "Worth the Chase",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
     "country": "US",
-    "rail_raw": "VIP",
+    "rail_raw": "💋 Salt, Honey & Fire: A 3-Part Love Story",
     "rank": 1,
     "run_date": "2026-10-26",
-    "title": "I'm Nothing but a Mortal (DUBBED)",
+    "title": "Salt Kiss",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
-    "country": "BR",
-    "rail_raw": "FEMININO",
+    "country": "DE",
+    "rail_raw": "SYNCHRON",
     "rank": 1,
     "run_date": "2026-10-25",
-    "title": "O Retorno da Rainha Alfa(Dublado)",
+    "title": "Die verlorene Mondprinzessin(Synchron)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "US",
+    "rail_raw": "DUBBED",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "The Poor Husband Was a Lie(Dubbed)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "freereels",
+    "country": "DE",
+    "rail_raw": "RANGLISTE / Jahr",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Die Lykanische Königin(Synchron)",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "reelshort",
-    "country": "GB",
-    "rail_raw": "MOVIES",
+    "country": "ID",
+    "rail_raw": "KHUSUS WANITA",
     "rank": 1,
-    "run_date": "2026-10-25",
-    "title": "Darker Shades of Elise [Original]",
+    "run_date": "2026-11-09",
+    "title": "Milarder dan Pengasuh Putrinya",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
-    "app": "dramabox",
+    "app": "reelshort",
     "country": "US",
-    "rail_raw": "Live-Action",
+    "rail_raw": "⛓️ Bound by Honor: The Complete 6-Part Saga",
     "rank": 1,
     "run_date": "2026-10-26",
-    "title": "The Day My Stepbrother Knows My Dirty Secret",
+    "title": "Bound by Honor",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "dramabox",
-    "country": "US",
+    "country": "GB",
     "rail_raw": "Top Searched",
-    "rank": 2,
+    "rank": 1,
     "run_date": "2026-10-25",
-    "title": "Tempest：The Last Mecha",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "BR",
-    "rail_raw": "NOVO",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "Bilionária no Dia do Divórcio(Dublado)",
+    "title": "Step Back! I'm the Hidden King",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
     "country": "GB",
-    "rail_raw": "ANIME",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "Martial God System: Awakening",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "BR",
-    "rail_raw": "RANKING / Diário",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "A Identidade de CEO do Meu Marido Azarado foi Revelada?(Dublado)",
+    "rail_raw": "RANKING / Annually",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "The Rise of the Lycan Queen",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
     "country": "US",
-    "rail_raw": "ANIME",
-    "rank": 2,
+    "rail_raw": "RANKING / Annually",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "The Rise of the Lycan Queen",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "CATEGORIES",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "The Triplets' Final Regret",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "🔥 What's Hot",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Surf God's Revenge",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "Married to the Mob: Love Has a Body Count💗",
+    "rank": 1,
     "run_date": "2026-10-26",
-    "title": "The Sword Sovereign Reborn",
+    "title": "The Mafia Boss My Husband Betrayed",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
+    "country": "DE",
+    "rail_raw": "BELIEBT",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Die Rückkehr des Weisen(Synchron)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "More Recommended",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Dear My Cruel Brothers",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
     "country": "ID",
-    "rail_raw": "SEGERA HADIR",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "Suami di Kursi Belakang",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "US",
-    "rail_raw": "POPULAR",
-    "rank": 2,
-    "run_date": "2026-10-26",
-    "title": "On Our Breakup Day, I Revealed My Divine Identity",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "DE",
-    "rail_raw": "RANGLISTE / Tag",
-    "rank": 2,
-    "run_date": "2026-10-26",
-    "title": "The Black Comet Hidden in Plain Sight",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "DE",
-    "rail_raw": "RANGLISTE / Woche",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "They Left Me to Die—Now I'm the Supreme Mage",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "HOT",
-    "rank": 2,
-    "run_date": "2026-10-25",
-    "title": "The Billionaire's Sister Strikes Back",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "DE",
-    "rail_raw": "Tagescharts",
-    "rank": 3,
-    "run_date": "2026-10-25",
-    "title": "Der obdachlose Mafiapate",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "GB",
-    "rail_raw": "Live-Action",
-    "rank": 3,
-    "run_date": "2026-10-25",
-    "title": "Tempted by My Brother's Mafia Rival",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "DE",
-    "rail_raw": "KATEGORIEN",
-    "rank": 3,
-    "run_date": "2026-10-26",
-    "title": "Der Milliardär und die Nanny seiner Tochter",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "US",
-    "rail_raw": "COMING SOON",
-    "rank": 3,
-    "run_date": "2026-10-26",
-    "title": "365 Days to Be Mine",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "GB",
-    "rail_raw": "Most Trending",
-    "rank": 3,
-    "run_date": "2026-10-26",
-    "title": "Watch Out, I'm The Lady Boss",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "GB",
-    "rail_raw": "Live-Action",
-    "rank": 4,
-    "run_date": "2026-10-26",
-    "title": "Your Loser Husband Is A Big Shot",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "Coming Soon",
-    "rank": 4,
-    "run_date": "2026-10-26",
-    "title": "Married the Mafia Don, Now My Ex Regrets Everything",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "ID",
-    "rail_raw": "Anime",
-    "rank": 4,
-    "run_date": "2026-10-25",
-    "title": "Penjinak Mayat Hidup Tingkat SSS",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "GB",
-    "rail_raw": "RANKING / Weekly",
-    "rank": 5,
-    "run_date": "2026-10-25",
-    "title": "My Best Friend’s Dad Chose Me",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "US",
-    "rail_raw": "POPULAR",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "The Daughter They Never Claimed",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "New Release",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "My Worst Boss Is My Online Crush",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "DE",
-    "rail_raw": "Neue Serien",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "Fluchtgeschwindigkeit",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "US",
-    "rail_raw": "Most Trending",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "Your Loser Husband Is A Big Shot",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "New Release",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "The Fighter Who Stole My Heart",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "Page to Screen 📖",
-    "rank": 5,
-    "run_date": "2026-10-26",
-    "title": "Fated to My Forbidden Alpha",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "ID",
-    "rail_raw": "Sedang Tren",
-    "rank": 6,
-    "run_date": "2026-10-26",
-    "title": "Suami untuk Tiga Tahun (Sulih Suara)",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "DE",
-    "rail_raw": "Top-Picks",
-    "rank": 6,
-    "run_date": "2026-10-25",
-    "title": "Kniet nieder vor dem Drachenreiter (Synchronisiert)",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "US",
-    "rail_raw": "RANKING / Weekly",
-    "rank": 6,
-    "run_date": "2026-10-25",
-    "title": "The Farm Girl and the Dragon Lord",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "BR",
-    "rail_raw": "Mais Pesquisados",
-    "rank": 6,
-    "run_date": "2026-10-25",
-    "title": "Tempestade: O Último Mecha (Dublado por IA)",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "US",
-    "rail_raw": "VIP",
-    "rank": 7,
-    "run_date": "2026-10-26",
-    "title": "The Hero Who Walks Among Us (DUBBED)",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "GB",
-    "rail_raw": "FEMALE",
-    "rank": 7,
-    "run_date": "2026-10-25",
-    "title": "Sacrificed to the Sea King",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "US",
-    "rail_raw": "POPULAR",
-    "rank": 7,
-    "run_date": "2026-10-25",
-    "title": "Divorced, She Reclaimed Her Empire",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "reelshort",
-    "country": "US",
-    "rail_raw": "They Ignored Her. Big Mistake.👑",
-    "rank": 8,
-    "run_date": "2026-10-26",
-    "title": "Out of My Way! The Reborn Mafia Queen Is Here",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "US",
-    "rail_raw": "New",
-    "rank": 8,
-    "run_date": "2026-10-26",
-    "title": "The Wife Who Was a Weapon",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
-    "country": "GB",
-    "rail_raw": "NEW",
-    "rank": 9,
-    "run_date": "2026-10-25",
-    "title": "The Plus-Size Girl Who Took Over the Cheer Squad",
+    "rail_raw": "POPULER",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Tangisan Tiga Saudaraku",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
     "country": "GB",
     "rail_raw": "RANKING / Daily",
-    "rank": 9,
-    "run_date": "2026-10-26",
-    "title": "Saddlebound",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Ten Days to Claim His Fated Bride",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "dramabox",
-    "country": "GB",
-    "rail_raw": "Most Trending",
-    "rank": 9,
-    "run_date": "2026-10-25",
-    "title": "Kneel! That's the Dragon Rider",
+    "country": "ID",
+    "rail_raw": "Anime",
+    "rank": 1,
+    "run_date": "2026-10-26",
+    "title": "Penjinak Mayat Hidup Tingkat SSS (Sulih Suara)",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "reelshort",
-    "country": "ID",
-    "rail_raw": "Terbaru",
-    "rank": 10,
-    "run_date": "2026-10-26",
-    "title": "Kembalinya Sang Ibu Modis",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "ID",
-    "rail_raw": "Pencarian Populer",
-    "rank": 10,
-    "run_date": "2026-10-26",
-    "title": "Hati Sang Pahlawan",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "freereels",
     "country": "US",
-    "rail_raw": "RANKING / Weekly",
-    "rank": 14,
-    "run_date": "2026-10-25",
-    "title": "His Regret, My Revenge",
-    "view_basis": "locale-based; not storefront-verified"
-  },
-  {
-    "app": "dramabox",
-    "country": "US",
-    "rail_raw": "Most Trending",
-    "rank": 18,
-    "run_date": "2026-10-26",
-    "title": "From Mail-Order Bride To Billionaire's Wife",
+    "rail_raw": "Rankings 🚀",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Breed Me, Daddy Alpha",
     "view_basis": "locale-based; not storefront-verified"
   },
   {
     "app": "freereels",
     "country": "BR",
     "rail_raw": "EM BREVE",
-    "rank": 106,
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Maridos no Banco de Trás",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "TV SERIES",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Drew Carey's Improv-A-Ganza [Original]",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "dramabox",
+    "country": "DE",
+    "rail_raw": "VIP",
+    "rank": 1,
+    "run_date": "2026-11-09",
+    "title": "Die triumphale Rückkehr des Erben (Deutsch Synchronisiert)",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "GB",
+    "rail_raw": "New Release",
+    "rank": 1,
+    "run_date": "2026-11-02",
+    "title": "Lullabies for the Broken Family",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "ID",
+    "rail_raw": "POPULER",
+    "rank": 1,
+    "run_date": "2026-10-25",
+    "title": "Menolak Lima Pasangan Wanitaku",
+    "view_basis": "locale-based; not storefront-verified"
+  },
+  {
+    "app": "reelshort",
+    "country": "US",
+    "rail_raw": "Fangs, Claws, and hearts",
+    "rank": 1,
     "run_date": "2026-10-26",
-    "title": "Domando Meu Lorde Dragão",
+    "title": "True Luna：On My Terms",
     "view_basis": "locale-based; not storefront-verified"
   }
 ]

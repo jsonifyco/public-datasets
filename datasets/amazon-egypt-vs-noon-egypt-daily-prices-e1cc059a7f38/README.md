@@ -8,7 +8,7 @@ Product offer data from Amazon\.eg and Noon Egypt, including prices in Egyptian 
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-12-12T09:05:44.984687Z
+- Last published: 2026-12-13T09:03:58.256436Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Egypt Retail Price History / price\_history
 
-738 total rows · 50 sampled · Output revision 15
-Published: 2026-12-12T09:05:44.984687Z · Producing pipeline version: 2
+788 total rows · 50 sampled · Output revision 16
+Published: 2026-12-13T09:03:58.256436Z · Producing pipeline version: 2
 
 [CSV sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/a022452a87f5/price-history-3b9b0d17ff6d/schema.json)
 
-| brand | capture\_date | discount\_pct | fulfilled\_by | in\_stock | model\_or\_size | offer\_status | price\_egp |
+| capture\_date | retailer | brand | product\_name | model\_or\_size | price\_egp | was\_price\_egp | discount\_pct |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Braun | 2026\-11\-29 | None | Amazon | True | MQ5235 WH | ok | 3890 |
-| Samsung | 2026\-11\-29 | 10\.26 | noon Express | True | 4G, 8 GB RAM / 256 GB, Gray | ok | 16950 |
-| Samsung | 2026\-11\-29 | None | None | None | 4G, 4 GB RAM / 128 GB, Gray | None | None |
-| Pampers | 2026\-11\-29 | 3\.06 | Amazon | True | Size 2, 60 diapers | ok | 379\.99 |
-| Pampers | 2026\-11\-29 | 21\.03 | None | True | Size 4, 58 diapers | None | 398 |
+| 2026\-11\-29 | amazon\_eg | Braun | Braun MultiQuick 5 Hand Blender | MQ5235 WH | 3890 | None | None |
+| 2026\-11\-29 | noon\_eg | Samsung | Galaxy A17 | 4G, 8 GB RAM / 256 GB, Gray | 16950 | 18888 | 10\.26 |
+| 2026\-11\-29 | amazon\_eg | Samsung | Galaxy A16 | 4G, 4 GB RAM / 128 GB, Gray | None | None | None |
+| 2026\-11\-29 | amazon\_eg | Pampers | Pampers Baby Dry Taped Diapers | Size 2, 60 diapers | 379\.99 | 392 | 3\.06 |
+| 2026\-11\-29 | amazon\_eg | Pampers | Pampers Premium Extra Care Taped Diapers | Size 4, 58 diapers | 398 | 504 | 21\.03 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| brand | text |
 | capture\_date | text |
-| discount\_pct | double precision |
-| fulfilled\_by | text |
-| in\_stock | boolean |
-| model\_or\_size | text |
-| offer\_status | text |
-| price\_egp | double precision |
-| product\_name | text |
-| product\_url | text |
 | retailer | text |
-| seller\_name | text |
+| brand | text |
+| product\_name | text |
+| model\_or\_size | text |
+| price\_egp | double precision |
 | was\_price\_egp | double precision |
+| discount\_pct | double precision |
+| in\_stock | boolean |
+| offer\_status | text |
+| seller\_name | text |
+| fulfilled\_by | text |
+| product\_url | text |
 
 ## How the pipeline works
 

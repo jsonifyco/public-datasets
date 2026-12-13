@@ -1,10 +1,6 @@
 [
   {
-    "name": "basic_hourly_rate_usd",
-    "type": "double precision"
-  },
-  {
-    "name": "classification",
+    "name": "state",
     "type": "text"
   },
   {
@@ -12,8 +8,28 @@
     "type": "text"
   },
   {
-    "name": "determination_id",
+    "name": "trade",
     "type": "text"
+  },
+  {
+    "name": "classification",
+    "type": "text"
+  },
+  {
+    "name": "basic_hourly_rate_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "fringe_benefits_hourly_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "total_hourly_rate_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "overtime_hourly_rate_usd",
+    "type": "double precision"
   },
   {
     "name": "effective_date",
@@ -24,16 +40,8 @@
     "type": "text"
   },
   {
-    "name": "first_seen_date",
+    "name": "determination_id",
     "type": "text"
-  },
-  {
-    "name": "fringe_benefits_hourly_usd",
-    "type": "double precision"
-  },
-  {
-    "name": "overtime_hourly_rate_usd",
-    "type": "double precision"
   },
   {
     "name": "source_name",
@@ -44,15 +52,7 @@
     "type": "text"
   },
   {
-    "name": "state",
-    "type": "text"
-  },
-  {
-    "name": "total_hourly_rate_usd",
-    "type": "double precision"
-  },
-  {
-    "name": "trade",
+    "name": "first_seen_date",
     "type": "text"
   }
 ]

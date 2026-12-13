@@ -23,13 +23,13 @@ Published: 2026-12-08T06:50:36.582412Z · Producing pipeline version: 2
 
 [CSV sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.csv) · [JSON sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.json) · [Schema](outputs/209ff3a0d0d7/rates-ff24aad2c015/schema.json)
 
-| basic\_hourly\_rate\_usd | classification | county\_or\_area | determination\_id | effective\_date | expiration\_date | first\_seen\_date | fringe\_benefits\_hourly\_usd |
+| state | county\_or\_area | trade | classification | basic\_hourly\_rate\_usd | fringe\_benefits\_hourly\_usd | total\_hourly\_rate\_usd | overtime\_hourly\_rate\_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 35\.18 | Sheet Metal Worker — $1\.00 per hour additional for work at 50 feet or more on boatswains chair, swing \(of any type\), picks and plank\. When shift work is mandated in the job specification or by the contracting agency: 15% premium if the majority of hours are worked between 3:30 PM and 1:00 AM; 20% premium if the majority of hours are worked between 11:00 PM and 9:00 AM\. | Chautauqua | 3\-112\-Jamestown | 2026\-07\-01 | None | 2026\-12\-03 | 26\.85 |
-| None | Building Construction: Operating Engineer \- Group II | Bollinger | Annual Wage Order No\. 33 | 2026\-05\-29 | None | 2026\-11\-12 | None |
-| 44\.05 | Tree Trimmer \(High Voltage Line Clearance\) | San Joaquin | C\-TT\-2025\-2 | 2025\-09\-01 | 2026\-05\-31 | 2026\-12\-08 | None |
-| 65\.81 | Group A — Crane, Crawler Backhoe; railroad catenary installation and maintenance, third rail installation, bonding of rails, pipe type cable and fiber optic cable installation | Delaware | 6\-1249a | 2026\-07\-01 | None | 2026\-11\-17 | 32\.91 |
-| 49\.3 | Group VI\-B \- Utility Man | Putnam, Westchester; southern part of Dutchess County as defined in the source | 8\-137B | 2026\-07\-01 | None | 2026\-11\-17 | 34\.42 |
+| NY | Chautauqua | Sheetmetal Worker | Sheet Metal Worker — $1\.00 per hour additional for work at 50 feet or more on boatswains chair, swing \(of any type\), picks and plank\. When shift work is mandated in the job specification or by the contracting agency: 15% premium if the majority of hours are worked between 3:30 PM and 1:00 AM; 20% premium if the majority of hours are worked between 11:00 PM and 9:00 AM\. | 35\.18 | 26\.85 | None | None |
+| MO | Bollinger | Operating Engineer | Building Construction: Operating Engineer \- Group II | None | None | 24\.59 | None |
+| CA | San Joaquin | Tree Trimmer \(High Voltage Line Clearance\) | Tree Trimmer \(High Voltage Line Clearance\) | 44\.05 | None | 65\.6 | 110\.97 |
+| NY | Delaware | Lineman Electrician | Group A — Crane, Crawler Backhoe; railroad catenary installation and maintenance, third rail installation, bonding of rails, pipe type cable and fiber optic cable installation | 65\.81 | 32\.91 | None | None |
+| NY | Putnam, Westchester; southern part of Dutchess County as defined in the source | Operating Engineer \- Building | Group VI\-B \- Utility Man | 49\.3 | 34\.42 | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| basic\_hourly\_rate\_usd | double precision |
-| classification | text |
+| state | text |
 | county\_or\_area | text |
-| determination\_id | text |
+| trade | text |
+| classification | text |
+| basic\_hourly\_rate\_usd | double precision |
+| fringe\_benefits\_hourly\_usd | double precision |
+| total\_hourly\_rate\_usd | double precision |
+| overtime\_hourly\_rate\_usd | double precision |
 | effective\_date | text |
 | expiration\_date | text |
-| first\_seen\_date | text |
-| fringe\_benefits\_hourly\_usd | double precision |
-| overtime\_hourly\_rate\_usd | double precision |
+| determination\_id | text |
 | source\_name | text |
 | source\_url | text |
-| state | text |
-| total\_hourly\_rate\_usd | double precision |
-| trade | text |
+| first\_seen\_date | text |
 
 ## How the pipeline works
 

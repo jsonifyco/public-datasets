@@ -80,11 +80,11 @@
     "type": "text"
   },
   {
-    "name": "practitioner_key",
-    "type": "text"
-  },
-  {
     "name": "possible_duplicate",
     "type": "boolean"
+  },
+  {
+    "name": "practitioner_key",
+    "type": "text"
   }
 ]

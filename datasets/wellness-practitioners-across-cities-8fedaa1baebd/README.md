@@ -57,8 +57,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | source\_count | integer |
 | observations\_merged | integer |
 | identity\_basis | text |
-| practitioner\_key | text |
 | possible\_duplicate | boolean |
+| practitioner\_key | text |
 
 ## How the pipeline works
 

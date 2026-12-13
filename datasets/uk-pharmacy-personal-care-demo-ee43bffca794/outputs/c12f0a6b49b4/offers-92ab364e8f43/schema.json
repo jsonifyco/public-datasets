@@ -1,6 +1,6 @@
 [
   {
-    "name": "availability",
+    "name": "product",
     "type": "text"
   },
   {
@@ -8,12 +8,16 @@
     "type": "text"
   },
   {
-    "name": "checked_at",
+    "name": "retailer",
     "type": "text"
   },
   {
-    "name": "price_basis",
+    "name": "source_product_name",
     "type": "text"
+  },
+  {
+    "name": "size_ml",
+    "type": "integer"
   },
   {
     "name": "price_gbp",
@@ -24,27 +28,23 @@
     "type": "double precision"
   },
   {
-    "name": "product",
+    "name": "availability",
     "type": "text"
   },
   {
-    "name": "retailer",
-    "type": "text"
-  },
-  {
-    "name": "retailer_notes",
-    "type": "text"
-  },
-  {
-    "name": "size_ml",
-    "type": "integer"
-  },
-  {
-    "name": "source_product_name",
+    "name": "price_basis",
     "type": "text"
   },
   {
     "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "checked_at",
+    "type": "text"
+  },
+  {
+    "name": "retailer_notes",
     "type": "text"
   }
 ]

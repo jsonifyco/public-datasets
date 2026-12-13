@@ -23,13 +23,13 @@ Published: 2026-10-26T12:35:41.997095Z · Producing pipeline version: 1
 
 [CSV sample](outputs/c12f0a6b49b4/offers-92ab364e8f43/sample.csv) · [JSON sample](outputs/c12f0a6b49b4/offers-92ab364e8f43/sample.json) · [Schema](outputs/c12f0a6b49b4/offers-92ab364e8f43/schema.json)
 
-| availability | brand | checked\_at | price\_basis | price\_gbp | price\_per\_100ml\_gbp | product | retailer |
+| product | brand | retailer | source\_product\_name | size\_ml | price\_gbp | price\_per\_100ml\_gbp | availability |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Source schema: InStock; stock not verified | Sensodyne | 2026\-10\-26T12:35:13\.312582\+00:00 | Public single\-item price; conditional promotions excluded | 5\.29 | 7\.05 | Sensodyne Rapid Relief Original 75ml | Superdrug |
-| Source schema: InStock; stock not verified | Euthymol | 2026\-10\-26T12:34:21\.780477\+00:00 | Public single\-item price; conditional promotions excluded | 3 | 4 | Euthymol Original 75ml | Boots |
-| Source schema: InStock; stock not verified | Sensodyne | 2026\-10\-26T12:34:11\.839558\+00:00 | Public single\-item price; conditional promotions excluded | 5\.3 | 7\.07 | Sensodyne Rapid Relief Original 75ml | Boots |
-| Source schema: InStock; stock not verified | Sensodyne | 2026\-10\-26T12:34:38\.016907\+00:00 | Public single\-item price; conditional promotions excluded | 5 | 6\.67 | Sensodyne Rapid Relief Original 75ml | Well Pharmacy |
-| Source schema: InStock; stock not verified | Sensodyne | 2026\-10\-26T12:33:55\.395784\+00:00 | Public single\-item price; conditional promotions excluded | 5\.49 | 7\.32 | Sensodyne Pronamel Daily Protection 75ml | Superdrug |
+| Sensodyne Rapid Relief Original 75ml | Sensodyne | Superdrug | Sensodyne Rapid Relief Original Sensitive Toothpaste 75ml | 75 | 5\.29 | 7\.05 | Source schema: InStock; stock not verified |
+| Euthymol Original 75ml | Euthymol | Boots | Euthymol Original Toothpaste 75ml | 75 | 3 | 4 | Source schema: InStock; stock not verified |
+| Sensodyne Rapid Relief Original 75ml | Sensodyne | Boots | Sensodyne Rapid Relief Original Sensitive Teeth Toothpaste 75ml | 75 | 5\.3 | 7\.07 | Source schema: InStock; stock not verified |
+| Sensodyne Rapid Relief Original 75ml | Sensodyne | Well Pharmacy | Sensodyne Rapid Relief Toothpaste 75ml | 75 | 5 | 6\.67 | Source schema: InStock; stock not verified |
+| Sensodyne Pronamel Daily Protection 75ml | Sensodyne | Superdrug | Sensodyne Pronamel Daily Protection Toothpaste 75ml | 75 | 5\.49 | 7\.32 | Source schema: InStock; stock not verified |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,18 +37,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| availability | text |
+| product | text |
 | brand | text |
-| checked\_at | text |
-| price\_basis | text |
+| retailer | text |
+| source\_product\_name | text |
+| size\_ml | integer |
 | price\_gbp | double precision |
 | price\_per\_100ml\_gbp | double precision |
-| product | text |
-| retailer | text |
-| retailer\_notes | text |
-| size\_ml | integer |
-| source\_product\_name | text |
+| availability | text |
+| price\_basis | text |
 | source\_url | text |
+| checked\_at | text |
+| retailer\_notes | text |
 
 ## How the pipeline works
 

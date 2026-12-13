@@ -23,13 +23,13 @@ Published: 2026-12-07T09:16:31.383720Z · Producing pipeline version: 2
 
 [CSV sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.csv) · [JSON sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.json) · [Schema](outputs/3b2851726f69/upcoming-events-54b6d8b38960/schema.json)
 
-| city | end\_date | event\_key | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date |
+| city | end\_date | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date | industry |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| San Antonio | 2027\-06\-18 | 35:Henry B\. González Convention Center53:Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo10:2027\-06\-10 | Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo | Conference | None | None | 2026\-11\-26 |
-| Boston | 2027\-06\-09 | 49:John B\. Hynes Veterans Memorial Convention Center19:Klaviyo K: BOS 202710:2027\-06\-07 | Klaviyo K: BOS 2027 | None | None | None | 2026\-11\-26 |
-| Atlanta | 2027\-01\-28 | 29:Georgia World Congress Center47:2027 International Production &amp; Processing Expo10:2027\-01\-26 | 2027 International Production &amp; Processing Expo | None | None | None | 2026\-11\-26 |
-| Boston | 2027\-11\-17 | 49:John B\. Hynes Veterans Memorial Convention Center27:Advanced Therapies USA 202710:2027\-11\-16 | Advanced Therapies USA 2027 | None | None | None | 2026\-11\-26 |
-| Miami Beach | 2027\-03\-09 | 29:Miami Beach Convention Center43:Jewelers International Showcase Spring 202710:2027\-03\-07 | Jewelers International Showcase Spring 2027 | None | None | None | 2026\-11\-26 |
+| San Antonio | 2027\-06\-18 | Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo | Conference | None | None | 2026\-11\-26 | None |
+| Boston | 2027\-06\-09 | Klaviyo K: BOS 2027 | None | None | None | 2026\-11\-26 | None |
+| Atlanta | 2027\-01\-28 | 2027 International Production &amp; Processing Expo | None | None | None | 2026\-11\-26 | None |
+| Boston | 2027\-11\-17 | Advanced Therapies USA 2027 | None | None | None | 2026\-11\-26 | None |
+| Miami Beach | 2027\-03\-09 | Jewelers International Showcase Spring 2027 | None | None | None | 2026\-11\-26 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,7 +39,6 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | city | text |
 | end\_date | text |
-| event\_key | text |
 | event\_name | text |
 | event\_type | text |
 | event\_website | text |
@@ -54,6 +53,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | start\_date | text |
 | state | text |
 | venue\_name | text |
+| event\_key | text |
 
 ## How the pipeline works
 

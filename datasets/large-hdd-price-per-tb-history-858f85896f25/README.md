@@ -8,7 +8,7 @@ Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H P
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-12-12T09:03:35.600672Z
+- Last published: 2026-12-13T09:04:10.417832Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Large HDD price history / prices
 
-2,945 total rows · 50 sampled · Output revision 16
-Published: 2026-12-12T09:03:35.600672Z · Producing pipeline version: 2
+3,136 total rows · 50 sampled · Output revision 17
+Published: 2026-12-13T09:04:10.417832Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5d1f9ae99878/prices-fe81f9390ffe/schema.json)
 
@@ -50,11 +50,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | sold\_by | text |
 | price | double precision |
 | was\_price | double precision |
-| is\_bundle | boolean |
-| units\_in\_bundle | integer |
 | price\_per\_tb | double precision |
 | in\_stock | boolean |
 | product\_url | text |
+| is\_bundle | boolean |
+| units\_in\_bundle | integer |
 
 ## How the pipeline works
 

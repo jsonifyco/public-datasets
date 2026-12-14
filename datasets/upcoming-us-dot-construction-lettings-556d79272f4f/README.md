@@ -2,30 +2,30 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
+Advertised highway construction contracts from state DOT letting notices, with letting dates, counties, routes and estimates where published\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/upcoming-us-dot-construction-lettings-556d79272f4f?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-07T07:04:53.729709Z
+- Last published: 2026-12-14T07:18:13.798479Z
 
 ## The brief
 
-> I need this data: DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
+> I need this data: Advertised highway construction contracts from state DOT letting notices, with letting dates, counties, routes and estimates where published\.
 
 Summary from the public dataset description.
 
 ## Upcoming DOT construction lettings / lettings
 
-305 total rows · 50 sampled · Output revision 7
-Published: 2026-12-07T07:04:53.729709Z · Producing pipeline version: 2
+317 total rows · 50 sampled · Output revision 8
+Published: 2026-12-14T07:18:13.798479Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.csv) · [JSON sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.json) · [Schema](outputs/c1a683da98b9/lettings-33ae7094861a/schema.json)
 
 | state | letting\_date | contract\_id | project\_number | description | county | route | district\_or\_region |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IL | 2027\-01\-15 | 176\-46A00 | None | Miscellaneous Bridges in Boone and McHenry Counties \- Replacement of structures on Capron Road, Denny Road, Mill Road, County Line Road and Streit Road crossing over Piscasaw Creek\. Bunker Hill Road in McHenry County \- Replacement of the structures over Drainage Ditch and Rush Creek\. | Boone, McHenry | None | Region 2, District 2 |
+| IL | 2027\-01\-15 | 146\-74C22 | None | 12 miles of resurfacing, patching, aggregate shoulders, and centerline rumble strips, and edge rumble strips on ILL 130 from the Jasper County line to the Embarras River Bridge north of Newton\. | Jasper | ILL 130 | District 7 |
 | SD | 2026\-11\-18 | 10171 | NH 0018\(261\)263 \(PCN 08G7\) | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | Gregory, Tripp | US18 | None |
 | FL | 2026\-12\-02 | T1950 | 44627415201\(\*\), 45146915201 | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | POLK | SR 563 \(MLK JR AVE\) | 01 |
 | IN | 2026\-12\-09 | R\-46520\-A | 2600003 | TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | Various | None | LaPorte District |

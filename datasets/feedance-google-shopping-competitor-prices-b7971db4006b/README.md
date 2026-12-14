@@ -8,7 +8,7 @@ A published dataset of Google Shopping offers, catalog tracking, coverage checks
 
 - Refresh: daily
 - Active pipeline version: 13
-- Last published: 2026-12-13T06:20:50.635282Z
+- Last published: 2026-12-14T06:13:43.302373Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Feedance daily catalog tracking / offers
 
-3,378 total rows · 50 sampled · Output revision 9
-Published: 2026-12-13T06:20:50.540654Z · Producing pipeline version: 13
+3,732 total rows · 50 sampled · Output revision 10
+Published: 2026-12-14T06:13:43.202636Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/offers-92ab364e8f43/sample.csv) · [JSON sample](outputs/00238b136811/offers-92ab364e8f43/sample.json) · [Schema](outputs/00238b136811/offers-92ab364e8f43/schema.json)
 
@@ -60,8 +60,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance daily catalog tracking / checks
 
-1,350 total rows · 50 sampled · Output revision 9
-Published: 2026-12-13T06:20:50.540654Z · Producing pipeline version: 13
+1,500 total rows · 50 sampled · Output revision 10
+Published: 2026-12-14T06:13:43.202636Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/checks-961f787b0cd3/sample.csv) · [JSON sample](outputs/00238b136811/checks-961f787b0cd3/sample.json) · [Schema](outputs/00238b136811/checks-961f787b0cd3/schema.json)
 
@@ -69,9 +69,9 @@ Published: 2026-12-13T06:20:50.540654Z · Producing pipeline version: 13
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | \[\] | None | 0 | True | TR | False | 0 | None |
 | \[\] | 3562585842906811430 | 0 | False | TR | True | 0 | None |
+| \[\] | None | 0 | True | TR | False | 0 | None |
 | \[\] | None | 0 | True | GB | False | 0 | None |
 | \[\] | None | 0 | True | DE | False | 0 | None |
-| \[\] | 2222429311612471561 | 0 | False | GB | False | 0 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -98,18 +98,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance daily catalog tracking / compute
 
-9 total rows · 9 sampled · Output revision 9
-Published: 2026-12-13T06:20:50.540654Z · Producing pipeline version: 13
+10 total rows · 10 sampled · Output revision 10
+Published: 2026-12-14T06:13:43.202636Z · Producing pipeline version: 13
 
 [CSV sample](outputs/00238b136811/compute-b04a12f6483e/sample.csv) · [JSON sample](outputs/00238b136811/compute-b04a12f6483e/sample.json) · [Schema](outputs/00238b136811/compute-b04a12f6483e/schema.json)
 
 | basis | cpu\_seconds | elapsed\_seconds | peak\_rss\_kib | scanned\_at |
 | --- | --- | --- | --- | --- |
+| full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 9\.482652039000001 | 765\.45550333336 | 210144 | 2026\-12\-14T06:13:16\.337158\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 20\.143882727999998 | 1198\.5478268675506 | 186304 | 2026\-12\-13T06:20:30\.362658\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 11\.283717849999999 | 514\.6592026241124 | 207612 | 2026\-12\-10T06:09:10\.391132\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 15\.185566938 | 987\.3670635558665 | 186788 | 2026\-12\-11T06:16:59\.886389\+00:00 |
 | full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 13\.024685119 | 627\.9344724155962 | 205776 | 2026\-12\-12T06:11:28\.708255\+00:00 |
-| full\_collection: Collector\-process CPU delta and lifetime peak RSS\. Peak RSS multiplied by elapsed time is an upper\-bound memory\-time model, not a runtime invoice; hosted browser costs are separate\. | 20\.320948295 | 694\.9410379864275 | 313708 | 2026\-11\-12T06:12:42\.565152\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -125,8 +125,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Feedance • Google Shopping competitor prices / tracking\_observations
 
-1,350 total rows · 50 sampled · Output revision 9
-Published: 2026-12-13T06:20:50.635282Z · Producing pipeline version: 13
+1,500 total rows · 50 sampled · Output revision 10
+Published: 2026-12-14T06:13:43.302373Z · Producing pipeline version: 13
 
 [CSV sample](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/sample.csv) · [JSON sample](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/sample.json) · [Schema](outputs/bd83d2a47733/tracking-observations-a4c01a414cc8/schema.json)
 

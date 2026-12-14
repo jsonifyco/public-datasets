@@ -1,4 +1,5 @@
 basis,cpu_seconds,elapsed_seconds,peak_rss_kib,scanned_at
+"full_collection: Collector-process CPU delta and lifetime peak RSS. Peak RSS multiplied by elapsed time is an upper-bound memory-time model, not a runtime invoice; hosted browser costs are separate.",9.482652039000001,765.45550333336,210144,2026-12-14T06:13:16.337158+00:00
 "full_collection: Collector-process CPU delta and lifetime peak RSS. Peak RSS multiplied by elapsed time is an upper-bound memory-time model, not a runtime invoice; hosted browser costs are separate.",20.143882727999998,1198.5478268675506,186304,2026-12-13T06:20:30.362658+00:00
 "full_collection: Collector-process CPU delta and lifetime peak RSS. Peak RSS multiplied by elapsed time is an upper-bound memory-time model, not a runtime invoice; hosted browser costs are separate.",11.283717849999999,514.6592026241124,207612,2026-12-10T06:09:10.391132+00:00
 "full_collection: Collector-process CPU delta and lifetime peak RSS. Peak RSS multiplied by elapsed time is an upper-bound memory-time model, not a runtime invoice; hosted browser costs are separate.",15.185566938,987.3670635558665,186788,2026-12-11T06:16:59.886389+00:00

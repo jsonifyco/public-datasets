@@ -81,6 +81,24 @@
     "catalog_id": null,
     "comparison_summaries_excluded": 0,
     "complete": true,
+    "country": "TR",
+    "discovery_required": false,
+    "empty_source_placeholders": 0,
+    "live_more_control": null,
+    "mapping_status": "not_found",
+    "offers_count": 0,
+    "pagination_terminal": null,
+    "product_id": "SKU047",
+    "reason": "mapping_not_found",
+    "requests": [],
+    "scanned_at": "2026-12-14T06:03:11.298186+00:00",
+    "status": "not_found"
+  },
+  {
+    "browser_pagination_requests": [],
+    "catalog_id": null,
+    "comparison_summaries_excluded": 0,
+    "complete": true,
     "country": "GB",
     "discovery_required": false,
     "empty_source_placeholders": 0,
@@ -190,6 +208,24 @@
     "reason": "mapping_not_found",
     "requests": [],
     "scanned_at": "2026-11-12T06:08:17.202914+00:00",
+    "status": "not_found"
+  },
+  {
+    "browser_pagination_requests": [],
+    "catalog_id": null,
+    "comparison_summaries_excluded": 0,
+    "complete": true,
+    "country": "TR",
+    "discovery_required": false,
+    "empty_source_placeholders": 0,
+    "live_more_control": null,
+    "mapping_status": "not_found",
+    "offers_count": 0,
+    "pagination_terminal": null,
+    "product_id": "SKU041",
+    "reason": "mapping_not_found",
+    "requests": [],
+    "scanned_at": "2026-12-14T06:03:11.298149+00:00",
     "status": "not_found"
   },
   {
@@ -973,82 +1009,6 @@
     "status": "not_found"
   },
   {
-    "browser_pagination_requests": [
-      {
-        "duration_ms": 753.9000000000015,
-        "path": "/async/oapv",
-        "response_status": 200,
-        "stage": "more_shops",
-        "transfer_bytes": 17103,
-        "transport": "browser"
-      }
-    ],
-    "catalog_id": "9428463470860581846",
-    "comparison_summaries_excluded": 4,
-    "complete": true,
-    "country": "GB",
-    "discovery_required": false,
-    "empty_source_placeholders": 0,
-    "live_more_control": false,
-    "mapping_status": "ok",
-    "offers_count": 7,
-    "pagination_terminal": "valid_response_without_next_cursor_and_no_live_more_control",
-    "product_id": "SKU015",
-    "reason": null,
-    "requests": [
-      {
-        "error": "HTTP product title unavailable",
-        "outcome": "failed",
-        "stage": "product_page",
-        "started_at": "2026-11-11T21:41:42.335026+00:00",
-        "status_code": 200,
-        "transport": "http",
-        "url": "https://www.google.com/search?ibp=oshop&q=product&prds=catalogid%3A9428463470860581846%2Cpvt%3Ahg&gl=gb&hl=en"
-      },
-      {
-        "observed_title": "Ninja af160eu 5.2L Air Fryer",
-        "outcome": "ok",
-        "stage": "product_page",
-        "started_at": "2026-11-11T21:41:43.014907+00:00",
-        "transport": "browser",
-        "url": "https://www.google.com/search?ibp=oshop&q=product&prds=catalogid%3A9428463470860581846%2Cpvt%3Ahg&gl=gb&hl=en"
-      },
-      {
-        "before_offers": 5,
-        "live_more_control": false,
-        "next_cursor": null,
-        "outcome": "ok",
-        "requested_cursor": null,
-        "response_bytes": 113749,
-        "returned_offers": 6,
-        "stage": "more_shops",
-        "started_at": "2026-11-11T21:42:10.742929+00:00",
-        "status_code": 200,
-        "transport": "browser"
-      }
-    ],
-    "scanned_at": "2026-11-11T21:41:42.335005+00:00",
-    "status": "ok"
-  },
-  {
-    "browser_pagination_requests": [],
-    "catalog_id": null,
-    "comparison_summaries_excluded": 0,
-    "complete": true,
-    "country": "TR",
-    "discovery_required": false,
-    "empty_source_placeholders": 0,
-    "live_more_control": null,
-    "mapping_status": "not_found",
-    "offers_count": 0,
-    "pagination_terminal": null,
-    "product_id": "SKU049",
-    "reason": "mapping_not_found",
-    "requests": [],
-    "scanned_at": "2026-11-12T06:04:51.419597+00:00",
-    "status": "not_found"
-  },
-  {
     "browser_pagination_requests": [],
     "catalog_id": null,
     "comparison_summaries_excluded": 0,
@@ -1060,10 +1020,10 @@
     "mapping_status": "not_found",
     "offers_count": 0,
     "pagination_terminal": null,
-    "product_id": "SKU002",
+    "product_id": "SKU021",
     "reason": "mapping_not_found",
     "requests": [],
-    "scanned_at": "2026-12-10T06:00:36.159497+00:00",
+    "scanned_at": "2026-12-14T06:01:45.388203+00:00",
     "status": "not_found"
   }
 ]

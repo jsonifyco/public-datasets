@@ -1,0 +1,22 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "publisher",
+    "type": "text"
+  },
+  {
+    "name": "published_at",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "rank",
+    "type": "integer"
+  }
+]

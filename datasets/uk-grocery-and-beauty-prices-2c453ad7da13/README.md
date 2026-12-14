@@ -8,7 +8,7 @@ UK online listings for personal\-care products, with prices and advertised offer
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-07T06:23:43.673022Z
+- Last published: 2026-12-14T06:16:18.828894Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK grocery and beauty prices / prices
 
-370 total rows · 50 sampled · Output revision 2
-Published: 2026-12-07T06:23:43.673022Z · Producing pipeline version: 1
+291 total rows · 50 sampled · Output revision 3
+Published: 2026-12-14T06:16:18.828894Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a55e7694ab43/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/a55e7694ab43/prices-fe81f9390ffe/sample.json) · [Schema](outputs/a55e7694ab43/prices-fe81f9390ffe/schema.json)
 
 | brand | category\_path | collected\_at | coverage\_note | current\_price\_gbp | exact\_pack\_key | image\_url | in\_stock |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Benecos | Skin &gt; Body Care &gt; Body Oils | 2026\-12\-07T06:15:22\.132941\+00:00 | Represented retailers: Boots, Sainsbury's, Superdrug, Tesco | 8\.97 | benecos\|organicmiracletreebodyoil\|100ml | [https://media\.superdrug\.com//medias/prd\-front\-mp\-00549046\-195x195?context=bWFzdGVyfHByZC1pbWFnZXN8ODMzMnxpbWFnZS9qcGVnfGFEVmpMMmcwTkM4eE5Ea3dOelkwTWpVME5ERTFPQzl3Y21RdFpuSnZiblF0YlhBdE1EQTFORGt3TkRaZk1UazFlREU1TlF8OGRlYzkzZjY5MTU0NzUxZTlmM2FkM2E0NjZhMTlkMmZlYjU4NTgzYTZmMzg1YWUzZWZmYThmNzQ5OTQ5NzhkMQ](<https://media.superdrug.com//medias/prd-front-mp-00549046-195x195?context=bWFzdGVyfHByZC1pbWFnZXN8ODMzMnxpbWFnZS9qcGVnfGFEVmpMMmcwTkM4eE5Ea3dOelkwTWpVME5ERTFPQzl3Y21RdFpuSnZiblF0YlhBdE1EQTFORGt3TkRaZk1UazFlREU1TlF8OGRlYzkzZjY5MTU0NzUxZTlmM2FkM2E0NjZhMTlkMmZlYjU4NTgzYTZmMzg1YWUzZWZmYThmNzQ5OTQ5NzhkMQ>) | True |
-| Cetaphil | Skin &gt; Body Care &gt; Body Lotions | 2026\-12\-07T06:07:13\.474447\+00:00 | Represented retailers: Boots, Sainsbury's, Superdrug, Tesco | 16\.99 | cetaphil\|moisturisingbodycream\|450g | [https://media\.superdrug\.com//medias/sys\_master/prd\-images/hd6/h7b/14321556291614/prd\-front\-754856\_195x195/prd\-front\-754856\-195x195\.jpg](<https://media.superdrug.com//medias/sys_master/prd-images/hd6/h7b/14321556291614/prd-front-754856_195x195/prd-front-754856-195x195.jpg>) | True |
-| L'Oreal Paris Men Expert | Skin &gt; Moisturisers &gt; Mens Face Moisturisers | 2026\-12\-07T06:03:27\.067952\+00:00 | Represented retailers: Boots, Sainsbury's, Superdrug, Tesco | 6\.49 | lorealparismenexpert\|loralmenexperthydraenergeticmoisturiserwithvitaminc\|50ml | [https://media\.superdrug\.com//medias/sys\_master/prd\-images/hae/h17/15263560040478/prd\-front\-141968\_195x195/prd\-front\-141968\-195x195\.jpg](<https://media.superdrug.com//medias/sys_master/prd-images/hae/h17/15263560040478/prd-front-141968_195x195/prd-front-141968-195x195.jpg>) | True |
-| Original Penguin | Toiletries &gt; Hair &gt; Shampoo | 2026\-12\-07T06:02:34\.179133\+00:00 | Represented retailers: Boots, Sainsbury's, Superdrug, Tesco | 40 | None | None | None |
-| L’Oréal Paris | Toiletries &gt; Hair &gt; Shampoo | 2026\-12\-07T06:02:34\.176567\+00:00 | Represented retailers: Boots, Sainsbury's, Superdrug, Tesco | 8 | loralparis\|elvivehydrapure72hpurifyingshampooforoilyscalpdehydratedlengths\|400ml | None | None |
+| Lynx | Mens deodorants and body sprays | 2026\-12\-14T06:13:14\.113807\+00:00 | Represented retailers: Sainsbury's, Superdrug, Tesco | 24 | None | [https://assets\.sainsburys\-groceries\.co\.uk/gol/8265903/image\.jpg](<https://assets.sainsburys-groceries.co.uk/gol/8265903/image.jpg>) | True |
+| L'Oreal Paris | Skin &gt; Face Skin Care &gt; Anti\-Ageing Face Cream | 2026\-12\-14T06:08:30\.331829\+00:00 | Represented retailers: Sainsbury's, Superdrug, Tesco | 7\.49 | lorealparis\|loralparistripleactivedrysensitivemoisturiser\|50ml | [https://media\.superdrug\.com//medias/sys\_master/prd\-images/h1d/ha6/14710891347998/prd\-front\-584061\_195x195/prd\-front\-584061\-195x195\.jpg](<https://media.superdrug.com//medias/sys_master/prd-images/h1d/ha6/14710891347998/prd-front-584061_195x195/prd-front-584061-195x195.jpg>) | True |
+| Amphora Aromatics | Skin &gt; Body Care &gt; Body Oils | 2026\-12\-14T06:08:57\.096565\+00:00 | Represented retailers: Sainsbury's, Superdrug, Tesco | 5\.2 | amphoraaromatics\|jojobaoil\|25ml | [https://media\.superdrug\.com//medias/prd\-front\-mp\-00003970\-195x195?context=bWFzdGVyfHByZC1pbWFnZXN8ODAyOXxpbWFnZS9qcGVnfGFHRmtMMmhsWWk4NU5EYzRNRE00TnpFMk5EUTJMM0J5WkMxbWNtOXVkQzF0Y0Mwd01EQXdNemszTUY4eE9UVjRNVGsxfDg5OWEwOWE0YzQ3ODlkMmU5ZWQwODExNWQzZmVmYzM1ZGMyYzdiNWEzMzZmMjk3NTI4OWIwNmZjYmI2OGZlNDI](<https://media.superdrug.com//medias/prd-front-mp-00003970-195x195?context=bWFzdGVyfHByZC1pbWFnZXN8ODAyOXxpbWFnZS9qcGVnfGFHRmtMMmhsWWk4NU5EYzRNRE00TnpFMk5EUTJMM0J5WkMxbWNtOXVkQzF0Y0Mwd01EQXdNemszTUY4eE9UVjRNVGsxfDg5OWEwOWE0YzQ3ODlkMmU5ZWQwODExNWQzZmVmYzM1ZGMyYzdiNWEzMzZmMjk3NTI4OWIwNmZjYmI2OGZlNDI>) | True |
+| L'Oreal Paris | Day cream | 2026\-12\-14T06:12:56\.164603\+00:00 | Represented retailers: Sainsbury's, Superdrug, Tesco | 16 | lorealparis\|revitaliftantiwrinklenightcream\|50ml | [https://assets\.sainsburys\-groceries\.co\.uk/gol/2891378/image\.jpg](<https://assets.sainsburys-groceries.co.uk/gol/2891378/image.jpg>) | True |
+| CeraVe | Skin &gt; Face Wash | 2026\-12\-14T06:03:21\.271677\+00:00 | Represented retailers: Sainsbury's, Superdrug, Tesco | 23\.49 | cerave\|creamtofoamcleanserwithhyaluronicacidfordryskin\|473ml | [https://media\.superdrug\.com//medias/sys\_master/prd\-images/h8c/h9d/13424543236126/prd\-front\-840477\_195x195/prd\-front\-840477\-195x195\.jpg](<https://media.superdrug.com//medias/sys_master/prd-images/h8c/h9d/13424543236126/prd-front-840477_195x195/prd-front-840477-195x195.jpg>) | True |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

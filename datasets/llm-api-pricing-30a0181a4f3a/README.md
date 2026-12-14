@@ -7,8 +7,8 @@ Compare published LLM API text\-token prices across platforms, including input, 
 [Get the full dataset for free](https://www.jsonify.com/datasets/llm-api-pricing-30a0181a4f3a?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 11
-- Last published: 2026-12-10T19:14:55.327623Z
+- Active pipeline version: 12
+- Last published: 2026-12-14T06:18:28.014168Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## LLM API token prices / main
 
-6,236 total rows · 50 sampled · Output revision 19
-Published: 2026-12-10T19:14:55.327623Z · Producing pipeline version: Unknown
+7,179 total rows · 50 sampled · Output revision 20
+Published: 2026-12-14T06:18:28.014168Z · Producing pipeline version: 12
 
 [CSV sample](outputs/65257665d6fa/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/65257665d6fa/main-0d6e4079e367/sample.json) · [Schema](outputs/65257665d6fa/main-0d6e4079e367/schema.json)
 
 | captured\_date | platform | model\_maker | model | deployment\_type | input\_usd\_per\_1m | output\_usd\_per\_1m | cached\_input\_usd\_per\_1m |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-07 | Vertex AI | Google | Gemini 3\.8 Flash Cyber | regional | 1\.65 | 8\.25 | 0\.165 |
-| 2026\-12\-07 | Cohere | Cohere | Command R\+ 04\-2024 | standard | 3 | 15 | None |
-| 2026\-12\-07 | Cohere | Cohere | Command R\+ 08\-2024 | standard | 2\.5 | 10 | None |
-| 2026\-12\-07 | Cohere | Cohere | Command R7B | standard | 0\.0375 | 0\.15 | None |
-| 2026\-12\-07 | Cohere | Cohere | Command\-light | standard | 0\.3 | 0\.6 | None |
+| 2026\-12\-14 | OpenRouter | Anthropic | anthropic/claude\-opus\-5\.5 | standard | 4 | 20 | 0\.2 |
+| 2026\-12\-14 | Azure | DeepSeek | DeepSeek\-V4\.1 Flash1017 | global | 0\.3 | 1\.2 | 0\.006 |
+| 2026\-12\-14 | OpenRouter | scaledown | scaledown/toolcall:free | standard | 0 | 0 | None |
+| 2026\-12\-14 | OpenRouter | Google | google/gemini\-3\.8\-flash:batch | standard | 0\.375 | 1\.875 | 0\.0375 |
+| 2026\-12\-14 | Amazon Bedrock | Mistral | Devstral | regional | 0\.4 | 2 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -88,6 +88,7 @@ flowchart LR
 - 2026-10-30T18:46:42.617221Z: v9: Recognize explicit NVIDIA branding in model\-maker attribution and repair missing attribution during scheduled history reconciliation\.
 - 2026-11-16T06:08:13.516022Z: v10: Updated OpenAI pricing collection for its reorganized specialized\-models table and corrected exclusion of fine\-tuning prices\.
 - 2026-12-10T19:16:52.395919Z: v11: Match Anthropic rates to named columns and reject output below input\.
+- 2026-12-14T06:18:05.915836Z: v12: Read Anthropic’s two\-level pricing headings and preserve long\-prompt prices in the notes\.
 
 ## Recorded repairs
 
@@ -97,6 +98,10 @@ flowchart LR
 - 2026-11-16T06:05:28.605159Z: repaired
 - 2026-11-16T06:08:24.079314Z: repaired
 - 2026-11-16T06:09:02.876078Z: repaired
+- 2026-12-14T06:15:16.914487Z: no change
+- 2026-12-14T06:17:16.502398Z: no change
+- 2026-12-14T06:18:13.649860Z: repaired
+- 2026-12-14T06:19:33.126562Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/llm-api-pricing-30a0181a4f3a?action=get) — CSV or JSON · Email required
 

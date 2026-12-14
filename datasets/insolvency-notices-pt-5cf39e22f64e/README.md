@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 13
-- Last published: 2026-12-11T06:15:00.745443Z
+- Last published: 2026-12-13T20:26:57.297793Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-182 total rows · 50 sampled · Output revision 40
-Published: 2026-12-11T06:15:00.745443Z · Producing pipeline version: 12
+249 total rows · 50 sampled · Output revision 41
+Published: 2026-12-13T20:26:57.297793Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lisboa | Prazo identificado no documento | 271225149 | Pessoa singular | O prazo para a reclamação de créditos foi fixado em 30 dias, contados após finda a dilação de 5 dias, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | 19773/26\.4T8SNT | 2026\-12\-09 | declaração de insolvência |
-| Porto | Prazo identificado no documento | 517579685 | Empresa | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias \(duração indicada como "\_\_20\_\_" no anúncio\)\. Os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, contada da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | 3235/26\.2T8STS | 2026\-12\-07 | declaração de insolvência |
-| Lisboa | Prazo não identificado no documento | 514074361 | Empresa | None | 3029/26\.5T8SNT | 2026\-12\-07 | encerramento |
-| Porto | Prazo não identificado no documento | 510667082 | Empresa | None | 2410/26\.4T8STS | 2026\-12\-07 | Outro |
-| Lisboa | Prazo não identificado no documento | 211023140 | Pessoa singular | None | 12907/26\.0T8LSB | 2026\-12\-10 | Outro |
+| Lisboa | Prazo não identificado no documento | 216830605 | Pessoa singular | None | 15985/22\.8T8LSB | 2026\-12\-07 | Outro |
+| Porto | Prazo identificado no documento | 515540056 | Empresa | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias; os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, contada da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. | 3212/26\.3T8STS | 2026\-12\-09 | declaração de insolvência |
+| Porto | Prazo não identificado no documento | 255761651 | Pessoa singular | None | 1341/26\.2T8AMT | 2026\-12\-10 | encerramento |
+| Lisboa | Prazo não identificado no documento | 193633442 | Pessoa singular | None | 8517/23\.2T8SNT | 2026\-12\-10 | Outro |
+| Porto | Prazo identificado no documento | 269157964 | Pessoa singular | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias\. Os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. Os prazos são contínuos, não se suspendendo durante as férias judiciais\. | 3991/26\.8T8STS | 2026\-12\-11 | declaração de insolvência |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-182 total rows · 50 sampled · Output revision 40
-Published: 2026-12-11T06:15:00.745443Z · Producing pipeline version: 12
+249 total rows · 50 sampled · Output revision 41
+Published: 2026-12-13T20:26:57.297793Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | source | notice\_type | debtor\_name | debtor\_nif | debtor\_type | court | district | process\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Citius | other | Nuno Filipe Soares Bastos | 262638916 | individual | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Porto | 1261/23\.2T8VNG |
-| Citius | other | Irene Conceição Pinto Brito | 113497210 | individual | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 5 | Lisboa | 33938/15\.0T8LSB\-E |
-| Citius | other | Patrícia Raquel Delgado Marques | 254186920 | individual | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 1 | Porto | 3053/26\.8T8STS |
-| Citius | other | Ana Paula Pinto Pinheiro | 188599754 | individual | Santo Tirso \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Santo Tirso \- Juiz 5 | Porto | 2500/26\.3T8STS |
-| Citius | declaração de insolvência | Verónica Raquel Teixeira Lemos | 262646099 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | Porto | 9600/26\.8T8VNG |
+| Citius | other | Branca Fabiana Ribeiro Gomes | 249754517 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 5 | Porto | 7519/26\.1T8VNG |
+| Citius | other | Maria Helena Rodrigues Gonçalves | 205261388 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 2 | Lisboa | 7499/26\.3T8SNT |
+| Citius | other | Nuno Jorge Vieira Fialho | 169332950 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 2 | Lisboa | 12984/26\.4T8SNT |
+| Citius | other | Andreia Patricia Lima Pinto | 255761651 | individual | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 3 | Porto | 1341/26\.2T8AMT |
+| Citius | declaração de insolvência | Maria da Conceição Simões Custódio Alexandre | 169884830 | individual | Vila Franca de Xira \- Tribunal Judicial da Comarca de Lisboa Norte / Juízo de Comércio de Vila Franca de Xira \- Juiz 3 | Lisboa | 3789/26\.3T8VFX |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -180,6 +180,9 @@ flowchart LR
 - 2026-12-13T14:59:10.652705Z: no change
 - 2026-12-13T15:02:33.618130Z: no change
 - 2026-12-13T15:21:04.286709Z: repaired
+- 2026-12-13T20:28:04.904629Z: repaired
+- 2026-12-14T07:14:54.806494Z: no change
+- 2026-12-14T07:15:17.892544Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 

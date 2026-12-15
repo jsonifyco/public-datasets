@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 13
-- Last published: 2026-12-13T20:26:57.297793Z
+- Last published: 2026-12-14T10:18:25.992905Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-249 total rows · 50 sampled · Output revision 41
-Published: 2026-12-13T20:26:57.297793Z · Producing pipeline version: 13
+194 total rows · 50 sampled · Output revision 42
+Published: 2026-12-14T10:18:25.992905Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
 | Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lisboa | Prazo não identificado no documento | 216830605 | Pessoa singular | None | 15985/22\.8T8LSB | 2026\-12\-07 | Outro |
-| Porto | Prazo identificado no documento | 515540056 | Empresa | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias; os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, contada da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. | 3212/26\.3T8STS | 2026\-12\-09 | declaração de insolvência |
+| Lisboa | Prazo não identificado no documento | 249373106 | Pessoa singular | None | 742/23\.2T8SNT | 2026\-12\-10 | Outro |
 | Porto | Prazo não identificado no documento | 255761651 | Pessoa singular | None | 1341/26\.2T8AMT | 2026\-12\-10 | encerramento |
-| Lisboa | Prazo não identificado no documento | 193633442 | Pessoa singular | None | 8517/23\.2T8SNT | 2026\-12\-10 | Outro |
-| Porto | Prazo identificado no documento | 269157964 | Pessoa singular | O prazo para a reclamação de créditos foi fixado em \_\_20\_\_ dias\. Os prazos para recurso, embargos e reclamação de créditos começam a correr finda a dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais\. Os prazos são contínuos, não se suspendendo durante as férias judiciais\. | 3991/26\.8T8STS | 2026\-12\-11 | declaração de insolvência |
+| Porto | Prazo não identificado no documento | 231883234 | Pessoa singular | None | 2440/25\.3T8STS | 2026\-12\-09 | encerramento |
+| Porto | Prazo não identificado no documento | 203041704 | Pessoa singular | None | 1392/22\.6T8STS | 2026\-12\-11 | Outro |
+| Porto | Prazo não identificado no documento | 122677420 | Pessoa singular | None | 1365/26\.0T8AMT | 2026\-12\-10 | Outro |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -51,18 +51,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-249 total rows · 50 sampled · Output revision 41
-Published: 2026-12-13T20:26:57.297793Z · Producing pipeline version: 13
+194 total rows · 50 sampled · Output revision 42
+Published: 2026-12-14T10:18:25.992905Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
 | source | notice\_type | debtor\_name | debtor\_nif | debtor\_type | court | district | process\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Citius | other | Branca Fabiana Ribeiro Gomes | 249754517 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 5 | Porto | 7519/26\.1T8VNG |
-| Citius | other | Maria Helena Rodrigues Gonçalves | 205261388 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 2 | Lisboa | 7499/26\.3T8SNT |
-| Citius | other | Nuno Jorge Vieira Fialho | 169332950 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 2 | Lisboa | 12984/26\.4T8SNT |
-| Citius | other | Andreia Patricia Lima Pinto | 255761651 | individual | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 3 | Porto | 1341/26\.2T8AMT |
-| Citius | declaração de insolvência | Maria da Conceição Simões Custódio Alexandre | 169884830 | individual | Vila Franca de Xira \- Tribunal Judicial da Comarca de Lisboa Norte / Juízo de Comércio de Vila Franca de Xira \- Juiz 3 | Lisboa | 3789/26\.3T8VFX |
+| Citius | encerramento | Fpbcars \- Comércio, Reparação e Equipamento Automóvel,Unipessoal Ldª | 516271687 | company | Sintra \- Tribunal Judicial da Comarca de Lisboa Oeste / Juízo de Comércio de Sintra \- Juiz 4 | Lisboa | 10371/26\.3T8SNT |
+| Citius | encerramento | Antonio Mario da Silva Magalhaes; Rosa Maria Sousa Costa Magalhães, | 168424320; 168424339 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Porto | 7528/26\.0T8VNG |
+| Citius | declaração de insolvência | Ana Cristina da Silva Rosa | 216157528 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 4 | Lisboa | 19950/26\.8T8SNT |
+| Citius | other | Carlos Alberto Ramos Oliveira; Isabel Regina Ramos Monteiro | 143610970; 196541905 | individual | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | Porto | 2579/26\.8T8STS |
+| Citius | declaração de insolvência | Luisa Maria Teixeira Carneiro | 179211030 | individual | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 1 | Porto | 1767/26\.1T8AMT |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -183,6 +183,7 @@ flowchart LR
 - 2026-12-13T20:28:04.904629Z: repaired
 - 2026-12-14T07:14:54.806494Z: no change
 - 2026-12-14T07:15:17.892544Z: repaired
+- 2026-12-14T10:19:29.769355Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/insolvency-notices-pt-5cf39e22f64e?action=get) — CSV or JSON · Email required
 

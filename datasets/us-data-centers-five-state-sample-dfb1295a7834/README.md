@@ -7,8 +7,8 @@ US data center facility and campus listings from Datacenters\.com, with source\-
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-data-centers-five-state-sample-dfb1295a7834?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 13
-- Last published: 2026-12-08T08:43:39.404818Z
+- Active pipeline version: 14
+- Last published: 2026-12-14T08:39:43.108312Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US Data Centers • Five\-State Sample / facilities
 
-125 total rows · 50 sampled · Output revision 10
-Published: 2026-12-08T08:43:39.404818Z · Producing pipeline version: 13
+125 total rows · 50 sampled · Output revision 11
+Published: 2026-12-14T08:39:43.108312Z · Producing pipeline version: 14
 
 [CSV sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.csv) · [JSON sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.json) · [Schema](outputs/128b421e373a/facilities-3c5ca5554a2f/schema.json)
 
 | capacity\_scope | checked\_at | city | directory\_power\_capacity\_mw | facility\_name | opened\_or\_announced\_year | operator | power\_capacity\_mw |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| not shown: no supported total power capacity on the directory page | 2026\-12\-07T08:17:16\.167060\+00:00 | Cleveland | None | DataBank CLE1 Data Center | None | DataBank | None |
-| not shown: no supported total power capacity on the directory page | 2026\-12\-07T08:16:51\.567038\+00:00 | Tempe | None | PHX01 Data Center | None | Stellar Technologies Inc\. | None |
-| planned total: Published 120\.0 MW for the ASH1 Ashburn facility; passage 6 describes the 120 MW capacity as future \('is bringing'\), while passage 3 says it 'has access to 120\.0 MW'\. No conflicting capacity figure\. | 2026\-12\-08T08:19:27\.078749\+00:00 | Ashburn | 120 | ASH1 Ashburn Data Center | None | Cologix | 120 |
-| facility: Passage 3 states the facility has access to 6\.0 MW of power; no conflicting capacity figures are given\. | 2026\-12\-07T08:16:57\.892450\+00:00 | Atlanta | 6 | Atlanta 1 Data Center | None | Lumen | 6 |
-| facility: Published 1\.0 MW is stated for the single Upper Arlington data center: 'It has access to 1\.0 MW of power\.' | 2026\-12\-07T08:17:19\.300449\+00:00 | Columbus | 1 | Columbus \- Upper Arlington Data Center | None | Expedient | 1 |
+| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:16:48\.472249\+00:00 | El Mirage | None | West US 3\-Arizona | 2021 | Microsoft Azure | None |
+| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:18:06\.209157\+00:00 | Sterling | None | 45259 Sterling | None | Amazon AWS | None |
+| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:17:29\.788204\+00:00 | Columbus | None | Columbus 1 Data Center | None | Cogent Communications | None |
+| unclear: Published 14\.0 MW is stated only as 'access to 14\.0 MW of power' for the CIN5 listing; the page does not say whether it covers the single building, the 123\-acre campus, or a future build\-out\. Passages mix a 400000 sqft facility with 'can support up to 228,000 sqft' and mention build\-to\-suit land, so scope is not explicit\. | 2026\-12\-14T08:17:36\.754960\+00:00 | Lebanon | 14 | CIN5 Cincinnati North Cincinnati Data Center | None | CyrusOne | 14 |
+| facility: The 5\.4 MW figure is described as power the DataBank ATL1 data center has access to, with a later range of about 5\.0\-5\.4 MW of critical IT load\. The page ties it to ATL1 itself, not to the whole CODA complex\. It does not say whether the figure is current or planned\. | 2026\-12\-14T08:17:13\.313072\+00:00 | Atlanta | 5\.4 | DataBank ATL1 Data Center | None | DataBank | 5\.4 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -122,6 +122,7 @@ flowchart LR
 - 2026-11-23T09:13:56.678174Z: v11: Corrected opening\-event classification and added a check for directory capacity exceeding an explicitly stated facility maximum\. Conflicting capacity stays blank while the original directory figure is preserved\.
 - 2026-12-07T08:16:22.735642Z: v12: The capacity check can now continue when the extraction includes an extra empty note\.
 - 2026-12-08T08:17:23.555526Z: v13: Ignore extra blank capacity fields\.
+- 2026-12-14T08:31:29.189847Z: v14: Ignore extra blank fields during opening\-year checks so they no longer stop the weekly update\.
 
 ## Recorded repairs
 
@@ -143,6 +144,9 @@ flowchart LR
 - 2026-12-08T08:14:38.972962Z: no change
 - 2026-12-08T08:17:32.710814Z: repaired
 - 2026-12-08T08:44:27.651222Z: repaired
+- 2026-12-14T08:27:51.792760Z: no change
+- 2026-12-14T08:31:39.722284Z: repaired
+- 2026-12-14T08:40:50.746085Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-data-centers-five-state-sample-dfb1295a7834?action=get) — CSV or JSON · Email required
 

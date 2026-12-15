@@ -422,6 +422,26 @@
   {
     "brand": "Seagate",
     "capacity_tb": 16,
+    "capture_time": "2026-12-14T09:24:54.156070+00:00",
+    "condition": "refurbished",
+    "country": "US",
+    "currency": "USD",
+    "drive_type": "internal",
+    "in_stock": true,
+    "is_bundle": false,
+    "model": "ST16000NM002G",
+    "price": 393,
+    "price_per_tb": 24.5625,
+    "product_line": "Exos",
+    "product_url": "https://www.newegg.com/p/9SIA2W0K486925",
+    "retailer": "Newegg.com",
+    "sold_by": "PlatinumMicro",
+    "units_in_bundle": null,
+    "was_price": null
+  },
+  {
+    "brand": "Seagate",
+    "capacity_tb": 16,
     "capture_time": "2026-12-13T09:00:48.020292+00:00",
     "condition": "refurbished",
     "country": "US",
@@ -978,25 +998,5 @@
     "sold_by": "Newegg.com",
     "units_in_bundle": null,
     "was_price": null
-  },
-  {
-    "brand": "Seagate",
-    "capacity_tb": 20,
-    "capture_time": "2026-12-02T09:00:27.414125+00:00",
-    "condition": "refurbished",
-    "country": "US",
-    "currency": "USD",
-    "drive_type": "internal",
-    "in_stock": true,
-    "is_bundle": false,
-    "model": "ST20000NM007D",
-    "price": 565,
-    "price_per_tb": 28.25,
-    "product_line": "Exos",
-    "product_url": "https://www.newegg.com/p/9SIA994J1H1054",
-    "retailer": "Newegg.com",
-    "sold_by": "Server Part Deals",
-    "units_in_bundle": null,
-    "was_price": 599
   }
 ]

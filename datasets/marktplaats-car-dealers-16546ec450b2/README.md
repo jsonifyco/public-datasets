@@ -8,7 +8,7 @@ Marktplaats car dealer dataset with seller profiles, locations, membership tenur
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-07T07:02:31.432647Z
+- Last published: 2026-12-14T08:03:01.006349Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Marktplaats car dealers / sellers
 
-50 total rows · 10 sampled · Output revision 5
-Published: 2026-12-07T07:02:31.432647Z · Producing pipeline version: 2
+50 total rows · 10 sampled · Output revision 6
+Published: 2026-12-14T08:03:01.006349Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.csv) · [JSON sample](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/sample.json) · [Schema](outputs/1aa6bc551c5b/sellers-02dc9cc87f93/schema.json)
 
 | active\_listing\_count | category | collected\_at | location | member\_since | seller\_name | seller\_profile\_url | seller\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 | Auto's | 2026\-12\-07T07:01:34\.625087\+00:00 | Halsteren | 2 jaar | Boz Customsz B\.V\. | [https://www\.marktplaats\.nl/u/boz\-customsz\-b\-v/51795951/](<https://www.marktplaats.nl/u/boz-customsz-b-v/51795951/>) | business |
-| 25 | Auto's | 2026\-12\-07T07:01:32\.606146\+00:00 | Rhoon | 17 jaar | Bosch Car Service Palsgraaf | [https://www\.marktplaats\.nl/u/bosch\-car\-service\-palsgraaf/764764/](<https://www.marktplaats.nl/u/bosch-car-service-palsgraaf/764764/>) | business |
-| 273 | Auto's | 2026\-12\-07T07:01:25\.838046\+00:00 | Leerdam | 19 jaar | Europe\-Vans B\.V\. | [https://www\.marktplaats\.nl/u/europe\-vans\-b\-v/6615185/](<https://www.marktplaats.nl/u/europe-vans-b-v/6615185/>) | business |
-| 10 | Auto's | 2026\-12\-07T07:01:49\.264460\+00:00 | Almelo | 1 jaar | Cars of Twente | [https://www\.marktplaats\.nl/u/cars\-of\-twente/56662849/](<https://www.marktplaats.nl/u/cars-of-twente/56662849/>) | business |
-| 5 | Auto's | 2026\-12\-07T07:01:37\.409327\+00:00 | Alphen aan den Rijn | 9 jaar | Voisin &amp; Co | [https://www\.marktplaats\.nl/u/voisin\-co/26124696/](<https://www.marktplaats.nl/u/voisin-co/26124696/>) | business |
+| 8 | Auto's | 2026\-12\-14T08:01:59\.600031\+00:00 | Baexem | 6 jaar | DM Automotive | [https://www\.marktplaats\.nl/u/dm\-automotive/40140717/](<https://www.marktplaats.nl/u/dm-automotive/40140717/>) | business |
+| 22 | Auto's | 2026\-12\-14T08:02:11\.651056\+00:00 | Amsterdam | 2 jaar | SU Cars | [https://www\.marktplaats\.nl/u/su\-cars/52514885/](<https://www.marktplaats.nl/u/su-cars/52514885/>) | business |
+| 50 | Auto's | 2026\-12\-14T08:01:54\.507079\+00:00 | Nieuwerkerk aan den IJssel | 20 jaar | Vakgarage De Wit | [https://www\.marktplaats\.nl/u/vakgarage\-de\-wit/4361177/](<https://www.marktplaats.nl/u/vakgarage-de-wit/4361177/>) | business |
+| 12 | Auto's | 2026\-12\-14T08:01:52\.337152\+00:00 | Boskoop | 20 jaar | Pickupspecialist nl | [https://www\.marktplaats\.nl/u/pickupspecialist\-nl/5630951/](<https://www.marktplaats.nl/u/pickupspecialist-nl/5630951/>) | business |
+| 19 | Auto's | 2026\-12\-14T08:01:46\.935363\+00:00 | Soest | 13 jaar | Q Automotive | [https://www\.marktplaats\.nl/u/q\-automotive/18962368/](<https://www.marktplaats.nl/u/q-automotive/18962368/>) | business |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

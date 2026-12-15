@@ -8,7 +8,7 @@ Medicaid preferred drug list data for Ohio, Minnesota and Oregon, including pref
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-13T08:55:15.060012Z
+- Last published: 2026-12-14T11:02:31.694168Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Medicaid preferred drug lists / pdl\_drugs
 
-7,926 total rows · 50 sampled · Output revision 2
-Published: 2026-12-13T08:55:15.060012Z · Producing pipeline version: 3
+7,926 total rows · 50 sampled · Output revision 3
+Published: 2026-12-14T11:02:31.694168Z · Producing pipeline version: 3
 
 [CSV sample](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/sample.csv) · [JSON sample](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/sample.json) · [Schema](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/schema.json)
 
 | row\_key | state | state\_name | program | drug\_class | drug\_name | route | pdl\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| df20ec6afdf612575a6b2a5106fe9ad08cdec1692acb1fa22216208b250c40e4 | OR | Oregon | Oregon Medicaid FFS | Cystic Fibrosis | CAYSTON |  | non\_preferred |
-| 2885f2caef7114abfc4b2433fccb7abe145e3addba6fd14a082c2fa38b7b21ef | OH | Ohio | Ohio Medicaid Unified PDL | Analgesic Agents: NSAIDs | indomethacin IR, ER |  | preferred |
-| 676926d946603ef7e0b6684e16af629d2a60ea957df66fb584879921fd3968c7 | OR | Oregon | Oregon Medicaid FFS | Laxatives, Chronic Constipation | GENERLAC |  | preferred |
-| 59e2595b1c3adede4ec44821786a21b1d7543cd4d3baa9b70374f3f219b58ae5 | OH | Ohio | Ohio Medicaid Unified PDL | Endocrine Agents: Diabetes – Non\-Insulin \- Sulfonylureas &amp; Combinations | glyburide |  | preferred |
-| 0630bfd18dfe1685615d659a5b82c4de7a839002156cdf4ce5429af16e51325a | OR | Oregon | Oregon Medicaid FFS | Corticosteroids, Inhaled | PULMICORT FLEXHALER |  | preferred |
+| c4f68c8fd7c2d7be45a5bfb1c2c16a521161c8313efbef9be122683603bb55f4 | MN | Minnesota | Minnesota Medicaid Uniform PDL | HAE TREATMENTS | EKTERLY \(ORAL\) | ORAL | non\_preferred |
+| 916af6100f7b1400c255c97432b136920641bfc5cbe248fe486c805af118e4da | OR | Oregon | Oregon Medicaid FFS | Ophthalmic Medications for Allergies | REDNESS RELIEF |  | non\_preferred |
+| 5366596895577326f4701e0ab2952c309ae24c73785b96f44907f5ac66dabc71 | OR | Oregon | Oregon Medicaid FFS | Opioids, Short\-Acting | BELLADONNA\-OPIUM |  | non\_preferred |
+| 3ddfe51d4aa96d123bf15127ee272ff51ecbb8d76d7cbd0d80dbf0c5d2da5fdd | MN | Minnesota | Minnesota Medicaid Uniform PDL | ANTICONVULSANTS | ETHOSUXIMIDE CAPSULE \(ORAL\) | ORAL | preferred |
+| c3d83f7fab9506837701714808d56cd04f8911a62509d66f5b21d5111e4e5326 | OR | Oregon | Oregon Medicaid FFS | Diabetes, Insulins | BASAGLAR KWIKPEN U\-100 |  | non\_preferred |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

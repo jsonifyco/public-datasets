@@ -8,7 +8,7 @@ Public coaching, leadership development, training and e\-learning tender notices
 
 - Refresh: daily
 - Active pipeline version: 8
-- Last published: 2026-12-13T07:44:24.889098Z
+- Last published: 2026-12-14T09:07:07.139183Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Coachbot \| DACH Coaching &amp; Training Tenders / Tenders
 
-308 total rows · 50 sampled · Output revision 13
-Published: 2026-12-13T07:44:24.889098Z · Producing pipeline version: 8
+311 total rows · 50 sampled · Output revision 14
+Published: 2026-12-14T09:07:07.139183Z · Producing pipeline version: 8
 
 [CSV sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.csv) · [JSON sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.json) · [Schema](outputs/adb23efa953e/tenders-7e626c78fe5c/schema.json)
 
 | buyer | category | country | cpv\_codes | currency | deadline\_date | estimated\_value | notice\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen\-Anhalt | training &amp; L&amp;D | DE | \["80000000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=ba8851df\-ef08\-4b75\-a018\-37580031fb76&amp;noticeVersion=01](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ba8851df-ef08-4b75-a018-37580031fb76&amp;noticeVersion=01>) |
-| Landkreis Anhalt\-Bitterfeld | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26023804&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26023804&amp;noticeVersion=1>) |
-| Département de l'agriculture, de la durabilité et du climat et du numérique \(DADN\) \- Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires \(DGAV\) \- DAGRI | training &amp; L&amp;D | CH | \["80500000"\] | None | 2026\-11\-17 | None | [https://www\.simap\.ch/api/publications/v1/project/382ec507\-9fa8\-48bd\-9a08\-c18c1f30efea/publication\-details/73743dd0\-40f6\-4966\-90a3\-61ab33861a99](<https://www.simap.ch/api/publications/v1/project/382ec507-9fa8-48bd-9a08-c18c1f30efea/publication-details/73743dd0-40f6-4966-90a3-61ab33861a99>) |
-| Bundesagentur für Arbeit, Regionales Einkaufszentrum Nord | training &amp; L&amp;D | DE | \["80530000"\] | None | 2026\-11\-25 | None | [https://ted\.europa\.eu/de/notice/\-/detail/756848\-2026](<https://ted.europa.eu/de/notice/-/detail/756848-2026>) |
-| NRW\.BANK AöR | training &amp; L&amp;D | DE | \["79632000", "79633000", "79998000", "80400000", "80511000", "80522000", "80530000", "80532000", "80570000"\] | None | 2027\-01\-18 | None | [https://ted\.europa\.eu/de/notice/\-/detail/854547\-2026](<https://ted.europa.eu/de/notice/-/detail/854547-2026>) |
+| Niedersachsen\.next GmbH | training &amp; L&amp;D | DE | \["80500000", "92110000", "92111200"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25919858&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25919858&amp;noticeVersion=1>) |
+| Landratsamt Bautzen | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25907270&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25907270&amp;noticeVersion=1>) |
+| BAPersBw I 1\.5\.2\.3 Team Beschaffung BFD/ZAW | e\-learning | DE | \["80000000"\] | None | 2026\-11\-11 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=94bfad44\-a316\-45f2\-a9fb\-d99fb475789d&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=94bfad44-a316-45f2-a9fb-d99fb475789d&amp;noticeVersion=1>) |
+| Landkreis Havelland \- Der Landrat \- | training &amp; L&amp;D | DE | \["79951000", "80000000", "80310000", "80500000", "80521000", "80522000", "80570000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25903684&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25903684&amp;noticeVersion=1>) |
+| Stadt Halle \(Saale\), FB Recht, Team Submission | training &amp; L&amp;D | DE | \["80320000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

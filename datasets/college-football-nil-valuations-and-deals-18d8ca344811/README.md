@@ -8,7 +8,7 @@ Explore On3 college football NIL valuations and reported player deals, with play
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-07T08:09:08.156515Z
+- Last published: 2026-12-14T08:10:10.298848Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## College Football NIL Valuations and Deals / valuations
 
-400 total rows · 50 sampled · Output revision 6
-Published: 2026-12-07T08:09:08.156515Z · Producing pipeline version: 3
+500 total rows · 50 sampled · Output revision 7
+Published: 2026-12-14T08:10:10.298848Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/valuations-950174dc721f/sample.csv) · [JSON sample](outputs/760e3739ff27/valuations-950174dc721f/sample.json) · [Schema](outputs/760e3739ff27/valuations-950174dc721f/schema.json)
 
@@ -51,8 +51,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## College Football NIL Valuations and Deals / deals
 
-395 total rows · 50 sampled · Output revision 6
-Published: 2026-12-07T08:09:08.156515Z · Producing pipeline version: 3
+495 total rows · 50 sampled · Output revision 7
+Published: 2026-12-14T08:10:10.298848Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/deals-146879387a6c/sample.csv) · [JSON sample](outputs/760e3739ff27/deals-146879387a6c/sample.json) · [Schema](outputs/760e3739ff27/deals-146879387a6c/schema.json)
 
@@ -61,8 +61,8 @@ Published: 2026-12-07T08:09:08.156515Z · Producing pipeline version: 3
 | Humann | 2026\-11\-30 | Report publication date | 2026\-10\-06 | Arch Manning and his mother, Ellen Manning \(Heidingsfelder\), starred in a new Humann commercial revealed Tuesday morning\. | Advertising campaign | Arch Manning | 2026\-10\-06 |
 | Dodge Ram Trucks | 2026\-11\-30 | Report publication date | 2026\-09\-12 | Colin Simmons signed an NIL deal with Dodge Ram Trucks, according to a release of a commercial on social media Saturday\. | Advertising campaign | Colin Simmons | 2026\-09\-12 |
 | Raising Cane's | 2026\-11\-23 | Report publication date | 2025\-06\-27 | Arch Manning and Garrett Nussmeier filmed a commercial as part of an NIL deal with Raising Cane's\. | Advertising campaign | Arch Manning | 2025\-06\-27 |
+| Collegiate Legends | 2026\-12\-14 | Report publication date | 2024\-12\-05 | Alabama cornerback Jaylen Mbakwe secured a unique NIL deal\. He is debuting a custom action figure through a partnership with Collegiate Legends\. | Merchandise and licensing | Jaylen Mbakwe | 2024\-12\-05 |
 | Starbucks | 2026\-11\-30 | Report publication date | 2025\-09\-04 | Colorado QB Julian Lewis inks NIL deal with Starbucks | Endorsement | Julian Lewis | 2025\-09\-04 |
-| Beats by Dre | 2026\-11\-30 | Report publication date | 2025\-08\-19 | Beats by Dre announced that third class for 'Beats Elite' this morning, featuring some of the best players in the sport ahead of their upcoming seasons\. Alabama WR Ryan Williams, Ohio State S Caleb Downs, Michigan QB Bryce Underwood, Georgia RB Nate Frazie r, Texas LB Colin Simmons, Oregon QB Dante Moore, Florida QB DJ Lagway, Oklahoma QB John Mateer and South Carolina QB LaNorris Sellers are all part of this year's class\. | Advertising campaign | Caleb Downs | 2025\-08\-19 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

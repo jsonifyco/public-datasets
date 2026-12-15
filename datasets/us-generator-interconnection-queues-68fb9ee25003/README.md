@@ -8,7 +8,7 @@ Published generator interconnection queue records from CAISO, NYISO and BPA in o
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-07T10:01:11.686142Z
+- Last published: 2026-12-14T10:08:47.799084Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US generator interconnection queues / requests
 
-3,520 total rows · 50 sampled · Output revision 6
-Published: 2026-12-07T10:01:11.686142Z · Producing pipeline version: 2
+3,521 total rows · 50 sampled · Output revision 7
+Published: 2026-12-14T10:08:47.799084Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.csv) · [JSON sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.json) · [Schema](outputs/1602d1c4c5ce/requests-ec72420df5df/schema.json)
 
 | capacity\_mw | county | first\_seen\_date | fuel\_type | interconnection\_customer | operator | point\_of\_interconnection | project\_name |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 250 | SAN BERNARDINO | 2026\-11\-14 | Solar | None | CAISO | Mohave switchyard | AJ SOLAR ENERGY |
-| 200 | FRESNO | 2026\-11\-14 | Solar; Battery | None | CAISO | Tranquility 230 kV | LUNA VALLEY SOLAR |
-| 200 | CONTRA COSTA | 2026\-11\-14 | Battery | None | CAISO | Contra Costa Substation 230 kV | TOLEDO STORAGE |
-| 620 | Morrow | 2026\-11\-14 | Natural Gas | National Energy &amp; Gas Transmission, Inc\. | BPA | Coyote Springs loop on the McNary/Slatt 500 kV line | National Energy and Gas Tx |
-| 1150 | FRESNO | 2026\-11\-14 | Battery; Solar | None | CAISO | Manning\-Midway 500kV Line | DARDEN |
+| 650 | LOS ANGELES | 2026\-11\-14 | Battery; Solar | None | CAISO | Antelope Substation 220kV | ANTELOPE SOLAR 2 |
+| 100 | MERCED | 2026\-11\-14 | Battery | None | CAISO | Le Grand Substation 115 kV | ELBRUS ENERGY STORAGE |
+| 444 | SAN DIEGO | 2026\-11\-14 | Battery; Natural Gas | None | CAISO | San Luis Rey Substation 230 kV | NCC HYBRID POWER |
+| 300 | SAN DIEGO | 2026\-11\-14 | Battery | None | CAISO | Suncrest Substation 230 kV | JAPATUL VALLEY STORAGE |
+| 20 | SAN JOAQUIN | 2026\-11\-14 | Natural Gas | None | CAISO | Schulte Switching Station 115kV bus | TRACY \- ADDITIONAL CAPACITY |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

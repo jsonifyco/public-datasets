@@ -200,6 +200,16 @@
     "song_title": "Sum 2 Prove"
   },
   {
+    "apple_music_song_id": "281714391",
+    "apple_music_song_url": "https://music.apple.com/us/song/this-christmas/281714391",
+    "artist": "Donny Hathaway",
+    "chart": "Global",
+    "chart_date": "2026-12-14",
+    "position": 51,
+    "snapshot_key": "Global:2026-12-14:51",
+    "song_title": "This Christmas"
+  },
+  {
     "apple_music_song_id": "6794168373",
     "apple_music_song_url": "https://music.apple.com/us/song/babydoll/6794168373",
     "artist": "Jamie Miller",
@@ -450,6 +460,16 @@
     "song_title": "Last Christmas"
   },
   {
+    "apple_music_song_id": "1648587330",
+    "apple_music_song_url": "https://music.apple.com/us/song/in-a-minute/1648587330",
+    "artist": "Lil Baby",
+    "chart": "USA",
+    "chart_date": "2026-12-14",
+    "position": 26,
+    "snapshot_key": "USA:2026-12-14:26",
+    "song_title": "In A Minute"
+  },
+  {
     "apple_music_song_id": "1440841382",
     "apple_music_song_url": "https://music.apple.com/us/song/controlla/1440841382",
     "artist": "Drake",
@@ -478,25 +498,5 @@
     "position": 80,
     "snapshot_key": "USA:2026-11-24:80",
     "song_title": "Man I Need"
-  },
-  {
-    "apple_music_song_id": "1440098017",
-    "apple_music_song_url": "https://music.apple.com/us/song/snowman/1440098017",
-    "artist": "Sia",
-    "chart": "USA",
-    "chart_date": "2026-12-12",
-    "position": 83,
-    "snapshot_key": "USA:2026-12-12:83",
-    "song_title": "Snowman"
-  },
-  {
-    "apple_music_song_id": "1657869492",
-    "apple_music_song_url": "https://music.apple.com/us/song/snooze/1657869492",
-    "artist": "SZA",
-    "chart": "USA",
-    "chart_date": "2026-12-13",
-    "position": 99,
-    "snapshot_key": "USA:2026-12-13:99",
-    "song_title": "Snooze"
   }
 ]

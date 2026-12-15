@@ -8,7 +8,7 @@ SaaS pricing data for public plans from Notion, Slack, Zoom, Canva, HubSpot, Asa
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-07T08:06:49.921465Z
+- Last published: 2026-12-14T08:14:44.714413Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## SaaS Pricing History / prices
 
-260 total rows · 50 sampled · Output revision 5
-Published: 2026-12-07T08:06:49.921465Z · Producing pipeline version: 2
+322 total rows · 50 sampled · Output revision 6
+Published: 2026-12-14T08:14:44.714413Z · Producing pipeline version: 2
 
 [CSV sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.json) · [Schema](outputs/e71016acd6f7/prices-fe81f9390ffe/schema.json)
 

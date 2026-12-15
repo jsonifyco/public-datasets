@@ -7,7 +7,7 @@ Product catalogue for Portuguese supermarkets with product identifiers, prices a
 [Get the full dataset for free](https://www.jsonify.com/datasets/supermarket-products-in-portugal-cdef0bbe501d?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 10
+- Active pipeline version: 11
 - Last published: 2026-12-10T00:40:35.201560Z
 
 ## The brief
@@ -170,6 +170,7 @@ flowchart LR
 - 2026-12-08T18:33:29.411191Z: v8: Prevent shared ALDI images from being assigned to the wrong product flavour on either listing or detail pages\.
 - 2026-12-09T16:52:16.897147Z: v9: Auchan promotion fields now use the visible reference price and verified discount\. The Auchan\-only update preserves shelf prices and the other eight retailers\.
 - 2026-12-10T00:37:51.190277Z: v10: The expanded Lidl catalogue separates ordinary, promotional and member prices\. Advance offers use their advertised numeric prices and show their applicable dates\.
+- 2026-12-14T08:29:55.160452Z: v11: Continente products can now be read from their matching shelf cards when their individual product links lead to a shelf instead\. Earlier observations keep their original dates if a matching card is missing\.
 
 ## Recorded repairs
 
@@ -187,6 +188,13 @@ flowchart LR
 - 2026-12-08T16:16:22.949438Z: no change
 - 2026-12-08T16:18:32.565804Z: no change
 - 2026-12-08T16:56:59.049158Z: temporary blocker
+- 2026-12-14T08:03:15.106466Z: no change
+- 2026-12-14T08:04:47.785856Z: no change
+- 2026-12-14T08:05:45.959953Z: no change
+- 2026-12-14T08:30:04.893611Z: repaired
+- 2026-12-14T13:44:34.865676Z: no change
+- 2026-12-14T13:46:34.979611Z: no change
+- 2026-12-15T00:35:49.101156Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/supermarket-products-in-portugal-cdef0bbe501d?action=get) — CSV or JSON · Email required
 

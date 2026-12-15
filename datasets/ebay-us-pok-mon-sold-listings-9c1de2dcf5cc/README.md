@@ -2,24 +2,24 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-eBay US sold listings for Pokémon cards, with displayed sold price, shipping, sold date, listing format and Best Offer status\. Includes listings and per\-card summaries\.
+eBay US sold listings for Pokémon cards, with displayed sold price, shipping, sold date, listing format and Best Offer status\. Includes listing data and per\-card summaries\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/ebay-us-pok-mon-sold-listings-9c1de2dcf5cc?action=get) — CSV or JSON · Email required
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-12-13T09:07:45.370314Z
+- Last published: 2026-12-14T09:36:46.324926Z
 
 ## The brief
 
-> I need this data: eBay US sold listings for Pokémon cards, with displayed sold price, shipping, sold date, listing format and Best Offer status\. Includes listings and per\-card summaries\.
+> I need this data: eBay US sold listings for Pokémon cards, with displayed sold price, shipping, sold date, listing format and Best Offer status\. Includes listing data and per\-card summaries\.
 
 Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-25,340 total rows · 50 sampled · Output revision 31
-Published: 2026-12-13T09:07:45.370314Z · Producing pipeline version: 3
+26,233 total rows · 50 sampled · Output revision 32
+Published: 2026-12-14T09:36:46.324926Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
@@ -58,8 +58,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-580 total rows · 50 sampled · Output revision 31
-Published: 2026-12-13T09:07:45.370314Z · Producing pipeline version: 3
+600 total rows · 50 sampled · Output revision 32
+Published: 2026-12-14T09:36:46.324926Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 

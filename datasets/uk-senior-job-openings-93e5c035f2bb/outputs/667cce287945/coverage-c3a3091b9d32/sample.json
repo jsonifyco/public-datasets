@@ -1,0 +1,82 @@
+[
+  {
+    "as_of": "2026-12-14",
+    "category": "seniority_level",
+    "measure": "c-level",
+    "note": null,
+    "share_percent": 0.27,
+    "total": 2
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "Sample",
+    "measure": "Postings",
+    "note": null,
+    "share_percent": 100,
+    "total": 752
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "Sample",
+    "measure": "Employers represented directly",
+    "note": null,
+    "share_percent": null,
+    "total": 104
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "seniority_level",
+    "measure": "director",
+    "note": null,
+    "share_percent": 14.89,
+    "total": 112
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "Sample",
+    "measure": "Employers checked",
+    "note": "Employers checked counts successful direct board reads. Recruitment and executive search pages may withhold the client; anonymous listings are distinct by URL. City unavailable: United Kingdom. Blank fields are unconfirmed. Pay coverage counts identified GBP amounts as displayed, without annualisation, not benefits or estimates; other formats may be missed.",
+    "share_percent": null,
+    "total": 161
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "function",
+    "measure": "data",
+    "note": null,
+    "share_percent": 13.96,
+    "total": 105
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "function",
+    "measure": "finance",
+    "note": null,
+    "share_percent": 15.82,
+    "total": 119
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "seniority_level",
+    "measure": "vp",
+    "note": null,
+    "share_percent": 2.66,
+    "total": 20
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "function",
+    "measure": "engineering",
+    "note": null,
+    "share_percent": 13.16,
+    "total": 99
+  },
+  {
+    "as_of": "2026-12-14",
+    "category": "function",
+    "measure": "media",
+    "note": null,
+    "share_percent": 0.8,
+    "total": 6
+  }
+]

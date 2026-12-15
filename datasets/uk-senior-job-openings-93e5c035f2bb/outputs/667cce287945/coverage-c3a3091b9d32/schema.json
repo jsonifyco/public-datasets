@@ -1,0 +1,26 @@
+[
+  {
+    "name": "as_of",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "measure",
+    "type": "text"
+  },
+  {
+    "name": "note",
+    "type": "text"
+  },
+  {
+    "name": "share_percent",
+    "type": "double precision"
+  },
+  {
+    "name": "total",
+    "type": "integer"
+  }
+]

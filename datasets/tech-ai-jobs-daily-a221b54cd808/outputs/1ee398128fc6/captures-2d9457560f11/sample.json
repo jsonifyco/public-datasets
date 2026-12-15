@@ -99,6 +99,15 @@
     "posting_count": 157
   },
   {
+    "board_url": "https://job-boards.greenhouse.io/vercel",
+    "capture_date": "2026-12-14T09:38:56.948779+00:00",
+    "company": "Vercel",
+    "complete": true,
+    "note": null,
+    "platform": "Greenhouse",
+    "posting_count": 77
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/cloudflare",
     "capture_date": "2026-12-05T09:05:40.002385+00:00",
     "company": "Cloudflare",
@@ -261,6 +270,15 @@
     "posting_count": 148
   },
   {
+    "board_url": "https://jobs.ashbyhq.com/ramp",
+    "capture_date": "2026-12-14T09:38:56.948779+00:00",
+    "company": "Ramp",
+    "complete": true,
+    "note": null,
+    "platform": "Ashby",
+    "posting_count": 185
+  },
+  {
     "board_url": "https://jobs.ashbyhq.com/cursor",
     "capture_date": "2026-11-19T16:31:15.157852+00:00",
     "company": "Cursor",
@@ -378,6 +396,15 @@
     "posting_count": 844
   },
   {
+    "board_url": "https://jobs.ashbyhq.com/plaid",
+    "capture_date": "2026-12-14T09:38:56.948779+00:00",
+    "company": "Plaid",
+    "complete": true,
+    "note": null,
+    "platform": "Ashby",
+    "posting_count": 139
+  },
+  {
     "board_url": "https://job-boards.greenhouse.io/figma",
     "capture_date": "2026-12-06T09:04:45.542899+00:00",
     "company": "Figma",
@@ -421,32 +448,5 @@
     "note": null,
     "platform": "Ashby",
     "posting_count": 143
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/cloudflare",
-    "capture_date": "2026-12-12T09:01:07.184377+00:00",
-    "company": "Cloudflare",
-    "complete": true,
-    "note": null,
-    "platform": "Greenhouse",
-    "posting_count": 553
-  },
-  {
-    "board_url": "https://job-boards.greenhouse.io/scaleai",
-    "capture_date": "2026-11-30T09:07:07.438615+00:00",
-    "company": "Scale AI",
-    "complete": true,
-    "note": null,
-    "platform": "Greenhouse",
-    "posting_count": 158
-  },
-  {
-    "board_url": "https://jobs.ashbyhq.com/notion",
-    "capture_date": "2026-12-08T09:00:54.188622+00:00",
-    "company": "Notion",
-    "complete": true,
-    "note": null,
-    "platform": "Ashby",
-    "posting_count": 173
   }
 ]

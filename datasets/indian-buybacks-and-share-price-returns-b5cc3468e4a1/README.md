@@ -8,7 +8,7 @@ Indian buyback notices, approval evidence, closing\-price observations and price
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-12-07T08:07:22.535806Z
+- Last published: 2026-12-14T08:24:37.330096Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Indian buybacks and share\-price returns / buybacks
 
-44 total rows · 10 sampled · Output revision 6
-Published: 2026-12-07T08:07:22.535806Z · Producing pipeline version: 4
+47 total rows · 10 sampled · Output revision 7
+Published: 2026-12-14T08:24:37.330096Z · Producing pipeline version: 4
 
 [CSV sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.csv) · [JSON sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.json) · [Schema](outputs/9c4054b2382e/buybacks-fa1bd4b88902/schema.json)
 
 | notice\_key | company\_name | nse\_symbol | isin | intimation\_date | meeting\_date | intimation\_filing\_url | notice\_description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JYOTHYLAB\|2026\-11\-04 | Jyothy Labs Limited | JYOTHYLAB | INE668F01031 | 2026\-10\-30 | 2026\-11\-04 | [https://nsearchives\.nseindia\.in/corporate/JYOTHYLAB\_30102026165029\_SE\_Intimation30102026\.pdf](<https://nsearchives.nseindia.in/corporate/JYOTHYLAB_30102026165029_SE_Intimation30102026.pdf>) | In continuation to our letter dated October 13, 2026 we wish to informyou that the Board of Directors of Jyothy Labs Limited \(the Company\), at its meeting scheduledto be held on Wednesday, November 4, 2026, may, in addition to the matters intimated earlier,also consider and approve a proposal for buyback of fully paid\-up equity shares of theCompany and the matters incidental thereto\. |
-| ADVENZYMES\|2026\-08\-08 | Advanced Enzyme Technologies Limited | ADVENZYMES | INE837H01012 | 2026\-08\-01 | 2026\-08\-08 | [https://nsearchives\.nseindia\.in/corporate/AETL\_01082026130112\_BMIntimation\.pdf](<https://nsearchives.nseindia.in/corporate/AETL_01082026130112_BMIntimation.pdf>) | To consider buyback for equity shares |
-| DHANUKA\|2026\-05\-19 | Dhanuka Agritech Limited | DHANUKA | INE435G01025 | 2026\-05\-14 | 2026\-05\-19 | [https://nsearchives\.nseindia\.in/corporate/DHANUKA\_14052026161522\_BMIntimationsigned\.pdf](<https://nsearchives.nseindia.in/corporate/DHANUKA_14052026161522_BMIntimationsigned.pdf>) | To consider and approve the financial results for the period ended March 31, 2026, dividend, buyback for equity shares and other business matters |
-| TCI\|2026\-09\-29 | Transport Corporation of India Limited | TCI | INE688A01022 | 2026\-09\-24 | 2026\-09\-29 | [https://nsearchives\.nseindia\.in/corporate/ak\_bansal\_tcil\_com\_24092026160519\_TCIL\.pdf](<https://nsearchives.nseindia.in/corporate/ak_bansal_tcil_com_24092026160519_TCIL.pdf>) | Prior intimation of the meeting of Board of Directors \( Board \) to consider and approve proposal for buyback of fully paid\-up equity shares of Transport Corporation of India Limited |
-| JMA\|2026\-11\-12 | Jullundur Motor Agency \(Delhi\) Limited | JMA | INE412C01015 | 2026\-11\-06 | 2026\-11\-12 | [https://nsearchives\.nseindia\.in/corporate/JMA\_06112026162934\_JMA\_IntimationOfBM\_12112026\.pdf](<https://nsearchives.nseindia.in/corporate/JMA_06112026162934_JMA_IntimationOfBM_12112026.pdf>) | To consider buyback for equity shares |
+| RESPONIND\|2026\-08\-14 | Responsive Industries Limited | RESPONIND | INE688D01026 | 2026\-08\-08 | 2026\-08\-14 | [https://nsearchives\.nseindia\.in/corporate/RESPONIND\_08082026162925\_SE\_BMupdate\_07082026\_RIL\.pdf](<https://nsearchives.nseindia.in/corporate/RESPONIND_08082026162925_SE_BMupdate_07082026_RIL.pdf>) | To consider buyback for equity shares and other business matters |
+| SUKHJITS\|2026\-11\-20 | Sukhjit Starch &amp; Chemicals Limited | SUKHJITS | INE450E01011 | 2026\-11\-12 | 2026\-11\-20 | [https://nsearchives\.nseindia\.in/corporate/SUKHJIT1944\_12112026121157\_INTIMATION\_OF\_BOARD\_MEETING\_FOR\_BUYBACK\.pdf](<https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12112026121157_INTIMATION_OF_BOARD_MEETING_FOR_BUYBACK.pdf>) | Sukhjit Starch &amp; Chemicals Ltd\- has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 20/11/2026, inter alia, to consider and approve the proposal for Buyback of the equity shares of the Company having face value of Rs\. 5 each\. |
+| MEDPLUS\|2026\-11\-06 | Medplus Health Services Limited | MEDPLUS | INE804L01022 | 2026\-10\-30 | 2026\-11\-06 | [https://nsearchives\.nseindia\.in/corporate/MEDPLUS\_30102026172842\_BM\_Intimation\.pdf](<https://nsearchives.nseindia.in/corporate/MEDPLUS_30102026172842_BM_Intimation.pdf>) | Intimation of Board Meeting to consider buyback for equity shares |
+| WELSPUNLIV\|2026\-05\-15 | Welspun Living Limited | WELSPUNLIV | INE192B01031 | 2026\-05\-11 | 2026\-05\-15 | [https://nsearchives\.nseindia\.in/corporate/WELSPUNIND\_11052026223657\_NoticeofBMfinalsigned\.pdf](<https://nsearchives.nseindia.in/corporate/WELSPUNIND_11052026223657_NoticeofBMfinalsigned.pdf>) | To consider and approve the financial results for the period ended March 31, 2026, recommendation of dividend, if any and proposal for Buyback of fully paid Equity Shares of the Company\. |
+| GARFIBRES\|2026\-05\-08 | Garware Technical Fibres Limited | GARFIBRES | INE276A01018 | 2026\-05\-05 | 2026\-05\-08 | [https://nsearchives\.nseindia\.in/corporate/GARFIBRES\_05052026165337\_PriorIntimationOfBoardMeeting05052026\.pdf](<https://nsearchives.nseindia.in/corporate/GARFIBRES_05052026165337_PriorIntimationOfBoardMeeting05052026.pdf>) | The meeting of the Board of Directors of the Company is scheduled to be held on Friday, 08th May, 2026, inter alia, to consider and approve a proposal for buyback of the equity shares of the Company, having a face value of INR 10/\- each, and matters incidental and ancillary thereto\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

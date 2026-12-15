@@ -8,7 +8,7 @@ SEC 8\-K and 8\-K/A filings for S&amp;P 500 companies\. Fields include filing da
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-07T08:05:01.166584Z
+- Last published: 2026-12-14T08:08:40.587053Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## S&amp;P 500 SEC 8\-K filings / main
 
-1,339 total rows · 50 sampled · Output revision 9
-Published: 2026-12-07T08:05:01.166584Z · Producing pipeline version: 1
+1,451 total rows · 50 sampled · Output revision 10
+Published: 2026-12-14T08:08:40.587053Z · Producing pipeline version: 1
 
 [CSV sample](outputs/2a3d98f94699/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/2a3d98f94699/main-0d6e4079e367/sample.json) · [Schema](outputs/2a3d98f94699/main-0d6e4079e367/schema.json)
 

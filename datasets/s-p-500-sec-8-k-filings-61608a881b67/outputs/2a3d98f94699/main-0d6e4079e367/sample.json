@@ -264,6 +264,18 @@
     "ticker": "LH"
   },
   {
+    "accession_number": "0001193125-26-492021",
+    "cik": "0001297996",
+    "company": "Digital Realty",
+    "filed_date": "2026-12-09",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/0001193125-26-492021-index.html",
+    "form": "8-K",
+    "item_descriptions": "Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
+    "items": "1.01, 2.03, 9.01",
+    "report_date": "2026-12-03",
+    "ticker": "DLR"
+  },
+  {
     "accession_number": "0001564708-26-000235",
     "cik": "0001564708",
     "company": "News Corp (Class A)",
@@ -504,6 +516,18 @@
     "ticker": "DHR"
   },
   {
+    "accession_number": "0001193125-26-492731",
+    "cik": "0001034054",
+    "company": "SBA Communications",
+    "filed_date": "2026-12-10",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/0001193125-26-492731-index.html",
+    "form": "8-K",
+    "item_descriptions": "Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
+    "items": "5.02, 7.01, 9.01",
+    "report_date": "2026-12-09",
+    "ticker": "SBAC"
+  },
+  {
     "accession_number": "0001193125-26-429481",
     "cik": "0000798354",
     "company": "Fiserv",
@@ -574,29 +598,5 @@
     "items": "5.02",
     "report_date": "2026-12-01",
     "ticker": "MRK"
-  },
-  {
-    "accession_number": "0001193125-26-483686",
-    "cik": "0001002047",
-    "company": "NetApp",
-    "filed_date": "2026-12-01",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.html",
-    "form": "8-K",
-    "item_descriptions": "Results of Operations and Financial Condition; Financial Statements and Exhibits",
-    "items": "2.02, 9.01",
-    "report_date": "2026-12-01",
-    "ticker": "NTAP"
-  },
-  {
-    "accession_number": "0000878927-26-000035",
-    "cik": "0000878927",
-    "company": "Old Dominion",
-    "filed_date": "2026-11-17",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000035/0000878927-26-000035-index.html",
-    "form": "8-K",
-    "item_descriptions": "Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
-    "items": "2.03, 9.01",
-    "report_date": "2026-11-17",
-    "ticker": "ODFL"
   }
 ]

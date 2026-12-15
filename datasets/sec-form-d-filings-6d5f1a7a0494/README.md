@@ -8,7 +8,7 @@ Search SEC Form D and Form D/A filings for issuer details, claimed exemptions, o
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-12-07T09:16:22.096106Z
+- Last published: 2026-12-14T09:43:06.146147Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## SEC Form D filings / filings
 
-6,467 total rows · 50 sampled · Output revision 7
-Published: 2026-12-07T09:16:22.096106Z · Producing pipeline version: 4
+6,467 total rows · 50 sampled · Output revision 8
+Published: 2026-12-14T09:43:06.146147Z · Producing pipeline version: 4
 
 [CSV sample](outputs/c449a470b322/filings-4b3249d71f72/sample.csv) · [JSON sample](outputs/c449a470b322/filings-4b3249d71f72/sample.json) · [Schema](outputs/c449a470b322/filings-4b3249d71f72/schema.json)
 

@@ -8,7 +8,7 @@ A searchable calendar of US trade shows and conferences sourced from convention 
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-07T09:16:31.383720Z
+- Last published: 2026-12-14T09:11:57.794648Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Upcoming US convention center events / upcoming\_events
 
-364 total rows · 50 sampled · Output revision 4
-Published: 2026-12-07T09:16:31.383720Z · Producing pipeline version: 2
+380 total rows · 50 sampled · Output revision 5
+Published: 2026-12-14T09:11:57.794648Z · Producing pipeline version: 2
 
 [CSV sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.csv) · [JSON sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.json) · [Schema](outputs/3b2851726f69/upcoming-events-54b6d8b38960/schema.json)
 
 | city | end\_date | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date | industry |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| San Antonio | 2027\-06\-18 | Fire Safety Exhibitions, LLC / NFPA Conference &amp; Expo | Conference | None | None | 2026\-11\-26 | None |
-| Boston | 2027\-06\-09 | Klaviyo K: BOS 2027 | None | None | None | 2026\-11\-26 | None |
-| Atlanta | 2027\-01\-28 | 2027 International Production &amp; Processing Expo | None | None | None | 2026\-11\-26 | None |
-| Boston | 2027\-11\-17 | Advanced Therapies USA 2027 | None | None | None | 2026\-11\-26 | None |
-| Miami Beach | 2027\-03\-09 | Jewelers International Showcase Spring 2027 | None | None | None | 2026\-11\-26 | None |
+| San Antonio | 2027\-06\-24 | Texas Education Technology Leaders /2027 TETL Conference | Conference | None | None | 2026\-11\-26 | None |
+| San Diego | 2027\-02\-11 | INTERSOLAR &amp; ENERGY STORAGE NORTH AMERICA 2027 | Convention with Trade Show | [https://www\.iesna\.com/](<https://www.iesna.com/>) | 4357 | 2026\-11\-26 | None |
+| Orlando | 2027\-04\-07 | AACR American Association for Cancer Research 2027 Annual Convention | Convention | None | None | 2026\-11\-26 | None |
+| San Antonio | 2027\-09\-25 | American Association of Oral &amp; Maxillofacial Surgeons / Annual Meeting, Scientific Sessions and Exhibition | None | None | None | 2026\-11\-26 | None |
+| Pittsburgh | 2027\-06\-17 | U\.S\. Coal Show | None | None | None | 2026\-11\-26 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

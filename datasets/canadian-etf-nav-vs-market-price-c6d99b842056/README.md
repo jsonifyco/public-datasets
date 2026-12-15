@@ -8,7 +8,7 @@ Canadian ETF NAV vs\. market price data, including official NAV per unit, TSX cl
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-11T23:31:38.632815Z
+- Last published: 2026-12-14T23:31:07.423826Z
 
 ## The brief
 
@@ -18,8 +18,8 @@ Summary from the public dataset description.
 
 ## Canadian ETF NAV and Market Price History / etf\_captures
 
-180 total rows · 50 sampled · Output revision 9
-Published: 2026-12-11T23:31:38.632815Z · Producing pipeline version: 2
+200 total rows · 50 sampled · Output revision 10
+Published: 2026-12-14T23:31:07.423826Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.csv) · [JSON sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.json) · [Schema](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/schema.json)
 
@@ -28,8 +28,8 @@ Published: 2026-12-11T23:31:38.632815Z · Producing pipeline version: 2
 | 2026\-12\-02 | CAD | Global X S&amp;P/TSX 60 Index Corporate Class ETF | None | Global X Canada | 94\.26 | 2026\-11\-30 | 94\.46 |
 | 2026\-12\-10 | CAD | iShares Core MSCI All Country World ex Canada Index ETF | False | iShares Canada | 56\.7 | 2026\-12\-09 | 56\.78 |
 | 2026\-12\-11 | CAD | Vanguard All\-Equity ETF Portfolio | False | Vanguard Canada | 59\.01 | 2026\-12\-11 | 59\.0635 |
+| 2026\-12\-14 | CAD | BMO S&amp;P 500 Index ETF | False | BMO | 111\.34 | 2026\-12\-11 | 111\.41581 |
 | 2026\-12\-02 | CAD | BMO S&amp;P 500 Index ETF | False | BMO | 115\.78 | 2026\-12\-01 | 115\.85553 |
-| 2026\-12\-02 | CAD | BMO S&amp;P 500 Index ETF | None | BMO | 115\.78 | 2026\-12\-01 | 115\.8555 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

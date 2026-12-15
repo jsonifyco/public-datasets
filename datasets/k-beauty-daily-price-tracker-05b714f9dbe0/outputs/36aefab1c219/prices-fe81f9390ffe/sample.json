@@ -704,6 +704,22 @@
     "size": "30ml"
   },
   {
+    "advertised_discount_pct": 15,
+    "brand": "Anua",
+    "capture_date": "2026-12-14",
+    "capture_time": "2026-12-14T10:22:03+00:00",
+    "currency": "USD",
+    "current_price": 18.6,
+    "in_stock": true,
+    "list_price": null,
+    "observation_key": "2026-12-14|Amazon US|anua_niacinamide_10_txa_4_serum_30ml",
+    "product": "Niacinamide 10% + TXA 4% Serum",
+    "product_key": "anua_niacinamide_10_txa_4_serum_30ml",
+    "product_url": "https://www.amazon.com/dp/B0CLLV2T1P",
+    "retailer": "Amazon US",
+    "size": "30ml"
+  },
+  {
     "advertised_discount_pct": null,
     "brand": "Anua",
     "capture_date": "2026-12-03",
@@ -782,21 +798,5 @@
     "product_url": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582",
     "retailer": "YesStyle",
     "size": "50ml"
-  },
-  {
-    "advertised_discount_pct": 18,
-    "brand": "Skin1004",
-    "capture_date": "2026-12-11",
-    "capture_time": "2026-12-11T09:03:00+00:00",
-    "currency": "USD",
-    "current_price": 17.95,
-    "in_stock": null,
-    "list_price": 22,
-    "observation_key": "2026-12-11|Olive Young Global|skin1004_madagascar_centella_ampoule_100ml",
-    "product": "Madagascar Centella Ampoule",
-    "product_key": "skin1004_madagascar_centella_ampoule_100ml",
-    "product_url": "https://global.oliveyoung.com/product/detail?prdtNo=GA250127893",
-    "retailer": "Olive Young Global",
-    "size": "100ml"
   }
 ]

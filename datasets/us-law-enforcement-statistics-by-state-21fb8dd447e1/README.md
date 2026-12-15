@@ -8,7 +8,7 @@ State\-level police staffing, agency reporting and estimated violent crime data 
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-07T08:01:21.742389Z
+- Last published: 2026-12-14T08:00:59.987450Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## US Law Enforcement Statistics by State / state\_statistics
 
-510 total rows · 50 sampled · Output revision 2
-Published: 2026-12-07T08:01:21.742389Z · Producing pipeline version: 1
+765 total rows · 50 sampled · Output revision 3
+Published: 2026-12-14T08:00:59.987450Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb0c54c5501a/state-statistics-14c26838b7db/sample.csv) · [JSON sample](outputs/fb0c54c5501a/state-statistics-14c26838b7db/sample.json) · [Schema](outputs/fb0c54c5501a/state-statistics-14c26838b7db/schema.json)
 
 | agencies\_reporting | capture\_date | capture\_key | civilian\_employees | data\_year | estimated\_violent\_crime\_per\_100000 | nibrs\_participating\_agencies | officers\_per\_1000\_residents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 423 | 2026\-12\-14 | 2026\-12\-14:2021:NC | 9876 | 2021 | 419\.54 | 423 | 2\.258 |
 | 138 | 2026\-12\-07 | 2026\-12\-07:2024:UT | 3388 | 2024 | 232\.79 | 138 | 1\.711 |
 | 649 | 2026\-12\-07 | 2026\-12\-07:2021:OH | 3843 | 2021 | 317\.41 | 649 | 2\.313 |
+| 133 | 2026\-12\-14 | 2026\-12\-14:2021:UT | 2196 | 2021 | 259\.14 | 136 | 1\.638 |
 | 406 | 2026\-12\-07 | 2026\-12\-07:2023:MN | 5864 | 2023 | 262\.92 | 406 | 1\.735 |
-| 466 | 2026\-12\-06 | 2026\-12\-06:2022:SC | 4203 | 2022 | 499\.01 | 466 | 2\.341 |
-| 263 | 2026\-12\-07 | 2026\-12\-07:2022:IA | 3104 | 2022 | 290\.73 | 263 | 1\.783 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

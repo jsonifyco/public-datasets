@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Big Tech investor news for Apple, Microsoft, NVIDIA, Alphabet, Amazon and Meta, with headlines, publication dates, summaries and article links\.
+Investor news for Apple, Microsoft, NVIDIA, Alphabet, Amazon and Meta, with headlines, publication dates, summaries and article links\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/weekly-big-tech-investor-news-6a32209e5191?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-07T09:17:39.648824Z
+- Last published: 2026-12-14T10:19:18.444025Z
 
 ## The brief
 
-> I need this data: Big Tech investor news for Apple, Microsoft, NVIDIA, Alphabet, Amazon and Meta, with headlines, publication dates, summaries and article links\.
+> I need this data: Investor news for Apple, Microsoft, NVIDIA, Alphabet, Amazon and Meta, with headlines, publication dates, summaries and article links\.
 
 Summary from the public dataset description.
 
 ## Big Tech Investor News / news
 
-34 total rows · 10 sampled · Output revision 4
-Published: 2026-12-07T09:17:39.648824Z · Producing pipeline version: 3
+34 total rows · 10 sampled · Output revision 5
+Published: 2026-12-14T10:19:18.444025Z · Producing pipeline version: 3
 
 [CSV sample](outputs/aa9794431783/news-19fba0e995b9/sample.csv) · [JSON sample](outputs/aa9794431783/news-19fba0e995b9/sample.json) · [Schema](outputs/aa9794431783/news-19fba0e995b9/schema.json)
 
 | article\_url | company | headline | publication\_date | source\_url | summary | ticker |
 | --- | --- | --- | --- | --- | --- | --- |
-| [https://nvidianews\.nvidia\.com/news/cerebras\-and\-nvidia\-collaborate\-to\-accelerate\-agentic\-inference](<https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference>) | NVIDIA | Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference | 2026\-12\-01 | [https://nvidianews\.nvidia\.com/](<https://nvidianews.nvidia.com/>) | News Summary: GTC Washington, D\.C\.— Cerebras Systems \(NASDAQ: CBRS\) and NVIDIA \(NASDAQ: NVDA\) today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate agents with disaggregated inference\. | NVDA |
-| [https://investor\.atmeta\.com/investor\-news/press\-release\-details/2026/Meta\-to\-Announce\-Third\-Quarter\-2026\-Results/default\.aspx](<https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-to-Announce-Third-Quarter-2026-Results/default.aspx>) | Meta | Meta to Announce Third Quarter 2026 Results | 2026\-10\-12 | [https://investor\.atmeta\.com/investor\-news/default\.aspx](<https://investor.atmeta.com/investor-news/default.aspx>) | Meta Platforms, Inc\. announced that its third quarter 2026 financial results will be released after market close on Wednesday, October 21, 2026\. The announcement was issued via PRNewswire from Menlo Park, California\. | META |
-| [https://abc\.xyz/investor/news/news\-details/2026/Alphabet\-Announces\-Date\-of\-Third\-Quarter\-2026\-Financial\-Results\-Conference\-Call\-2026\-8tpGZsLS6v/default\.aspx](<https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call-2026-8tpGZsLS6v/default.aspx>) | Alphabet | Alphabet Announces Date of Third Quarter 2026 Financial Results Conference Call | 2026\-10\-06 | [https://abc\.xyz/investor/news/default\.aspx](<https://abc.xyz/investor/news/default.aspx>) | Alphabet Inc\. announced it will hold its third quarter 2026 financial results conference call on Wednesday, October 28, at 1:30pm Pacific Time \(4:30pm Eastern Time\), with a live webcast and replay available via the same link\. The earnings release will be available on the Investor Relations website on October 28, 2026, before the call\. | GOOGL |
+| [https://abc\.xyz/investor/news/news\-details/2026/Alphabet\-Announces\-Dividend\-on\-Series\-A\-and\-Series\-B\-Mandatory\-Convertible\-Preferred\-Stock\-2026\-FUVJcWKE7H/default\.aspx](<https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Dividend-on-Series-A-and-Series-B-Mandatory-Convertible-Preferred-Stock-2026-FUVJcWKE7H/default.aspx>) | Alphabet | Alphabet Announces Dividend on Series A and Series B Mandatory Convertible Preferred Stock | 2026\-10\-22 | [https://abc\.xyz/investor/news/default\.aspx](<https://abc.xyz/investor/news/default.aspx>) | Alphabet's Board of Directors declared a quarterly cash dividend of $15\.63 per share on each Series A and Series B mandatory convertible preferred stock, equivalent to approximately $0\.78 per Depositary Share\. The dividend is payable November 15, 2026 to holders of record as of November 1, 2026\. | GOOGL |
+| [https://aka\.ms/FY27Q1Blog](<https://aka.ms/FY27Q1Blog>) | Microsoft | The platform approach to becoming Frontier | 2026\-10\-27 | [https://www\.microsoft\.com/en\-us/investor/default](<https://www.microsoft.com/en-us/investor/default>) | Judson Althoff, CEO of Microsoft's commercial business, outlines Microsoft's platform approach to Frontier Transformation, built on Copilot, the Microsoft IQ platform, and Agent 365\. The post shares customer examples, including Volkswagen, Fujitsu, NASA, BNY, and KPMG, showing AI adoption and measured business outcomes\. | MSFT |
 | [https://investor\.atmeta\.com/investor\-news/press\-release\-details/2026/Meta\-Announces\-Quarterly\-Cash\-Dividend\-bf2dec2b8/default\.aspx](<https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-bf2dec2b8/default.aspx>) | Meta | Meta Announces Quarterly Cash Dividend | 2026\-09\-10 | [https://investor\.atmeta\.com/investor\-news/default\.aspx](<https://investor.atmeta.com/investor-news/default.aspx>) | Meta Platforms' board of directors declared a quarterly cash dividend of $0\.525 per share on its Class A and Class B common stock\. The dividend is payable on September 28, 2026 to stockholders of record as of the close of business on September 21, 2026\. | META |
 | [https://nvidianews\.nvidia\.com/news/nvidia\-and\-partners\-expand\-us\-manufacturing\-create\-jobs\-and\-invest\-in\-american\-workers](<https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers>) | NVIDIA | NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers | 2026\-12\-01 | [https://nvidianews\.nvidia\.com/](<https://nvidianews.nvidia.com/>) | News Summary: GTC Washington, D\.C\. —NVIDIA today announced it is working with supply chain partners to expand U\.S\. production of computing systems and components, creating new manufacturing jobs \. To prepare more Americans for careers building and operating computing infrastructure, NVIDIA also announced new training program initiatives with industry and university partners\. | NVDA |
+| [https://nvidianews\.nvidia\.com/news/nvidia\-launches\-vera\-rubin\-nvl72\-space\-computing\-platform\-in\-partnership\-with\-spacex](<https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex>) | NVIDIA | NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | 2026\-12\-01 | [https://nvidianews\.nvidia\.com/](<https://nvidianews.nvidia.com/>) | GTC Washington, D\.C\. —NVIDIA today announced NVIDIA Space Computing , a full\-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers\. The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research\. “Space is the next frontier for accelerated computing, opening new possibilities for how we build computing infrastructure and understand our planet,” said Ian Buck, vice president of hyperscale and high\-performance computing at NVIDIA\. “Designed in partnership with SpaceX, Kyber Galaxy will bring Vera Rubin accelerated computing into orbit — giving a growing ecosystem of space companies, researchers and startups a foundation to expand computing beyond Earth and turn satellite data into intelligence about our planet\.” | NVDA |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

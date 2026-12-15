@@ -8,7 +8,7 @@ Walmart\.com product\-page price observations for grocery and household staples,
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-13T09:04:05.425967Z
+- Last published: 2026-12-14T09:45:32.684048Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Walmart US staples price history / price\_history
 
-760 total rows · 50 sampled · Output revision 19
-Published: 2026-12-13T09:04:05.425967Z · Producing pipeline version: 1
+800 total rows · 50 sampled · Output revision 20
+Published: 2026-12-14T09:45:32.684048Z · Producing pipeline version: 1
 
 [CSV sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/4a94d97a0877/price-history-3b9b0d17ff6d/schema.json)
 
 | product\_name | brand | size | walmart\_item\_id | url | deal\_flag | capture\_time | capture\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gain Laundry Detergent Liquid with Odor Fighters, Original Scent, 154 fl oz, 107 Loads | Gain | Size: 154 fl oz; 154 fl oz; 107 Loads | 226317458 | [https://www\.walmart\.com/ip/Gain\-Liquid\-Laundry\-Detergent\-Original\-Scent\-107\-Loads\-154\-fl\-oz/226317458?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Gain-Liquid-Laundry-Detergent-Original-Scent-107-Loads-154-fl-oz/226317458?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-12\-04T09:01:14\.955511Z | 2026\-12\-04 |
+| Great Value 100% Pasteurized Orange Juice, No Pulp, 52 fl oz | Great Value | Pack Size: Single; 52 fl oz | 403284742 | [https://www\.walmart\.com/ip/Great\-Value\-100\-Pasteurized\-Orange\-Juice\-with\-No\-Pulp\-52\-fl\-oz/403284742?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Great-Value-100-Pasteurized-Orange-Juice-with-No-Pulp-52-fl-oz/403284742?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-12\-14T09:44:56\.338123Z | 2026\-12\-14 |
 | Fresh Banana, Each | Unbranded | Each | 44390948 | [https://www\.walmart\.com/ip/Fresh\-Banana\-Each/44390948?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Fresh-Banana-Each/44390948?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-28T09:01:35\.283420Z | 2026\-11\-28 |
 | Dawn Ultra Dish Soap Liquid, Dishwashing Liquid, Grease Removal, Original, 38oz | Dawn | Pack Size: Single; 38oz | 789957368 | [https://www\.walmart\.com/ip/Dawn\-Ultra\-Dish\-Soap\-Liquid\-Dishwashing\-Liquid\-Grease\-Removal\-Original\-38oz/789957368?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Dawn-Ultra-Dish-Soap-Liquid-Dishwashing-Liquid-Grease-Removal-Original-38oz/789957368?wl13=3081&amp;selectedSellerId=0>) | rollback; reduced price | 2026\-12\-13T09:01:21\.411060Z | 2026\-12\-13 |
 | Great Value White Sandwich Bread, 20 oz | Great Value | 20 oz | 10315752 | [https://www\.walmart\.com/ip/Great\-Value\-White\-Sandwich\-Bread\-20\-oz/10315752?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Great-Value-White-Sandwich-Bread-20-oz/10315752?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-30T09:09:54\.076046Z | 2026\-11\-30 |
-| Great Value Black Beans, 15 oz | Great Value | 15 oz | 10534038 | [https://www\.walmart\.com/ip/Great\-Value\-Black\-Beans\-15\-oz\-Can/10534038?wl13=3081&amp;selectedSellerId=0](<https://www.walmart.com/ip/Great-Value-Black-Beans-15-oz-Can/10534038?wl13=3081&amp;selectedSellerId=0>) | none shown | 2026\-11\-26T08:19:43\.079564Z | 2026\-11\-26 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

@@ -7,8 +7,8 @@ Console price observations with condition, sale status, model\-matching details,
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 8
-- Last published: 2026-12-07T09:52:51.636554Z
+- Active pipeline version: 9
+- Last published: 2026-12-14T10:43:47.454725Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## European console resale prices / prices
 
-892 total rows · 50 sampled · Output revision 7
-Published: 2026-12-07T09:52:51.636554Z · Producing pipeline version: 8
+999 total rows · 50 sampled · Output revision 8
+Published: 2026-12-14T10:43:47.454725Z · Producing pipeline version: 9
 
 [CSV sample](outputs/100624b69213/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/100624b69213/prices-fe81f9390ffe/sample.json) · [Schema](outputs/100624b69213/prices-fe81f9390ffe/schema.json)
 
 | observation\_id | model | match\_key | match\_status | title | condition | condition\_original | price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | c8a10b1a471b941e5042a59362a6ac6362441e1f67a6e6cccac318058c0cfe12 | ps5 825 disc | None | unresolved | Sony PS5 Blu\-Ray Edition Console | used | Come nuovo \- perfetto o ricondizionato | 580 |
+| 083d7dfe4eeb70d9b536696073d2fe40560bad6f202922b94088846409ab4149 | ps5 slim | None | unresolved | Ps5 slim,controller ps5 | used | Very good | 3000 |
+| 5a51493080d73f90c53d2feb31eabb670b22d7a7327b4711b6a61a385b376469 | PS5 | None | unavailable | Back Market Germany: no verified PS5 offer | unknown | None | None |
 | a15945341bbe3ff007f294c9d901be637a5a6e15221fe42a561508605ba2802e | PS5 | None | unavailable | Back Market Italy: no verified PS5 offer | unknown | None | None |
 | e6e10860fd5216f6ffaf4c2c99c65632385877afd876c2c9d6834cbd6a8afb15 | ps5 original 825 disc | ps5\|original\|825\|disc | matched | Sony Playstation PS5 console disc version CFI\-1215A low firmware sealed new\! | new | Neu, mit Etikett | 371 |
-| 6ee79117a12fa180c10fa82e72dc24244026742c1c080e005cdd572253e38054 | ps5 | None | unresolved | PS5\.\. | open\_box | Nou fără etichetă | 2000 |
-| 1cc5b804dd9218419c85e63ddc10d89dfd3f4c0bc77409e2d275a18ba026b90d | ps5 original 825 disc | ps5\|original\|825\|disc | matched | Sony PlayStation 5 z napędem \(CFI\-1116A\) \+ PS VR2 \+ 2x DualSense \+ 9 Gier | used | Używane | 3350 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -103,6 +103,7 @@ flowchart LR
 - 2026-11-23T09:46:01.174735Z: v6: Restored Wallapop PS5 discovery and Amazon console buying options for each country, including prices that were previously missed\.
 - 2026-11-30T09:39:07.666905Z: v7: Dutch console searches prioritize advertised asking prices and verify them on the individual listing\.
 - 2026-12-07T09:42:58.728108Z: v8: Wallapop Spain now reads PlayStation 5 listing links directly from the marketplace category, including image\-only cards\. Prices are still checked on individual listing pages\.
+- 2026-12-14T10:32:30.204470Z: v9: Count ranked console links separately so a corrected list does not interrupt the update\. Retry an unreadable selection once\.
 
 ## Recorded repairs
 
@@ -131,6 +132,13 @@ flowchart LR
 - 2026-12-07T09:41:56.505548Z: repaired
 - 2026-12-07T09:43:08.446214Z: repaired
 - 2026-12-07T09:53:54.648843Z: repaired
+- 2026-12-14T10:09:10.120952Z: no change
+- 2026-12-14T10:10:07.210037Z: no change
+- 2026-12-14T10:10:14.071754Z: repaired
+- 2026-12-14T10:29:37.823519Z: repaired
+- 2026-12-14T10:31:12.189876Z: no change
+- 2026-12-14T10:32:39.622523Z: repaired
+- 2026-12-14T10:45:40.195679Z: repaired
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/european-console-resale-prices-8a0b033ae1da?action=get) — CSV or JSON · Email required
 

@@ -8,7 +8,7 @@ Job postings from public job boards, with titles, teams, locations, workplace ty
 
 - Refresh: weekly
 - Active pipeline version: 4
-- Last published: 2026-12-07T07:02:05.098328Z
+- Last published: 2026-12-14T08:04:20.013932Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## AI company job postings / jobs
 
-6,228 total rows · 50 sampled · Output revision 13
-Published: 2026-12-07T07:02:05.098328Z · Producing pipeline version: 4
+6,520 total rows · 50 sampled · Output revision 14
+Published: 2026-12-14T08:04:20.013932Z · Producing pipeline version: 4
 
 [CSV sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.csv) · [JSON sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.json) · [Schema](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/schema.json)
 
 | first\_seen\_date | company | ats | board | posting\_id | title | department | team |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-07 | OpenAI | ashby | openai | a49e0044\-d261\-4286\-a789\-17ca09b3efab | Partner Director | Go To Market | Partnerships |
-| 2026\-12\-07 | Anthropic | greenhouse | anthropic | 5498583008 | Safeguards Enforcement Analyst, CBRNE Evaluations | Safeguards \(Trust &amp; Safety\) | None |
-| 2026\-12\-07 | OpenAI | ashby | openai | 6a54037b\-0a71\-497c\-b665\-a9c35a806a19 | Learning Specialist, Forward\-Deployed Engineering | Go To Market | Technical Success |
-| 2026\-12\-07 | Anthropic | greenhouse | anthropic | 5497268008 | Content Marketing Manager, Enterprise | Marketing &amp; Brand | None |
-| 2026\-12\-07 | Cognition | ashby | cognition | bd007689\-5b11\-4401\-8284\-d445974fb234 | Product Designer | Research &amp; Development | Design |
+| 2026\-12\-14 | Harvey | ashby | harvey | 5f11f3f5\-1437\-446d\-a4b7\-d91d40e5adb8 | Legal Engineer, Product Specialist | Go to Market | Go\-to\-Market |
+| 2026\-12\-14 | OpenAI | ashby | openai | b18fb9e0\-a892\-4ae5\-a828\-92daaaf12a3c | Account Director, AI Natives &amp; Startups \| Expansion \- UKI | Go To Market | Sales |
+| 2026\-12\-14 | Anthropic | greenhouse | anthropic | 5504612008 | Technical Solutions Specialist, Data Operations | Product Management, Support, &amp; Operations | None |
+| 2026\-12\-14 | OpenAI | ashby | openai | 34fdab9b\-0b07\-44ae\-a924\-b700afdcde1d | Support Delivery Lead | User Operations | Support Delivery |
+| 2026\-12\-14 | Modal | ashby | modal | b94c4578\-2d6d\-4e86\-b0f1\-3f8c95ddebe0 | Applied AI Architect | Applied AI | Applied AI |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

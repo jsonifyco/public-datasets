@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Texas Department of Insurance receivership listings and the Texas Property and Casualty Insurance Guaranty Association liquidation directory, with published placement, liquidation and closure dates where available\. The dataset can be exported to CSV or Google Sheets\.
+Texas Department of Insurance receivership listings and the Texas Property and Casualty Insurance Guaranty Association liquidation directory, with published placement, liquidation and closure dates where available\. Export the dataset to CSV or Google Sheets\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/texas-insurance-company-receiverships-e519ee9a85b0?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-07T08:08:10.042831Z
+- Last published: 2026-12-14T08:28:45.913552Z
 
 ## The brief
 
-> I need this data: Texas Department of Insurance receivership listings and the Texas Property and Casualty Insurance Guaranty Association liquidation directory, with published placement, liquidation and closure dates where available\. The dataset can be exported to CSV or Google Sheets\.
+> I need this data: Texas Department of Insurance receivership listings and the Texas Property and Casualty Insurance Guaranty Association liquidation directory, with published placement, liquidation and closure dates where available\. Export the dataset to CSV or Google Sheets\.
 
 Summary from the public dataset description.
 
 ## Texas Insurance Company Receiverships / receiverships
 
-702 total rows · 50 sampled · Output revision 6
-Published: 2026-12-07T08:08:10.042831Z · Producing pipeline version: 3
+702 total rows · 50 sampled · Output revision 7
+Published: 2026-12-14T08:28:45.913552Z · Producing pipeline version: 3
 
 [CSV sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.csv) · [JSON sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.json) · [Schema](outputs/d03bd13018e8/receiverships-dec6f28e2698/schema.json)
 
 | company\_name | date\_closed | date\_placed | line\_of\_business | raw\_status | receivership\_type | source | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| National Benefit Life Ins\. Co\. | 1995\-05\-08 | 1990\-08\-23 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) |
-| American Agency Lloyds | 1957\-11\-25 | 1940\-01\-05 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) |
-| Mutual Protective Association, et al | 1976\-03\-16 | 1966\-05\-17 | None | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=10](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=10>) |
-| Legal Protective Life Ins\. Co\. | 1994\-07\-26 | 1990\-10\-17 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) |
-| Lloyds of America Ins\. Co\. | 1992\-01\-24 | 1982\-09\-27 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=8](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=8>) |
+| Members Insurance Co\. | 2002\-08\-15 | 1992\-07\-21 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=9](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=9>) |
+| Shelby Insurance Company, The | 2023\-12\-05 | 2006\-06\-28 | P&amp;C | CLOSED: December 5, 2023 | liquidation | TDI current | [https://www\.tdi\.texas\.gov/receiverships/receiverships\-texas\.html\#closed](<https://www.tdi.texas.gov/receiverships/receiverships-texas.html#closed>) |
+| Commercial Life Ins\. Co\. | 1942\-12\-30 | 1940\-06\-01 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=3](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=3>) |
+| Administrative Services of Texas, Inc\. | 1999\-06\-10 | 1999\-04\-22 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) |
+| Family Savings Life Ins\. | 1975\-04\-23 | 1973\-05\-18 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=5](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=5>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 

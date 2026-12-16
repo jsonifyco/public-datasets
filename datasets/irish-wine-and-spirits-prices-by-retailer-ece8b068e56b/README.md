@@ -23,13 +23,13 @@ Published: 2026-11-30T11:23:07.632391Z · Producing pipeline version: 5
 
 [CSV sample](outputs/2691647d92db/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/2691647d92db/prices-fe81f9390ffe/sample.json) · [Schema](outputs/2691647d92db/prices-fe81f9390ffe/schema.json)
 
-| abv | brand | category | collected\_at | in\_stock | price\_eur | product\_name | product\_url |
+| product\_name | brand | price\_eur | promo\_price\_eur | abv | category | collected\_at | in\_stock |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13\.5 | Pepperbox | wine red | 2026\-11\-30T11:21:19\.035185\+00:00 | True | 15\.99 | Pepperbox Shiraz 75cl 13\.5% | [https://molloys\.ie/products/pepperbox\-shiraz\-75cl\-13\-5](<https://molloys.ie/products/pepperbox-shiraz-75cl-13-5>) |
-| 12\.5 | Wildflower | wine white | 2026\-11\-30T11:20:12\.786344\+00:00 | True | 14\.99 | Wildflower Sauvignon Blanc | [https://www\.obrienswine\.ie/products/wildflower\-sauvignon\-blanc](<https://www.obrienswine.ie/products/wildflower-sauvignon-blanc>) |
-| 11 | Mionetto | wine sparkling | 2026\-11\-30T11:20:46\.818688\+00:00 | True | 12\.5 | Mionetto Prosecco DOC Treviso 750ml | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/mionetto\-prosecco\-doc\-treviso\-750ml\-id\-100270760](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/mionetto-prosecco-doc-treviso-750ml-id-100270760>) |
-| 40 | Jameson | whiskey | 2026\-11\-30T11:21:20\.039965\+00:00 | True | 13\.4 | Jameson Irish Whiskey \(20 cl\) | [https://shop\.supervalu\.ie/sm/delivery/rsid/1733/product/jameson\-irish\-whiskey\-20\-cl\-id\-1012085000](<https://shop.supervalu.ie/sm/delivery/rsid/1733/product/jameson-irish-whiskey-20-cl-id-1012085000>) |
-| 13\.5 | Wildflower | wine red | 2026\-11\-30T11:20:12\.789579\+00:00 | True | 14\.99 | Wildflower Shiraz | [https://www\.obrienswine\.ie/products/wildflower\-syrah](<https://www.obrienswine.ie/products/wildflower-syrah>) |
+| Pepperbox Shiraz 75cl 13\.5% | Pepperbox | 15\.99 | 12\.99 | 13\.5 | wine red | 2026\-11\-30T11:21:19\.035185\+00:00 | True |
+| Wildflower Sauvignon Blanc | Wildflower | 14\.99 | 9\.49 | 12\.5 | wine white | 2026\-11\-30T11:20:12\.786344\+00:00 | True |
+| Mionetto Prosecco DOC Treviso 750ml | Mionetto | 12\.5 | 11 | 11 | wine sparkling | 2026\-11\-30T11:20:46\.818688\+00:00 | True |
+| Jameson Irish Whiskey \(20 cl\) | Jameson | 13\.4 | 11\.5 | 40 | whiskey | 2026\-11\-30T11:21:20\.039965\+00:00 | True |
+| Wildflower Shiraz | Wildflower | 14\.99 | 9\.49 | 13\.5 | wine red | 2026\-11\-30T11:20:12\.789579\+00:00 | True |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,15 +37,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| abv | double precision |
+| product\_name | text |
 | brand | text |
+| price\_eur | double precision |
+| promo\_price\_eur | double precision |
+| abv | double precision |
 | category | text |
 | collected\_at | text |
 | in\_stock | boolean |
-| price\_eur | double precision |
-| product\_name | text |
 | product\_url | text |
-| promo\_price\_eur | double precision |
 | promo\_text | text |
 | retailer | text |
 | volume\_ml | double precision |
@@ -57,13 +57,13 @@ Published: 2026-11-09T08:07:45.304456Z · Producing pipeline version: 5
 
 [CSV sample](outputs/bb7e3522209b/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/bb7e3522209b/prices-fe81f9390ffe/sample.json) · [Schema](outputs/bb7e3522209b/prices-fe81f9390ffe/schema.json)
 
-| abv | brand | category | collected\_at | in\_stock | price\_eur | product\_name | product\_url |
+| product\_name | brand | price\_eur | promo\_price\_eur | product\_url | retailer | category | in\_stock |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 40 | Absolut | vodka | 2026\-11\-09T08:00:49\.378211\+00:00 | True | 31 | Absolut Grapefruit Vodka 70cl | [https://www\.obrienswine\.ie/products/absolut\-grapefruit\-70cl\-btl](<https://www.obrienswine.ie/products/absolut-grapefruit-70cl-btl>) |
-| 16 | Coole Swan | liqueur | 2026\-11\-07T08:13:27\.182337\+00:00 | True | 26 | Coole Swan Superior Irish Cream Liqueur 700ml | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/coole\-swan\-superior\-irish\-cream\-liqueur\-700ml\-id\-100173115](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/coole-swan-superior-irish-cream-liqueur-700ml-id-100173115>) |
-| 17\.5 | Baileys | liqueur | 2026\-11\-07T08:12:02\.617319\+00:00 | True | 15\.99 | Baileys Chocolate Cream Liqueur 50cl | [https://www\.obrienswine\.ie/products/baileys\-chocolate\-50cl](<https://www.obrienswine.ie/products/baileys-chocolate-50cl>) |
-| 13 | Errazuriz | wine red | 2026\-11\-08T08:01:25\.124768\+00:00 | True | 12\.5 | Errazuriz Reserva Estate Cabernet Sauvignon 75cl | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/errazuriz\-reserva\-estate\-cabernet\-sauvignon\-75cl\-id\-100344095](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/errazuriz-reserva-estate-cabernet-sauvignon-75cl-id-100344095>) |
-| 37\.5 | Smirnoff | vodka | 2026\-11\-09T08:02:13\.789416\+00:00 | True | 19\.25 | Smirnoff Vodka Bottle \(50 cl\) | [https://shop\.supervalu\.ie/sm/delivery/rsid/1733/product/smirnoff\-vodka\-bottle\-50\-cl\-id\-1306905000](<https://shop.supervalu.ie/sm/delivery/rsid/1733/product/smirnoff-vodka-bottle-50-cl-id-1306905000>) |
+| Absolut Grapefruit Vodka 70cl | Absolut | 31 | None | [https://www\.obrienswine\.ie/products/absolut\-grapefruit\-70cl\-btl](<https://www.obrienswine.ie/products/absolut-grapefruit-70cl-btl>) | O'Briens Wine | vodka | True |
+| Coole Swan Superior Irish Cream Liqueur 700ml | Coole Swan | 26 | 20 | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/coole\-swan\-superior\-irish\-cream\-liqueur\-700ml\-id\-100173115](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/coole-swan-superior-irish-cream-liqueur-700ml-id-100173115>) | Dunnes Stores | liqueur | True |
+| Baileys Chocolate Cream Liqueur 50cl | Baileys | 15\.99 | None | [https://www\.obrienswine\.ie/products/baileys\-chocolate\-50cl](<https://www.obrienswine.ie/products/baileys-chocolate-50cl>) | O'Briens Wine | liqueur | True |
+| Errazuriz Reserva Estate Cabernet Sauvignon 75cl | Errazuriz | 12\.5 | 10 | [https://www\.dunnesstoresgrocery\.com/sm/delivery/rsid/258/product/errazuriz\-reserva\-estate\-cabernet\-sauvignon\-75cl\-id\-100344095](<https://www.dunnesstoresgrocery.com/sm/delivery/rsid/258/product/errazuriz-reserva-estate-cabernet-sauvignon-75cl-id-100344095>) | Dunnes Stores | wine red | True |
+| Smirnoff Vodka Bottle \(50 cl\) | Smirnoff | 19\.25 | None | [https://shop\.supervalu\.ie/sm/delivery/rsid/1733/product/smirnoff\-vodka\-bottle\-50\-cl\-id\-1306905000](<https://shop.supervalu.ie/sm/delivery/rsid/1733/product/smirnoff-vodka-bottle-50-cl-id-1306905000>) | SuperValu | vodka | True |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -71,18 +71,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| abv | double precision |
-| brand | text |
-| category | text |
-| collected\_at | text |
-| in\_stock | boolean |
-| price\_eur | double precision |
 | product\_name | text |
-| product\_url | text |
+| brand | text |
+| price\_eur | double precision |
 | promo\_price\_eur | double precision |
-| promo\_text | text |
+| product\_url | text |
 | retailer | text |
+| category | text |
+| in\_stock | boolean |
+| promo\_text | text |
 | volume\_ml | double precision |
+| abv | double precision |
+| collected\_at | text |
 
 ## How the pipeline works
 

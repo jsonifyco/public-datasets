@@ -1,11 +1,23 @@
 [
   {
-    "name": "abv",
-    "type": "double precision"
+    "name": "product_name",
+    "type": "text"
   },
   {
     "name": "brand",
     "type": "text"
+  },
+  {
+    "name": "price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "promo_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "abv",
+    "type": "double precision"
   },
   {
     "name": "category",
@@ -20,20 +32,8 @@
     "type": "boolean"
   },
   {
-    "name": "price_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "product_name",
-    "type": "text"
-  },
-  {
     "name": "product_url",
     "type": "text"
-  },
-  {
-    "name": "promo_price_eur",
-    "type": "double precision"
   },
   {
     "name": "promo_text",

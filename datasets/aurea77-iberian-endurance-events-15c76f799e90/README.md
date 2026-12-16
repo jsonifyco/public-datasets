@@ -23,13 +23,13 @@ Published: 2026-11-11T20:40:20.829684Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ce3fa5a87445/events-862417b9e7c3/sample.csv) · [JSON sample](outputs/ce3fa5a87445/events-862417b9e7c3/sample.json) · [Schema](outputs/ce3fa5a87445/events-862417b9e7c3/schema.json)
 
-| city | country | currency | distances | entry\_price | event\_name | organiser | region |
+| event\_name | city | country | entry\_price | currency | registration\_url | source\_url | start\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vila Nova de Cerveira | Portugal | EUR | \["25 km", "45 km"\] | 10 € | MTB – "ROTA DA GÁVEA" | None | Viana do Castelo |
-| Plano de la Feria | Spain | EUR | \["14 km", "23 km"\] | 19\.0–23\.0 | Epora Trail | Club Mar Alegre y la Compañía de Romanos SPQR de Montoro | Córdoba |
-| León | Spain | EUR | \["7 km"\] | 13\.0 | San Silvestre Popular Ciudad de Leon | Concejalía de Deportes del Ayuntamiento de León, Delegación Leonesa de Atletismo y Sprint Atletismo León | León |
-| Figueira da Foz | Portugal | None | \["10 km"\] | None | Campeonatos Nacionais de 10km em Estrada \(Sub\-20, Absolutos e Veteranos\) | None | None |
-| Via de l'Imperi Romà | Spain | EUR | \["5 km", "10 km"\] | 12\.0–16\.0 | Tarraco Health Race | Col·legi Oficial de Metges de Tarragona | Tarragona |
+| MTB – "ROTA DA GÁVEA" | Vila Nova de Cerveira | Portugal | 10 € | EUR | [https://sinctime\.com/evento/559](<https://sinctime.com/evento/559>) | [https://racefinder\.pt/en/event/mtb\-rota\-da\-gavea/](<https://racefinder.pt/en/event/mtb-rota-da-gavea/>) | 2026\-11\-22 |
+| Epora Trail | Plano de la Feria | Spain | 19\.0–23\.0 | EUR | [https://www\.eporatrail\.com/](<https://www.eporatrail.com/>) | [https://reko\-app\.com/carreras/epora\-trail/](<https://reko-app.com/carreras/epora-trail/>) | 2026\-11\-15 |
+| San Silvestre Popular Ciudad de Leon | León | Spain | 13\.0 | EUR | [https://www\.sansilvestreleon\.com/como\-inscribirte/](<https://www.sansilvestreleon.com/como-inscribirte/>) | [https://reko\-app\.com/carreras/san\-silvestre\-popular\-ciudad\-de\-leon/](<https://reko-app.com/carreras/san-silvestre-popular-ciudad-de-leon/>) | 2026\-12\-27 |
+| Campeonatos Nacionais de 10km em Estrada \(Sub\-20, Absolutos e Veteranos\) | Figueira da Foz | Portugal | None | None | None | [https://fpatletismo\.pt/calendario\-anual/](<https://fpatletismo.pt/calendario-anual/>) | 2027\-01\-16 |
+| Tarraco Health Race | Via de l'Imperi Romà | Spain | 12\.0–16\.0 | EUR | [https://www\.rockthesport\.com/ca/esdeveniment/tarraco\-health\-race\-2026/inscripcio/selecciona\-tarifa](<https://www.rockthesport.com/ca/esdeveniment/tarraco-health-race-2026/inscripcio/selecciona-tarifa>) | [https://reko\-app\.com/carreras/tarraco\-health\-race/](<https://reko-app.com/carreras/tarraco-health-race/>) | 2026\-11\-22 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| event\_name | text |
 | city | text |
 | country | text |
-| currency | text |
-| distances | jsonb |
 | entry\_price | text |
-| event\_name | text |
+| currency | text |
+| registration\_url | text |
+| source\_url | text |
+| start\_date | text |
+| sport | text |
+| distances | jsonb |
 | organiser | text |
 | region | text |
-| registration\_url | text |
-| scraped\_at | text |
 | source\_name | text |
-| source\_url | text |
+| scraped\_at | text |
 | sources | jsonb |
-| sport | text |
-| start\_date | text |
 
 ## How the pipeline works
 

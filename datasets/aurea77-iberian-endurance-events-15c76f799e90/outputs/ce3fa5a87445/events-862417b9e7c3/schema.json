@@ -1,5 +1,9 @@
 [
   {
+    "name": "event_name",
+    "type": "text"
+  },
+  {
     "name": "city",
     "type": "text"
   },
@@ -8,20 +12,32 @@
     "type": "text"
   },
   {
+    "name": "entry_price",
+    "type": "text"
+  },
+  {
     "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "registration_url",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "start_date",
+    "type": "text"
+  },
+  {
+    "name": "sport",
     "type": "text"
   },
   {
     "name": "distances",
     "type": "jsonb"
-  },
-  {
-    "name": "entry_price",
-    "type": "text"
-  },
-  {
-    "name": "event_name",
-    "type": "text"
   },
   {
     "name": "organiser",
@@ -32,7 +48,7 @@
     "type": "text"
   },
   {
-    "name": "registration_url",
+    "name": "source_name",
     "type": "text"
   },
   {
@@ -40,23 +56,7 @@
     "type": "text"
   },
   {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "sources",
     "type": "jsonb"
-  },
-  {
-    "name": "sport",
-    "type": "text"
-  },
-  {
-    "name": "start_date",
-    "type": "text"
   }
 ]

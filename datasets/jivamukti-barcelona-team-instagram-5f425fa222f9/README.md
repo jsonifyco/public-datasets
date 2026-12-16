@@ -23,13 +23,13 @@ Published: 2026-10-23T15:24:45.459748Z · Producing pipeline version: 1
 
 [CSV sample](outputs/6844053b9c68/team-ca8b22d0db83/sample.csv) · [JSON sample](outputs/6844053b9c68/team-ca8b22d0db83/sample.json) · [Schema](outputs/6844053b9c68/team-ca8b22d0db83/schema.json)
 
-| checked\_at | evidence\_url | full\_name | instagram\_handle | instagram\_source | instagram\_url | match\_note | name |
+| full\_name | qualification | profile\_url | checked\_at | evidence\_url | instagram\_handle | instagram\_source | instagram\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-10\-23T15:24:09\.025285\+00:00 | [https://jivamuktiyogabarcelona\.com/team/karina/](<https://jivamuktiyogabarcelona.com/team/karina/>) | Karina | @karina\_seainside | studio profile | [https://www\.instagram\.com/karina\_seainside/](<https://www.instagram.com/karina_seainside/>) | Personal Instagram linked from the studio biography\. | Karina |
-| 2026\-10\-23T15:24:22\.676705\+00:00 | [https://jivamuktiyogabarcelona\.com/team/gianni/](<https://jivamuktiyogabarcelona.com/team/gianni/>) | Gianni | @giannisarracino | studio profile | [https://www\.instagram\.com/giannisarracino/](<https://www.instagram.com/giannisarracino/>) | Personal Instagram linked from the studio biography\. | Gianni |
-| 2026\-10\-23T15:24:36\.169574\+00:00 | [https://jivamuktiyogabarcelona\.com/team/carlota/](<https://jivamuktiyogabarcelona.com/team/carlota/>) | Carlota | @anandayoga\.\_\_\_ | studio profile | [https://www\.instagram\.com/anandayoga\.\_\_\_/](<https://www.instagram.com/anandayoga.___/>) | Personal Instagram linked from the studio biography\. | Carlota |
-| 2026\-10\-23T15:24:18\.766163\+00:00 | [https://www\.instagram\.com/olga\.oskorbina?hl=en](<https://www.instagram.com/olga.oskorbina?hl=en>) | Olga Oskorbina | @olga\.oskorbina | web search | [https://www\.instagram\.com/olga\.oskorbina/](<https://www.instagram.com/olga.oskorbina/>) | The account is named Olga Oskorbina and its bio identifies her as a yoga practitioner with Jivamukti and \#yogabarcelona context, matching the teacher\. | Olga |
-| 2026\-10\-23T15:24:20\.209508\+00:00 | [https://jivamuktiyogabarcelona\.com/team/mitch/](<https://jivamuktiyogabarcelona.com/team/mitch/>) | Mitch | @mitch\_burnett | studio profile | [https://www\.instagram\.com/mitch\_burnett/](<https://www.instagram.com/mitch_burnett/>) | Personal Instagram linked from the studio biography\. | Mitch |
+| Karina | Jivamukti Advanced Cert\. | [https://jivamuktiyogabarcelona\.com/team/karina/](<https://jivamuktiyogabarcelona.com/team/karina/>) | 2026\-10\-23T15:24:09\.025285\+00:00 | [https://jivamuktiyogabarcelona\.com/team/karina/](<https://jivamuktiyogabarcelona.com/team/karina/>) | @karina\_seainside | studio profile | [https://www\.instagram\.com/karina\_seainside/](<https://www.instagram.com/karina_seainside/>) |
+| Gianni | Jivamukti Advanced Cert\. | [https://jivamuktiyogabarcelona\.com/team/gianni/](<https://jivamuktiyogabarcelona.com/team/gianni/>) | 2026\-10\-23T15:24:22\.676705\+00:00 | [https://jivamuktiyogabarcelona\.com/team/gianni/](<https://jivamuktiyogabarcelona.com/team/gianni/>) | @giannisarracino | studio profile | [https://www\.instagram\.com/giannisarracino/](<https://www.instagram.com/giannisarracino/>) |
+| Carlota | Jivamukti Advanced Cert\. | [https://jivamuktiyogabarcelona\.com/team/carlota/](<https://jivamuktiyogabarcelona.com/team/carlota/>) | 2026\-10\-23T15:24:36\.169574\+00:00 | [https://jivamuktiyogabarcelona\.com/team/carlota/](<https://jivamuktiyogabarcelona.com/team/carlota/>) | @anandayoga\.\_\_\_ | studio profile | [https://www\.instagram\.com/anandayoga\.\_\_\_/](<https://www.instagram.com/anandayoga.___/>) |
+| Olga Oskorbina | Jivamukti Advanced Cert\. | [https://jivamuktiyogabarcelona\.com/team/olga/](<https://jivamuktiyogabarcelona.com/team/olga/>) | 2026\-10\-23T15:24:18\.766163\+00:00 | [https://www\.instagram\.com/olga\.oskorbina?hl=en](<https://www.instagram.com/olga.oskorbina?hl=en>) | @olga\.oskorbina | web search | [https://www\.instagram\.com/olga\.oskorbina/](<https://www.instagram.com/olga.oskorbina/>) |
+| Mitch | Jivamukti Advanced Cert\. | [https://jivamuktiyogabarcelona\.com/team/mitch/](<https://jivamuktiyogabarcelona.com/team/mitch/>) | 2026\-10\-23T15:24:20\.209508\+00:00 | [https://jivamuktiyogabarcelona\.com/team/mitch/](<https://jivamuktiyogabarcelona.com/team/mitch/>) | @mitch\_burnett | studio profile | [https://www\.instagram\.com/mitch\_burnett/](<https://www.instagram.com/mitch_burnett/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,16 +37,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| full\_name | text |
+| qualification | text |
+| profile\_url | text |
 | checked\_at | text |
 | evidence\_url | text |
-| full\_name | text |
 | instagram\_handle | text |
 | instagram\_source | text |
 | instagram\_url | text |
 | match\_note | text |
 | name | text |
-| profile\_url | text |
-| qualification | text |
 | team\_url | text |
 
 ## How the pipeline works

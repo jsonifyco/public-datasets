@@ -1,14 +1,22 @@
 [
   {
+    "name": "full_name",
+    "type": "text"
+  },
+  {
+    "name": "qualification",
+    "type": "text"
+  },
+  {
+    "name": "profile_url",
+    "type": "text"
+  },
+  {
     "name": "checked_at",
     "type": "text"
   },
   {
     "name": "evidence_url",
-    "type": "text"
-  },
-  {
-    "name": "full_name",
     "type": "text"
   },
   {
@@ -29,14 +37,6 @@
   },
   {
     "name": "name",
-    "type": "text"
-  },
-  {
-    "name": "profile_url",
-    "type": "text"
-  },
-  {
-    "name": "qualification",
     "type": "text"
   },
   {

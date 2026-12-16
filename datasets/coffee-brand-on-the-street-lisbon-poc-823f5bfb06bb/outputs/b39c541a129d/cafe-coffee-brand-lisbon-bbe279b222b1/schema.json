@@ -1,5 +1,13 @@
 [
   {
+    "name": "venue_name",
+    "type": "text"
+  },
+  {
+    "name": "observed_coffee_brand",
+    "type": "text"
+  },
+  {
     "name": "address",
     "type": "text"
   },
@@ -56,10 +64,6 @@
     "type": "text"
   },
   {
-    "name": "observed_coffee_brand",
-    "type": "text"
-  },
-  {
     "name": "photo_captured_at",
     "type": "text"
   },
@@ -78,9 +82,5 @@
   {
     "name": "supporting_photos",
     "type": "integer"
-  },
-  {
-    "name": "venue_name",
-    "type": "text"
   }
 ]

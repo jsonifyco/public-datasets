@@ -23,13 +23,13 @@ Published: 2026-12-11T07:01:03.841382Z · Producing pipeline version: 4
 
 [CSV sample](outputs/29825fb7d6a5/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/29825fb7d6a5/permits-f9b6938a67e1/sample.json) · [Schema](outputs/29825fb7d6a5/permits-f9b6938a67e1/schema.json)
 
-| affected\_acres | commodity | county | expiration\_date | first\_seen\_date | latest\_action | latest\_action\_date | latest\_revision\_date |
+| permittee\_name | commodity | mine\_type | county | state | permit\_status | permit\_number | permitted\_acres |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 150 | TRAPROCK | FAIRFAX | None | 2026\-11\-22 | None | None | None |
-| None | Mica | Cleveland | None | 2026\-11\-22 | None | None | 2025\-05\-16 |
-| None | Sand and Gravel | Robeson | None | 2026\-11\-22 | None | None | 2024\-12\-20 |
-| 3 | SAND; SAND &amp; CLAY; SAND &amp; GRAVEL | GRAYSON | None | 2026\-11\-22 | None | None | None |
-| None | Sand and Gravel | Onslow | None | 2026\-11\-22 | None | None | 2017\-12\-01 |
+| LUCK STONE CORPORATION | TRAPROCK | None | FAIRFAX | VA | Active | 05551AA | 150 |
+| Imerys Mica Kings Mountain, Inc\. | Mica | None | Cleveland | NC | Active | 23\-03 | 447 |
+| Hole of Hope, LLC | Sand and Gravel | None | Robeson | NC | Active | 78\-52 | 47 |
+| AQUENERGY SYSTEMS, LLC | SAND; SAND &amp; CLAY; SAND &amp; GRAVEL | None | GRAYSON | VA | Active | 90430AC | 3 |
+| Onslow Sand Inc | Sand and Gravel | None | Onslow | NC | Active | 67\-35 | 43 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| affected\_acres | text |
+| permittee\_name | text |
 | commodity | text |
+| mine\_type | text |
 | county | text |
+| state | text |
+| permit\_status | text |
+| permit\_number | text |
+| permitted\_acres | text |
+| affected\_acres | text |
+| source\_url | text |
+| source\_name | text |
+| latitude | text |
+| longitude | text |
 | expiration\_date | text |
-| first\_seen\_date | text |
+| original\_issue\_date | text |
 | latest\_action | text |
 | latest\_action\_date | text |
 | latest\_revision\_date | text |
-| latitude | text |
-| longitude | text |
-| mine\_type | text |
-| original\_issue\_date | text |
+| first\_seen\_date | text |
 | permit\_key | text |
-| permit\_number | text |
-| permit\_status | text |
-| permitted\_acres | text |
-| permittee\_name | text |
-| source\_name | text |
-| source\_url | text |
-| state | text |
 
 ## How the pipeline works
 

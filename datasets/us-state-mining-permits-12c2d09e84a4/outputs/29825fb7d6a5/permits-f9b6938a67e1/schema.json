@@ -1,6 +1,6 @@
 [
   {
-    "name": "affected_acres",
+    "name": "permittee_name",
     "type": "text"
   },
   {
@@ -8,7 +8,47 @@
     "type": "text"
   },
   {
+    "name": "mine_type",
+    "type": "text"
+  },
+  {
     "name": "county",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "permit_status",
+    "type": "text"
+  },
+  {
+    "name": "permit_number",
+    "type": "text"
+  },
+  {
+    "name": "permitted_acres",
+    "type": "text"
+  },
+  {
+    "name": "affected_acres",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_name",
+    "type": "text"
+  },
+  {
+    "name": "latitude",
+    "type": "text"
+  },
+  {
+    "name": "longitude",
     "type": "text"
   },
   {
@@ -16,7 +56,7 @@
     "type": "text"
   },
   {
-    "name": "first_seen_date",
+    "name": "original_issue_date",
     "type": "text"
   },
   {
@@ -32,51 +72,11 @@
     "type": "text"
   },
   {
-    "name": "latitude",
-    "type": "text"
-  },
-  {
-    "name": "longitude",
-    "type": "text"
-  },
-  {
-    "name": "mine_type",
-    "type": "text"
-  },
-  {
-    "name": "original_issue_date",
+    "name": "first_seen_date",
     "type": "text"
   },
   {
     "name": "permit_key",
-    "type": "text"
-  },
-  {
-    "name": "permit_number",
-    "type": "text"
-  },
-  {
-    "name": "permit_status",
-    "type": "text"
-  },
-  {
-    "name": "permitted_acres",
-    "type": "text"
-  },
-  {
-    "name": "permittee_name",
-    "type": "text"
-  },
-  {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "state",
     "type": "text"
   }
 ]

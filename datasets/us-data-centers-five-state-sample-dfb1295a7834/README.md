@@ -23,13 +23,13 @@ Published: 2026-12-14T08:39:43.108312Z · Producing pipeline version: 14
 
 [CSV sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.csv) · [JSON sample](outputs/128b421e373a/facilities-3c5ca5554a2f/sample.json) · [Schema](outputs/128b421e373a/facilities-3c5ca5554a2f/schema.json)
 
-| capacity\_scope | checked\_at | city | directory\_power\_capacity\_mw | facility\_name | opened\_or\_announced\_year | operator | power\_capacity\_mw |
+| facility\_name | city | directory\_power\_capacity\_mw | operator | power\_capacity\_mw | state | street\_address | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:16:48\.472249\+00:00 | El Mirage | None | West US 3\-Arizona | 2021 | Microsoft Azure | None |
-| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:18:06\.209157\+00:00 | Sterling | None | 45259 Sterling | None | Amazon AWS | None |
-| not shown: no supported total power capacity on the directory page | 2026\-12\-14T08:17:29\.788204\+00:00 | Columbus | None | Columbus 1 Data Center | None | Cogent Communications | None |
-| unclear: Published 14\.0 MW is stated only as 'access to 14\.0 MW of power' for the CIN5 listing; the page does not say whether it covers the single building, the 123\-acre campus, or a future build\-out\. Passages mix a 400000 sqft facility with 'can support up to 228,000 sqft' and mention build\-to\-suit land, so scope is not explicit\. | 2026\-12\-14T08:17:36\.754960\+00:00 | Lebanon | 14 | CIN5 Cincinnati North Cincinnati Data Center | None | CyrusOne | 14 |
-| facility: The 5\.4 MW figure is described as power the DataBank ATL1 data center has access to, with a later range of about 5\.0\-5\.4 MW of critical IT load\. The page ties it to ATL1 itself, not to the whole CODA complex\. It does not say whether the figure is current or planned\. | 2026\-12\-14T08:17:13\.313072\+00:00 | Atlanta | 5\.4 | DataBank ATL1 Data Center | None | DataBank | 5\.4 |
+| West US 3\-Arizona | El Mirage | None | Microsoft Azure | None | Arizona | 12901 West Olive Avenue, El Mirage, AZ 85335, USA | [https://www\.datacenters\.com/microsoft\-azure\-west\-us\-3\-arizona](<https://www.datacenters.com/microsoft-azure-west-us-3-arizona>) |
+| 45259 Sterling | Sterling | None | Amazon AWS | None | Virginia | 45259 West Severn Way, Sterling, VA, USA | [https://www\.datacenters\.com/amazon\-aws\-45259\-sterling](<https://www.datacenters.com/amazon-aws-45259-sterling>) |
+| Columbus 1 Data Center | Columbus | None | Cogent Communications | None | Ohio | 240 N 5th St, Columbus, OH, USA | [https://www\.datacenters\.com/cogent\-communications\-columbus\-1](<https://www.datacenters.com/cogent-communications-columbus-1>) |
+| CIN5 Cincinnati North Cincinnati Data Center | Lebanon | 14 | CyrusOne | 14 | Ohio | 401 Kingsview Drive, Lebanon, OH, USA | [https://www\.datacenters\.com/cyrusone\-cin5\-cincinnati\-north\-cincinnati](<https://www.datacenters.com/cyrusone-cin5-cincinnati-north-cincinnati>) |
+| DataBank ATL1 Data Center | Atlanta | 5\.4 | DataBank | 5\.4 | Georgia | 760 W Peachtree St NW, Atlanta, GA, USA | [https://www\.datacenters\.com/databank\-databank\-atl1](<https://www.datacenters.com/databank-databank-atl1>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,25 +37,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capacity\_scope | text |
-| checked\_at | text |
+| facility\_name | text |
 | city | text |
 | directory\_power\_capacity\_mw | double precision |
-| facility\_name | text |
-| opened\_or\_announced\_year | integer |
 | operator | text |
 | power\_capacity\_mw | double precision |
-| power\_evidence | text |
-| source\_url | text |
 | state | text |
-| status | text |
-| status\_evidence | text |
 | street\_address | text |
+| source\_url | text |
+| status | text |
+| opened\_or\_announced\_year | integer |
+| year\_type | text |
+| power\_evidence | text |
+| status\_evidence | text |
 | year\_evidence | text |
+| checked\_at | text |
+| capacity\_scope | text |
 | year\_match\_evidence | text |
 | year\_research\_note | text |
 | year\_source\_url | text |
-| year\_type | text |
 
 ## How the pipeline works
 

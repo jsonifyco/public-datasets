@@ -1,10 +1,6 @@
 [
   {
-    "name": "capacity_scope",
-    "type": "text"
-  },
-  {
-    "name": "checked_at",
+    "name": "facility_name",
     "type": "text"
   },
   {
@@ -16,14 +12,6 @@
     "type": "double precision"
   },
   {
-    "name": "facility_name",
-    "type": "text"
-  },
-  {
-    "name": "opened_or_announced_year",
-    "type": "integer"
-  },
-  {
     "name": "operator",
     "type": "text"
   },
@@ -32,23 +20,7 @@
     "type": "double precision"
   },
   {
-    "name": "power_evidence",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "state",
-    "type": "text"
-  },
-  {
-    "name": "status",
-    "type": "text"
-  },
-  {
-    "name": "status_evidence",
     "type": "text"
   },
   {
@@ -56,7 +28,39 @@
     "type": "text"
   },
   {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "opened_or_announced_year",
+    "type": "integer"
+  },
+  {
+    "name": "year_type",
+    "type": "text"
+  },
+  {
+    "name": "power_evidence",
+    "type": "text"
+  },
+  {
+    "name": "status_evidence",
+    "type": "text"
+  },
+  {
     "name": "year_evidence",
+    "type": "text"
+  },
+  {
+    "name": "checked_at",
+    "type": "text"
+  },
+  {
+    "name": "capacity_scope",
     "type": "text"
   },
   {
@@ -69,10 +73,6 @@
   },
   {
     "name": "year_source_url",
-    "type": "text"
-  },
-  {
-    "name": "year_type",
     "type": "text"
   }
 ]

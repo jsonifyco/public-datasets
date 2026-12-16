@@ -23,13 +23,13 @@ Published: 2026-11-02T14:33:32.069897Z · Producing pipeline version: 3
 
 [CSV sample](outputs/53d1f26bd177/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/53d1f26bd177/prices-fe81f9390ffe/sample.json) · [Schema](outputs/53d1f26bd177/prices-fe81f9390ffe/schema.json)
 
-| currency | fetched\_at\_utc | item | notes | price | source | url | variant\_qty |
+| item | price | currency | variant\_qty | fetched\_at\_utc | notes | source | url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| USD | 2026\-11\-02T14:04:18\.179828\+00:00 | Daisy Brand Light Sour Cream \(14 oz\) | $3\.99; Many in stock; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | 3\.99 | Giant Food \(10400 Old Georgetown Rd, Bethesda MD\) via DoorDash | [https://www\.doordash\.com/convenience/store/27550987/](<https://www.doordash.com/convenience/store/27550987/>) | 14 oz |
-| USD | 2026\-11\-02T14:00:20\.431013\+00:00 | Good Culture Cottage Cheese, Whole Milk Classic \(16 oz\) | section: Landing / Fresh Food; isSoldOut: false; isAvailable: true; public storefront price; delivery fees excluded; duplicate listing: no | 3\.99 | Streets Market \(2400 14th St NW, Washington DC\) via Uber Eats | [https://www\.ubereats\.com/store/streets\-market\-2400\-14th\-st\-washington/d6u8kREgUMK1zRJldNBd1w](<https://www.ubereats.com/store/streets-market-2400-14th-st-washington/d6u8kREgUMK1zRJldNBd1w>) | 16 oz |
-| USD | 2026\-11\-02T14:33:21\.919662\+00:00 | Daisy Pure &amp; Natural Squeeze Sour Cream \(14 oz\) | $3\.99 on sale from $4\.39; Many in stock; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | 3\.99 | Safeway \(1855 Wisconsin Ave NW, Washington DC\) via DoorDash | [https://www\.doordash\.com/convenience/store/1749048/](<https://www.doordash.com/convenience/store/1749048/>) | 14 oz |
-| USD | 2026\-11\-02T14:01:05\.450417\+00:00 | Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\) | section: Fresh Food / Dairy, Cheese &amp; Eggs; isSoldOut: false; isAvailable: true; titleBadge: \{"text": "Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)", "textFormat": "&lt;span&gt;Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)&lt;/span&gt;", "accessibilityText": "Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)"}; public storefront price; delivery fees excluded; duplicate listing: no | 5\.99 | Streets Market \(2400 14th St NW, Washington DC\) via Uber Eats | [https://www\.ubereats\.com/store/streets\-market\-2400\-14th\-st\-washington/d6u8kREgUMK1zRJldNBd1w](<https://www.ubereats.com/store/streets-market-2400-14th-st-washington/d6u8kREgUMK1zRJldNBd1w>) | 18 ct |
-| USD | 2026\-11\-02T14:04:14\.868816\+00:00 | Chobani Flip Low\-Fat Boston Cream Pie Greek Yogurt \(4\.5 oz\) | $2\.39; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | 2\.39 | Giant Food \(10400 Old Georgetown Rd, Bethesda MD\) via DoorDash | [https://www\.doordash\.com/convenience/store/27550987/](<https://www.doordash.com/convenience/store/27550987/>) | 4\.5 oz |
+| Daisy Brand Light Sour Cream \(14 oz\) | 3\.99 | USD | 14 oz | 2026\-11\-02T14:04:18\.179828\+00:00 | $3\.99; Many in stock; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | Giant Food \(10400 Old Georgetown Rd, Bethesda MD\) via DoorDash | [https://www\.doordash\.com/convenience/store/27550987/](<https://www.doordash.com/convenience/store/27550987/>) |
+| Good Culture Cottage Cheese, Whole Milk Classic \(16 oz\) | 3\.99 | USD | 16 oz | 2026\-11\-02T14:00:20\.431013\+00:00 | section: Landing / Fresh Food; isSoldOut: false; isAvailable: true; public storefront price; delivery fees excluded; duplicate listing: no | Streets Market \(2400 14th St NW, Washington DC\) via Uber Eats | [https://www\.ubereats\.com/store/streets\-market\-2400\-14th\-st\-washington/d6u8kREgUMK1zRJldNBd1w](<https://www.ubereats.com/store/streets-market-2400-14th-st-washington/d6u8kREgUMK1zRJldNBd1w>) |
+| Daisy Pure &amp; Natural Squeeze Sour Cream \(14 oz\) | 3\.99 | USD | 14 oz | 2026\-11\-02T14:33:21\.919662\+00:00 | $3\.99 on sale from $4\.39; Many in stock; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | Safeway \(1855 Wisconsin Ave NW, Washington DC\) via DoorDash | [https://www\.doordash\.com/convenience/store/1749048/](<https://www.doordash.com/convenience/store/1749048/>) |
+| Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\) | 5\.99 | USD | 18 ct | 2026\-11\-02T14:01:05\.450417\+00:00 | section: Fresh Food / Dairy, Cheese &amp; Eggs; isSoldOut: false; isAvailable: true; titleBadge: \{"text": "Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)", "textFormat": "&lt;span&gt;Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)&lt;/span&gt;", "accessibilityText": "Alderfer Eggs Organic Grade a Medium Brown Eggs \(18 ct\)"}; public storefront price; delivery fees excluded; duplicate listing: no | Streets Market \(2400 14th St NW, Washington DC\) via Uber Eats | [https://www\.ubereats\.com/store/streets\-market\-2400\-14th\-st\-washington/d6u8kREgUMK1zRJldNBd1w](<https://www.ubereats.com/store/streets-market-2400-14th-st-washington/d6u8kREgUMK1zRJldNBd1w>) |
+| Chobani Flip Low\-Fat Boston Cream Pie Greek Yogurt \(4\.5 oz\) | 2\.39 | USD | 4\.5 oz | 2026\-11\-02T14:04:14\.868816\+00:00 | $2\.39; stock\_level: STOCK\_LEVEL\_UNSPECIFIED; public storefront price; delivery fees excluded; duplicate listing: no | Giant Food \(10400 Old Georgetown Rd, Bethesda MD\) via DoorDash | [https://www\.doordash\.com/convenience/store/27550987/](<https://www.doordash.com/convenience/store/27550987/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| currency | text |
-| fetched\_at\_utc | text |
 | item | text |
-| notes | text |
 | price | double precision |
+| currency | text |
+| variant\_qty | text |
+| fetched\_at\_utc | text |
+| notes | text |
 | source | text |
 | url | text |
-| variant\_qty | text |
 
 ## How the pipeline works
 

@@ -1,18 +1,6 @@
 [
   {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "fetched_at_utc",
-    "type": "text"
-  },
-  {
     "name": "item",
-    "type": "text"
-  },
-  {
-    "name": "notes",
     "type": "text"
   },
   {
@@ -20,15 +8,27 @@
     "type": "double precision"
   },
   {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "variant_qty",
+    "type": "text"
+  },
+  {
+    "name": "fetched_at_utc",
+    "type": "text"
+  },
+  {
+    "name": "notes",
+    "type": "text"
+  },
+  {
     "name": "source",
     "type": "text"
   },
   {
     "name": "url",
-    "type": "text"
-  },
-  {
-    "name": "variant_qty",
     "type": "text"
   }
 ]

@@ -23,13 +23,13 @@ Published: 2026-12-10T06:14:51.634134Z · Producing pipeline version: 6
 
 [CSV sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/c9ef3e98e123/permits-f9b6938a67e1/sample.json) · [Schema](outputs/c9ef3e98e123/permits-f9b6938a67e1/schema.json)
 
-| city | state | permit\_number | issue\_date | permit\_type | work\_type | work\_description | address |
+| work\_description | project\_value\_usd | address | city | state | issue\_date | contractor\_business\_name | permit\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Austin | TX | 2026\-137243 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 1\. | 500 E 3RD ST |
-| Austin | TX | 2026\-137244 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 2\. | 500 E 3RD ST |
-| Austin | TX | 2026\-137245 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 3\. | 500 E 3RD ST |
-| Austin | TX | 2026\-137246 BP | 2026\-10\-19 | Building Permit | New | ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 4\. | 500 E 3RD ST |
-| New York | NY | B00450211\-I1\-MS | 2026\-12\-08 | Mechanical Systems | Mechanical Systems | Interior removal &amp; build out for HVAC system &amp; related piping as shown on drawings\. Full EN package filed in BIS, application \# 340725941\.  No change in use, egress or occupancy\. | 210 JORALEMON STREET |
+| ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 1\. | 812383209 | 500 E 3RD ST | Austin | TX | 2026\-10\-19 | JE Dunn Construction \*\*\*MAIN\*\*\* | Building Permit |
+| ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 2\. | 812383209 | 500 E 3RD ST | Austin | TX | 2026\-10\-19 | JE Dunn Construction \*\*\*MAIN\*\*\* | Building Permit |
+| ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 3\. | 812383209 | 500 E 3RD ST | Austin | TX | 2026\-10\-19 | JE Dunn Construction \*\*\*MAIN\*\*\* | Building Permit |
+| ePlan: Commercial Expedited Review \- \[PULBLIC PROJECT\] New Construction of Austin Convention Center \- Area 4\. | 812383209 | 500 E 3RD ST | Austin | TX | 2026\-10\-19 | JE Dunn Construction \*\*\*MAIN\*\*\* | Building Permit |
+| Interior removal &amp; build out for HVAC system &amp; related piping as shown on drawings\. Full EN package filed in BIS, application \# 340725941\.  No change in use, egress or occupancy\. | 187328440 | 210 JORALEMON STREET | New York | NY | 2026\-12\-08 | WELKIN MECHANICAL, LLC | Mechanical Systems |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,17 +37,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| work\_description | text |
+| project\_value\_usd | double precision |
+| address | text |
 | city | text |
 | state | text |
-| permit\_number | text |
 | issue\_date | text |
-| permit\_type | text |
-| work\_type | text |
-| work\_description | text |
-| address | text |
-| zip\_code | text |
-| project\_value\_usd | double precision |
 | contractor\_business\_name | text |
+| permit\_type | text |
+| permit\_number | text |
+| work\_type | text |
+| zip\_code | text |
 | permit\_status | text |
 | new\_construction | boolean |
 | housing\_units | integer |

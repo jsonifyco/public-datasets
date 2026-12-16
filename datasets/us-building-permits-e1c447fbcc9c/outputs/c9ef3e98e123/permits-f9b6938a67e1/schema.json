@@ -1,5 +1,17 @@
 [
   {
+    "name": "work_description",
+    "type": "text"
+  },
+  {
+    "name": "project_value_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "address",
+    "type": "text"
+  },
+  {
     "name": "city",
     "type": "text"
   },
@@ -8,11 +20,11 @@
     "type": "text"
   },
   {
-    "name": "permit_number",
+    "name": "issue_date",
     "type": "text"
   },
   {
-    "name": "issue_date",
+    "name": "contractor_business_name",
     "type": "text"
   },
   {
@@ -20,27 +32,15 @@
     "type": "text"
   },
   {
+    "name": "permit_number",
+    "type": "text"
+  },
+  {
     "name": "work_type",
     "type": "text"
   },
   {
-    "name": "work_description",
-    "type": "text"
-  },
-  {
-    "name": "address",
-    "type": "text"
-  },
-  {
     "name": "zip_code",
-    "type": "text"
-  },
-  {
-    "name": "project_value_usd",
-    "type": "double precision"
-  },
-  {
-    "name": "contractor_business_name",
     "type": "text"
   },
   {

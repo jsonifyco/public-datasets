@@ -1,10 +1,10 @@
 [
   {
-    "name": "checked",
+    "name": "framework",
     "type": "text"
   },
   {
-    "name": "framework",
+    "name": "version",
     "type": "text"
   },
   {
@@ -16,11 +16,11 @@
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "checked",
     "type": "text"
   },
   {
-    "name": "version",
+    "name": "url",
     "type": "text"
   }
 ]

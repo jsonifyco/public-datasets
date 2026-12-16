@@ -16,15 +16,6 @@ A prospect directory of boutique coaching and training firms, with service detai
 
 Summary from the public dataset description.
 
-## Coaching and Training Prospects / prospects
-
-0 total rows · 0 sampled · Output revision 2
-Published: 2026-12-04T23:59:47.673139Z · Producing pipeline version: 2
-
-[JSON sample](outputs/654d0c5faaaa/prospects-ece0055f6ad1/sample.json) · [Schema](outputs/654d0c5faaaa/prospects-ece0055f6ad1/schema.json)
-
-This worksheet has no rows or public columns. No CSV sample is available.
-
 ## Coaching and Training Prospects / verification
 
 1 total rows · 1 sampled · Output revision 2
@@ -32,9 +23,9 @@ Published: 2026-12-04T23:59:47.673139Z · Producing pipeline version: 2
 
 [CSV sample](outputs/654d0c5faaaa/verification-4183b7793fd2/sample.csv) · [JSON sample](outputs/654d0c5faaaa/verification-4183b7793fd2/sample.json) · [Schema](outputs/654d0c5faaaa/verification-4183b7793fd2/schema.json)
 
-| company | country | city | size\_band | size\_source | directory\_source | coaching\_share | focus |
+| company | buyer\_name | buyer\_role | website | country | city | size\_band | size\_source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fitvision | Ireland | None | 11\-20 | [https://prospeo\.io/c/fitvision](<https://prospeo.io/c/fitvision>) | None | None | \[\] |
+| Fitvision | Mark O’Reilly | Founder | [https://fitvision\.ie](<https://fitvision.ie>) | Ireland | None | 11\-20 | [https://prospeo\.io/c/fitvision](<https://prospeo.io/c/fitvision>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -43,6 +34,9 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | company | text |
+| buyer\_name | text |
+| buyer\_role | text |
+| website | text |
 | country | text |
 | city | text |
 | size\_band | text |
@@ -50,14 +44,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | directory\_source | text |
 | coaching\_share | text |
 | focus | jsonb |
-| website | text |
 | market\_tier | integer |
 | services | text |
 | readiness\_signal | text |
 | suggested\_pilot | text |
-| buyer\_name | text |
-| buyer\_role | text |
-| company\_key | text |
 | service\_source | text |
 | ai\_readiness\_source | text |
 | buyer\_source | text |
@@ -76,6 +66,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | hiring\_query | text |
 | hiring\_results\_reviewed | integer |
 | checked\_on | text |
+| company\_key | text |
+
+## Coaching and Training Prospects / prospects
+
+0 total rows · 0 sampled · Output revision 2
+Published: 2026-12-04T23:59:47.673139Z · Producing pipeline version: 2
+
+[JSON sample](outputs/654d0c5faaaa/prospects-ece0055f6ad1/sample.json) · [Schema](outputs/654d0c5faaaa/prospects-ece0055f6ad1/schema.json)
+
+This worksheet has no rows or public columns. No CSV sample is available.
 
 ## How the pipeline works
 

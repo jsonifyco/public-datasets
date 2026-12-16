@@ -20,12 +20,24 @@
     "type": "text"
   },
   {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "pack_size",
+    "type": "text"
+  },
+  {
     "name": "price_per_unit",
     "type": "double precision"
   },
   {
     "name": "unit_price_label",
     "type": "text"
+  },
+  {
+    "name": "availability",
+    "type": "boolean"
   },
   {
     "name": "product_url",
@@ -40,19 +52,7 @@
     "type": "text"
   },
   {
-    "name": "pack_size",
-    "type": "text"
-  },
-  {
     "name": "promotion",
-    "type": "text"
-  },
-  {
-    "name": "availability",
-    "type": "boolean"
-  },
-  {
-    "name": "retailer",
     "type": "text"
   },
   {
@@ -68,15 +68,15 @@
     "type": "text"
   },
   {
+    "name": "observed_at",
+    "type": "text"
+  },
+  {
     "name": "store_id",
     "type": "text"
   },
   {
     "name": "product_id",
-    "type": "text"
-  },
-  {
-    "name": "observed_at",
     "type": "text"
   }
 ]

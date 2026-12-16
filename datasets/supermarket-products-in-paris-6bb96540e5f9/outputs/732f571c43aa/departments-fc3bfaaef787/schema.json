@@ -1,17 +1,5 @@
 [
   {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "category_url",
-    "type": "text"
-  },
-  {
-    "name": "route_url",
-    "type": "text"
-  },
-  {
     "name": "category_name",
     "type": "text"
   },
@@ -28,7 +16,15 @@
     "type": "text"
   },
   {
-    "name": "store_id",
+    "name": "category_url",
+    "type": "text"
+  },
+  {
+    "name": "source_name",
+    "type": "text"
+  },
+  {
+    "name": "route_url",
     "type": "text"
   },
   {
@@ -40,11 +36,15 @@
     "type": "text"
   },
   {
-    "name": "category_id",
+    "name": "category_level",
+    "type": "integer"
+  },
+  {
+    "name": "store_id",
     "type": "text"
   },
   {
-    "name": "category_level",
-    "type": "integer"
+    "name": "category_id",
+    "type": "text"
   }
 ]

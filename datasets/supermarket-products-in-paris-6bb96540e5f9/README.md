@@ -23,13 +23,13 @@ Published: 2026-11-12T21:39:00.841915Z · Producing pipeline version: 66
 
 [CSV sample](outputs/5bba15b41143/products-0a3e27b8ca81/sample.csv) · [JSON sample](outputs/5bba15b41143/products-0a3e27b8ca81/sample.json) · [Schema](outputs/5bba15b41143/products-0a3e27b8ca81/schema.json)
 
-| image\_url | product\_name | brand | price | currency | price\_per\_unit | unit\_price\_label | product\_url |
+| image\_url | product\_name | brand | price | currency | retailer | pack\_size | price\_per\_unit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [https://media\.carrefour\.fr/medias/02fb88159641444a8bc77dbd4c3f09f8/p\_540x540/0818abefa2804e45af20a36a3a11d601\_image\.jpg](<https://media.carrefour.fr/medias/02fb88159641444a8bc77dbd4c3f09f8/p_540x540/0818abefa2804e45af20a36a3a11d601_image.jpg>) | 1001KDO Friandises Chien Nature Triangles Avec Cabillaud | 1001KDO | 13 | EUR | None | None | [https://www\.carrefour\.fr/p/friandises\-chien\-nature\-triangles\-avec\-cabillaud\-3666639124639](<https://www.carrefour.fr/p/friandises-chien-nature-triangles-avec-cabillaud-3666639124639>) |
-| [https://media\.carrefour\.fr/medias/b69e7f3da8aa4d0c90596e06fd627cfa/p\_540x540/48792095e13846389752b4c64e3cbf52\_image\.jpg](<https://media.carrefour.fr/medias/b69e7f3da8aa4d0c90596e06fd627cfa/p_540x540/48792095e13846389752b4c64e3cbf52_image.jpg>) | 1001KDO Bac A Litière Pour Chat Lexie | 1001KDO | 46 | EUR | None | None | [https://www\.carrefour\.fr/p/bac\-a\-litiere\-pour\-chat\-lexie\-3666639109551](<https://www.carrefour.fr/p/bac-a-litiere-pour-chat-lexie-3666639109551>) |
-| [https://media\.carrefour\.fr/medias/766ffdb1c2c94e1a9d80d9b71e505fba/p\_540x540/c423b89b0fa645f8a2a92805e667ec0e\_image\.jpg](<https://media.carrefour.fr/medias/766ffdb1c2c94e1a9d80d9b71e505fba/p_540x540/c423b89b0fa645f8a2a92805e667ec0e_image.jpg>) | 1001KDO Coussin Rectangle Pour Chien Naya | 1001KDO | 61 | EUR | None | None | [https://www\.carrefour\.fr/p/coussin\-rectangle\-pour\-chien\-naya\-3666639133952](<https://www.carrefour.fr/p/coussin-rectangle-pour-chien-naya-3666639133952>) |
-| [https://media\.carrefour\.fr/medias/9091cb7bfeca49c990efc1957c5ddc7e/p\_540x540/89689cba5fc34958980e73e65e5b68d2\_image\.jpg](<https://media.carrefour.fr/medias/9091cb7bfeca49c990efc1957c5ddc7e/p_540x540/89689cba5fc34958980e73e65e5b68d2_image.jpg>) | 1001KDO Coussin Panier Côtelé Rectangle | 1001KDO | 126 | EUR | None | None | [https://www\.carrefour\.fr/p/coussin\-panier\-cotele\-rectangle\-3666639117334](<https://www.carrefour.fr/p/coussin-panier-cotele-rectangle-3666639117334>) |
-| [https://media\.carrefour\.fr/medias/aa045c257c07499abc29bd317e850d32/p\_540x540/9c7a972c11624840945e70db9fbaaa35\_image\.jpg](<https://media.carrefour.fr/medias/aa045c257c07499abc29bd317e850d32/p_540x540/9c7a972c11624840945e70db9fbaaa35_image.jpg>) | 1001KDO Distributeur De Nourriture Automatique Programmable Dozer | 1001KDO | 52 | EUR | None | None | [https://www\.carrefour\.fr/p/distributeur\-de\-nourriture\-automatique\-programmable\-dozer\-3666639133174](<https://www.carrefour.fr/p/distributeur-de-nourriture-automatique-programmable-dozer-3666639133174>) |
+| [https://media\.carrefour\.fr/medias/02fb88159641444a8bc77dbd4c3f09f8/p\_540x540/0818abefa2804e45af20a36a3a11d601\_image\.jpg](<https://media.carrefour.fr/medias/02fb88159641444a8bc77dbd4c3f09f8/p_540x540/0818abefa2804e45af20a36a3a11d601_image.jpg>) | 1001KDO Friandises Chien Nature Triangles Avec Cabillaud | 1001KDO | 13 | EUR | Carrefour | None | None |
+| [https://media\.carrefour\.fr/medias/b69e7f3da8aa4d0c90596e06fd627cfa/p\_540x540/48792095e13846389752b4c64e3cbf52\_image\.jpg](<https://media.carrefour.fr/medias/b69e7f3da8aa4d0c90596e06fd627cfa/p_540x540/48792095e13846389752b4c64e3cbf52_image.jpg>) | 1001KDO Bac A Litière Pour Chat Lexie | 1001KDO | 46 | EUR | Carrefour | None | None |
+| [https://media\.carrefour\.fr/medias/766ffdb1c2c94e1a9d80d9b71e505fba/p\_540x540/c423b89b0fa645f8a2a92805e667ec0e\_image\.jpg](<https://media.carrefour.fr/medias/766ffdb1c2c94e1a9d80d9b71e505fba/p_540x540/c423b89b0fa645f8a2a92805e667ec0e_image.jpg>) | 1001KDO Coussin Rectangle Pour Chien Naya | 1001KDO | 61 | EUR | Carrefour | None | None |
+| [https://media\.carrefour\.fr/medias/9091cb7bfeca49c990efc1957c5ddc7e/p\_540x540/89689cba5fc34958980e73e65e5b68d2\_image\.jpg](<https://media.carrefour.fr/medias/9091cb7bfeca49c990efc1957c5ddc7e/p_540x540/89689cba5fc34958980e73e65e5b68d2_image.jpg>) | 1001KDO Coussin Panier Côtelé Rectangle | 1001KDO | 126 | EUR | Carrefour | None | None |
+| [https://media\.carrefour\.fr/medias/aa045c257c07499abc29bd317e850d32/p\_540x540/9c7a972c11624840945e70db9fbaaa35\_image\.jpg](<https://media.carrefour.fr/medias/aa045c257c07499abc29bd317e850d32/p_540x540/9c7a972c11624840945e70db9fbaaa35_image.jpg>) | 1001KDO Distributeur De Nourriture Automatique Programmable Dozer | 1001KDO | 52 | EUR | Carrefour | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -42,21 +42,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | brand | text |
 | price | double precision |
 | currency | text |
+| retailer | text |
+| pack\_size | text |
 | price\_per\_unit | double precision |
 | unit\_price\_label | text |
+| availability | boolean |
 | product\_url | text |
 | category | text |
 | category\_url | text |
-| pack\_size | text |
 | promotion | text |
-| availability | boolean |
-| retailer | text |
 | location\_scope | text |
 | store\_name | text |
 | store\_address | text |
+| observed\_at | text |
 | store\_id | text |
 | product\_id | text |
-| observed\_at | text |
 
 ## Supermarket Products in France / categories
 
@@ -65,13 +65,13 @@ Published: 2026-11-12T21:39:00.841915Z · Producing pipeline version: 66
 
 [CSV sample](outputs/5bba15b41143/categories-a6216ea03e57/sample.csv) · [JSON sample](outputs/5bba15b41143/categories-a6216ea03e57/sample.json) · [Schema](outputs/5bba15b41143/categories-a6216ea03e57/schema.json)
 
-| category | source\_name | store\_name | products | reported\_total | pages | complete | category\_url |
+| category | store\_name | products | reported\_total | complete | category\_url | source\_name | pages |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crochets anti\-mites | Carrefour | Carrefour Paris Auteuil | 3 | 3 | 1 | True | [https://www\.carrefour\.fr/r/entretien\-et\-nettoyage/insecticides/mites/crochets](<https://www.carrefour.fr/r/entretien-et-nettoyage/insecticides/mites/crochets>) |
-| Nettoyants bois et meubles | Carrefour | Carrefour Paris Auteuil | 2 | 2 | 1 | True | [https://www\.carrefour\.fr/r/entretien\-et\-nettoyage/produits\-entretien/materiaux\-specifiques/nettoyants\-bois\-meubles](<https://www.carrefour.fr/r/entretien-et-nettoyage/produits-entretien/materiaux-specifiques/nettoyants-bois-meubles>) |
-| Maquereaux | Carrefour | Carrefour Paris Auteuil | 17 | 17 | 1 | True | [https://www\.carrefour\.fr/r/epicerie\-salee/conserves\-et\-bocaux/conserves\-poissons/maquereaux](<https://www.carrefour.fr/r/epicerie-salee/conserves-et-bocaux/conserves-poissons/maquereaux>) |
-| Comté | Carrefour | Carrefour Paris Auteuil | 18 | 18 | 1 | True | [https://www\.carrefour\.fr/r/cremerie/fromage\-deguster/pate\-pressee\-douce/comte](<https://www.carrefour.fr/r/cremerie/fromage-deguster/pate-pressee-douce/comte>) |
-| Sensible et Anti\-caries | Carrefour | Carrefour Paris Auteuil | 10 | 10 | 1 | True | [https://www\.carrefour\.fr/r/parapharmacie/dentaire/dentifrice\-adulte/sensible\-et\-anti\-caries](<https://www.carrefour.fr/r/parapharmacie/dentaire/dentifrice-adulte/sensible-et-anti-caries>) |
+| Crochets anti\-mites | Carrefour Paris Auteuil | 3 | 3 | True | [https://www\.carrefour\.fr/r/entretien\-et\-nettoyage/insecticides/mites/crochets](<https://www.carrefour.fr/r/entretien-et-nettoyage/insecticides/mites/crochets>) | Carrefour | 1 |
+| Nettoyants bois et meubles | Carrefour Paris Auteuil | 2 | 2 | True | [https://www\.carrefour\.fr/r/entretien\-et\-nettoyage/produits\-entretien/materiaux\-specifiques/nettoyants\-bois\-meubles](<https://www.carrefour.fr/r/entretien-et-nettoyage/produits-entretien/materiaux-specifiques/nettoyants-bois-meubles>) | Carrefour | 1 |
+| Maquereaux | Carrefour Paris Auteuil | 17 | 17 | True | [https://www\.carrefour\.fr/r/epicerie\-salee/conserves\-et\-bocaux/conserves\-poissons/maquereaux](<https://www.carrefour.fr/r/epicerie-salee/conserves-et-bocaux/conserves-poissons/maquereaux>) | Carrefour | 1 |
+| Comté | Carrefour Paris Auteuil | 18 | 18 | True | [https://www\.carrefour\.fr/r/cremerie/fromage\-deguster/pate\-pressee\-douce/comte](<https://www.carrefour.fr/r/cremerie/fromage-deguster/pate-pressee-douce/comte>) | Carrefour | 1 |
+| Sensible et Anti\-caries | Carrefour Paris Auteuil | 10 | 10 | True | [https://www\.carrefour\.fr/r/parapharmacie/dentaire/dentifrice\-adulte/sensible\-et\-anti\-caries](<https://www.carrefour.fr/r/parapharmacie/dentaire/dentifrice-adulte/sensible-et-anti-caries>) | Carrefour | 1 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -80,13 +80,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | category | text |
-| source\_name | text |
 | store\_name | text |
 | products | integer |
 | reported\_total | integer |
-| pages | integer |
 | complete | boolean |
 | category\_url | text |
+| source\_name | text |
+| pages | integer |
 | started\_at | text |
 | completed\_at | text |
 
@@ -97,13 +97,13 @@ Published: 2026-11-12T21:39:00.849257Z · Producing pipeline version: 66
 
 [CSV sample](outputs/732f571c43aa/departments-fc3bfaaef787/sample.csv) · [JSON sample](outputs/732f571c43aa/departments-fc3bfaaef787/sample.json) · [Schema](outputs/732f571c43aa/departments-fc3bfaaef787/schema.json)
 
-| source\_name | category\_url | route\_url | category\_name | retailer | store\_name | store\_address | store\_id |
+| category\_name | retailer | store\_name | store\_address | category\_url | source\_name | route\_url | location\_scope |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Auchan | [https://www\.auchan\.fr/oeufs\-produits\-laitiers/ca\-n01](<https://www.auchan.fr/oeufs-produits-laitiers/ca-n01>) | [https://www\.auchan\.fr/oeufs\-produits\-laitiers/ca\-n01](<https://www.auchan.fr/oeufs-produits-laitiers/ca-n01>) | Produits laitiers, oeufs, fromages | Auchan | Auchan Click&amp;Collect Supermarché Tolbiac\-Paris | 204 Rue de Tolbiac, 75013 Paris | 6197 |
-| Courses U | [https://www\.coursesu\.com/c/chocolats\-de\-noel/chocolats\-et\-specialites\-a\-offrir/liqueurs](<https://www.coursesu.com/c/chocolats-de-noel/chocolats-et-specialites-a-offrir/liqueurs>) | [https://www\.coursesu\.com/c/chocolats\-de\-noel/chocolats\-et\-specialites\-a\-offrir/liqueurs](<https://www.coursesu.com/c/chocolats-de-noel/chocolats-et-specialites-a-offrir/liqueurs>) | Liqueurs | Super U | Super U Paris Custine | 48B rue Custine, 75018 | 20015 |
-| Courses U | [https://www\.coursesu\.com/c/produits\-laitiers\-oeufs\-et\-fromages/fromages\-a\-deguster/fromages\-enfant\-et\-portions\-individuelles](<https://www.coursesu.com/c/produits-laitiers-oeufs-et-fromages/fromages-a-deguster/fromages-enfant-et-portions-individuelles>) | [https://www\.coursesu\.com/c/produits\-laitiers\-oeufs\-et\-fromages/fromages\-a\-deguster/fromages\-enfant\-et\-portions\-individuelles](<https://www.coursesu.com/c/produits-laitiers-oeufs-et-fromages/fromages-a-deguster/fromages-enfant-et-portions-individuelles>) | Fromages enfant et portions individuelles | Super U | Super U Paris Custine | 48B rue Custine, 75018 | 20015 |
-| Courses U | [https://www\.coursesu\.com/c/entretien\-et\-nettoyage/nettoyants/eponge\-et\-tampon](<https://www.coursesu.com/c/entretien-et-nettoyage/nettoyants/eponge-et-tampon>) | [https://www\.coursesu\.com/c/entretien\-et\-nettoyage/nettoyants/eponge\-et\-tampon](<https://www.coursesu.com/c/entretien-et-nettoyage/nettoyants/eponge-et-tampon>) | Eponge et tampon | Super U | Super U Paris Custine | 48B rue Custine, 75018 | 20015 |
-| Courses U | [https://www\.coursesu\.com/c/viandes\-poissons/traiteur\-de\-la\-mer/aperitif\-et\-crevettes\-decortiquees](<https://www.coursesu.com/c/viandes-poissons/traiteur-de-la-mer/aperitif-et-crevettes-decortiquees>) | [https://www\.coursesu\.com/c/viandes\-poissons/traiteur\-de\-la\-mer/aperitif\-et\-crevettes\-decortiquees](<https://www.coursesu.com/c/viandes-poissons/traiteur-de-la-mer/aperitif-et-crevettes-decortiquees>) | Apéritif et crevettes décortiquées | Super U | Super U Paris Custine | 48B rue Custine, 75018 | 20015 |
+| Produits laitiers, oeufs, fromages | Auchan | Auchan Click&amp;Collect Supermarché Tolbiac\-Paris | 204 Rue de Tolbiac, 75013 Paris | [https://www\.auchan\.fr/oeufs\-produits\-laitiers/ca\-n01](<https://www.auchan.fr/oeufs-produits-laitiers/ca-n01>) | Auchan | [https://www\.auchan\.fr/oeufs\-produits\-laitiers/ca\-n01](<https://www.auchan.fr/oeufs-produits-laitiers/ca-n01>) | fixed\_store |
+| Liqueurs | Super U | Super U Paris Custine | 48B rue Custine, 75018 | [https://www\.coursesu\.com/c/chocolats\-de\-noel/chocolats\-et\-specialites\-a\-offrir/liqueurs](<https://www.coursesu.com/c/chocolats-de-noel/chocolats-et-specialites-a-offrir/liqueurs>) | Courses U | [https://www\.coursesu\.com/c/chocolats\-de\-noel/chocolats\-et\-specialites\-a\-offrir/liqueurs](<https://www.coursesu.com/c/chocolats-de-noel/chocolats-et-specialites-a-offrir/liqueurs>) | fixed\_store |
+| Fromages enfant et portions individuelles | Super U | Super U Paris Custine | 48B rue Custine, 75018 | [https://www\.coursesu\.com/c/produits\-laitiers\-oeufs\-et\-fromages/fromages\-a\-deguster/fromages\-enfant\-et\-portions\-individuelles](<https://www.coursesu.com/c/produits-laitiers-oeufs-et-fromages/fromages-a-deguster/fromages-enfant-et-portions-individuelles>) | Courses U | [https://www\.coursesu\.com/c/produits\-laitiers\-oeufs\-et\-fromages/fromages\-a\-deguster/fromages\-enfant\-et\-portions\-individuelles](<https://www.coursesu.com/c/produits-laitiers-oeufs-et-fromages/fromages-a-deguster/fromages-enfant-et-portions-individuelles>) | fixed\_store |
+| Eponge et tampon | Super U | Super U Paris Custine | 48B rue Custine, 75018 | [https://www\.coursesu\.com/c/entretien\-et\-nettoyage/nettoyants/eponge\-et\-tampon](<https://www.coursesu.com/c/entretien-et-nettoyage/nettoyants/eponge-et-tampon>) | Courses U | [https://www\.coursesu\.com/c/entretien\-et\-nettoyage/nettoyants/eponge\-et\-tampon](<https://www.coursesu.com/c/entretien-et-nettoyage/nettoyants/eponge-et-tampon>) | fixed\_store |
+| Apéritif et crevettes décortiquées | Super U | Super U Paris Custine | 48B rue Custine, 75018 | [https://www\.coursesu\.com/c/viandes\-poissons/traiteur\-de\-la\-mer/aperitif\-et\-crevettes\-decortiquees](<https://www.coursesu.com/c/viandes-poissons/traiteur-de-la-mer/aperitif-et-crevettes-decortiquees>) | Courses U | [https://www\.coursesu\.com/c/viandes\-poissons/traiteur\-de\-la\-mer/aperitif\-et\-crevettes\-decortiquees](<https://www.coursesu.com/c/viandes-poissons/traiteur-de-la-mer/aperitif-et-crevettes-decortiquees>) | fixed\_store |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -111,18 +111,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| source\_name | text |
-| category\_url | text |
-| route\_url | text |
 | category\_name | text |
 | retailer | text |
 | store\_name | text |
 | store\_address | text |
-| store\_id | text |
+| category\_url | text |
+| source\_name | text |
+| route\_url | text |
 | location\_scope | text |
 | store\_url | text |
-| category\_id | text |
 | category\_level | integer |
+| store\_id | text |
+| category\_id | text |
 
 ## How the pipeline works
 

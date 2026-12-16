@@ -4,10 +4,6 @@
     "type": "text"
   },
   {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
     "name": "store_name",
     "type": "text"
   },
@@ -20,16 +16,20 @@
     "type": "integer"
   },
   {
-    "name": "pages",
-    "type": "integer"
-  },
-  {
     "name": "complete",
     "type": "boolean"
   },
   {
     "name": "category_url",
     "type": "text"
+  },
+  {
+    "name": "source_name",
+    "type": "text"
+  },
+  {
+    "name": "pages",
+    "type": "integer"
   },
   {
     "name": "started_at",

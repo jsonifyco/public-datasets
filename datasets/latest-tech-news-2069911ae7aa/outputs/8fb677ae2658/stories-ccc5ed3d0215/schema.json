@@ -4,11 +4,11 @@
     "type": "text"
   },
   {
-    "name": "source",
+    "name": "published_utc",
     "type": "text"
   },
   {
-    "name": "published_utc",
+    "name": "source",
     "type": "text"
   },
   {

@@ -23,13 +23,13 @@ Published: 2026-11-08T04:48:01.869925Z · Producing pipeline version: 16
 
 [CSV sample](outputs/f342597f4e56/observations-bfc5a6b45b6a/sample.csv) · [JSON sample](outputs/f342597f4e56/observations-bfc5a6b45b6a/sample.json) · [Schema](outputs/f342597f4e56/observations-bfc5a6b45b6a/schema.json)
 
-| app\_id | app\_name | category\_genres | chart\_name | collected\_at | currency | developer | last\_updated |
+| app\_name | rank | chart\_name | developer | price | currency | store\_url | category\_genres |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6670280759708096 | Change In Volume Of Gas \- ContentsDa Science Experiment | \{"genres": \["Learning"\], "category": "Apps"} | None | 2026\-11\-07T01:19:54\.479561\+00:00 | USD | ContentsDaInc | None |
-| 9501224699934260 | BoxCityVr | \{"genres": \["Platformer", "Action"\], "category": "Games"} | None | 2026\-11\-07T00:21:20\.323412\+00:00 | EUR | HaloPlaceVR | None |
-| 27646531954991852 | Journeys End A New Beginning v2 | \{"genres": \["Shooter", "Action", "Survival"\], "category": "Games"} | None | 2026\-11\-07T05:39:33\.931644\+00:00 | USD | NV Studios LLC | None |
-| 6353083834781521 | Shark Stop | \{"genres": \["Sandbox", "Hangout"\], "category": "Games"} | None | 2026\-11\-07T12:52:38\.124361\+00:00 | USD | ZestyStudio | None |
-| 9489032567874235 | Cibus Odyssey | \{"genres": \["Tabletop", "Strategy", "Party game"\], "category": "Games"} | None | 2026\-11\-07T01:28:19\.587726\+00:00 | USD | LUDENS\_corp | None |
+| Change In Volume Of Gas \- ContentsDa Science Experiment | None | None | ContentsDaInc | 49\.99 | USD | [https://www\.meta\.com/experiences/change\-in\-volume\-of\-gas\-contentsda\-science\-experiment/6670280759708096/](<https://www.meta.com/experiences/change-in-volume-of-gas-contentsda-science-experiment/6670280759708096/>) | \{"genres": \["Learning"\], "category": "Apps"} |
+| BoxCityVr | None | None | HaloPlaceVR | 0 | EUR | [https://www\.meta\.com/en\-gb/experiences/boxcityvr/9501224699934260/](<https://www.meta.com/en-gb/experiences/boxcityvr/9501224699934260/>) | \{"genres": \["Platformer", "Action"\], "category": "Games"} |
+| Journeys End A New Beginning v2 | None | None | NV Studios LLC | 0 | USD | [https://www\.meta\.com/experiences/journeys\-end\-a\-new\-beginning\-v2/27646531954991852/](<https://www.meta.com/experiences/journeys-end-a-new-beginning-v2/27646531954991852/>) | \{"genres": \["Shooter", "Action", "Survival"\], "category": "Games"} |
+| Shark Stop | None | None | ZestyStudio | 0 | USD | [https://www\.meta\.com/experiences/shark\-stop/6353083834781521/](<https://www.meta.com/experiences/shark-stop/6353083834781521/>) | \{"genres": \["Sandbox", "Hangout"\], "category": "Games"} |
+| Cibus Odyssey | None | None | LUDENS\_corp | 4\.99 | USD | [https://www\.meta\.com/experiences/cibus\-odyssey/9489032567874235/](<https://www.meta.com/experiences/cibus-odyssey/9489032567874235/>) | \{"genres": \["Tabletop", "Strategy", "Party game"\], "category": "Games"} |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| app\_id | text |
 | app\_name | text |
-| category\_genres | jsonb |
-| chart\_name | text |
-| collected\_at | text |
-| currency | text |
-| developer | text |
-| last\_updated | text |
-| price | double precision |
-| publisher | text |
 | rank | integer |
+| chart\_name | text |
+| developer | text |
+| price | double precision |
+| currency | text |
+| store\_url | text |
+| category\_genres | jsonb |
+| publisher | text |
 | rating\_avg | double precision |
 | rating\_count | integer |
 | release\_date | text |
-| store\_url | text |
+| last\_updated | text |
+| collected\_at | text |
 | supported\_devices | jsonb |
+| app\_id | text |
 
 ## Meta Quest catalogue and charts / unavailable\_apps
 
@@ -61,13 +61,13 @@ Published: 2026-11-08T04:48:01.869925Z · Producing pipeline version: 16
 
 [CSV sample](outputs/f342597f4e56/unavailable-apps-a66bf33be557/sample.csv) · [JSON sample](outputs/f342597f4e56/unavailable-apps-a66bf33be557/sample.json) · [Schema](outputs/f342597f4e56/unavailable-apps-a66bf33be557/schema.json)
 
-| app\_id | appearances | availability\_status | collected\_at | reason | store\_url |
+| store\_url | availability\_status | reason | collected\_at | appearances | app\_id |
 | --- | --- | --- | --- | --- | --- |
-| 6371182992938672 | \[\{"rank": null, "chart\_name": null}\] | source\_confirmed\_unavailable | 2026\-11\-07T22:10:23\.205656\+00:00 | Meta says this page is temporarily unavailable\. | [https://www\.meta\.com/experiences/6371182992938672/](<https://www.meta.com/experiences/6371182992938672/>) |
-| 6707631349366674 | \[\{"rank": null, "chart\_name": null}\] | source\_confirmed\_unavailable | 2026\-11\-07T22:12:58\.453978\+00:00 | Meta says this page is temporarily unavailable\. | [https://www\.meta\.com/experiences/6707631349366674/](<https://www.meta.com/experiences/6707631349366674/>) |
-| 6122534951199045 | \[\{"rank": null, "chart\_name": null}\] | source\_confirmed\_unavailable | 2026\-11\-07T22:12:24\.097533\+00:00 | Meta says this page is temporarily unavailable\. | [https://www\.meta\.com/experiences/6122534951199045/](<https://www.meta.com/experiences/6122534951199045/>) |
-| 9465027033537283 | \[\{"rank": null, "chart\_name": null}\] | source\_confirmed\_unavailable | 2026\-11\-07T22:11:05\.077734\+00:00 | Meta says this page is temporarily unavailable\. | [https://www\.meta\.com/experiences/9465027033537283/](<https://www.meta.com/experiences/9465027033537283/>) |
-| 7322868361059572 | \[\{"rank": null, "chart\_name": null}\] | source\_confirmed\_unavailable | 2026\-11\-07T22:10:39\.628576\+00:00 | Meta says this page is temporarily unavailable\. | [https://www\.meta\.com/experiences/7322868361059572/](<https://www.meta.com/experiences/7322868361059572/>) |
+| [https://www\.meta\.com/experiences/6371182992938672/](<https://www.meta.com/experiences/6371182992938672/>) | source\_confirmed\_unavailable | Meta says this page is temporarily unavailable\. | 2026\-11\-07T22:10:23\.205656\+00:00 | \[\{"rank": null, "chart\_name": null}\] | 6371182992938672 |
+| [https://www\.meta\.com/experiences/6707631349366674/](<https://www.meta.com/experiences/6707631349366674/>) | source\_confirmed\_unavailable | Meta says this page is temporarily unavailable\. | 2026\-11\-07T22:12:58\.453978\+00:00 | \[\{"rank": null, "chart\_name": null}\] | 6707631349366674 |
+| [https://www\.meta\.com/experiences/6122534951199045/](<https://www.meta.com/experiences/6122534951199045/>) | source\_confirmed\_unavailable | Meta says this page is temporarily unavailable\. | 2026\-11\-07T22:12:24\.097533\+00:00 | \[\{"rank": null, "chart\_name": null}\] | 6122534951199045 |
+| [https://www\.meta\.com/experiences/9465027033537283/](<https://www.meta.com/experiences/9465027033537283/>) | source\_confirmed\_unavailable | Meta says this page is temporarily unavailable\. | 2026\-11\-07T22:11:05\.077734\+00:00 | \[\{"rank": null, "chart\_name": null}\] | 9465027033537283 |
+| [https://www\.meta\.com/experiences/7322868361059572/](<https://www.meta.com/experiences/7322868361059572/>) | source\_confirmed\_unavailable | Meta says this page is temporarily unavailable\. | 2026\-11\-07T22:10:39\.628576\+00:00 | \[\{"rank": null, "chart\_name": null}\] | 7322868361059572 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -75,12 +75,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| app\_id | text |
-| appearances | jsonb |
-| availability\_status | text |
-| collected\_at | text |
-| reason | text |
 | store\_url | text |
+| availability\_status | text |
+| reason | text |
+| collected\_at | text |
+| appearances | jsonb |
+| app\_id | text |
 
 ## How the pipeline works
 

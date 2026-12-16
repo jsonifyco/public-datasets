@@ -1,26 +1,14 @@
 [
   {
-    "name": "app_id",
-    "type": "text"
-  },
-  {
     "name": "app_name",
     "type": "text"
   },
   {
-    "name": "category_genres",
-    "type": "jsonb"
+    "name": "rank",
+    "type": "integer"
   },
   {
     "name": "chart_name",
-    "type": "text"
-  },
-  {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "currency",
     "type": "text"
   },
   {
@@ -28,20 +16,24 @@
     "type": "text"
   },
   {
-    "name": "last_updated",
-    "type": "text"
-  },
-  {
     "name": "price",
     "type": "double precision"
   },
   {
-    "name": "publisher",
+    "name": "currency",
     "type": "text"
   },
   {
-    "name": "rank",
-    "type": "integer"
+    "name": "store_url",
+    "type": "text"
+  },
+  {
+    "name": "category_genres",
+    "type": "jsonb"
+  },
+  {
+    "name": "publisher",
+    "type": "text"
   },
   {
     "name": "rating_avg",
@@ -56,11 +48,19 @@
     "type": "text"
   },
   {
-    "name": "store_url",
+    "name": "last_updated",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
     "type": "text"
   },
   {
     "name": "supported_devices",
     "type": "jsonb"
+  },
+  {
+    "name": "app_id",
+    "type": "text"
   }
 ]

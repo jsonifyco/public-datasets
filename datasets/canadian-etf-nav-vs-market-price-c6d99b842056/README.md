@@ -8,7 +8,7 @@ Canadian ETF NAV vs\. market price data, including official NAV per unit, TSX cl
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-14T23:31:07.423826Z
+- Last published: 2026-12-15T23:30:39.796294Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Canadian ETF NAV and Market Price History / etf\_captures
 
-200 total rows · 50 sampled · Output revision 10
-Published: 2026-12-14T23:31:07.423826Z · Producing pipeline version: 2
+220 total rows · 50 sampled · Output revision 11
+Published: 2026-12-15T23:30:39.796294Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.csv) · [JSON sample](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/sample.json) · [Schema](outputs/ca851e45aa94/etf-captures-ed8cabaaba29/schema.json)
 
-| capture\_date | currency | fund\_name | is\_stale | issuer | market\_price | market\_price\_date | nav |
+| fund\_name | ticker | market\_price | currency | nav | premium\_discount\_pct | issuer | source\_url\_price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-02 | CAD | Global X S&amp;P/TSX 60 Index Corporate Class ETF | None | Global X Canada | 94\.26 | 2026\-11\-30 | 94\.46 |
-| 2026\-12\-10 | CAD | iShares Core MSCI All Country World ex Canada Index ETF | False | iShares Canada | 56\.7 | 2026\-12\-09 | 56\.78 |
-| 2026\-12\-11 | CAD | Vanguard All\-Equity ETF Portfolio | False | Vanguard Canada | 59\.01 | 2026\-12\-11 | 59\.0635 |
-| 2026\-12\-14 | CAD | BMO S&amp;P 500 Index ETF | False | BMO | 111\.34 | 2026\-12\-11 | 111\.41581 |
-| 2026\-12\-02 | CAD | BMO S&amp;P 500 Index ETF | False | BMO | 115\.78 | 2026\-12\-01 | 115\.85553 |
+| Global X S&amp;P/TSX 60 Index Corporate Class ETF | HXT | 94\.26 | CAD | 94\.46 | \-0\.21172983 | Global X Canada | [https://www\.globalx\.ca/product/hxt](<https://www.globalx.ca/product/hxt>) |
+| iShares Core MSCI All Country World ex Canada Index ETF | XAW | 56\.7 | CAD | 56\.78 | \-0\.14089468 | iShares Canada | [https://www\.blackrock\.com/ca/investors/en/products/272108/ishares\-core\-msci\-all\-country\-world\-ex\-canada\-index\-etf](<https://www.blackrock.com/ca/investors/en/products/272108/ishares-core-msci-all-country-world-ex-canada-index-etf>) |
+| Vanguard All\-Equity ETF Portfolio | VEQT | 59\.01 | CAD | 59\.0635 | \-0\.09058048 | Vanguard Canada | [https://www\.vanguard\.ca/en/product/etf/asset\-allocation/9692/vanguard\-all\-equity\-etf\-portfolio](<https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio>) |
+| BMO S&amp;P 500 Index ETF | ZSP | 111\.34 | CAD | 111\.41581 | \-0\.06804241 | BMO | [https://bmogam\.com/ca\-en/products/exchange\-traded\-fund/bmo\-sp\-500\-index\-etf\-zsp](<https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-500-index-etf-zsp>) |
+| BMO S&amp;P 500 Index ETF | ZSP | 115\.78 | CAD | 115\.85553 | \-0\.06519326 | BMO | [https://bmogam\.com/ca\-en/products/exchange\-traded\-fund/bmo\-sp\-500\-index\-etf\-zsp](<https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-500-index-etf-zsp>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| currency | text |
 | fund\_name | text |
-| is\_stale | boolean |
-| issuer | text |
-| market\_price | double precision |
-| market\_price\_date | text |
-| nav | double precision |
-| nav\_date | text |
-| premium\_discount\_pct | double precision |
-| source\_url\_nav | text |
-| source\_url\_price | text |
 | ticker | text |
+| market\_price | double precision |
+| currency | text |
+| nav | double precision |
+| premium\_discount\_pct | double precision |
+| issuer | text |
+| source\_url\_price | text |
+| source\_url\_nav | text |
+| market\_price\_date | text |
+| nav\_date | text |
+| capture\_date | text |
+| is\_stale | boolean |
 
 ## How the pipeline works
 

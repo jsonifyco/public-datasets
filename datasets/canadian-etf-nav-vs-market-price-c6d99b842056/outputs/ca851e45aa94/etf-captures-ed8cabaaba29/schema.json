@@ -1,22 +1,10 @@
 [
   {
-    "name": "capture_date",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
     "name": "fund_name",
     "type": "text"
   },
   {
-    "name": "is_stale",
-    "type": "boolean"
-  },
-  {
-    "name": "issuer",
+    "name": "ticker",
     "type": "text"
   },
   {
@@ -24,7 +12,7 @@
     "type": "double precision"
   },
   {
-    "name": "market_price_date",
+    "name": "currency",
     "type": "text"
   },
   {
@@ -32,15 +20,11 @@
     "type": "double precision"
   },
   {
-    "name": "nav_date",
-    "type": "text"
-  },
-  {
     "name": "premium_discount_pct",
     "type": "double precision"
   },
   {
-    "name": "source_url_nav",
+    "name": "issuer",
     "type": "text"
   },
   {
@@ -48,7 +32,23 @@
     "type": "text"
   },
   {
-    "name": "ticker",
+    "name": "source_url_nav",
     "type": "text"
+  },
+  {
+    "name": "market_price_date",
+    "type": "text"
+  },
+  {
+    "name": "nav_date",
+    "type": "text"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "is_stale",
+    "type": "boolean"
   }
 ]

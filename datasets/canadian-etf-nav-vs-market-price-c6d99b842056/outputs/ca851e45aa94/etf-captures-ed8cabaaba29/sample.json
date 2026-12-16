@@ -180,6 +180,21 @@
     "ticker": "ZEB"
   },
   {
+    "capture_date": "2026-12-15",
+    "currency": "CAD",
+    "fund_name": "BMO Equal Weight Banks Index ETF",
+    "is_stale": true,
+    "issuer": "BMO",
+    "market_price": 71.6,
+    "market_price_date": "2026-11-19",
+    "nav": 71.6248,
+    "nav_date": "2026-11-19",
+    "premium_discount_pct": -0.03462488,
+    "source_url_nav": "https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-equal-weight-banks-index-etf-zeb",
+    "source_url_price": "https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-equal-weight-banks-index-etf-zeb",
+    "ticker": "ZEB"
+  },
+  {
     "capture_date": "2026-12-09",
     "currency": "CAD",
     "fund_name": "BMO Equal Weight Banks Index ETF",
@@ -223,6 +238,21 @@
     "source_url_nav": "https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-equal-weight-banks-index-etf-zeb",
     "source_url_price": "https://bmogam.com/ca-en/products/exchange-traded-fund/bmo-equal-weight-banks-index-etf-zeb",
     "ticker": "ZEB"
+  },
+  {
+    "capture_date": "2026-12-15",
+    "currency": "CAD",
+    "fund_name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
+    "is_stale": false,
+    "issuer": "Vanguard Canada",
+    "market_price": 72.33,
+    "market_price_date": "2026-12-14",
+    "nav": 72.3529,
+    "nav_date": "2026-12-14",
+    "premium_discount_pct": -0.03165042,
+    "source_url_nav": "https://www.vanguard.ca/en/product/etf/equity/9560/vanguard-ftse-canadian-high-dividend-yield-index-etf",
+    "source_url_price": "https://www.vanguard.ca/en/product/etf/equity/9560/vanguard-ftse-canadian-high-dividend-yield-index-etf",
+    "ticker": "VDY"
   },
   {
     "capture_date": "2026-12-08",
@@ -480,6 +510,21 @@
     "ticker": "VDY"
   },
   {
+    "capture_date": "2026-12-15",
+    "currency": "CAD",
+    "fund_name": "BMO S&P/TSX Capped Composite Index ETF",
+    "is_stale": false,
+    "issuer": "BMO",
+    "market_price": 46.16,
+    "market_price_date": "2026-12-14",
+    "nav": 46.16012,
+    "nav_date": "2026-12-14",
+    "premium_discount_pct": -0.00025996,
+    "source_url_nav": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
+    "source_url_price": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
+    "ticker": "ZCN"
+  },
+  {
     "capture_date": "2026-12-02",
     "currency": "CAD",
     "fund_name": "iShares S&P/TSX Composite High Dividend Index ETF",
@@ -703,50 +748,5 @@
     "source_url_nav": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
     "source_url_price": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
     "ticker": "VGRO"
-  },
-  {
-    "capture_date": "2026-12-03",
-    "currency": "CAD",
-    "fund_name": "iShares S&P/TSX 60 Index ETF",
-    "is_stale": false,
-    "issuer": "iShares Canada",
-    "market_price": 52.95,
-    "market_price_date": "2026-12-02",
-    "nav": 52.94,
-    "nav_date": "2026-12-02",
-    "premium_discount_pct": 0.01888931,
-    "source_url_nav": "https://www.blackrock.com/ca/investors/en/products/239832/ishares-sptsx-60-index-etf",
-    "source_url_price": "https://www.blackrock.com/ca/investors/en/products/239832/ishares-sptsx-60-index-etf",
-    "ticker": "XIU"
-  },
-  {
-    "capture_date": "2026-12-10",
-    "currency": "CAD",
-    "fund_name": "BMO S&P/TSX Capped Composite Index ETF",
-    "is_stale": false,
-    "issuer": "BMO",
-    "market_price": 47.89,
-    "market_price_date": "2026-12-09",
-    "nav": 47.88013,
-    "nav_date": "2026-12-09",
-    "premium_discount_pct": 0.02061398,
-    "source_url_nav": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
-    "source_url_price": "https://www.bmogam.com/ca-en/products/exchange-traded-fund/bmo-sp-tsx-capped-composite-index-etf-zcn",
-    "ticker": "ZCN"
-  },
-  {
-    "capture_date": "2026-12-10",
-    "currency": "CAD",
-    "fund_name": "iShares Core Equity ETF Portfolio",
-    "is_stale": false,
-    "issuer": "iShares Canada",
-    "market_price": 44.42,
-    "market_price_date": "2026-12-09",
-    "nav": 44.41,
-    "nav_date": "2026-12-09",
-    "premium_discount_pct": 0.02251745,
-    "source_url_nav": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
-    "source_url_price": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
-    "ticker": "XEQT"
   }
 ]

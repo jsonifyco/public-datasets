@@ -1,0 +1,34 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "country_code",
+    "type": "text"
+  },
+  {
+    "name": "facts",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_id",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_version",
+    "type": "integer"
+  }
+]

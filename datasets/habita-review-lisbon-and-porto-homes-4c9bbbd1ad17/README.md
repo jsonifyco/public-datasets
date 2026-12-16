@@ -23,13 +23,13 @@ Published: 2026-11-09T08:11:43.911185Z · Producing pipeline version: 3
 
 [CSV sample](outputs/945895408abe/observations-bfc5a6b45b6a/sample.csv) · [JSON sample](outputs/945895408abe/observations-bfc5a6b45b6a/sample.json) · [Schema](outputs/945895408abe/observations-bfc5a6b45b6a/schema.json)
 
-| address\_evidence | address\_precision | area\_m2 | bathrooms | bedrooms | building\_id | building\_listing\_count | building\_number |
+| street\_address\_text | price\_eur | bedrooms | area\_m2 | listing\_url | price\_per\_m2 | operation | typology |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | 35 | 1 | 1 | None | None | None |
-| None | None | 98 | 1 | 2 | None | None | None |
-| None | None | 30 | 1 | 0 | None | None | None |
-| None | None | 87 | 1 | 2 | None | None | None |
-| None | None | 113\.98 | 2 | 3 | None | None | None |
+| Rua Angra do Heroísmo | 1042 | 1 | 35 | [https://www\.imovirtual\.com/pt/anuncio/t1\-com\-open\-space\-em\-arroios\-lisboa\-ID1jbAV](<https://www.imovirtual.com/pt/anuncio/t1-com-open-space-em-arroios-lisboa-ID1jbAV>) | 29\.77 | rent | T1 |
+| Avenida Duque de Loulé, 50 | 2300 | 2 | 98 | [https://www\.idealista\.pt/imovel/35467177/](<https://www.idealista.pt/imovel/35467177/>) | 23\.47 | rent | T2 |
+| Rua de São Pedro Mártir, 7 | 900 | 0 | 30 | [https://www\.idealista\.pt/imovel/35116872/](<https://www.idealista.pt/imovel/35116872/>) | 30 | rent | T0 |
+| Rua Cruzado Osberno | 1450 | 2 | 87 | [https://www\.idealista\.pt/imovel/35467299/](<https://www.idealista.pt/imovel/35467299/>) | 16\.67 | rent | T2 |
+| Largo do Chiado | 2600 | 3 | 113\.98 | [https://www\.imovirtual\.com/pt/anuncio/apartamento\-t3\-para\-arrendamento\-ID1jbyL](<https://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jbyL>) | 22\.81 | rent | T3 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,44 +37,44 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| street\_address\_text | text |
+| price\_eur | double precision |
+| bedrooms | integer |
+| area\_m2 | double precision |
+| listing\_url | text |
+| price\_per\_m2 | double precision |
+| operation | text |
+| typology | text |
+| bathrooms | integer |
+| municipality | text |
+| parish\_freguesia | text |
+| floor | text |
+| building\_unit\_hints | text |
+| energy\_rating | text |
+| latitude | double precision |
+| longitude | double precision |
+| source | text |
+| first\_seen | text |
+| last\_seen | text |
+| collected\_at | text |
 | address\_evidence | text |
 | address\_precision | text |
-| area\_m2 | double precision |
-| bathrooms | integer |
-| bedrooms | integer |
-| building\_id | text |
 | building\_listing\_count | integer |
 | building\_number | text |
 | building\_portal\_count | integer |
-| building\_unit\_hints | text |
-| collected\_at | text |
 | data\_quality\_notes | jsonb |
 | description\_address\_text | text |
 | description\_gross\_area\_m2 | double precision |
 | description\_typology | text |
-| energy\_rating | text |
-| first\_seen | text |
-| floor | text |
-| last\_seen | text |
-| latitude | double precision |
-| listing\_id | text |
-| listing\_url | text |
-| longitude | double precision |
-| municipality | text |
-| operation | text |
-| parish\_freguesia | text |
-| price\_eur | double precision |
-| price\_per\_m2 | double precision |
 | selected\_parish | text |
 | snapshot\_at | text |
-| source | text |
 | source\_address\_text | text |
-| street\_address\_text | text |
-| street\_id | text |
 | street\_listing\_count | integer |
 | street\_name | text |
 | street\_portal\_count | integer |
-| typology | text |
+| listing\_id | text |
+| building\_id | text |
+| street\_id | text |
 
 ## How the pipeline works
 

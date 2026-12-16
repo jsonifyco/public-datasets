@@ -8,7 +8,7 @@ Public Citius insolvency notices with debtor, court, publication date and publis
 
 - Refresh: daily
 - Active pipeline version: 13
-- Last published: 2026-12-14T10:18:25.992905Z
+- Last published: 2026-12-15T06:19:50.356143Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Avisos de insolvência / avisos
 
-194 total rows · 50 sampled · Output revision 42
-Published: 2026-12-14T10:18:25.992905Z · Producing pipeline version: 13
+277 total rows · 50 sampled · Output revision 43
+Published: 2026-12-15T06:19:50.356143Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/avisos-354cde498655/sample.csv) · [JSON sample](outputs/43cb4b753508/avisos-354cde498655/sample.json) · [Schema](outputs/43cb4b753508/avisos-354cde498655/schema.json)
 
-| Distrito | Estado do prazo | NIF ou NIPC | Natureza do devedor | Prazo publicado | Processo | Publicado em | Tipo de anúncio |
+| name | Tipo de anúncio | Publicado em | Distrito | Tribunal | Processo | Estado do prazo | NIF ou NIPC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lisboa | Prazo não identificado no documento | 249373106 | Pessoa singular | None | 742/23\.2T8SNT | 2026\-12\-10 | Outro |
-| Porto | Prazo não identificado no documento | 255761651 | Pessoa singular | None | 1341/26\.2T8AMT | 2026\-12\-10 | encerramento |
-| Porto | Prazo não identificado no documento | 231883234 | Pessoa singular | None | 2440/25\.3T8STS | 2026\-12\-09 | encerramento |
-| Porto | Prazo não identificado no documento | 203041704 | Pessoa singular | None | 1392/22\.6T8STS | 2026\-12\-11 | Outro |
-| Porto | Prazo não identificado no documento | 122677420 | Pessoa singular | None | 1365/26\.0T8AMT | 2026\-12\-10 | Outro |
+| Raul Manuel Gomes Pereira | declaração de insolvência | 2026\-12\-09 | Porto | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 3 | 1763/26\.9T8AMT | Prazo identificado no documento | 186890273 |
+| Predilar \- Gestão de Ativos, Unipessoal Lda | PER | 2026\-12\-14 | Porto | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 5 | 4733/26\.3T8VNG | Prazo não identificado no documento | 510481035 |
+| Hugo Miguel dos Santos Coelho | Outro | 2026\-12\-11 | Porto | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 1 | 1310/26\.2T8AMT | Prazo não identificado no documento | 260370010 |
+| Sandra Cristina da Cruz Raposo | encerramento | 2026\-12\-09 | Lisboa | Comarca de Lisboa \- Lisboa / Juízo de Comércio de Lisboa \- Juiz 6 | 22634/26\.3T8LSB | Prazo não identificado no documento | 208126503 |
+| Francisco Manuel da Silva Augusto | encerramento | 2026\-12\-11 | Porto | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | 1392/22\.6T8STS | Prazo não identificado no documento | 203041704 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,32 +37,32 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| name | text |
+| Tipo de anúncio | text |
+| Publicado em | text |
 | Distrito | text |
+| Tribunal | text |
+| Processo | text |
 | Estado do prazo | text |
 | NIF ou NIPC | text |
 | Natureza do devedor | text |
 | Prazo publicado | text |
-| Processo | text |
-| Publicado em | text |
-| Tipo de anúncio | text |
-| Tribunal | text |
 | Ver anúncio no Citius | text |
-| name | text |
 
 ## Avisos de insolvência / insolvency\_notices\_pt
 
-194 total rows · 50 sampled · Output revision 42
-Published: 2026-12-14T10:18:25.992905Z · Producing pipeline version: 13
+277 total rows · 50 sampled · Output revision 43
+Published: 2026-12-15T06:19:50.356143Z · Producing pipeline version: 13
 
 [CSV sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.csv) · [JSON sample](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/sample.json) · [Schema](outputs/43cb4b753508/insolvency-notices-pt-0eb817203930/schema.json)
 
-| source | notice\_type | debtor\_name | debtor\_nif | debtor\_type | court | district | process\_number |
+| debtor\_name | notice\_type | published\_date | district | court | process\_number | claims\_deadline | source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Citius | encerramento | Fpbcars \- Comércio, Reparação e Equipamento Automóvel,Unipessoal Ldª | 516271687 | company | Sintra \- Tribunal Judicial da Comarca de Lisboa Oeste / Juízo de Comércio de Sintra \- Juiz 4 | Lisboa | 10371/26\.3T8SNT |
-| Citius | encerramento | Antonio Mario da Silva Magalhaes; Rosa Maria Sousa Costa Magalhães, | 168424320; 168424339 | individual | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 3 | Porto | 7528/26\.0T8VNG |
-| Citius | declaração de insolvência | Ana Cristina da Silva Rosa | 216157528 | individual | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 4 | Lisboa | 19950/26\.8T8SNT |
-| Citius | other | Carlos Alberto Ramos Oliveira; Isabel Regina Ramos Monteiro | 143610970; 196541905 | individual | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | Porto | 2579/26\.8T8STS |
-| Citius | declaração de insolvência | Luisa Maria Teixeira Carneiro | 179211030 | individual | Comarca do Porto Este \- Amarante / Juízo de Comércio de Amarante \- Juiz 1 | Porto | 1767/26\.1T8AMT |
+| João Magalhães \- Despachante Oficial SP, Unipessoal Lda | other | 2026\-12\-14 | Porto | Vila Nova de Gaia \- Tribunal Judicial da Comarca do Porto / Juízo de Comércio de Vila Nova de Gaia \- Juiz 5 | 1584/26\.9T8VNG\-G | None | Citius |
+| Capital Mc\- Factory Print, Lda\. | declaração de insolvência | 2026\-12\-10 | Lisboa | Comarca de Lisboa Oeste \- Sintra / Juízo de Comércio de Sintra \- Juiz 4 | 19984/26\.2T8SNT | 30 dias, contados após o términus da dilação, que se conta da data da publicação do anúncio eletrónico na Área de Serviços Digitais dos Tribunais \([https://tribunais\.org\.pt](<https://tribunais.org.pt>)\)\. | Citius |
+| Diogo Manuel Oliveira de Vasconcelos | other | 2026\-12\-11 | Porto | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 1 | 4403/23\.4T8VNG | None | Citius |
+| Francisco Manuel da Silva Augusto | encerramento | 2026\-12\-11 | Porto | Comarca do Porto \- Santo Tirso / Juízo de Comércio de Santo Tirso \- Juiz 4 | 1392/22\.6T8STS | None | Citius |
+| Paula Cristina de Carvalho Gomes Pinheiro | other | 2026\-12\-11 | Porto | Comarca do Porto \- Vila Nova de Gaia / Juízo de Comércio de Vila Nova de Gaia \- Juiz 4 | 3578/23\.7T8VNG | None | Citius |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -70,17 +70,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| source | text |
-| notice\_type | text |
 | debtor\_name | text |
+| notice\_type | text |
+| published\_date | text |
+| district | text |
+| court | text |
+| process\_number | text |
+| claims\_deadline | text |
+| source | text |
 | debtor\_nif | text |
 | debtor\_type | text |
-| court | text |
-| district | text |
-| process\_number | text |
 | insolvency\_administrator | text |
-| published\_date | text |
-| claims\_deadline | text |
 | url | text |
 | summary | text |
 

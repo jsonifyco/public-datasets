@@ -1,6 +1,6 @@
 [
   {
-    "name": "article_url",
+    "name": "headline",
     "type": "text"
   },
   {
@@ -8,11 +8,15 @@
     "type": "text"
   },
   {
-    "name": "headline",
+    "name": "publication_date",
     "type": "text"
   },
   {
-    "name": "publication_date",
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "article_url",
     "type": "text"
   },
   {
@@ -21,10 +25,6 @@
   },
   {
     "name": "summary",
-    "type": "text"
-  },
-  {
-    "name": "ticker",
     "type": "text"
   }
 ]

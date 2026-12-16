@@ -23,13 +23,13 @@ Published: 2026-12-14T09:40:51.362670Z · Producing pipeline version: 10
 
 [CSV sample](outputs/b51a367da306/startups-076e0331e1fa/sample.csv) · [JSON sample](outputs/b51a367da306/startups-076e0331e1fa/sample.json) · [Schema](outputs/b51a367da306/startups-076e0331e1fa/schema.json)
 
-| startup\_id | name | website | description | sector\_tags | ai\_tag | source\_sector\_labels | location\_status |
+| name | description | website | sector\_tags | municipality | founded\_year | ai\_tag | source\_sector\_labels |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 9fca06b1c50e045bac8f6182 | Surf Booking | [https://surfbooking\.eu](<https://surfbooking.eu>) | Online surf lesson booking platform connecting surfers with verified surf schools and instructors in Portugal and Spain, with beach\-by\-beach surf forecasts and the SurfBooking OS management software for schools\. | \["Enterprise Software", "Sports &amp; Fitness", "Travel &amp; Hospitality"\] | True | \["Company website: AI/ML product"\] | Source lists Lisbon |
-| 40f04b55d8fa81ce13a48524 | Simplifyer | [https://simplifyer\.io](<https://simplifyer.io>) | Every purchase tells a story\. Not just where you shop, but what you buy, how often, and why it changes\. Until now, that story was invisible\. Simplifyer is the infrastructure layer that captures item\-level purchase behavior at scale — turning receipts into structured, actionable intelligence\. We sell that intelligence to retailers, FMCG brands, insurers, and pharma companies who've been making billion\-dollar decisions on incomplete data\. The market is ready\. The regulation is coming\. We build it\. | \["Data &amp; Analytics", "Retail &amp; E\-commerce"\] | False | \["AdTech/Martech", "RetailTech"\] | Lisbon presence confirmed by public company evidence |
-| 99331afbd86a70c40f211525 | Makemeclear | [https://makemeclear\.com](<https://makemeclear.com>) | An online app that helps dentist easily create clear, elegant, customizable, and impressive treatment plans that patients understand and accept | \["Enterprise Software", "Health &amp; Biotech"\] | False | \["Care", "Creating", "Enterprise Software", "Health", "Health Care", "Patient Care", "Treatment"\] | Source lists Lisbon |
-| 8f255420b383187a5057e5a4 | Vertequip | [https://vertequip\.com](<https://vertequip.com>) | Vertequip develops equipment, accessories, and services to improve the safety and productivity for working at heights\. Its products include S\.T\.E\.P\. No Limits, a solution for any structure that requires access using only a harness; S\.T\.E\.P\. 4Two; S\.T\.E\.P\. Freedom, which is designed for ascending or descending easily into tall structures or mine pits; S\.T\.E\.P\. UP for vertical movements; S\.T\.E\.P\. Deep to access pit mines; S\.T\.E\.P\. Wind to perform maintenance tasks and repairs on wind towers; S\.T\.E\.P\. Offshore to perform difficult tasks in extreme conditions in wind towers and offshore platforms; S\.T\.E\.P\. Climber; S\.T\.E\.P\. Industry to work in confined spaces and around silos; and more\. Vertequip was founded in 2011 and is based in Chamusca, Portugal\. | \["Climate &amp; Energy", "Real Estate &amp; Construction"\] | False | \["Enterprise Technology", "Software &amp; Data"\] | Source lists Lisbon |
-| 106ceabcf15ab36ae06d0023 | Petable | [https://petable\.care](<https://petable.care>) | A mobile app for preventive animal healthcare which helps pet owners proactively follow their healthcare programs Petable\.care operates in the pet care industry, offering a mobile application designed to enhance pet health management for pet owners and veterinarians\. The app allows users to track various aspects of their pets' health, including medication schedules, vaccination records, and overall wellness\. Petable\.care primarily serves pet owners who seek to maintain and improve their pets' health, as well as veterinarians looking to increase compliance with health plans by up to 30%\. The company operates in the digital health market, focusing on pet care solutions\. Its business model revolves around a freemium app, where basic features are available for free, and advanced features or premium content are accessible through a subscription model\. Revenue is generated through these subscriptions and potentially through partnerships with veterinary clinics and pet product companies\. | \["Health &amp; Biotech"\] | False | \["Hard Tech", "Health", "Pets", "Veterinary"\] | Source lists Lisbon |
+| Surf Booking | Online surf lesson booking platform connecting surfers with verified surf schools and instructors in Portugal and Spain, with beach\-by\-beach surf forecasts and the SurfBooking OS management software for schools\. | [https://surfbooking\.eu](<https://surfbooking.eu>) | \["Enterprise Software", "Sports &amp; Fitness", "Travel &amp; Hospitality"\] | Mafra | None | True | \["Company website: AI/ML product"\] |
+| Simplifyer | Every purchase tells a story\. Not just where you shop, but what you buy, how often, and why it changes\. Until now, that story was invisible\. Simplifyer is the infrastructure layer that captures item\-level purchase behavior at scale — turning receipts into structured, actionable intelligence\. We sell that intelligence to retailers, FMCG brands, insurers, and pharma companies who've been making billion\-dollar decisions on incomplete data\. The market is ready\. The regulation is coming\. We build it\. | [https://simplifyer\.io](<https://simplifyer.io>) | \["Data &amp; Analytics", "Retail &amp; E\-commerce"\] | Lisboa | None | False | \["AdTech/Martech", "RetailTech"\] |
+| Makemeclear | An online app that helps dentist easily create clear, elegant, customizable, and impressive treatment plans that patients understand and accept | [https://makemeclear\.com](<https://makemeclear.com>) | \["Enterprise Software", "Health &amp; Biotech"\] | Lisboa | None | False | \["Care", "Creating", "Enterprise Software", "Health", "Health Care", "Patient Care", "Treatment"\] |
+| Vertequip | Vertequip develops equipment, accessories, and services to improve the safety and productivity for working at heights\. Its products include S\.T\.E\.P\. No Limits, a solution for any structure that requires access using only a harness; S\.T\.E\.P\. 4Two; S\.T\.E\.P\. Freedom, which is designed for ascending or descending easily into tall structures or mine pits; S\.T\.E\.P\. UP for vertical movements; S\.T\.E\.P\. Deep to access pit mines; S\.T\.E\.P\. Wind to perform maintenance tasks and repairs on wind towers; S\.T\.E\.P\. Offshore to perform difficult tasks in extreme conditions in wind towers and offshore platforms; S\.T\.E\.P\. Climber; S\.T\.E\.P\. Industry to work in confined spaces and around silos; and more\. Vertequip was founded in 2011 and is based in Chamusca, Portugal\. | [https://vertequip\.com](<https://vertequip.com>) | \["Climate &amp; Energy", "Real Estate &amp; Construction"\] | Lisboa | 2011 | False | \["Enterprise Technology", "Software &amp; Data"\] |
+| Petable | A mobile app for preventive animal healthcare which helps pet owners proactively follow their healthcare programs Petable\.care operates in the pet care industry, offering a mobile application designed to enhance pet health management for pet owners and veterinarians\. The app allows users to track various aspects of their pets' health, including medication schedules, vaccination records, and overall wellness\. Petable\.care primarily serves pet owners who seek to maintain and improve their pets' health, as well as veterinarians looking to increase compliance with health plans by up to 30%\. The company operates in the digital health market, focusing on pet care solutions\. Its business model revolves around a freemium app, where basic features are available for free, and advanced features or premium content are accessible through a subscription model\. Revenue is generated through these subscriptions and potentially through partnerships with veterinary clinics and pet product companies\. | [https://petable\.care](<https://petable.care>) | \["Health &amp; Biotech"\] | Oeiras | None | False | \["Hard Tech", "Health", "Pets", "Veterinary"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,28 +37,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| startup\_id | text |
 | name | text |
-| website | text |
 | description | text |
+| website | text |
 | sector\_tags | jsonb |
+| municipality | text |
+| founded\_year | integer |
 | ai\_tag | boolean |
 | source\_sector\_labels | jsonb |
 | location\_status | text |
 | location\_evidence | jsonb |
-| founded\_year | integer |
 | sources | jsonb |
 | source\_urls | jsonb |
-| source\_ids | jsonb |
-| observed\_date | text |
 | possible\_duplicate | boolean |
+| observed\_date | text |
 | quality\_notes | jsonb |
 | founded\_year\_evidence | jsonb |
 | founded\_year\_conflict | text |
-| municipality | text |
 | website\_status | text |
 | website\_check\_note | text |
 | website\_checked\_date | text |
+| startup\_id | text |
+| source\_ids | jsonb |
 
 ## Lisbon startups / Programme leads
 
@@ -67,13 +67,13 @@ Published: 2026-12-14T09:40:51.362670Z · Producing pipeline version: 10
 
 [CSV sample](outputs/b51a367da306/programme-leads-3868f35eade2/sample.csv) · [JSON sample](outputs/b51a367da306/programme-leads-3868f35eade2/sample.json) · [Schema](outputs/b51a367da306/programme-leads-3868f35eade2/schema.json)
 
-| startup\_id | name | website | description | sector\_tags | ai\_tag | source\_sector\_labels | location\_status |
+| name | description | website | sector\_tags | municipality | founded\_year | ai\_tag | source\_sector\_labels |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| f69fa717f3d06ce36cacee18 | Mobwiser | [https://mobwiser\.com](<https://mobwiser.com>) | None | \["Other / Unclear"\] | False | \["Education"\] | Site not reachable; fewer than two independent sources |
-| ee14864b0b46db5077f24d95 | Velvet Formula | [https://velvetformula\.com](<https://velvetformula.com>) | Offering market solutions to crypto exchanges and trade execution services We are a team of exceptional engineers, physicists and professional market experts\. Our unique combination of skills allows us to design and build liquidity solutions that are mathematically stable and technically robust\. We have been operating robust trading infrastructure for digital currencies since 2018\. Our expertise, diligence, risk management and transparency practices stem from the traditional markets where we were market makers long before starting Velvetformula\. Our uncompromising approach allowed us to build scalable and antifragile solutions to hit client's liquidity targets\. If you are running a digital currency exchange \-\- Increase your trading volume with our turn\-key solution to manage risk and eliminate fraudulent activity while creating solid order books with tiny spreads\. We support all major crypto\-to\-crypto as well as crypto\-to\-fiat trading pairs\. We at Velvetformula realize that our products constitute a crucial part of the crypto trading ecosystem therefore we take a great care in designing and building correct antifragile software\. We solve client problems employing functional programming, formal verification and robust error handling\. Passion for creating stable maintainable software is an inherent core value of every member of our team\. | \["Blockchain &amp; Crypto", "Fintech"\] | False | \["Fintech", "Risk Management"\] | Site not reachable; fewer than two independent sources |
-| 599058a51a4ebe5bd7bf7016 | Poleepo | [https://poleepo\.cloud](<https://poleepo.cloud>) | Empowering e\-commerce growth with intelligent AI agents that orchestrate seamless multi\-channel sales and streamline complex operations, transforming manual workflows into autonomous, scalable, and high\-performance business engines\. | \["Enterprise Software", "Retail &amp; E\-commerce"\] | True | \["AI", "Company website: AI/ML product", "Retail Tech", "Supply Chain &amp; Logistics"\] | Lisbon programme member; location unconfirmed |
-| ab5902bc099237367cd72034 | Framedrop | [https://framedrop\.ai](<https://framedrop.ai>) | Framedrop\.ai is an AI\-powered platform designed to help media companies transform long\-form shows into short\-form videos, articles, and SEO\-optimized content for digital and social distribution\. | \["Marketing &amp; Media", "AI"\] | True | \["AdTech/Martech"\] | Lisbon programme member; location unconfirmed |
-| edf4b85c07dcfaadceb1df8c | Finmap | [https://finmap\.online](<https://finmap.online>) | Finmap is a financial management platform for owners of small and mid\-sized businesses\. It brings income, expenses and balances from every bank account, card and currency into one live view, with cash flow and profit reports, so owners can see what the business earns, spends and actually has left\. | \["Enterprise Software", "Fintech", "AI"\] | True | \["Company website: AI/ML product", "Fintech"\] | Lisbon programme member; location unconfirmed |
+| Mobwiser | None | [https://mobwiser\.com](<https://mobwiser.com>) | \["Other / Unclear"\] | Lisboa | None | False | \["Education"\] |
+| Velvet Formula | Offering market solutions to crypto exchanges and trade execution services We are a team of exceptional engineers, physicists and professional market experts\. Our unique combination of skills allows us to design and build liquidity solutions that are mathematically stable and technically robust\. We have been operating robust trading infrastructure for digital currencies since 2018\. Our expertise, diligence, risk management and transparency practices stem from the traditional markets where we were market makers long before starting Velvetformula\. Our uncompromising approach allowed us to build scalable and antifragile solutions to hit client's liquidity targets\. If you are running a digital currency exchange \-\- Increase your trading volume with our turn\-key solution to manage risk and eliminate fraudulent activity while creating solid order books with tiny spreads\. We support all major crypto\-to\-crypto as well as crypto\-to\-fiat trading pairs\. We at Velvetformula realize that our products constitute a crucial part of the crypto trading ecosystem therefore we take a great care in designing and building correct antifragile software\. We solve client problems employing functional programming, formal verification and robust error handling\. Passion for creating stable maintainable software is an inherent core value of every member of our team\. | [https://velvetformula\.com](<https://velvetformula.com>) | \["Blockchain &amp; Crypto", "Fintech"\] | Lisboa | None | False | \["Fintech", "Risk Management"\] |
+| Poleepo | Empowering e\-commerce growth with intelligent AI agents that orchestrate seamless multi\-channel sales and streamline complex operations, transforming manual workflows into autonomous, scalable, and high\-performance business engines\. | [https://poleepo\.cloud](<https://poleepo.cloud>) | \["Enterprise Software", "Retail &amp; E\-commerce"\] | None | None | True | \["AI", "Company website: AI/ML product", "Retail Tech", "Supply Chain &amp; Logistics"\] |
+| Framedrop | Framedrop\.ai is an AI\-powered platform designed to help media companies transform long\-form shows into short\-form videos, articles, and SEO\-optimized content for digital and social distribution\. | [https://framedrop\.ai](<https://framedrop.ai>) | \["Marketing &amp; Media", "AI"\] | None | None | True | \["AdTech/Martech"\] |
+| Finmap | Finmap is a financial management platform for owners of small and mid\-sized businesses\. It brings income, expenses and balances from every bank account, card and currency into one live view, with cash flow and profit reports, so owners can see what the business earns, spends and actually has left\. | [https://finmap\.online](<https://finmap.online>) | \["Enterprise Software", "Fintech", "AI"\] | None | None | True | \["Company website: AI/ML product", "Fintech"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -81,28 +81,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| startup\_id | text |
 | name | text |
-| website | text |
 | description | text |
+| website | text |
 | sector\_tags | jsonb |
+| municipality | text |
+| founded\_year | integer |
 | ai\_tag | boolean |
 | source\_sector\_labels | jsonb |
 | location\_status | text |
 | location\_evidence | jsonb |
-| founded\_year | integer |
 | sources | jsonb |
 | source\_urls | jsonb |
-| source\_ids | jsonb |
-| observed\_date | text |
 | possible\_duplicate | boolean |
+| observed\_date | text |
 | quality\_notes | jsonb |
 | founded\_year\_evidence | jsonb |
 | founded\_year\_conflict | text |
-| municipality | text |
 | website\_status | text |
 | website\_check\_note | text |
 | website\_checked\_date | text |
+| startup\_id | text |
+| source\_ids | jsonb |
 
 ## How the pipeline works
 

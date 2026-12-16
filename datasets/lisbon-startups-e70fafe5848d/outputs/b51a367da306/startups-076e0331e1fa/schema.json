@@ -1,14 +1,6 @@
 [
   {
-    "name": "startup_id",
-    "type": "text"
-  },
-  {
     "name": "name",
-    "type": "text"
-  },
-  {
-    "name": "website",
     "type": "text"
   },
   {
@@ -16,8 +8,20 @@
     "type": "text"
   },
   {
+    "name": "website",
+    "type": "text"
+  },
+  {
     "name": "sector_tags",
     "type": "jsonb"
+  },
+  {
+    "name": "municipality",
+    "type": "text"
+  },
+  {
+    "name": "founded_year",
+    "type": "integer"
   },
   {
     "name": "ai_tag",
@@ -36,10 +40,6 @@
     "type": "jsonb"
   },
   {
-    "name": "founded_year",
-    "type": "integer"
-  },
-  {
     "name": "sources",
     "type": "jsonb"
   },
@@ -48,16 +48,12 @@
     "type": "jsonb"
   },
   {
-    "name": "source_ids",
-    "type": "jsonb"
+    "name": "possible_duplicate",
+    "type": "boolean"
   },
   {
     "name": "observed_date",
     "type": "text"
-  },
-  {
-    "name": "possible_duplicate",
-    "type": "boolean"
   },
   {
     "name": "quality_notes",
@@ -72,10 +68,6 @@
     "type": "text"
   },
   {
-    "name": "municipality",
-    "type": "text"
-  },
-  {
     "name": "website_status",
     "type": "text"
   },
@@ -86,5 +78,13 @@
   {
     "name": "website_checked_date",
     "type": "text"
+  },
+  {
+    "name": "startup_id",
+    "type": "text"
+  },
+  {
+    "name": "source_ids",
+    "type": "jsonb"
   }
 ]

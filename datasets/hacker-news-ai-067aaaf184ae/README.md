@@ -23,13 +23,13 @@ Published: 2026-11-09T09:11:23.908539Z · Producing pipeline version: 5
 
 [CSV sample](outputs/e4bf8da6eaee/stories-ccc5ed3d0215/sample.csv) · [JSON sample](outputs/e4bf8da6eaee/stories-ccc5ed3d0215/sample.json) · [Schema](outputs/e4bf8da6eaee/stories-ccc5ed3d0215/schema.json)
 
-| author | collected\_at | comment\_count | feed | hn\_url | is\_ai | published\_at | rank |
+| title | score | rank | author | url | collected\_at | comment\_count | feed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| surprisetalk | 2026\-11\-09T09:08:51\.263608\+00:00 | 3 | top | [https://news\.ycombinator\.com/item?id=50373768](<https://news.ycombinator.com/item?id=50373768>) | False | 2026\-11\-05T01:15:15\+00:00 | 12 |
-| niceguitars | 2026\-11\-09T09:09:42\.294040\+00:00 | 0 | top | [https://news\.ycombinator\.com/item?id=50420599](<https://news.ycombinator.com/item?id=50420599>) | False | 2026\-11\-09T03:15:17\+00:00 | 19 |
-| xmddmx | 2026\-11\-09T09:08:18\.642752\+00:00 | 278 | top | [https://news\.ycombinator\.com/item?id=50416158](<https://news.ycombinator.com/item?id=50416158>) | False | 2026\-11\-08T19:20:32\+00:00 | 7 |
-| Bluestein | 2026\-11\-09T09:09:22\.237786\+00:00 | 0 | top | [https://news\.ycombinator\.com/item?id=50404428](<https://news.ycombinator.com/item?id=50404428>) | False | 2026\-11\-07T13:35:16\+00:00 | 13 |
-| edward | 2026\-11\-09T09:10:55\.889881\+00:00 | 80 | top | [https://news\.ycombinator\.com/item?id=50416456](<https://news.ycombinator.com/item?id=50416456>) | False | 2026\-11\-08T19:48:32\+00:00 | 27 |
+| Quasi\-Logarithmic Kitchen Timer | 20 | 12 | surprisetalk | [https://blog\.coredump\.cx/p/quasi\-logarithmic\-kitchen\-timer](<https://blog.coredump.cx/p/quasi-logarithmic-kitchen-timer>) | 2026\-11\-09T09:08:51\.263608\+00:00 | 3 | top |
+| The Qlobe: Rotating Quine \(2010\) | 25 | 19 | niceguitars | [http://mamememo\.blogspot\.com/2010/09/qlobe\.html](<http://mamememo.blogspot.com/2010/09/qlobe.html>) | 2026\-11\-09T09:09:42\.294040\+00:00 | 0 | top |
+| Outlook\.com is rejecting email from domains without DMARC | 391 | 7 | xmddmx | [https://mailroute\.net/blog/outlook\-rejecting\-email\-without\-dmarc](<https://mailroute.net/blog/outlook-rejecting-email-without-dmarc>) | 2026\-11\-09T09:08:18\.642752\+00:00 | 278 | top |
+| Ur\-Nammu Founder of the Sumerian Renaissance | 23 | 13 | Bluestein | [https://www\.worldhistory\.org/Ur\-Nammu/](<https://www.worldhistory.org/Ur-Nammu/>) | 2026\-11\-09T09:09:22\.237786\+00:00 | 0 | top |
+| The Web Is More Than Enough, by Paul Ford | 135 | 27 | edward | [https://ftrain\.com/aboard\-the\-web\-is\-more\-than\-enough](<https://ftrain.com/aboard-the-web-is-more-than-enough>) | 2026\-11\-09T09:10:55\.889881\+00:00 | 80 | top |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,18 +37,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
+| score | integer |
+| rank | integer |
 | author | text |
+| url | text |
 | collected\_at | text |
 | comment\_count | integer |
 | feed | text |
 | hn\_url | text |
 | is\_ai | boolean |
 | published\_at | text |
-| rank | integer |
-| score | integer |
 | story\_id | jsonb |
-| title | text |
-| url | text |
 
 ## How the pipeline works
 

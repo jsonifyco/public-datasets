@@ -1,6 +1,22 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "score",
+    "type": "integer"
+  },
+  {
+    "name": "rank",
+    "type": "integer"
+  },
+  {
     "name": "author",
+    "type": "text"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
@@ -28,23 +44,7 @@
     "type": "text"
   },
   {
-    "name": "rank",
-    "type": "integer"
-  },
-  {
-    "name": "score",
-    "type": "integer"
-  },
-  {
     "name": "story_id",
     "type": "jsonb"
-  },
-  {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "url",
-    "type": "text"
   }
 ]

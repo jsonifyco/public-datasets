@@ -8,7 +8,7 @@ UK 4K UHD Blu\-ray listings from HMV and Rarewaves, with prices in GBP, displaye
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-14T09:38:38.885541Z
+- Last published: 2026-12-15T09:02:22.374881Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## UK 4K UHD Blu\-ray Price History / price\_history
 
-3,220 total rows · 50 sampled · Output revision 26
-Published: 2026-12-14T09:38:38.885541Z · Producing pipeline version: 1
+3,367 total rows · 50 sampled · Output revision 27
+Published: 2026-12-15T09:02:22.374881Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/1468933064cd/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/1468933064cd/price-history-3b9b0d17ff6d/schema.json)
 
-| store | title | format | edition\_note | product\_url | store\_product\_id | captured\_at | capture\_date |
+| title | price\_gbp | was\_rrp\_gbp | store | format | advertised\_discount\_pct | in\_stock | product\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rarewaves | Memories of Murder | 4K Ultra HD | Dual Format | [https://www\.rarewaves\.com/products/5021866029528\-memories\-of\-murder\-4k\-uhdblu\-ray](<https://www.rarewaves.com/products/5021866029528-memories-of-murder-4k-uhdblu-ray>) | 5021866029528 | 2026\-12\-01T09:05:50\.689651\+00:00 | 2026\-12\-01 |
-| Rarewaves | Star Wars: The Mandalorian and Grogu Limited Edition 4K UHD Steelbook | 4K Ultra HD | Steelbook | [https://www\.rarewaves\.com/products/5056719202360\-star\-wars\-the\-mandalorian\-and\-grogu](<https://www.rarewaves.com/products/5056719202360-star-wars-the-mandalorian-and-grogu>) | 5056719202360 | 2026\-12\-12T09:01:40\.732437\+00:00 | 2026\-12\-12 |
-| Rarewaves | The Apartment Limited Edition | 4K Ultra HD | Limited Edition | [https://www\.rarewaves\.com/products/5027035029368\-the\-apartment\-limited\-edition\-4k\-uhd](<https://www.rarewaves.com/products/5027035029368-the-apartment-limited-edition-4k-uhd>) | 5027035029368 | 2026\-12\-09T09:00:38\.422717\+00:00 | 2026\-12\-09 |
-| HMV | Gremlins | 4K Ultra HD Blu\-ray | Gremlins | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/gremlins](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/gremlins>) | 591297 | 2026\-11\-25T09:00:28\.192798\+00:00 | 2026\-11\-25 |
-| HMV | Blow Out \- The Criterion Collection | 4K Ultra HD Blu\-ray | Blow Out \- The Criterion Collection | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/blow\-out\-the\-criterion\-collection](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/blow-out-the-criterion-collection>) | 334909 | 2026\-12\-07T09:07:55\.932398\+00:00 | 2026\-12\-07 |
+| Memories of Murder | 19\.99 | None | Rarewaves | 4K Ultra HD | None | True | [https://www\.rarewaves\.com/products/5021866029528\-memories\-of\-murder\-4k\-uhdblu\-ray](<https://www.rarewaves.com/products/5021866029528-memories-of-murder-4k-uhdblu-ray>) |
+| Star Wars: The Mandalorian and Grogu Limited Edition 4K UHD Steelbook | 36\.46 | None | Rarewaves | 4K Ultra HD | None | True | [https://www\.rarewaves\.com/products/5056719202360\-star\-wars\-the\-mandalorian\-and\-grogu](<https://www.rarewaves.com/products/5056719202360-star-wars-the-mandalorian-and-grogu>) |
+| The Apartment Limited Edition | 30\.41 | None | Rarewaves | 4K Ultra HD | None | True | [https://www\.rarewaves\.com/products/5027035029368\-the\-apartment\-limited\-edition\-4k\-uhd](<https://www.rarewaves.com/products/5027035029368-the-apartment-limited-edition-4k-uhd>) |
+| Gremlins | 14\.99 | None | HMV | 4K Ultra HD Blu\-ray | 20 | False | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/gremlins](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/gremlins>) |
+| Blow Out \- The Criterion Collection | 29\.99 | None | HMV | 4K Ultra HD Blu\-ray | None | False | [https://hmv\.com/store/film\-tv/4k\-ultra\-hd\-blu\-ray/blow\-out\-the\-criterion\-collection](<https://hmv.com/store/film-tv/4k-ultra-hd-blu-ray/blow-out-the-criterion-collection>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| store | text |
 | title | text |
-| format | text |
-| edition\_note | text |
-| product\_url | text |
-| store\_product\_id | text |
-| captured\_at | text |
-| capture\_date | text |
-| observation\_key | text |
-| was\_rrp\_gbp | double precision |
-| advertised\_discount\_pct | double precision |
 | price\_gbp | double precision |
-| advertised\_offer | text |
+| was\_rrp\_gbp | double precision |
+| store | text |
+| format | text |
+| advertised\_discount\_pct | double precision |
 | in\_stock | boolean |
+| product\_url | text |
+| advertised\_offer | text |
+| edition\_note | text |
 | rank | integer |
+| capture\_date | text |
+| captured\_at | text |
+| store\_product\_id | text |
+| observation\_key | text |
 
 ## How the pipeline works
 

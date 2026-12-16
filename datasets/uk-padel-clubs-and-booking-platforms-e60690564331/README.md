@@ -23,13 +23,13 @@ Published: 2026-12-01T08:59:35.551997Z · Producing pipeline version: 1
 
 [CSV sample](outputs/2ab3e40a4e6f/venues-bc318ecbb352/sample.csv) · [JSON sample](outputs/2ab3e40a4e6f/venues-bc318ecbb352/sample.json) · [Schema](outputs/2ab3e40a4e6f/venues-bc318ecbb352/schema.json)
 
-| venue\_name | operator | address | city | postcode | latitude | longitude | padel\_courts |
+| venue\_name | address | city | operator | off\_peak\_gbp\_per\_hour | peak\_gbp\_per\_hour | booking\_url | website |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| National Tennis Centre Padel | None | None | None | None | None | None | None |
-| EPSOM | PADELHUB | 7\-8 Blenheim Road, Epsom, KT19 9BE | Epsom | KT19 9BE | None | None | None |
-| PADELHUB FLEET | PADELHUB | Unit 3 Beacon Hill, Logistics Park, Fleet GU52 8DY | Fleet | GU52 8DY | None | None | None |
-| PADELHUB Reading | PADELHUB | Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH | Reading | RG1 3DH | None | None | None |
-| The Padel Club TraffordCity | The Padel Club | 15 Trafford Way, Manchester, M41 7JA | Manchester | M41 7JA | None | None | 11 |
+| National Tennis Centre Padel | None | None | None | None | None | None | [https://clubspark\.lta\.org\.uk/PadelNTC](<https://clubspark.lta.org.uk/PadelNTC>) |
+| EPSOM | 7\-8 Blenheim Road, Epsom, KT19 9BE | Epsom | PADELHUB | None | None | [https://playtomic\.com/clubs/the\-padel\-hub\-kt19\-epsom](<https://playtomic.com/clubs/the-padel-hub-kt19-epsom>) | [https://www\.padelhub\.uk/locations/epsom](<https://www.padelhub.uk/locations/epsom>) |
+| PADELHUB FLEET | Unit 3 Beacon Hill, Logistics Park, Fleet GU52 8DY | Fleet | PADELHUB | None | None | [https://playtomic\.com/clubs/the\-padel\-hub\-gu52\-fleet](<https://playtomic.com/clubs/the-padel-hub-gu52-fleet>) | [https://www\.padelhub\.uk/locations/fleet](<https://www.padelhub.uk/locations/fleet>) |
+| PADELHUB Reading | Unit 4 Kenavon Drive, Forbury Business Park, Reading, RG1 3DH | Reading | PADELHUB | None | None | [https://playtomic\.com/clubs/the\-padel\-hub\-rg1\-reading](<https://playtomic.com/clubs/the-padel-hub-rg1-reading>) | [https://www\.padelhub\.uk/locations/reading](<https://www.padelhub.uk/locations/reading>) |
+| The Padel Club TraffordCity | 15 Trafford Way, Manchester, M41 7JA | Manchester | The Padel Club | 32 | 42 | None | [https://thepadelclub\.co\.uk/club/trafford\-city/](<https://thepadelclub.co.uk/club/trafford-city/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,21 +38,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | venue\_name | text |
-| operator | text |
 | address | text |
 | city | text |
+| operator | text |
+| off\_peak\_gbp\_per\_hour | integer |
+| peak\_gbp\_per\_hour | integer |
+| booking\_url | text |
+| website | text |
+| source | jsonb |
 | postcode | text |
-| latitude | double precision |
-| longitude | double precision |
 | padel\_courts | integer |
 | indoor\_outdoor | text |
 | booking\_platform | text |
-| booking\_url | text |
-| website | text |
 | phone | text |
-| off\_peak\_gbp\_per\_hour | integer |
-| peak\_gbp\_per\_hour | integer |
-| source | jsonb |
+| latitude | double precision |
+| longitude | double precision |
 | collected\_at | text |
 
 ## How the pipeline works

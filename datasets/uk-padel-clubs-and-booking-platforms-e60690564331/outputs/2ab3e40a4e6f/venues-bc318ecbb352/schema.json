@@ -4,10 +4,6 @@
     "type": "text"
   },
   {
-    "name": "operator",
-    "type": "text"
-  },
-  {
     "name": "address",
     "type": "text"
   },
@@ -16,16 +12,32 @@
     "type": "text"
   },
   {
-    "name": "postcode",
+    "name": "operator",
     "type": "text"
   },
   {
-    "name": "latitude",
-    "type": "double precision"
+    "name": "off_peak_gbp_per_hour",
+    "type": "integer"
   },
   {
-    "name": "longitude",
-    "type": "double precision"
+    "name": "peak_gbp_per_hour",
+    "type": "integer"
+  },
+  {
+    "name": "booking_url",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "jsonb"
+  },
+  {
+    "name": "postcode",
+    "type": "text"
   },
   {
     "name": "padel_courts",
@@ -40,28 +52,16 @@
     "type": "text"
   },
   {
-    "name": "booking_url",
-    "type": "text"
-  },
-  {
-    "name": "website",
-    "type": "text"
-  },
-  {
     "name": "phone",
     "type": "text"
   },
   {
-    "name": "off_peak_gbp_per_hour",
-    "type": "integer"
+    "name": "latitude",
+    "type": "double precision"
   },
   {
-    "name": "peak_gbp_per_hour",
-    "type": "integer"
-  },
-  {
-    "name": "source",
-    "type": "jsonb"
+    "name": "longitude",
+    "type": "double precision"
   },
   {
     "name": "collected_at",

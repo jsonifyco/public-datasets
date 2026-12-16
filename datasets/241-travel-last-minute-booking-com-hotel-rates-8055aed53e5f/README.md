@@ -23,13 +23,13 @@ Published: 2026-11-09T06:14:08.519161Z · Producing pipeline version: 1
 
 [CSV sample](outputs/5b91c807a520/rates-ff24aad2c015/sample.csv) · [JSON sample](outputs/5b91c807a520/rates-ff24aad2c015/sample.json) · [Schema](outputs/5b91c807a520/rates-ff24aad2c015/schema.json)
 
-| breakfast\_included | check\_in | city | collected\_at | currency | deal\_discount\_badge\_text | district | free\_cancellation |
+| hotel\_name | price\_per\_night | currency | city | check\_in | total\_price | hotel\_url | district |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | 2026\-11\-10 | Vienna | 2026\-11\-09T06:12:24\.000732\+00:00 | EUR | Booking\.com pays | 01\. Innere Stadt, Vienna | None |
-| None | 2026\-11\-11 | Lisbon | 2026\-11\-09T06:14:00\.386014\+00:00 | EUR | Limited\-time Deal | Parque das Nacoes, Lisbon | None |
-| True | 2026\-11\-09 | Lisbon | 2026\-11\-09T06:13:51\.525397\+00:00 | EUR | Late Escape Deal | Alcântara, Lisbon | None |
-| None | 2026\-11\-10 | Munich | 2026\-11\-09T06:13:36\.865833\+00:00 | EUR | None | Ludwigsvorstadt, Munich | None |
-| None | 2026\-11\-09 | Vienna | 2026\-11\-09T06:12:21\.413845\+00:00 | EUR | Bonus savings; Booking\.com pays | 14\. Penzing, Vienna | None |
+| Rosewood Vienna | 564\.8 | EUR | Vienna | 2026\-11\-10 | 1129\.6 | [https://www\.booking\.com/hotel/at/rosewood\-vienna\-wien\.html?checkin=2026\-11\-10&amp;checkout=2026\-11\-12&amp;group\_adults=2&amp;group\_children=0&amp;no\_rooms=1&amp;selected\_currency=EUR](<https://www.booking.com/hotel/at/rosewood-vienna-wien.html?checkin=2026-11-10&amp;checkout=2026-11-12&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR>) | 01\. Innere Stadt, Vienna |
+| Ikonik Lisboa | 435\.07 | EUR | Lisbon | 2026\-11\-11 | 435\.07 | [https://www\.booking\.com/hotel/pt/ikonik\-lisboa\.html?checkin=2026\-11\-11&amp;checkout=2026\-11\-12&amp;group\_adults=2&amp;group\_children=0&amp;no\_rooms=1&amp;selected\_currency=EUR](<https://www.booking.com/hotel/pt/ikonik-lisboa.html?checkin=2026-11-11&amp;checkout=2026-11-12&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR>) | Parque das Nacoes, Lisbon |
+| MACAM Hotel | 267\.92 | EUR | Lisbon | 2026\-11\-09 | 267\.92 | [https://www\.booking\.com/hotel/pt/macam\-lisboa\.html?checkin=2026\-11\-09&amp;checkout=2026\-11\-10&amp;group\_adults=2&amp;group\_children=0&amp;no\_rooms=1&amp;selected\_currency=EUR](<https://www.booking.com/hotel/pt/macam-lisboa.html?checkin=2026-11-09&amp;checkout=2026-11-10&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR>) | Alcântara, Lisbon |
+| Hotel Excelsior Munich | 535\.82 | EUR | Munich | 2026\-11\-10 | 1071\.64 | [https://www\.booking\.com/hotel/de/excelsior\-munchen\.html?checkin=2026\-11\-10&amp;checkout=2026\-11\-12&amp;group\_adults=2&amp;group\_children=0&amp;no\_rooms=1&amp;selected\_currency=EUR](<https://www.booking.com/hotel/de/excelsior-munchen.html?checkin=2026-11-10&amp;checkout=2026-11-12&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR>) | Ludwigsvorstadt, Munich |
+| Grand Hotel Palace Schönbrunn \- operated by Czech Inn | 95 | EUR | Vienna | 2026\-11\-09 | 95 | [https://www\.booking\.com/hotel/at/doubletree\-by\-hilton\-vienna\-schonbrunn\.html?checkin=2026\-11\-09&amp;checkout=2026\-11\-10&amp;group\_adults=2&amp;group\_children=0&amp;no\_rooms=1&amp;selected\_currency=EUR](<https://www.booking.com/hotel/at/doubletree-by-hilton-vienna-schonbrunn.html?checkin=2026-11-09&amp;checkout=2026-11-10&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR>) | 14\. Penzing, Vienna |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| breakfast\_included | boolean |
-| check\_in | text |
-| city | text |
-| collected\_at | text |
-| currency | text |
-| deal\_discount\_badge\_text | text |
-| district | text |
-| free\_cancellation | boolean |
-| hotel\_id | text |
 | hotel\_name | text |
-| hotel\_url | text |
-| nights | integer |
 | price\_per\_night | double precision |
-| review\_count | integer |
-| review\_score | double precision |
+| currency | text |
+| city | text |
+| check\_in | text |
+| total\_price | double precision |
+| hotel\_url | text |
+| district | text |
+| nights | integer |
 | room\_type | text |
 | stars | integer |
-| total\_price | double precision |
+| review\_score | double precision |
+| review\_count | integer |
+| breakfast\_included | boolean |
+| free\_cancellation | boolean |
+| deal\_discount\_badge\_text | text |
+| collected\_at | text |
+| hotel\_id | text |
 
 ## How the pipeline works
 

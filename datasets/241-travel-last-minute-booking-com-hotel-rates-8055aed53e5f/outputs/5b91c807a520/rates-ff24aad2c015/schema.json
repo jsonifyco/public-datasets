@@ -1,10 +1,14 @@
 [
   {
-    "name": "breakfast_included",
-    "type": "boolean"
+    "name": "hotel_name",
+    "type": "text"
   },
   {
-    "name": "check_in",
+    "name": "price_per_night",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
     "type": "text"
   },
   {
@@ -12,15 +16,15 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
+    "name": "check_in",
     "type": "text"
   },
   {
-    "name": "currency",
-    "type": "text"
+    "name": "total_price",
+    "type": "double precision"
   },
   {
-    "name": "deal_discount_badge_text",
+    "name": "hotel_url",
     "type": "text"
   },
   {
@@ -28,36 +32,8 @@
     "type": "text"
   },
   {
-    "name": "free_cancellation",
-    "type": "boolean"
-  },
-  {
-    "name": "hotel_id",
-    "type": "text"
-  },
-  {
-    "name": "hotel_name",
-    "type": "text"
-  },
-  {
-    "name": "hotel_url",
-    "type": "text"
-  },
-  {
     "name": "nights",
     "type": "integer"
-  },
-  {
-    "name": "price_per_night",
-    "type": "double precision"
-  },
-  {
-    "name": "review_count",
-    "type": "integer"
-  },
-  {
-    "name": "review_score",
-    "type": "double precision"
   },
   {
     "name": "room_type",
@@ -68,7 +44,31 @@
     "type": "integer"
   },
   {
-    "name": "total_price",
+    "name": "review_score",
     "type": "double precision"
+  },
+  {
+    "name": "review_count",
+    "type": "integer"
+  },
+  {
+    "name": "breakfast_included",
+    "type": "boolean"
+  },
+  {
+    "name": "free_cancellation",
+    "type": "boolean"
+  },
+  {
+    "name": "deal_discount_badge_text",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "hotel_id",
+    "type": "text"
   }
 ]

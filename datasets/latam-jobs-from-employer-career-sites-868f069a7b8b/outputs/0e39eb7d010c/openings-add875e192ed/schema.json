@@ -1,15 +1,23 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
     "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "location",
+    "type": "text"
+  },
+  {
+    "name": "country",
     "type": "text"
   },
   {
     "name": "countries",
     "type": "jsonb"
-  },
-  {
-    "name": "country",
-    "type": "text"
   },
   {
     "name": "description",
@@ -24,15 +32,7 @@
     "type": "text"
   },
   {
-    "name": "job_id",
-    "type": "text"
-  },
-  {
     "name": "job_url",
-    "type": "text"
-  },
-  {
-    "name": "location",
     "type": "text"
   },
   {
@@ -44,19 +44,19 @@
     "type": "text"
   },
   {
-    "name": "source_job_id",
-    "type": "text"
-  },
-  {
     "name": "team",
     "type": "text"
   },
   {
-    "name": "title",
+    "name": "workplace",
     "type": "text"
   },
   {
-    "name": "workplace",
+    "name": "job_id",
+    "type": "text"
+  },
+  {
+    "name": "source_job_id",
     "type": "text"
   }
 ]

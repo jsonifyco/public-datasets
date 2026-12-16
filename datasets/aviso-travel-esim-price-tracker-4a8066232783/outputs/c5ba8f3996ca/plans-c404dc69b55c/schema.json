@@ -1,38 +1,10 @@
 [
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "coverage_type",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "data_gb",
-    "type": "double precision"
-  },
-  {
-    "name": "destination_country_iso2",
-    "type": "text"
-  },
-  {
-    "name": "destination_country_name",
-    "type": "text"
-  },
-  {
-    "name": "network_speed_notes",
-    "type": "text"
-  },
-  {
     "name": "plan_name",
     "type": "text"
   },
   {
-    "name": "plan_url",
+    "name": "provider",
     "type": "text"
   },
   {
@@ -40,12 +12,32 @@
     "type": "double precision"
   },
   {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "destination_country_name",
+    "type": "text"
+  },
+  {
     "name": "price_usd",
     "type": "double precision"
   },
   {
-    "name": "provider",
+    "name": "plan_url",
     "type": "text"
+  },
+  {
+    "name": "destination_country_iso2",
+    "type": "text"
+  },
+  {
+    "name": "coverage_type",
+    "type": "text"
+  },
+  {
+    "name": "data_gb",
+    "type": "double precision"
   },
   {
     "name": "unlimited",
@@ -54,5 +46,13 @@
   {
     "name": "validity_days",
     "type": "integer"
+  },
+  {
+    "name": "network_speed_notes",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
   }
 ]

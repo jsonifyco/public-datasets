@@ -23,13 +23,13 @@ Published: 2026-11-09T06:46:39.091556Z · Producing pipeline version: 9
 
 [CSV sample](outputs/c5ba8f3996ca/plans-c404dc69b55c/sample.csv) · [JSON sample](outputs/c5ba8f3996ca/plans-c404dc69b55c/sample.json) · [Schema](outputs/c5ba8f3996ca/plans-c404dc69b55c/schema.json)
 
-| collected\_at | coverage\_type | currency | data\_gb | destination\_country\_iso2 | destination\_country\_name | network\_speed\_notes | plan\_name |
+| plan\_name | provider | price | currency | destination\_country\_name | price\_usd | plan\_url | destination\_country\_iso2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-09T06:41:29\.642689\+00:00 | country | USD | None | DK | Denmark | eSIM Details Coverage Unlimited data Fast and reliable internet No more roaming charges Always On Included Speed: Buy an eSIM for Copenhagen and connect to fast 5G networks where available, as well as 4G and LTE, with unlimited data throughout your trip\. While many eSIM plans for Copenhagen come with fixed data allowances, Holafly helps you stay connected without data limits\. If you buy an eSIM for travel to Copenhagen, you’ll enjoy a great connection in areas such as Indre By, Nyhavn, Vesterbro, Nørrebro, and Christianshavn, subject to local network availability\. The signal may be weaker or less stable inside some buildings, underground parking areas, tunnels, and certain metro stations\. With our eSIM for Copenhagen, you can also stay connected when traveling to other destinations across the country without switching eSIMs\. Networks: 3 Denmark / Telia Denmark If you buy an eSIM for travel to Copenhagen, you’ll enjoy a great connection in areas such as Indre By, Nyhavn, Vesterbro, Nørrebro, and Christianshavn, subject to local network availability\. The signal may be weaker or less stable inside some buildings, underground parking areas, tunnels, and certain metro stations\. With our eSIM for Copenhagen, you can also stay connected when traveling to other destinations across the country without switching eSIMs\. Check compatibility | Copenhagen · unlimited · 1 days |
-| 2026\-11\-09T06:38:16\.171411\+00:00 | regional | EUR | 3 | ES | Spain | Speed: 3G/4G/LTE/5G, depending on local network providers\.; Network: Stable and reliable connection from the best local network providers in Europe\. | Europe · 3 GB · 30 days |
-| 2026\-11\-09T06:43:32\.141921\+00:00 | country | USD | None | IE | Ireland | eSIM Details Coverage Unlimited data Fast and reliable internet No more roaming charges Always On Included 24/7 Doctor chat New Speed: Buy an eSIM for Ireland and connect to fast 5G networks where available, as well as 4G and LTE, with unlimited data throughout your trip\. While many eSIM plans for Ireland come with fixed data allowances, Holafly helps you stay connected without data limits\. If you buy an eSIM for travel to Ireland, you’ll enjoy a reliable connection in most inhabited and tourist areas of the country, depending on the availability of local networks\. In rural or remote areas, such as mountainous regions, islands and coastal roads far from the main towns, coverage may be more limited or unstable\. This can occur in certain parts of Connemara, the Wicklow Mountains, the Dingle Peninsula and on islands farther from the Atlantic coast\. With our eSIM for Ireland, you can travel around the country without switching eSIMs\. Networks: 3 Ireland / Vodafone Ireland If you buy an eSIM for travel to Ireland, you’ll enjoy a reliable connection in most inhabited and tourist areas of the country, depending on the availability of local networks\. In rural or remote areas, such as mountainous regions, islands and coastal roads far from the main towns, coverage may be more limited or unstable\. This can occur in certain parts of Connemara, the Wicklow Mountains, the Dingle Peninsula and on islands farther from the Atlantic coast\. With our eSIM for Ireland, you can travel around the country without switching eSIMs\. Check compatibility | Ireland · unlimited · 23 days |
-| 2026\-11\-09T06:38:42\.671951\+00:00 | regional | USD | None | GW | Guinea\-Bissau | eSIM Details Coverage Unlimited data Fast and reliable internet No more roaming charges Always On Included Speed: Buy an eSIM for Africa and connect to fast 5G networks where available, as well as 4G and LTE, with unlimited data throughout your trip\. While many eSIM plans for Africa come with fixed data allowances, Holafly helps you stay connected without data limits\. If you buy an eSIM for travel in Africa, you’ll enjoy a reliable connection across most populated areas and tourist destinations in the countries included in the plan, subject to local network availability\. In rural or remote areas, such as deserts, rainforests, mountainous regions, nature reserves, and roads far from urban centres, coverage may be more limited or unavailable\. This may occur in certain parts of the Sahara, the Congo Basin, the mountain routes of the Atlas, and some nature reserves in East Africa\. With our eSIM for Africa, you can travel between the included countries without changing eSIMs\. Before travelling, check that every destination on your itinerary is included in the plan\. 28 destinations included: Algeria Botswana Cameroon Central African Republic Chad Democratic Republic of Congo Egypt Eswatini Gabon Ghana Guinea Bissau Ivory Coast Kenya Liberia Madagascar Malawi Mali Mauritius Morocco Nigeria Republic of Congo Senegal Seychelles South Africa Tanzania Tunisia Uganda Zambia More countries If you buy an eSIM for travel in Africa, you’ll enjoy a reliable connection across most populated areas and tourist destinations in the countries included in the plan, subject to local network availability\. In rural or remote areas, such as deserts, rainforests, mountainous regions, nature reserves, and roads far from urban centres, coverage may be more limited or unavailable\. This may occur in certain parts of the Sahara, the Congo Basin, the mountain routes of the Atlas, and some nature reserves in East Africa\. With our eSIM for Africa, you can travel between the included countries without changing eSIMs\. Before travelling, check that every destination on your itinerary is included in the plan\. Check compatibility | Africa · unlimited · 55 days |
-| 2026\-11\-09T06:39:40\.626966\+00:00 | country | EUR | None | ES | Spain | Lower speed rate of 1 Mbps after 3 GB usage per day\.; Orange 5G;  | Mansetel · Unlimited \- 30 days |
+| Copenhagen · unlimited · 1 days | Holafly | 3\.9 | USD | Denmark | 3\.9 | [https://esim\.holafly\.com/esim\-copenhagen/](<https://esim.holafly.com/esim-copenhagen/>) | DK |
+| Europe · 3 GB · 30 days | Saily | 10\.99 | EUR | Spain | 12\.2703 | [https://saily\.com/esim\-europe/](<https://saily.com/esim-europe/>) | ES |
+| Ireland · unlimited · 23 days | Holafly | 65\.5 | USD | Ireland | 65\.5 | [https://esim\.holafly\.com/esim\-ireland/](<https://esim.holafly.com/esim-ireland/>) | IE |
+| Africa · unlimited · 55 days | Holafly | 245\.5 | USD | Guinea\-Bissau | 245\.5 | [https://esim\.holafly\.com/esim\-africa/](<https://esim.holafly.com/esim-africa/>) | GW |
+| Mansetel · Unlimited \- 30 days | Airalo | 54\.5 | EUR | Spain | 60\.849 | [https://www\.airalo\.com/canary\-islands\-esim](<https://www.airalo.com/canary-islands-esim>) | ES |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| collected\_at | text |
-| coverage\_type | text |
-| currency | text |
-| data\_gb | double precision |
-| destination\_country\_iso2 | text |
-| destination\_country\_name | text |
-| network\_speed\_notes | text |
 | plan\_name | text |
-| plan\_url | text |
-| price | double precision |
-| price\_usd | double precision |
 | provider | text |
+| price | double precision |
+| currency | text |
+| destination\_country\_name | text |
+| price\_usd | double precision |
+| plan\_url | text |
+| destination\_country\_iso2 | text |
+| coverage\_type | text |
+| data\_gb | double precision |
 | unlimited | boolean |
 | validity\_days | integer |
+| network\_speed\_notes | text |
+| collected\_at | text |
 
 ## How the pipeline works
 

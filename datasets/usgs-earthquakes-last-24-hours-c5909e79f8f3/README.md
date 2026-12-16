@@ -23,13 +23,13 @@ Published: 2026-12-13T11:48:40.020201Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1daa450cc2a1/earthquakes-70602e3dbd38/sample.csv) · [JSON sample](outputs/1daa450cc2a1/earthquakes-70602e3dbd38/sample.json) · [Schema](outputs/1daa450cc2a1/earthquakes-70602e3dbd38/schema.json)
 
-| event\_id | occurred\_utc | latitude | longitude | depth\_km | magnitude | place | event\_url |
+| place | magnitude | occurred\_utc | depth\_km | event\_url | latitude | longitude | event\_id |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| aka2026ypqqqv | 2026\-12\-13T07:32:06\.782\+00:00 | 57\.396 | \-156\.319 | 1\.3 | 2\.3 | 66 km ESE of Ugashik, Alaska | [https://earthquake\.usgs\.gov/earthquakes/eventpage/aka2026ypqqqv](<https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqqqv>) |
-| uw714148442 | 2026\-12\-12T13:41:43\.030\+00:00 | 46\.8661666666667 | \-121\.721 | \-0\.69 | 0\.44 | 26 km ENE of Ashford, Washington | [https://earthquake\.usgs\.gov/earthquakes/eventpage/uw714148442](<https://earthquake.usgs.gov/earthquakes/eventpage/uw714148442>) |
-| us7000u5vg | 2026\-12\-12T15:13:32\.913\+00:00 | 61\.1924 | \-140\.5607 | 1\.679 | 3\.4 | 129 km ESE of McCarthy, Alaska | [https://earthquake\.usgs\.gov/earthquakes/eventpage/us7000u5vg](<https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vg>) |
-| nc75477446 | 2026\-12\-12T21:09:46\.160\+00:00 | 38\.844165802002 | \-122\.877502441406 | 2\.22000002861023 | 0\.75 | 13 km ENE of Cloverdale, CA | [https://earthquake\.usgs\.gov/earthquakes/eventpage/nc75477446](<https://earthquake.usgs.gov/earthquakes/eventpage/nc75477446>) |
-| nc75477676 | 2026\-12\-13T10:52:00\.860\+00:00 | 38\.8294982910156 | \-122\.851997375488 | 1\.91999995708466 | 0\.48 | 10 km NW of The Geysers, CA | [https://earthquake\.usgs\.gov/earthquakes/eventpage/nc75477676](<https://earthquake.usgs.gov/earthquakes/eventpage/nc75477676>) |
+| 66 km ESE of Ugashik, Alaska | 2\.3 | 2026\-12\-13T07:32:06\.782\+00:00 | 1\.3 | [https://earthquake\.usgs\.gov/earthquakes/eventpage/aka2026ypqqqv](<https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqqqv>) | 57\.396 | \-156\.319 | aka2026ypqqqv |
+| 26 km ENE of Ashford, Washington | 0\.44 | 2026\-12\-12T13:41:43\.030\+00:00 | \-0\.69 | [https://earthquake\.usgs\.gov/earthquakes/eventpage/uw714148442](<https://earthquake.usgs.gov/earthquakes/eventpage/uw714148442>) | 46\.8661666666667 | \-121\.721 | uw714148442 |
+| 129 km ESE of McCarthy, Alaska | 3\.4 | 2026\-12\-12T15:13:32\.913\+00:00 | 1\.679 | [https://earthquake\.usgs\.gov/earthquakes/eventpage/us7000u5vg](<https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vg>) | 61\.1924 | \-140\.5607 | us7000u5vg |
+| 13 km ENE of Cloverdale, CA | 0\.75 | 2026\-12\-12T21:09:46\.160\+00:00 | 2\.22000002861023 | [https://earthquake\.usgs\.gov/earthquakes/eventpage/nc75477446](<https://earthquake.usgs.gov/earthquakes/eventpage/nc75477446>) | 38\.844165802002 | \-122\.877502441406 | nc75477446 |
+| 10 km NW of The Geysers, CA | 0\.48 | 2026\-12\-13T10:52:00\.860\+00:00 | 1\.91999995708466 | [https://earthquake\.usgs\.gov/earthquakes/eventpage/nc75477676](<https://earthquake.usgs.gov/earthquakes/eventpage/nc75477676>) | 38\.8294982910156 | \-122\.851997375488 | nc75477676 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| event\_id | text |
+| place | text |
+| magnitude | double precision |
 | occurred\_utc | text |
+| depth\_km | double precision |
+| event\_url | text |
 | latitude | double precision |
 | longitude | double precision |
-| depth\_km | double precision |
-| magnitude | double precision |
-| place | text |
-| event\_url | text |
+| event\_id | text |
 
 ## How the pipeline works
 

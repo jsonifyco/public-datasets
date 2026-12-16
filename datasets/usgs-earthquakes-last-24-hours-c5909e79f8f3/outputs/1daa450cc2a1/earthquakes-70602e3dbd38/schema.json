@@ -1,10 +1,22 @@
 [
   {
-    "name": "event_id",
+    "name": "place",
     "type": "text"
   },
   {
+    "name": "magnitude",
+    "type": "double precision"
+  },
+  {
     "name": "occurred_utc",
+    "type": "text"
+  },
+  {
+    "name": "depth_km",
+    "type": "double precision"
+  },
+  {
+    "name": "event_url",
     "type": "text"
   },
   {
@@ -16,19 +28,7 @@
     "type": "double precision"
   },
   {
-    "name": "depth_km",
-    "type": "double precision"
-  },
-  {
-    "name": "magnitude",
-    "type": "double precision"
-  },
-  {
-    "name": "place",
-    "type": "text"
-  },
-  {
-    "name": "event_url",
+    "name": "event_id",
     "type": "text"
   }
 ]

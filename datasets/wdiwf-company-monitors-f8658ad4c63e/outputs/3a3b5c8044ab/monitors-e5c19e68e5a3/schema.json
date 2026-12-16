@@ -4,15 +4,15 @@
     "type": "text"
   },
   {
-    "name": "company_slug",
-    "type": "text"
-  },
-  {
-    "name": "content_hash",
+    "name": "page_title",
     "type": "text"
   },
   {
     "name": "content_summary",
+    "type": "text"
+  },
+  {
+    "name": "company_slug",
     "type": "text"
   },
   {
@@ -28,10 +28,6 @@
     "type": "text"
   },
   {
-    "name": "page_title",
-    "type": "text"
-  },
-  {
     "name": "page_type",
     "type": "text"
   },
@@ -41,6 +37,10 @@
   },
   {
     "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "content_hash",
     "type": "text"
   }
 ]

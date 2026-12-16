@@ -8,7 +8,7 @@ Hard drive offer data from Newegg\.ca, Memory Express, Newegg\.com and B&amp;H P
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-12-14T09:28:45.704836Z
+- Last published: 2026-12-15T09:02:50.807020Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Large HDD price history / prices
 
-3,308 total rows · 50 sampled · Output revision 18
-Published: 2026-12-14T09:28:45.704836Z · Producing pipeline version: 2
+3,439 total rows · 50 sampled · Output revision 19
+Published: 2026-12-15T09:02:50.807020Z · Producing pipeline version: 2
 
 [CSV sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/5d1f9ae99878/prices-fe81f9390ffe/sample.json) · [Schema](outputs/5d1f9ae99878/prices-fe81f9390ffe/schema.json)
 
-| capture\_time | retailer | country | currency | brand | model | product\_line | capacity\_tb |
+| model | brand | price | currency | capacity\_tb | price\_per\_tb | retailer | country |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-28T08:37:43\.586660\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
-| 2026\-11\-30T09:01:18\.500693\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
-| 2026\-11\-28T09:01:34\.414850\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
-| 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.ca | CA | CAD | Toshiba | 4XB7A69714 | MG | 18 |
-| 2026\-11\-29T09:01:05\.567700\+00:00 | Newegg\.com | US | USD | Seagate | ST16000NM010G\-HP\-NOTRAY | Exos | 16 |
+| 4XB7A69714 | Toshiba | 374 | CAD | 18 | 20\.7778 | Newegg\.ca | CA |
+| 4XB7A69714 | Toshiba | 374 | CAD | 18 | 20\.7778 | Newegg\.ca | CA |
+| 4XB7A69714 | Toshiba | 374 | CAD | 18 | 20\.7778 | Newegg\.ca | CA |
+| 4XB7A69714 | Toshiba | 374 | CAD | 18 | 20\.7778 | Newegg\.ca | CA |
+| ST16000NM010G\-HP\-NOTRAY | Seagate | 349 | USD | 16 | 21\.8125 | Newegg\.com | US |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_time | text |
+| model | text |
+| brand | text |
+| price | double precision |
+| currency | text |
+| capacity\_tb | integer |
+| price\_per\_tb | double precision |
 | retailer | text |
 | country | text |
-| currency | text |
-| brand | text |
-| model | text |
+| in\_stock | boolean |
+| product\_url | text |
+| capture\_time | text |
 | product\_line | text |
-| capacity\_tb | integer |
 | drive\_type | text |
 | condition | text |
 | sold\_by | text |
-| price | double precision |
 | was\_price | double precision |
-| price\_per\_tb | double precision |
-| in\_stock | boolean |
-| product\_url | text |
 | is\_bundle | boolean |
 | units\_in\_bundle | integer |
 

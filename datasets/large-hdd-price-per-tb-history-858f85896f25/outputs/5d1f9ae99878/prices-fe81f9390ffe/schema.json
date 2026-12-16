@@ -1,7 +1,27 @@
 [
   {
-    "name": "capture_time",
+    "name": "model",
     "type": "text"
+  },
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "capacity_tb",
+    "type": "integer"
+  },
+  {
+    "name": "price_per_tb",
+    "type": "double precision"
   },
   {
     "name": "retailer",
@@ -12,24 +32,20 @@
     "type": "text"
   },
   {
-    "name": "currency",
+    "name": "in_stock",
+    "type": "boolean"
+  },
+  {
+    "name": "product_url",
     "type": "text"
   },
   {
-    "name": "brand",
-    "type": "text"
-  },
-  {
-    "name": "model",
+    "name": "capture_time",
     "type": "text"
   },
   {
     "name": "product_line",
     "type": "text"
-  },
-  {
-    "name": "capacity_tb",
-    "type": "integer"
   },
   {
     "name": "drive_type",
@@ -44,24 +60,8 @@
     "type": "text"
   },
   {
-    "name": "price",
-    "type": "double precision"
-  },
-  {
     "name": "was_price",
     "type": "double precision"
-  },
-  {
-    "name": "price_per_tb",
-    "type": "double precision"
-  },
-  {
-    "name": "in_stock",
-    "type": "boolean"
-  },
-  {
-    "name": "product_url",
-    "type": "text"
   },
   {
     "name": "is_bundle",

@@ -23,13 +23,13 @@ Published: 2026-12-13T20:21:55.524993Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb67733ab439/stories-ccc5ed3d0215/sample.csv) · [JSON sample](outputs/fb67733ab439/stories-ccc5ed3d0215/sample.json) · [Schema](outputs/fb67733ab439/stories-ccc5ed3d0215/schema.json)
 
-| Headline | Publisher | Published \(UTC\) | URL |
+| Headline | Publisher | URL | Published \(UTC\) |
 | --- | --- | --- | --- |
-| I tested a bunch of Switch 2 screen protectors, and these are the best | The Verge | 2026\-12\-12T18:00:00\.000000Z | [https://www\.theverge\.com/reviews/694948/best\-switch\-2\-glass\-screen\-protector\-glossy\-matte](<https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte>) |
-| Researchers derailed AI cyberattacks with video games | The Verge | 2026\-12\-12T19:13:02\.000000Z | [https://www\.theverge\.com/ai\-artificial\-intelligence/1055420/researchers\-derailed\-ai\-cyberattacks\-with\-video\-games](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>) |
-| El Niños can trigger disease outbreaks\. Can surveillance get ahead of it? | Ars Technica | 2026\-12\-13T12:05:14\.000000Z | [https://arstechnica\.com/science/2026/12/el\-ninos\-can\-trigger\-disease\-outbreaks\-can\-surveillance\-get\-ahead\-of\-it/](<https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/>) |
-| Dune vs\. Avengers is a fight for the soul of blockbuster movies | The Verge | 2026\-12\-13T13:00:00\.000000Z | [https://www\.theverge\.com/column/1054706/dune\-iii\-avengers\-doomsday\-blockbuster\-opening\-weekend](<https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend>) |
-| Why I’m returning the hottest cameras of the year | The Verge | 2026\-12\-13T14:00:00\.000000Z | [https://www\.theverge\.com/tech/1055366/dji\-osmo\-pocket\-4p\-vs\-insta360\-luna\-ultra\-neither\-wins](<https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins>) |
+| I tested a bunch of Switch 2 screen protectors, and these are the best | The Verge | [https://www\.theverge\.com/reviews/694948/best\-switch\-2\-glass\-screen\-protector\-glossy\-matte](<https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte>) | 2026\-12\-12T18:00:00\.000000Z |
+| Researchers derailed AI cyberattacks with video games | The Verge | [https://www\.theverge\.com/ai\-artificial\-intelligence/1055420/researchers\-derailed\-ai\-cyberattacks\-with\-video\-games](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>) | 2026\-12\-12T19:13:02\.000000Z |
+| El Niños can trigger disease outbreaks\. Can surveillance get ahead of it? | Ars Technica | [https://arstechnica\.com/science/2026/12/el\-ninos\-can\-trigger\-disease\-outbreaks\-can\-surveillance\-get\-ahead\-of\-it/](<https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/>) | 2026\-12\-13T12:05:14\.000000Z |
+| Dune vs\. Avengers is a fight for the soul of blockbuster movies | The Verge | [https://www\.theverge\.com/column/1054706/dune\-iii\-avengers\-doomsday\-blockbuster\-opening\-weekend](<https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend>) | 2026\-12\-13T13:00:00\.000000Z |
+| Why I’m returning the hottest cameras of the year | The Verge | [https://www\.theverge\.com/tech/1055366/dji\-osmo\-pocket\-4p\-vs\-insta360\-luna\-ultra\-neither\-wins](<https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins>) | 2026\-12\-13T14:00:00\.000000Z |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,8 +39,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | Headline | text |
 | Publisher | text |
-| Published \(UTC\) | text |
 | URL | text |
+| Published \(UTC\) | text |
 
 ## How the pipeline works
 

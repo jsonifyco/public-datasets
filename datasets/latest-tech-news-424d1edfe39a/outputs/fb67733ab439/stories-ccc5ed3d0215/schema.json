@@ -8,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "Published (UTC)",
+    "name": "URL",
     "type": "text"
   },
   {
-    "name": "URL",
+    "name": "Published (UTC)",
     "type": "text"
   }
 ]

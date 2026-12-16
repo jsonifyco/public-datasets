@@ -1,35 +1,35 @@
-# Drilling Permits: Oil and Gas Permits in TX, OK and CO
+# Drilling Permits: Oil and Gas Permits Across Multiple States
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-A combined table of drilling permits published by the Texas RRC, Oklahoma OCC and Colorado ECMC, with operator, county, depth, well type and approval date\.
+A combined table of drilling permits published by state regulators, with operator, county, depth, well type and approval date\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-approved-drilling-permits-bbab01ba75f7?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 3
-- Last published: 2026-12-08T07:05:26.387367Z
+- Last published: 2026-12-15T07:05:17.699316Z
 
 ## The brief
 
-> I need this data: A combined table of drilling permits published by the Texas RRC, Oklahoma OCC and Colorado ECMC, with operator, county, depth, well type and approval date\.
+> I need this data: A combined table of drilling permits published by state regulators, with operator, county, depth, well type and approval date\.
 
 Summary from the public dataset description.
 
 ## US Approved Drilling Permits / permits
 
-1,932 total rows · 50 sampled · Output revision 6
-Published: 2026-12-08T07:05:26.387367Z · Producing pipeline version: 3
+2,265 total rows · 50 sampled · Output revision 7
+Published: 2026-12-15T07:05:17.699316Z · Producing pipeline version: 3
 
 [CSV sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.csv) · [JSON sample](outputs/810b7daf8bdd/permits-f9b6938a67e1/sample.json) · [Schema](outputs/810b7daf8bdd/permits-f9b6938a67e1/schema.json)
 
-| api\_number | county | field\_name | first\_seen\_date | latitude | longitude | operator\_name | operator\_number |
+| operator\_name | field\_name | county | state | permit\_type | status | permit\_approved\_date | well\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12335848 | DeWitt | None | 2026\-11\-22 | "29\.0748667" | "\-97\.5279361" | BURLINGTON RESOURCES O &amp; G CO LP | 109333 |
-| 32948635 | Midland | None | 2026\-11\-22 | None | None | DIAMONDBACK E&amp;P LLC | 217012 |
-| 20335839 | Harrison | None | 2026\-11\-22 | None | None | RFE OPERATING, LLC | 704776 |
-| 12353583 | Weld | WATTENBERG | 2026\-12\-03 | 40\.28812 | \-104\.417594 | KERR MCGEE OIL &amp; GAS ONSHORE LP | 47120 |
-| 10312787 | Rio Blanco | SULPHUR CREEK | 2026\-11\-22 | "39\.863672" | "\-108\.358606" | TEP ROCKY MOUNTAIN LLC | 96850 |
+| PIONEER NATURAL RES\. USA, INC\. | None | Martin | TX | 01 | A | 2026\-12\-01 | B |
+| BURLINGTON RESOURCES O &amp; G CO LP | None | DeWitt | TX | 01 | A | 2026\-10\-07 | B |
+| DIAMONDBACK E&amp;P LLC | None | Midland | TX | 01 | A | 2026\-11\-12 | B |
+| RFE OPERATING, LLC | None | Harrison | TX | 01 | A | 2026\-11\-09 | G |
+| KERR MCGEE OIL &amp; GAS ONSHORE LP | WATTENBERG | Weld | CO | DR | AP | 2026\-11\-25 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,25 +37,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| api\_number | text |
-| county | text |
+| operator\_name | text |
 | field\_name | text |
+| county | text |
+| state | text |
+| permit\_type | text |
+| status | text |
+| permit\_approved\_date | text |
+| well\_type | text |
+| api\_number | text |
 | first\_seen\_date | text |
 | latitude | text |
 | longitude | text |
-| operator\_name | text |
 | operator\_number | text |
-| permit\_approved\_date | text |
 | permit\_expiration\_date | text |
 | permit\_number | text |
-| permit\_type | text |
 | source\_name | text |
 | source\_url | text |
-| state | text |
-| status | text |
 | target\_formation | text |
 | total\_depth\_ft | text |
-| well\_type | text |
 | wellbore\_profile | text |
 
 ## How the pipeline works

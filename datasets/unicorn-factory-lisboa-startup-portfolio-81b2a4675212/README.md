@@ -23,13 +23,13 @@ Published: 2026-10-12T15:41:47.150674Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c0d257d8a9fc/startups-eef5aa92dccb/sample.csv) · [JSON sample](outputs/c0d257d8a9fc/startups-eef5aa92dccb/sample.json) · [Schema](outputs/c0d257d8a9fc/startups-eef5aa92dccb/schema.json)
 
-| startup\_id | name | website | portfolio\_url | alive | website\_name | tagline | pricing\_information |
+| name | tagline | website | pricing\_information | pricing\_status | alive | portfolio\_url | website\_name |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| m\-24991 | Grupo MHS | [https://www\.mariabike\.com/en](<https://www.mariabike.com/en>) | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | True | Maria Bike | An electric vehicle | None |
-| m\-25002 | Mixrift | [https://www\.mixrift\.com/about](<https://www.mixrift.com/about>) | [https://unicornfactorylisboa\.com/portfolio/14/](<https://unicornfactorylisboa.com/portfolio/14/>) | True | MIXRIFT | XR Gaming Studio \- Dublin &amp; Bucharest | None |
-| m\-24736 | Grafema | [https://www\.grafema\.xyz/](<https://www.grafema.xyz/>) | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | True | Grafema | AI that executes your B2B prospecting | None |
-| m\-20120 | ANNEA | [http://www\.annea\.ai](<http://www.annea.ai>) | [https://unicornfactorylisboa\.com/portfolio/2/](<https://unicornfactorylisboa.com/portfolio/2/>) | True | ANNEA | The brain for RENEWABLES | None |
-| m\-24990 | Grenaa Games | [https://www\.grenaagames\.com](<https://www.grenaagames.com>) | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | True | Grenaa Games | None | None |
+| Grupo MHS | An electric vehicle | [https://www\.mariabike\.com/en](<https://www.mariabike.com/en>) | None | not\_found\_on\_checked\_pages | True | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | Maria Bike |
+| Mixrift | XR Gaming Studio \- Dublin &amp; Bucharest | [https://www\.mixrift\.com/about](<https://www.mixrift.com/about>) | None | not\_found\_on\_checked\_pages | True | [https://unicornfactorylisboa\.com/portfolio/14/](<https://unicornfactorylisboa.com/portfolio/14/>) | MIXRIFT |
+| Grafema | AI that executes your B2B prospecting | [https://www\.grafema\.xyz/](<https://www.grafema.xyz/>) | None | not\_found\_on\_checked\_pages | True | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | Grafema |
+| ANNEA | The brain for RENEWABLES | [http://www\.annea\.ai](<http://www.annea.ai>) | None | not\_found\_on\_checked\_pages | True | [https://unicornfactorylisboa\.com/portfolio/2/](<https://unicornfactorylisboa.com/portfolio/2/>) | ANNEA |
+| Grenaa Games | None | [https://www\.grenaagames\.com](<https://www.grenaagames.com>) | None | not\_found\_on\_checked\_pages | True | [https://unicornfactorylisboa\.com/portfolio/9/](<https://unicornfactorylisboa.com/portfolio/9/>) | Grenaa Games |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| startup\_id | text |
 | name | text |
-| website | text |
-| portfolio\_url | text |
-| alive | boolean |
-| website\_name | text |
 | tagline | text |
+| website | text |
 | pricing\_information | text |
 | pricing\_status | text |
+| alive | boolean |
+| portfolio\_url | text |
+| website\_name | text |
 | website\_status | text |
 | checked\_urls | jsonb |
 | pricing\_source\_urls | jsonb |
 | notes | text |
 | checked\_at | text |
+| startup\_id | text |
 
 ## How the pipeline works
 

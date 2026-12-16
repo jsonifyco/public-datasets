@@ -1,0 +1,26 @@
+model,model_maker,platform,input_usd_per_1m,output_usd_per_1m,cached_input_usd_per_1m,captured_date
+anthropic/claude-opus-5.5,Anthropic,OpenRouter,4,20,0.2,2026-12-14
+DeepSeek-V4.1 Flash1017,DeepSeek,Azure,0.3,1.2,0.006,2026-12-14
+scaledown/toolcall:free,scaledown,OpenRouter,0,0,,2026-12-14
+google/gemini-3.8-flash:batch,Google,OpenRouter,0.375,1.875,0.0375,2026-12-14
+Devstral,Mistral,Amazon Bedrock,0.4,2,,2026-12-14
+o3 0416,OpenAI,Azure,2.2,8.8,0.55,2026-12-14
+x-ai/grok-4.3:batch,xAI,OpenRouter,1,2,0.16,2026-12-14
+Kimi Model 7,Moonshot AI,Azure,3.3,0.33,,2026-12-14
+openai/gpt-6-luna:batch,OpenAI,OpenRouter,0.05,0.25,0.005,2026-12-14
+Gemini 4 Hydrogen,Google,Vertex AI,1.5,7.5,,2026-12-14
+thedrummer/unslopnemo-12b,thedrummer,OpenRouter,0.4,0.4,,2026-12-14
+qwen/qwen3.8-27b:batch,Alibaba,OpenRouter,0.16,2,0.04,2026-12-14
+nvidia/nemotron-3-super-120b-a12b,NVIDIA,OpenRouter,0.075,0.4,,2026-12-14
+GPT-4 Turbo 128K,OpenAI,Azure,10,30,,2026-12-14
+Gemma 3 27B,Google,Amazon Bedrock,0.23,0.38,,2026-12-14
+Claude Sonnet 4,Anthropic,Anthropic API,3,15,0.3,2026-12-14
+Qwen3.6-Plus,Alibaba,Together API,0.5,3,,2026-12-14
+GPT-6 astra,OpenAI,Azure,11,55,1.1,2026-12-14
+FW Kimi K2.5,Moonshot AI,Azure,0.66,3.3,0.11,2026-12-14
+GPT-5 codex,OpenAI,Azure,1.375,11,,2026-12-14
+Kimi K3,Moonshot AI,Amazon Bedrock,3,15,0.3,2026-12-14
+Phi-3.5 Mini 128K Instruct,Microsoft,Azure,0.13,0.52,,2026-12-14
+google/gemini-3-flash-preview,Google,OpenRouter,0.5,3,0.05,2026-12-14
+DeepSeek V3.1,DeepSeek,Amazon Bedrock,0.58,1.68,,2026-12-14
+GLM-5.3,Zhipu AI,Azure,1.4,4.4,0.14,2026-12-14

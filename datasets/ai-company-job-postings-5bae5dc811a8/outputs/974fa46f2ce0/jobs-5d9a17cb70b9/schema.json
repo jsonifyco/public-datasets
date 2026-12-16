@@ -1,34 +1,10 @@
 [
   {
-    "name": "first_seen_date",
-    "type": "text"
-  },
-  {
-    "name": "company",
-    "type": "text"
-  },
-  {
-    "name": "ats",
-    "type": "text"
-  },
-  {
-    "name": "board",
-    "type": "text"
-  },
-  {
-    "name": "posting_id",
-    "type": "text"
-  },
-  {
     "name": "title",
     "type": "text"
   },
   {
-    "name": "department",
-    "type": "text"
-  },
-  {
-    "name": "team",
+    "name": "company",
     "type": "text"
   },
   {
@@ -65,6 +41,30 @@
   },
   {
     "name": "apply_url",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "ats",
+    "type": "text"
+  },
+  {
+    "name": "board",
+    "type": "text"
+  },
+  {
+    "name": "department",
+    "type": "text"
+  },
+  {
+    "name": "team",
+    "type": "text"
+  },
+  {
+    "name": "posting_id",
     "type": "text"
   }
 ]

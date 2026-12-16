@@ -23,13 +23,13 @@ Published: 2026-12-14T08:04:20.013932Z · Producing pipeline version: 4
 
 [CSV sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.csv) · [JSON sample](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/sample.json) · [Schema](outputs/974fa46f2ce0/jobs-5d9a17cb70b9/schema.json)
 
-| first\_seen\_date | company | ats | board | posting\_id | title | department | team |
+| title | company | location | country | workplace\_type | employment\_type | salary\_min | salary\_max |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-14 | Harvey | ashby | harvey | 5f11f3f5\-1437\-446d\-a4b7\-d91d40e5adb8 | Legal Engineer, Product Specialist | Go to Market | Go\-to\-Market |
-| 2026\-12\-14 | OpenAI | ashby | openai | b18fb9e0\-a892\-4ae5\-a828\-92daaaf12a3c | Account Director, AI Natives &amp; Startups \| Expansion \- UKI | Go To Market | Sales |
-| 2026\-12\-14 | Anthropic | greenhouse | anthropic | 5504612008 | Technical Solutions Specialist, Data Operations | Product Management, Support, &amp; Operations | None |
-| 2026\-12\-14 | OpenAI | ashby | openai | 34fdab9b\-0b07\-44ae\-a924\-b700afdcde1d | Support Delivery Lead | User Operations | Support Delivery |
-| 2026\-12\-14 | Modal | ashby | modal | b94c4578\-2d6d\-4e86\-b0f1\-3f8c95ddebe0 | Applied AI Architect | Applied AI | Applied AI |
+| Legal Engineer, Product Specialist | Harvey | Dubai | United Arab Emirates | remote | FullTime | None | None |
+| Account Director, AI Natives &amp; Startups \| Expansion \- UKI | OpenAI | London, UK | United Kingdom | hybrid | FullTime | None | None |
+| Technical Solutions Specialist, Data Operations | Anthropic | New York City, NY; San Francisco, CA | United States | None | None | 205000 | 240000 |
+| Support Delivery Lead | OpenAI | San Francisco | United States | hybrid | FullTime | 284000 | 315000 |
+| Applied AI Architect | Modal | London; Stockholm | Sweden; United Kingdom | on\-site | FullTime | 200000 | 280000 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| first\_seen\_date | text |
-| company | text |
-| ats | text |
-| board | text |
-| posting\_id | text |
 | title | text |
-| department | text |
-| team | text |
+| company | text |
 | location | text |
 | country | text |
 | workplace\_type | text |
@@ -54,6 +48,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | salary\_currency | text |
 | published\_date | text |
 | apply\_url | text |
+| first\_seen\_date | text |
+| ats | text |
+| board | text |
+| department | text |
+| team | text |
+| posting\_id | text |
 
 ## How the pipeline works
 

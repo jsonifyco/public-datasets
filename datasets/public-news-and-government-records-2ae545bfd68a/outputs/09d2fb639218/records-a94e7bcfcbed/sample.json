@@ -1,0 +1,130 @@
+[
+  {
+    "facts": {
+      "category": "Circular economy",
+      "published_on": "2026-12-15",
+      "record_type": "News article"
+    },
+    "source_dataset_id": "a4bc794418ac",
+    "source_dataset_version": 1,
+    "source_slug": "european_commission",
+    "source_url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en",
+    "title": "EU circular economy and resource independence"
+  },
+  {
+    "facts": {
+      "agenda_available": true,
+      "city": "Durham",
+      "country_code": "US",
+      "event_date": "2026-12-10",
+      "record_type": "Meeting agenda"
+    },
+    "source_dataset_id": "a4bc794418ac",
+    "source_dataset_version": 1,
+    "source_slug": "durham",
+    "source_url": "https://www.durhamnc.gov/AgendaCenter/ViewFile/Agenda/_12102026-3658?html=true",
+    "title": "Durham City Council work session"
+  },
+  {
+    "facts": {
+      "organization": "Financial Times",
+      "published_date": "2026-12-15T00:00:00",
+      "record_type": "RSS headline"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "financial_times",
+    "source_url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+    "title": "Nvidia and Amazon chip purchasing deal"
+  },
+  {
+    "facts": {
+      "end_date": "2026-05-16T00:00:00",
+      "organization": "Florida Gulf Coast University",
+      "record_identifier": "25100000-23-STC",
+      "record_type": "Purchasing contract",
+      "start_date": "2023-05-17T00:00:00"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "fgcu",
+    "source_url": "https://fgcu.edu/adminservices/officeofthecontroller/procurementservices/purchasing/contracts",
+    "title": "State motor vehicle purchasing contract"
+  },
+  {
+    "facts": {
+      "event_date": "2026-12-15T00:00:00",
+      "organization": "Garrigues",
+      "record_type": "Event",
+      "region": "Madrid"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "garrigues",
+    "source_url": "https://www.garrigues.com/es_ES/eventos/catedra-garrigues-modernizacion-derecho-sociedades-icade-6",
+    "title": "Corporate law modernization seminar"
+  },
+  {
+    "facts": {
+      "organization": "Pittsburgh Public Schools",
+      "record_type": "Public meeting index",
+      "topic": "School board meetings"
+    },
+    "source_dataset_id": "657adbb7570a",
+    "source_dataset_version": 1,
+    "source_slug": "boarddocs",
+    "source_url": "https://go.boarddocs.com/pa/pghboe/Board.nsf/Public",
+    "title": "Pittsburgh Public Schools meeting index"
+  },
+  {
+    "facts": {
+      "published_date": "2016-01-26T00:00:00",
+      "record_type": "Government calendar",
+      "region": "United Kingdom",
+      "updated_date": "2026-11-25T00:00:00"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "govuk",
+    "source_url": "https://www.gov.uk/bank-holidays",
+    "title": "UK bank holidays"
+  },
+  {
+    "facts": {
+      "event_date": "2026-07-14T00:00:00",
+      "record_type": "Public holiday",
+      "region": "Metropolitan France"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "france_public_holidays",
+    "source_url": "https://calendrier.api.gouv.fr/jours-feries/metropole/2026.json",
+    "title": "French national day"
+  },
+  {
+    "facts": {
+      "city": "Lisbon",
+      "country_code": "PT",
+      "event_date": "2025-11-25",
+      "record_type": "Conference"
+    },
+    "source_dataset_id": "a4bc794418ac",
+    "source_dataset_version": 1,
+    "source_slug": "cuatrecasas",
+    "source_url": "https://www.cuatrecasas.com/pt/portugal/events/data-centers-em-portugal-desafios-oportunidades-e-contexto-iberico",
+    "title": "Data centers in Portugal and Iberia"
+  },
+  {
+    "facts": {
+      "published_date": "2006-01-10T00:00:00",
+      "record_identifier": "US6983811B2",
+      "record_type": "Patent publication",
+      "region": "United States"
+    },
+    "source_dataset_id": "c7416476bec7",
+    "source_dataset_version": 1,
+    "source_slug": "google_patents",
+    "source_url": "https://patents.google.com/patent/US6983811B2/en",
+    "title": "Reamer shoe patent"
+  }
+]

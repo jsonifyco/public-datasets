@@ -4,19 +4,11 @@
     "type": "text"
   },
   {
-    "name": "run_date",
-    "type": "text"
-  },
-  {
-    "name": "bonus_coins",
-    "type": "integer"
-  },
-  {
     "name": "country",
     "type": "text"
   },
   {
-    "name": "currency",
+    "name": "pack_type",
     "type": "text"
   },
   {
@@ -24,16 +16,24 @@
     "type": "integer"
   },
   {
-    "name": "pack_type",
-    "type": "text"
+    "name": "bonus_coins",
+    "type": "integer"
   },
   {
     "name": "price_local",
     "type": "double precision"
   },
   {
+    "name": "currency",
+    "type": "text"
+  },
+  {
     "name": "price_usd",
     "type": "double precision"
+  },
+  {
+    "name": "run_date",
+    "type": "text"
   },
   {
     "name": "source_url",

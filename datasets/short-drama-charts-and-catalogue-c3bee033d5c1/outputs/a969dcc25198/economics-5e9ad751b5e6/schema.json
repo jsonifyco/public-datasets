@@ -1,23 +1,19 @@
 [
   {
-    "name": "app",
-    "type": "text"
-  },
-  {
     "name": "title",
     "type": "text"
   },
   {
-    "name": "run_date",
+    "name": "app",
     "type": "text"
+  },
+  {
+    "name": "free_episodes",
+    "type": "integer"
   },
   {
     "name": "coin_price_per_episode",
     "type": "integer"
-  },
-  {
-    "name": "conflict",
-    "type": "boolean"
   },
   {
     "name": "cost_to_finish_coins",
@@ -28,8 +24,12 @@
     "type": "text"
   },
   {
-    "name": "free_episodes",
-    "type": "integer"
+    "name": "run_date",
+    "type": "text"
+  },
+  {
+    "name": "conflict",
+    "type": "boolean"
   },
   {
     "name": "observations",
@@ -40,7 +40,7 @@
     "type": "text"
   },
   {
-    "name": "row_key",
+    "name": "view_basis",
     "type": "text"
   },
   {
@@ -48,7 +48,7 @@
     "type": "text"
   },
   {
-    "name": "view_basis",
+    "name": "row_key",
     "type": "text"
   }
 ]

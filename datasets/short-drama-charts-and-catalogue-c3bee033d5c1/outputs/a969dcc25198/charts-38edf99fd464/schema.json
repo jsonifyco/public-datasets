@@ -1,10 +1,10 @@
 [
   {
-    "name": "app",
+    "name": "title",
     "type": "text"
   },
   {
-    "name": "title",
+    "name": "app",
     "type": "text"
   },
   {
@@ -12,15 +12,15 @@
     "type": "integer"
   },
   {
-    "name": "run_date",
-    "type": "text"
-  },
-  {
     "name": "country",
     "type": "text"
   },
   {
     "name": "rail_raw",
+    "type": "text"
+  },
+  {
+    "name": "run_date",
     "type": "text"
   },
   {

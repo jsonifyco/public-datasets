@@ -23,13 +23,13 @@ Published: 2026-11-09T18:29:52.456020Z · Producing pipeline version: 17
 
 [CSV sample](outputs/a969dcc25198/charts-38edf99fd464/sample.csv) · [JSON sample](outputs/a969dcc25198/charts-38edf99fd464/sample.json) · [Schema](outputs/a969dcc25198/charts-38edf99fd464/schema.json)
 
-| app | title | rank | run\_date | country | rail\_raw | view\_basis |
+| title | app | rank | country | rail\_raw | run\_date | view\_basis |
 | --- | --- | --- | --- | --- | --- | --- |
-| freereels | Patient Zero，Back from the Dead | 1 | 2026\-10\-25 | DE | RANGLISTE / Tag | locale\-based; not storefront\-verified |
-| freereels | Dari Nol ke Lord: Membangun Mech\-ku Sendiri\(Sulih Suara\) | 1 | 2026\-11\-09 | ID | PERINGKAT / Harian | locale\-based; not storefront\-verified |
-| reelshort | The Alpha King's Hated Mate | 1 | 2026\-11\-02 | US | Werewolf 🐺 | locale\-based; not storefront\-verified |
-| reelshort | Ghost Hunter Hotline | 1 | 2026\-11\-09 | US | HOT | locale\-based; not storefront\-verified |
-| reelshort | Menolak Lima Pasangan Wanitaku | 1 | 2026\-10\-26 | ID | KATEGORI | locale\-based; not storefront\-verified |
+| Patient Zero，Back from the Dead | freereels | 1 | DE | RANGLISTE / Tag | 2026\-10\-25 | locale\-based; not storefront\-verified |
+| Dari Nol ke Lord: Membangun Mech\-ku Sendiri\(Sulih Suara\) | freereels | 1 | ID | PERINGKAT / Harian | 2026\-11\-09 | locale\-based; not storefront\-verified |
+| The Alpha King's Hated Mate | reelshort | 1 | US | Werewolf 🐺 | 2026\-11\-02 | locale\-based; not storefront\-verified |
+| Ghost Hunter Hotline | reelshort | 1 | US | HOT | 2026\-11\-09 | locale\-based; not storefront\-verified |
+| Menolak Lima Pasangan Wanitaku | reelshort | 1 | ID | KATEGORI | 2026\-10\-26 | locale\-based; not storefront\-verified |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,12 +37,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| app | text |
 | title | text |
+| app | text |
 | rank | integer |
-| run\_date | text |
 | country | text |
 | rail\_raw | text |
+| run\_date | text |
 | view\_basis | text |
 
 ## Short\-drama Android weekly data / coin\_packs
@@ -52,13 +52,13 @@ Published: 2026-11-09T18:29:52.456020Z · Producing pipeline version: 17
 
 [CSV sample](outputs/a969dcc25198/coin-packs-44368b8d70e4/sample.csv) · [JSON sample](outputs/a969dcc25198/coin-packs-44368b8d70e4/sample.json) · [Schema](outputs/a969dcc25198/coin-packs-44368b8d70e4/schema.json)
 
-| app | run\_date | bonus\_coins | country | currency | pack\_coins | pack\_type | price\_local |
+| app | country | pack\_type | pack\_coins | bonus\_coins | price\_local | currency | price\_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| reelshort | 2026\-11\-02 | 15 | US | USD | 300 | one\_off | 2\.99 |
-| reelshort | 2026\-11\-09 | 2500 | US | USD | 5000 | one\_off | 49\.99 |
-| reelshort | 2026\-10\-26 | 400 | US | USD | 2000 | one\_off | 19\.99 |
-| reelshort | 2026\-10\-26 | 15 | GB | GBP | 300 | one\_off | 2\.69 |
-| reelshort | 2026\-11\-09 | 100 | US | USD | 1000 | one\_off | 9\.99 |
+| reelshort | US | one\_off | 300 | 15 | 2\.99 | USD | 2\.99 |
+| reelshort | US | one\_off | 5000 | 2500 | 49\.99 | USD | 49\.99 |
+| reelshort | US | one\_off | 2000 | 400 | 19\.99 | USD | 19\.99 |
+| reelshort | GB | one\_off | 300 | 15 | 2\.69 | GBP | None |
+| reelshort | US | one\_off | 1000 | 100 | 9\.99 | USD | 9\.99 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -67,14 +67,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | app | text |
-| run\_date | text |
-| bonus\_coins | integer |
 | country | text |
-| currency | text |
-| pack\_coins | integer |
 | pack\_type | text |
+| pack\_coins | integer |
+| bonus\_coins | integer |
 | price\_local | double precision |
+| currency | text |
 | price\_usd | double precision |
+| run\_date | text |
 | source\_url | text |
 
 ## Short\-drama Android weekly data / economics
@@ -84,13 +84,13 @@ Published: 2026-11-09T18:29:52.456020Z · Producing pipeline version: 17
 
 [CSV sample](outputs/a969dcc25198/economics-5e9ad751b5e6/sample.csv) · [JSON sample](outputs/a969dcc25198/economics-5e9ad751b5e6/sample.json) · [Schema](outputs/a969dcc25198/economics-5e9ad751b5e6/schema.json)
 
-| app | title | run\_date | coin\_price\_per\_episode | conflict | cost\_to\_finish\_coins | economics\_status | free\_episodes |
+| title | app | free\_episodes | coin\_price\_per\_episode | cost\_to\_finish\_coins | economics\_status | run\_date | conflict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| dramabox | Built on Trust, Betrayed by Greed | 2026\-11\-09 | 50 | False | 1700 | coin requirement observed; cash cost unverified | 6 |
-| reelshort | Kultivasi Mudah Berkat Menempa Artefak | 2026\-10\-26 | 60 | False | 3600 | coin requirement observed; cash cost unverified | 9 |
-| dramabox | From Intern to the CEO's Husband | 2026\-11\-09 | 50 | False | 2550 | coin requirement observed; cash cost unverified | 12 |
-| reelshort | American Hunt \[Original\] | 2026\-11\-02 | 0 | False | 0 | coin requirement observed; cash cost unverified | 1 |
-| reelshort | Die vermisste Kochkönigin: Lass den Ex betteln | 2026\-11\-02 | 60 | False | 2100 | coin requirement observed; cash cost unverified | 19 |
+| Built on Trust, Betrayed by Greed | dramabox | 6 | 50 | 1700 | coin requirement observed; cash cost unverified | 2026\-11\-09 | False |
+| Kultivasi Mudah Berkat Menempa Artefak | reelshort | 9 | 60 | 3600 | coin requirement observed; cash cost unverified | 2026\-10\-26 | False |
+| From Intern to the CEO's Husband | dramabox | 12 | 50 | 2550 | coin requirement observed; cash cost unverified | 2026\-11\-09 | False |
+| American Hunt \[Original\] | reelshort | 1 | 0 | 0 | coin requirement observed; cash cost unverified | 2026\-11\-02 | False |
+| Die vermisste Kochkönigin: Lass den Ex betteln | reelshort | 19 | 60 | 2100 | coin requirement observed; cash cost unverified | 2026\-11\-02 | False |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -98,19 +98,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| app | text |
 | title | text |
-| run\_date | text |
+| app | text |
+| free\_episodes | integer |
 | coin\_price\_per\_episode | integer |
-| conflict | boolean |
 | cost\_to\_finish\_coins | integer |
 | economics\_status | text |
-| free\_episodes | integer |
+| run\_date | text |
+| conflict | boolean |
 | observations | jsonb |
 | observed\_locales | text |
-| row\_key | text |
-| title\_id | text |
 | view\_basis | text |
+| title\_id | text |
+| row\_key | text |
 
 ## How the pipeline works
 

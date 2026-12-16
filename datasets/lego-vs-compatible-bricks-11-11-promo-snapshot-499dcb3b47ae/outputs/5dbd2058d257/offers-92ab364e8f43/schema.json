@@ -1,6 +1,6 @@
 [
   {
-    "name": "availability_delivery",
+    "name": "product_title",
     "type": "text"
   },
   {
@@ -8,31 +8,11 @@
     "type": "text"
   },
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
     "name": "current_price",
     "type": "double precision"
   },
   {
-    "name": "discount_pct",
-    "type": "double precision"
-  },
-  {
-    "name": "listing_key",
-    "type": "text"
-  },
-  {
-    "name": "listing_url",
+    "name": "currency",
     "type": "text"
   },
   {
@@ -40,35 +20,35 @@
     "type": "text"
   },
   {
-    "name": "observation_key",
-    "type": "text"
-  },
-  {
-    "name": "official_brand_store",
-    "type": "boolean"
-  },
-  {
-    "name": "page_number",
-    "type": "integer"
-  },
-  {
-    "name": "popularity_text",
-    "type": "text"
-  },
-  {
-    "name": "position_on_page",
-    "type": "integer"
-  },
-  {
     "name": "previous_price",
     "type": "double precision"
   },
   {
-    "name": "product_title",
-    "type": "text"
+    "name": "discount_pct",
+    "type": "double precision"
   },
   {
     "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
+    "name": "set_number",
+    "type": "text"
+  },
+  {
+    "name": "seller_name",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "availability_delivery",
     "type": "text"
   },
   {
@@ -80,19 +60,23 @@
     "type": "double precision"
   },
   {
-    "name": "reference_price_type",
-    "type": "text"
-  },
-  {
     "name": "review_count",
     "type": "integer"
   },
   {
-    "name": "seller_name",
+    "name": "popularity_text",
     "type": "text"
   },
   {
-    "name": "set_number",
+    "name": "official_brand_store",
+    "type": "boolean"
+  },
+  {
+    "name": "sponsored",
+    "type": "boolean"
+  },
+  {
+    "name": "reference_price_type",
     "type": "text"
   },
   {
@@ -100,11 +84,27 @@
     "type": "text"
   },
   {
-    "name": "sponsored",
-    "type": "boolean"
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "page_number",
+    "type": "integer"
+  },
+  {
+    "name": "position_on_page",
+    "type": "integer"
   },
   {
     "name": "unverified_fields",
     "type": "jsonb"
+  },
+  {
+    "name": "listing_key",
+    "type": "text"
+  },
+  {
+    "name": "observation_key",
+    "type": "text"
   }
 ]

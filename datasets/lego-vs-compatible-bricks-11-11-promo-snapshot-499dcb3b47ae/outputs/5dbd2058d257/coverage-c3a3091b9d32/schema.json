@@ -4,7 +4,7 @@
     "type": "text"
   },
   {
-    "name": "captured_at",
+    "name": "marketplace",
     "type": "text"
   },
   {
@@ -16,11 +16,19 @@
     "type": "text"
   },
   {
-    "name": "marketplace",
+    "name": "snapshot_date",
     "type": "text"
   },
   {
-    "name": "note",
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "page_number",
+    "type": "integer"
+  },
+  {
+    "name": "status",
     "type": "text"
   },
   {
@@ -28,19 +36,11 @@
     "type": "integer"
   },
   {
-    "name": "page_number",
-    "type": "integer"
-  },
-  {
     "name": "qualified_offers",
     "type": "integer"
   },
   {
-    "name": "snapshot_date",
-    "type": "text"
-  },
-  {
-    "name": "status",
+    "name": "note",
     "type": "text"
   }
 ]

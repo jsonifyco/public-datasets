@@ -23,13 +23,13 @@ Published: 2026-11-30T12:32:08.933300Z · Producing pipeline version: 1
 
 [CSV sample](outputs/5dbd2058d257/offers-92ab364e8f43/sample.csv) · [JSON sample](outputs/5dbd2058d257/offers-92ab364e8f43/sample.json) · [Schema](outputs/5dbd2058d257/offers-92ab364e8f43/schema.json)
 
-| availability\_delivery | brand | captured\_at | country | currency | current\_price | discount\_pct | listing\_key |
+| product\_title | brand | current\_price | currency | marketplace | previous\_price | discount\_pct | product\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| последни 2 бр\. | Playmobil | 2026\-11\-30T11:59:39\.471886\+00:00 | BG | EUR | 62\.89 | None | BG:eMAG:102588734 |
-| в наличност | LEGO | 2026\-11\-30T11:55:42\.266400\+00:00 | BG | EUR | 72\.67 | None | BG:eMAG:358143107 |
-| în stoc | LEGO | 2026\-11\-11T10:04:38\.535138\+00:00 | RO | RON | 289\.99 | None | RO:eMAG:223188965 |
-| Available to add to cart; 209,37 zł z dostawą; dostawa w czwartek Informacja Przewidywany przez Allegro czas dostawy\. Wyliczamy go na podstawie dotychczasowych wysyłek sprzedającego oraz czasu doręczenia przez przewoźnika\. | Cobi | 2026\-11\-09T14:04:00\.592199\+00:00 | PL | PLN | 198\.88 | None | PL:Allegro:15344825855 |
-| în stoc | Lumibricks | 2026\-11\-09T14:13:38\.858065\+00:00 | RO | RON | 881\.7 | None | RO:eMAG:459609469 |
+| Игра Playmobil City Action \- Скейт парк | Playmobil | 62\.89 | EUR | eMAG | None | None | [https://www\.emag\.bg/igra\-playmobil\-city\-action\-skejt\-park\-4008789701688/pd/DPL308BBM/](<https://www.emag.bg/igra-playmobil-city-action-skejt-park-4008789701688/pd/DPL308BBM/>) |
+| Комплект за конструиране LEGO® Technic Персонализиран Ford Mustang GT 42236, Играчки за деца, Играчки за момчета и момичета, Коли играчки, Идея за подарък за деца, 973 части | LEGO | 72\.67 | EUR | eMAG | None | None | [https://www\.emag\.bg/komplekt\-za\-konstruirane\-legor\-technic\-personaliziran\-ford\-mustang\-gt\-42236\-igrachki\-za\-deca\-igrachki\-za\-momcheta\-i\-momicheta\-koli\-igrachki\-ideja\-za\-podaryk\-za\-deca\-973\-chasti\-5702018067567/pd/DLGDF02BM/](<https://www.emag.bg/komplekt-za-konstruirane-legor-technic-personaliziran-ford-mustang-gt-42236-igrachki-za-deca-igrachki-za-momcheta-i-momicheta-koli-igrachki-ideja-za-podaryk-za-deca-973-chasti-5702018067567/pd/DLGDF02BM/>) |
+| LEGO® Star Wars™ \- Nava stelara U\-Wing a rebelilor 75399, 594 piese | LEGO | 289\.99 | RON | eMAG | None | None | [https://www\.emag\.ro/legor\-star\-warstm\-nava\-stelara\-u\-wing\-a\-rebelilor\-75399\-594\-piese\-5702017817439/pd/DJPTPWYBM/](<https://www.emag.ro/legor-star-warstm-nava-stelara-u-wing-a-rebelilor-75399-594-piese-5702017817439/pd/DJPTPWYBM/>) |
+| COBI 2280 Katiusza BM\-13 Katyusha Wyrzutnia Rakiet | Cobi | 198\.88 | PLN | Allegro | None | None | [https://allegro\.pl/produkt/klocki\-cobi\-historical\-collection\-wwii\-2280\-bm\-13\-katyusha\-zis\-6\-440\-el\-b68c0fd5\-8abe\-431c\-abf5\-5bd5b064d22a?offerId=15344825855](<https://allegro.pl/produkt/klocki-cobi-historical-collection-wwii-2280-bm-13-katyusha-zis-6-440-el-b68c0fd5-8abe-431c-abf5-5bd5b064d22a?offerId=15344825855>) |
+| Lumibricks Redbrick Row House | Lumibricks | 881\.7 | RON | eMAG | None | None | [https://www\.emag\.ro/lumibricks\-redbrick\-row\-house\-15009/pd/DPWQJ37BM/](<https://www.emag.ro/lumibricks-redbrick-row-house-15009/pd/DPWQJ37BM/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,33 +37,33 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| availability\_delivery | text |
-| brand | text |
-| captured\_at | text |
-| country | text |
-| currency | text |
-| current\_price | double precision |
-| discount\_pct | double precision |
-| listing\_key | text |
-| listing\_url | text |
-| marketplace | text |
-| observation\_key | text |
-| official\_brand\_store | boolean |
-| page\_number | integer |
-| popularity\_text | text |
-| position\_on\_page | integer |
-| previous\_price | double precision |
 | product\_title | text |
+| brand | text |
+| current\_price | double precision |
+| currency | text |
+| marketplace | text |
+| previous\_price | double precision |
+| discount\_pct | double precision |
 | product\_url | text |
+| listing\_url | text |
+| set\_number | text |
+| seller\_name | text |
+| country | text |
+| availability\_delivery | text |
 | promo\_labels | jsonb |
 | rating | double precision |
-| reference\_price\_type | text |
 | review\_count | integer |
-| seller\_name | text |
-| set\_number | text |
-| snapshot\_date | text |
+| popularity\_text | text |
+| official\_brand\_store | boolean |
 | sponsored | boolean |
+| reference\_price\_type | text |
+| snapshot\_date | text |
+| captured\_at | text |
+| page\_number | integer |
+| position\_on\_page | integer |
 | unverified\_fields | jsonb |
+| listing\_key | text |
+| observation\_key | text |
 
 ## LEGO vs compatible bricks promo snapshots / coverage
 
@@ -72,13 +72,13 @@ Published: 2026-11-30T12:32:08.933300Z · Producing pipeline version: 1
 
 [CSV sample](outputs/5dbd2058d257/coverage-c3a3091b9d32/sample.csv) · [JSON sample](outputs/5dbd2058d257/coverage-c3a3091b9d32/sample.json) · [Schema](outputs/5dbd2058d257/coverage-c3a3091b9d32/schema.json)
 
-| brand | captured\_at | country | listing\_url | marketplace | note | observed\_cards | page\_number |
+| brand | marketplace | country | listing\_url | snapshot\_date | captured\_at | page\_number | status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| LEGO | 2026\-11\-30T12:17:20\.774831\+00:00 | RO | [https://www\.emag\.ro/search/lego/p2](<https://www.emag.ro/search/lego/p2>) | eMAG | Listing snapshot; delivery is not a checkout guarantee\. | 72 | 2 |
-| Playmobil | 2026\-11\-30T12:17:20\.777534\+00:00 | RO | [https://www\.emag\.ro/search/playmobil/p6](<https://www.emag.ro/search/playmobil/p6>) | eMAG | Listing snapshot; delivery is not a checkout guarantee\. | 72 | 6 |
-| Mould King | 2026\-11\-09T15:48:30\.377461\+00:00 | BG | [https://www\.emag\.bg/search/mould%20king/p6](<https://www.emag.bg/search/mould%20king/p6>) | eMAG | PipelinePrimitiveError; PipelinePrimitiveError; PipelinePrimitiveError: fetch\_html failed: domain emag\.bg in fetch backoff \(recently blocked all backends\); retry in 1584s | 0 | 6 |
-| Pantasy | 2026\-11\-09T15:48:30\.376807\+00:00 | RO | [https://www\.emag\.ro/search/pantasy/p4](<https://www.emag.ro/search/pantasy/p4>) | eMAG | Listing snapshot; delivery is not a checkout guarantee\. | 72 | 4 |
-| LEGO | 2026\-11\-09T15:48:30\.374659\+00:00 | PL | [https://allegro\.pl/listing?string=klocki%20LEGO&amp;p=1](<https://allegro.pl/listing?string=klocki%20LEGO&amp;p=1>) | Allegro | PipelinePrimitiveError | 73 | 1 |
+| LEGO | eMAG | RO | [https://www\.emag\.ro/search/lego/p2](<https://www.emag.ro/search/lego/p2>) | 2026\-11\-30 | 2026\-11\-30T12:17:20\.774831\+00:00 | 2 | observed |
+| Playmobil | eMAG | RO | [https://www\.emag\.ro/search/playmobil/p6](<https://www.emag.ro/search/playmobil/p6>) | 2026\-11\-30 | 2026\-11\-30T12:17:20\.777534\+00:00 | 6 | observed |
+| Mould King | eMAG | BG | [https://www\.emag\.bg/search/mould%20king/p6](<https://www.emag.bg/search/mould%20king/p6>) | 2026\-11\-09 | 2026\-11\-09T15:48:30\.377461\+00:00 | 6 | unverified\_access |
+| Pantasy | eMAG | RO | [https://www\.emag\.ro/search/pantasy/p4](<https://www.emag.ro/search/pantasy/p4>) | 2026\-11\-09 | 2026\-11\-09T15:48:30\.376807\+00:00 | 4 | no\_qualified\_rows |
+| LEGO | Allegro | PL | [https://allegro\.pl/listing?string=klocki%20LEGO&amp;p=1](<https://allegro.pl/listing?string=klocki%20LEGO&amp;p=1>) | 2026\-11\-09 | 2026\-11\-09T15:48:30\.374659\+00:00 | 1 | observed |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -87,16 +87,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | brand | text |
-| captured\_at | text |
+| marketplace | text |
 | country | text |
 | listing\_url | text |
-| marketplace | text |
-| note | text |
-| observed\_cards | integer |
-| page\_number | integer |
-| qualified\_offers | integer |
 | snapshot\_date | text |
+| captured\_at | text |
+| page\_number | integer |
 | status | text |
+| observed\_cards | integer |
+| qualified\_offers | integer |
+| note | text |
 
 ## How the pipeline works
 

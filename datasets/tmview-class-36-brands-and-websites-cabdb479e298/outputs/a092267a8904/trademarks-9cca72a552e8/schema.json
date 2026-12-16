@@ -1,9 +1,5 @@
 [
   {
-    "name": "trademark_id",
-    "type": "text"
-  },
-  {
     "name": "trademark_name",
     "type": "text"
   },
@@ -12,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "office",
+    "name": "status",
     "type": "text"
   },
   {
-    "name": "application_number",
+    "name": "office",
     "type": "text"
   },
   {
@@ -24,7 +20,7 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "application_number",
     "type": "text"
   },
   {
@@ -57,6 +53,10 @@
   },
   {
     "name": "website_evidence_url",
+    "type": "text"
+  },
+  {
+    "name": "trademark_id",
     "type": "text"
   }
 ]

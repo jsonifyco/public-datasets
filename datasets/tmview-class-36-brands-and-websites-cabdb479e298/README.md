@@ -23,13 +23,13 @@ Published: 2026-10-26T17:23:00.087271Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a092267a8904/trademarks-9cca72a552e8/sample.csv) · [JSON sample](outputs/a092267a8904/trademarks-9cca72a552e8/sample.json) · [Schema](outputs/a092267a8904/trademarks-9cca72a552e8/schema.json)
 
-| trademark\_id | trademark\_name | applicant\_name | office | application\_number | application\_date | status | nice\_classes |
+| trademark\_name | applicant\_name | status | office | application\_date | application\_number | nice\_classes | trademark\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CO500020190057487 | CREDITLÓN LA MARATÓN DE CRÉDITOS FINANCIERA COMULTRASAN\. | COOPERATIVA DE AHORRO Y CREDITO DE SANTANDER LIMITADA, FINANCIERA COMULTRASAN O COMULTRASAN | CO | SD2019/0057487 | 2019\-07\-08 | Registered | 36 |
-| CR500002023003390 | AFIANZADORA CAJA DE ANDE | CAJA DE AHORRO Y PRÉSTAMOS DE LA ASOCIACIÓN NACIONAL DE EDUCADORES | CR | 2023\-003390 | 2023\-05\-15 | Registered | 35, 36, 42 |
-| CR500002023008366 | CREDI TODOS, EL CREDITO PARA TODOS | ALMACEN MOZEL SOCIEDAD ANONIMA, CJ | CR | 2023\-008366 | 2023\-08\-24 | Registered | 36 |
-| CR500002021001224 | CAMBIAGRO | DISAGRO DE GUATEMALA S\.A\. | CR | 2021\-001224 | 2021\-02\-10 | Registered | 36 |
-| CN500000514882936 | 图形 | 福建标致矿泉水有限公司 | CN | 5148829 | 2006\-02\-05 | Registered | 36 |
+| CREDITLÓN LA MARATÓN DE CRÉDITOS FINANCIERA COMULTRASAN\. | COOPERATIVA DE AHORRO Y CREDITO DE SANTANDER LIMITADA, FINANCIERA COMULTRASAN O COMULTRASAN | Registered | CO | 2019\-07\-08 | SD2019/0057487 | 36 | [https://www\.tmdn\.org/tmview/\#/tmview/detail/CO500020190057487](<https://www.tmdn.org/tmview/#/tmview/detail/CO500020190057487>) |
+| AFIANZADORA CAJA DE ANDE | CAJA DE AHORRO Y PRÉSTAMOS DE LA ASOCIACIÓN NACIONAL DE EDUCADORES | Registered | CR | 2023\-05\-15 | 2023\-003390 | 35, 36, 42 | [https://www\.tmdn\.org/tmview/\#/tmview/detail/CR500002023003390](<https://www.tmdn.org/tmview/#/tmview/detail/CR500002023003390>) |
+| CREDI TODOS, EL CREDITO PARA TODOS | ALMACEN MOZEL SOCIEDAD ANONIMA, CJ | Registered | CR | 2023\-08\-24 | 2023\-008366 | 36 | [https://www\.tmdn\.org/tmview/\#/tmview/detail/CR500002023008366](<https://www.tmdn.org/tmview/#/tmview/detail/CR500002023008366>) |
+| CAMBIAGRO | DISAGRO DE GUATEMALA S\.A\. | Registered | CR | 2021\-02\-10 | 2021\-001224 | 36 | [https://www\.tmdn\.org/tmview/\#/tmview/detail/CR500002021001224](<https://www.tmdn.org/tmview/#/tmview/detail/CR500002021001224>) |
+| 图形 | 福建标致矿泉水有限公司 | Registered | CN | 2006\-02\-05 | 5148829 | 36 | [https://www\.tmdn\.org/tmview/\#/tmview/detail/CN500000514882936](<https://www.tmdn.org/tmview/#/tmview/detail/CN500000514882936>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,13 +37,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| trademark\_id | text |
 | trademark\_name | text |
 | applicant\_name | text |
-| office | text |
-| application\_number | text |
-| application\_date | text |
 | status | text |
+| office | text |
+| application\_date | text |
+| application\_number | text |
 | nice\_classes | text |
 | trademark\_url | text |
 | logo\_url | text |
@@ -52,6 +51,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | website\_match\_note | text |
 | company\_website | text |
 | website\_evidence\_url | text |
+| trademark\_id | text |
 
 ## How the pipeline works
 

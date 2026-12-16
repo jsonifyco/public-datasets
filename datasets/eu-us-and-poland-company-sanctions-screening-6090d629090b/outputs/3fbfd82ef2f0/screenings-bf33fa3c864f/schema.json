@@ -1,14 +1,6 @@
 [
   {
-    "name": "checked_at",
-    "type": "text"
-  },
-  {
     "name": "company_name",
-    "type": "text"
-  },
-  {
-    "name": "coverage",
     "type": "text"
   },
   {
@@ -20,15 +12,11 @@
     "type": "integer"
   },
   {
-    "name": "matches",
-    "type": "jsonb"
-  },
-  {
-    "name": "review_note",
+    "name": "screening_result",
     "type": "text"
   },
   {
-    "name": "screening_result",
+    "name": "checked_at",
     "type": "text"
   },
   {
@@ -36,7 +24,19 @@
     "type": "jsonb"
   },
   {
+    "name": "coverage",
+    "type": "text"
+  },
+  {
+    "name": "review_note",
+    "type": "text"
+  },
+  {
     "name": "source_url",
     "type": "text"
+  },
+  {
+    "name": "matches",
+    "type": "jsonb"
   }
 ]

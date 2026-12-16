@@ -1,10 +1,42 @@
 [
   {
+    "name": "passport_nationality",
+    "type": "text"
+  },
+  {
+    "name": "transit_country",
+    "type": "text"
+  },
+  {
     "name": "airside_transit_visa_required",
     "type": "text"
   },
   {
-    "name": "changed_at",
+    "name": "hub_airports",
+    "type": "text"
+  },
+  {
+    "name": "conditions_exemptions",
+    "type": "text"
+  },
+  {
+    "name": "max_transit_hours",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "supporting_source_urls",
+    "type": "text"
+  },
+  {
+    "name": "evidence_excerpt",
+    "type": "text"
+  },
+  {
+    "name": "source_last_updated",
     "type": "text"
   },
   {
@@ -12,7 +44,11 @@
     "type": "text"
   },
   {
-    "name": "conditions_exemptions",
+    "name": "verification_status",
+    "type": "text"
+  },
+  {
+    "name": "changed_at",
     "type": "text"
   },
   {
@@ -25,10 +61,6 @@
   },
   {
     "name": "esta_or_eta_required",
-    "type": "text"
-  },
-  {
-    "name": "evidence_excerpt",
     "type": "text"
   },
   {
@@ -60,16 +92,8 @@
     "type": "text"
   },
   {
-    "name": "hub_airports",
-    "type": "text"
-  },
-  {
     "name": "live_evidence",
     "type": "jsonb"
-  },
-  {
-    "name": "max_transit_hours",
-    "type": "text"
   },
   {
     "name": "new_value",
@@ -78,10 +102,6 @@
   {
     "name": "old_value",
     "type": "jsonb"
-  },
-  {
-    "name": "passport_nationality",
-    "type": "text"
   },
   {
     "name": "residence_permit_issuing_countries",
@@ -104,27 +124,7 @@
     "type": "jsonb"
   },
   {
-    "name": "source_last_updated",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "supporting_source_urls",
-    "type": "text"
-  },
-  {
-    "name": "transit_country",
-    "type": "text"
-  },
-  {
     "name": "unresolved_reason",
-    "type": "text"
-  },
-  {
-    "name": "verification_status",
     "type": "text"
   }
 ]

@@ -23,13 +23,13 @@ Published: 2026-11-30T11:54:15.188638Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb075e9d15a0/listings-5009238dba6b/sample.csv) · [JSON sample](outputs/fb075e9d15a0/listings-5009238dba6b/sample.json) · [Schema](outputs/fb075e9d15a0/listings-5009238dba6b/schema.json)
 
-| agency | area\_basis | area\_m2 | asking\_price\_eur | bedrooms | days\_on\_market | first\_listed\_date | history\_note |
+| source\_title | asking\_price\_eur | municipality | bedrooms | previous\_price\_eur | price\_cut\_amount\_eur | price\_per\_m2\_eur | url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JLL Portugal | Gross construction area | 330 | 3495000 | 4 | None | None | No explicit first\-listed date or days on market found; source record creation/update dates are not treated as listing age\. |
-| Vendo | Gross area \(source label: área bruta\) | 120 | 1690000 | 2 | None | None | No explicit first\-listed date or days on market found; source record creation/update dates are not treated as listing age\. |
-| JLL Residential | Gross area \(source label: área bruta\) | 618 | 2850000 | 5 | None | None | No explicit first\-listed date or days on market found; source record creation/update dates are not treated as listing age\. |
-| The Agency Portugal | Gross area \(source label: área bruta\) | 281 | 1480000 | 3 | None | None | No explicit first\-listed date or days on market found; source record creation/update dates are not treated as listing age\. |
-| Alexandre Riva | Gross area \(source label: área bruta\) | 328 | 2750000 | 3 | None | None | No explicit first\-listed date or days on market found; source record creation/update dates are not treated as listing age\. |
+| Monte Estoril | 3495000 | Cascais | 4 | None | None | 10590\.91 | [https://properties\.jll\.pt/resale\-villa/cascais\-2765\-452\-oth157716](<https://properties.jll.pt/resale-villa/cascais-2765-452-oth157716>) |
+| Apartamento T2 na Rua Rodrigues Sampaio, Av\. da Liberdade \- Marquês de Pombal, Santo António | 1690000 | Lisboa | 2 | None | None | 14083 | [https://www\.idealista\.pt/imovel/34928596/](<https://www.idealista.pt/imovel/34928596/>) |
+| Moradia independente na Rua de Pádua, Amoreira, Alcabideche | 2850000 | Cascais | 5 | None | None | 4612 | [https://www\.idealista\.pt/imovel/34834784/](<https://www.idealista.pt/imovel/34834784/>) |
+| Penthouse na Rua da Junqueira, Centro de Belém, Belém | 1480000 | Lisboa | 3 | None | None | 5267 | [https://www\.idealista\.pt/imovel/34215752/](<https://www.idealista.pt/imovel/34215752/>) |
+| Moradia independente na Rua Areia, 355, Birre, Cascais e Estoril | 2750000 | Cascais | 3 | None | None | 8384 | [https://www\.idealista\.pt/imovel/34105944/](<https://www.idealista.pt/imovel/34105944/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agency | text |
-| area\_basis | text |
-| area\_m2 | double precision |
+| source\_title | text |
 | asking\_price\_eur | integer |
-| bedrooms | integer |
-| days\_on\_market | text |
-| first\_listed\_date | text |
-| history\_note | text |
-| listing\_id | text |
 | municipality | text |
-| parish | text |
-| parish\_original | text |
+| bedrooms | integer |
 | previous\_price\_eur | integer |
 | price\_cut\_amount\_eur | integer |
-| price\_per\_m2\_basis | text |
 | price\_per\_m2\_eur | double precision |
-| property\_type | text |
-| snapshot\_date | text |
-| source | text |
-| source\_reference | text |
-| source\_title | text |
 | url | text |
+| source | text |
+| agency | text |
+| parish | text |
+| parish\_original | text |
+| property\_type | text |
+| area\_m2 | double precision |
+| area\_basis | text |
+| price\_per\_m2\_basis | text |
+| first\_listed\_date | text |
+| days\_on\_market | text |
+| snapshot\_date | text |
 | verification\_level | text |
+| history\_note | text |
+| source\_reference | text |
+| listing\_id | text |
 
 ## Bonte Filipidis demo \| Lisbon &amp; Cascais €1M\+ \| 7 Nov 2026 / Coverage
 
@@ -68,13 +68,13 @@ Published: 2026-11-30T11:54:15.188638Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb075e9d15a0/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/fb075e9d15a0/coverage-523487a5de21/sample.json) · [Schema](outputs/fb075e9d15a0/coverage-523487a5de21/schema.json)
 
-| cascais | coverage\_and\_failures | lisboa | listings | price\_cuts\_shown | source | source\_url | unresolved\_access\_failures |
+| listings | lisboa | cascais | source | source\_url | price\_cuts\_shown | unresolved\_access\_failures | coverage\_and\_failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | Optional source: four eligible individual residential listings on the initial sale\-results page\. All four detail pages checked\. This is a small supplemental sample\. | 2 | 4 | 0 | Porta da Frente Christie's | [https://www\.portadafrente\.com/en/properties](<https://www.portadafrente.com/en/properties>) | 0 |
-| 90 | First three €1M\+ sale\-result pages per municipality\. All 180 listing detail pages checked\. Raw detail requests hit HTTP 429; alternative HTML and readable\-page retrieval recovered every selected listing\. Nine displayed previous prices retained\. | 90 | 180 | 9 | Idealista | [https://www\.idealista\.pt/](<https://www.idealista.pt/>) | 0 |
-| 0 | Optional source not collected; kept the snapshot lean after the required sources and Christie’s supplement were verified\. Not an access failure\. | 0 | 0 | 0 | Engel &amp; Völkers | [https://www\.engelvoelkers\.com/pt/pt/propriedades/res/venda/sector\-imobiliario/lisboa/cascais](<https://www.engelvoelkers.com/pt/pt/propriedades/res/venda/sector-imobiliario/lisboa/cascais>) | 0 |
-| 40 | First four sale\-result pages per municipality, retaining individually priced residential homes\. 70 candidates checked; two excluded after detail review as a services\-to\-housing conversion and a development\-land package\. One palace has no explicit total bedroom count\. | 28 | 68 | 0 | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/](<https://www.sothebysrealtypt.com/>) | 0 |
-| 32 | First six nationwide sale/resale result pages ordered by descending price, then exact municipality and individual residential\-type filtering\. 41 retained detail pages checked\. Eight initial detail timeouts recovered using HTML retrieval\. Development price ranges, land and commercial property excluded\. | 9 | 41 | 0 | JLL Portugal | [https://properties\.jll\.pt/](<https://properties.jll.pt/>) | 0 |
+| 4 | 2 | 2 | Porta da Frente Christie's | [https://www\.portadafrente\.com/en/properties](<https://www.portadafrente.com/en/properties>) | 0 | 0 | Optional source: four eligible individual residential listings on the initial sale\-results page\. All four detail pages checked\. This is a small supplemental sample\. |
+| 180 | 90 | 90 | Idealista | [https://www\.idealista\.pt/](<https://www.idealista.pt/>) | 9 | 0 | First three €1M\+ sale\-result pages per municipality\. All 180 listing detail pages checked\. Raw detail requests hit HTTP 429; alternative HTML and readable\-page retrieval recovered every selected listing\. Nine displayed previous prices retained\. |
+| 0 | 0 | 0 | Engel &amp; Völkers | [https://www\.engelvoelkers\.com/pt/pt/propriedades/res/venda/sector\-imobiliario/lisboa/cascais](<https://www.engelvoelkers.com/pt/pt/propriedades/res/venda/sector-imobiliario/lisboa/cascais>) | 0 | 0 | Optional source not collected; kept the snapshot lean after the required sources and Christie’s supplement were verified\. Not an access failure\. |
+| 68 | 28 | 40 | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/](<https://www.sothebysrealtypt.com/>) | 0 | 0 | First four sale\-result pages per municipality, retaining individually priced residential homes\. 70 candidates checked; two excluded after detail review as a services\-to\-housing conversion and a development\-land package\. One palace has no explicit total bedroom count\. |
+| 41 | 9 | 32 | JLL Portugal | [https://properties\.jll\.pt/](<https://properties.jll.pt/>) | 0 | 0 | First six nationwide sale/resale result pages ordered by descending price, then exact municipality and individual residential\-type filtering\. 41 retained detail pages checked\. Eight initial detail timeouts recovered using HTML retrieval\. Development price ranges, land and commercial property excluded\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -82,14 +82,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| cascais | integer |
-| coverage\_and\_failures | text |
-| lisboa | integer |
 | listings | integer |
-| price\_cuts\_shown | integer |
+| lisboa | integer |
+| cascais | integer |
 | source | text |
 | source\_url | text |
+| price\_cuts\_shown | integer |
 | unresolved\_access\_failures | integer |
+| coverage\_and\_failures | text |
 
 ## Bonte Filipidis demo \| Lisbon &amp; Cascais €1M\+ \| 7 Nov 2026 / Exclusions
 
@@ -98,10 +98,10 @@ Published: 2026-11-30T11:54:15.188638Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb075e9d15a0/exclusions-fcc9f1f92978/sample.csv) · [JSON sample](outputs/fb075e9d15a0/exclusions-fcc9f1f92978/sample.json) · [Schema](outputs/fb075e9d15a0/exclusions-fcc9f1f92978/schema.json)
 
-| listing\_id | reason | source | url |
+| reason | url | source | listing\_id |
 | --- | --- | --- | --- |
-| 80480 | Excluded: services\-to\-housing conversion or development land package, not an individual residential listing | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/properties/detached\-house\-carcavelos\-e\-parede\-cascais\_pt1\_80480](<https://www.sothebysrealtypt.com/properties/detached-house-carcavelos-e-parede-cascais_pt1_80480>) |
-| 75068 | Excluded: services\-to\-housing conversion or development land package, not an individual residential listing | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/properties/flat\-chiado\-lisboa\_pt1\_75068](<https://www.sothebysrealtypt.com/properties/flat-chiado-lisboa_pt1_75068>) |
+| Excluded: services\-to\-housing conversion or development land package, not an individual residential listing | [https://www\.sothebysrealtypt\.com/properties/detached\-house\-carcavelos\-e\-parede\-cascais\_pt1\_80480](<https://www.sothebysrealtypt.com/properties/detached-house-carcavelos-e-parede-cascais_pt1_80480>) | Sotheby's Portugal | 80480 |
+| Excluded: services\-to\-housing conversion or development land package, not an individual residential listing | [https://www\.sothebysrealtypt\.com/properties/flat\-chiado\-lisboa\_pt1\_75068](<https://www.sothebysrealtypt.com/properties/flat-chiado-lisboa_pt1_75068>) | Sotheby's Portugal | 75068 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -109,10 +109,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| listing\_id | text |
 | reason | text |
-| source | text |
 | url | text |
+| source | text |
+| listing\_id | text |
 
 ## Bonte Filipidis demo \| Lisbon &amp; Cascais €1M\+ \| 7 Nov 2026 / Notes
 
@@ -121,13 +121,13 @@ Published: 2026-11-30T11:54:15.188638Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb075e9d15a0/notes-8a7525b1492f/sample.csv) · [JSON sample](outputs/fb075e9d15a0/notes-8a7525b1492f/sample.json) · [Schema](outputs/fb075e9d15a0/notes-8a7525b1492f/schema.json)
 
-| note | topic |
+| topic | note |
 | --- | --- |
-| Bedroom counts follow the displayed headline typology\. Additional rooms in descriptions \(for example T5\+2\) are not silently added\. One Sotheby’s palace lacks an explicit total bedroom count and remains blank\. | Bedrooms |
-| One source listing, deduplicated within each source by listing ID\. Counts are listings, not unique homes across agencies; the same property may appear on multiple sources\. No speculative cross\-source matches\. | Unit of observation |
-| All monetary values are EUR asking prices, not transaction prices\. Per\-square\-metre amounts are EUR/m²\. | Currency |
-| One\-off demo snapshot for Andrew Freire, Commercial Director at Bonte Filipidis, Web Summit meeting 11 November 2026 at 10:00\. Collected and verified 7 November 2026\. | Purpose |
-| Verification establishes what the public source pages displayed on 7 November 2026\. No agency was contacted to confirm availability\. | Availability |
+| Bedrooms | Bedroom counts follow the displayed headline typology\. Additional rooms in descriptions \(for example T5\+2\) are not silently added\. One Sotheby’s palace lacks an explicit total bedroom count and remains blank\. |
+| Unit of observation | One source listing, deduplicated within each source by listing ID\. Counts are listings, not unique homes across agencies; the same property may appear on multiple sources\. No speculative cross\-source matches\. |
+| Currency | All monetary values are EUR asking prices, not transaction prices\. Per\-square\-metre amounts are EUR/m²\. |
+| Purpose | One\-off demo snapshot for Andrew Freire, Commercial Director at Bonte Filipidis, Web Summit meeting 11 November 2026 at 10:00\. Collected and verified 7 November 2026\. |
+| Availability | Verification establishes what the public source pages displayed on 7 November 2026\. No agency was contacted to confirm availability\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -135,8 +135,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| note | text |
 | topic | text |
+| note | text |
 
 ## How the pipeline works
 

@@ -1,10 +1,10 @@
 [
   {
-    "name": "listing_id",
+    "name": "reason",
     "type": "text"
   },
   {
-    "name": "reason",
+    "name": "url",
     "type": "text"
   },
   {
@@ -12,7 +12,7 @@
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "listing_id",
     "type": "text"
   }
 ]

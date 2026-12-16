@@ -1,22 +1,14 @@
 [
   {
-    "name": "cascais",
+    "name": "listings",
     "type": "integer"
-  },
-  {
-    "name": "coverage_and_failures",
-    "type": "text"
   },
   {
     "name": "lisboa",
     "type": "integer"
   },
   {
-    "name": "listings",
-    "type": "integer"
-  },
-  {
-    "name": "price_cuts_shown",
+    "name": "cascais",
     "type": "integer"
   },
   {
@@ -28,7 +20,15 @@
     "type": "text"
   },
   {
+    "name": "price_cuts_shown",
+    "type": "integer"
+  },
+  {
     "name": "unresolved_access_failures",
     "type": "integer"
+  },
+  {
+    "name": "coverage_and_failures",
+    "type": "text"
   }
 ]

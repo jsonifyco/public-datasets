@@ -1,0 +1,121 @@
+[
+  {
+    "category": "Report",
+    "date": "2026-10-22",
+    "facts": {
+      "date_basis": "Publisher archive"
+    },
+    "record_type": "Publisher item",
+    "source_slug": "aiscore",
+    "source_url": "https://aiscore.ai/flying-blind/",
+    "title": "AI Score research report"
+  },
+  {
+    "category": "Proposed",
+    "date": null,
+    "facts": {
+      "country": "Philippines",
+      "project_number": "53172-002",
+      "sector_count": 1
+    },
+    "record_type": "Development project",
+    "source_slug": "adb",
+    "source_url": "https://www.adb.org/projects/53172-002/main",
+    "title": "Philippines development project 53172-002"
+  },
+  {
+    "category": "Astronomy",
+    "date": "2023-04-07",
+    "facts": {
+      "published_at": "2023-04-07T15:21:59+00:00",
+      "updated_at": "2023-04-07T15:21:59+00:00"
+    },
+    "record_type": "Article",
+    "source_slug": "apnews",
+    "source_url": "https://apnews.com/article/where-to-see-2024-total-solar-eclipse-113061a08d63e579c698017312f7eea0",
+    "title": "North American solar eclipse preview"
+  },
+  {
+    "category": "Homepage launches",
+    "date": null,
+    "facts": {
+      "displayed_position": 1,
+      "upvotes": 242
+    },
+    "record_type": "Product launch",
+    "source_slug": "producthunt",
+    "source_url": "https://www.producthunt.com/",
+    "title": "Product launch 1"
+  },
+  {
+    "category": "Homepage launches",
+    "date": null,
+    "facts": {
+      "displayed_position": 2,
+      "upvotes": 203
+    },
+    "record_type": "Product launch",
+    "source_slug": "producthunt",
+    "source_url": "https://www.producthunt.com/",
+    "title": "Product launch 2"
+  },
+  {
+    "category": "Astrophysics",
+    "date": null,
+    "facts": {
+      "category_code": "astro-ph.GA"
+    },
+    "record_type": "Research category",
+    "source_slug": "arxiv",
+    "source_url": "https://arxiv.org/category_taxonomy",
+    "title": "Astrophysics of Galaxies"
+  },
+  {
+    "category": "Local government",
+    "date": "2026-11-19",
+    "facts": {
+      "agenda_count": 2,
+      "city": "Austin",
+      "document_count": 240
+    },
+    "record_type": "Meeting",
+    "source_slug": "austin_council",
+    "source_url": "https://www.austintexas.gov/council/meetings",
+    "title": "Austin council meeting 2, 2026-11-19"
+  },
+  {
+    "category": "Technology",
+    "date": "2026-03-27",
+    "facts": {
+      "feed_position": 2,
+      "published_at": "2026-03-27T10:30:45+00:00",
+      "updated_at": "2026-12-15T11:30:09+00:00"
+    },
+    "record_type": "Feed article",
+    "source_slug": "zdnet",
+    "source_url": "https://www.zdnet.com/rss/all/",
+    "title": "Technology article 2"
+  },
+  {
+    "category": "Company announcement",
+    "date": "2026-08-21",
+    "facts": {
+      "date_basis": "Publisher archive"
+    },
+    "record_type": "Publisher item",
+    "source_slug": "aiscore",
+    "source_url": "https://aiscore.ai/funding-annoucement/",
+    "title": "AI Score funding announcement"
+  },
+  {
+    "category": "Astrophysics",
+    "date": null,
+    "facts": {
+      "category_code": "astro-ph.CO"
+    },
+    "record_type": "Research category",
+    "source_slug": "arxiv",
+    "source_url": "https://arxiv.org/category_taxonomy",
+    "title": "Cosmology and Nongalactic Astrophysics"
+  }
+]

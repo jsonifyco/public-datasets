@@ -2,7 +2,7 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Advertised highway construction contracts from state DOT letting notices, with letting dates, counties, routes and estimates where published\.
+DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/upcoming-us-dot-construction-lettings-556d79272f4f?action=get) — CSV or JSON · Email required
 
@@ -12,7 +12,7 @@ Advertised highway construction contracts from state DOT letting notices, with l
 
 ## The brief
 
-> I need this data: Advertised highway construction contracts from state DOT letting notices, with letting dates, counties, routes and estimates where published\.
+> I need this data: DOT lettings from 11 state DOTs in one table: advertised highway construction contracts with letting date, county, route and estimates, updated weekly\.
 
 Summary from the public dataset description.
 
@@ -23,13 +23,13 @@ Published: 2026-12-14T07:18:13.798479Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.csv) · [JSON sample](outputs/c1a683da98b9/lettings-33ae7094861a/sample.json) · [Schema](outputs/c1a683da98b9/lettings-33ae7094861a/schema.json)
 
-| state | letting\_date | contract\_id | project\_number | description | county | route | district\_or\_region |
+| description | state | county | letting\_date | bid\_due\_date | estimate\_low | estimate\_high | status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IL | 2027\-01\-15 | 146\-74C22 | None | 12 miles of resurfacing, patching, aggregate shoulders, and centerline rumble strips, and edge rumble strips on ILL 130 from the Jasper County line to the Embarras River Bridge north of Newton\. | Jasper | ILL 130 | District 7 |
-| SD | 2026\-11\-18 | 10171 | NH 0018\(261\)263 \(PCN 08G7\) | Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | Gregory, Tripp | US18 | None |
-| FL | 2026\-12\-02 | T1950 | 44627415201\(\*\), 45146915201 | The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | POLK | SR 563 \(MLK JR AVE\) | 01 |
-| IN | 2026\-12\-09 | R\-46520\-A | 2600003 | TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | Various | None | LaPorte District |
-| SD | 2026\-12\-02 | 9973 | P\-B 0248\(16\)173 \(PCN 06NH\) | Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | Jackson | SD248 | None |
+| 12 miles of resurfacing, patching, aggregate shoulders, and centerline rumble strips, and edge rumble strips on ILL 130 from the Jasper County line to the Embarras River Bridge north of Newton\. | IL | Jasper | 2027\-01\-15 | None | None | None | Active |
+| Unbonded Concrete Overlay, Nonreinforced Portland Cement Concrete Shoulders with Asphalt Shoulders | SD | Gregory, Tripp | 2026\-11\-18 | None | None | None | None |
+| The improvements under this project consist of milling and resurfacing, median modifications, sidewalk, curb ramps, and signing and pavement markings on SR 563 from South of SR 539 \(Kathleen Road\) to South of SR 546 \(US 92\) in Polk County\. | FL | POLK | 2026\-12\-02 | None | None | None | None |
+| TREE REMOVAL AND TRIMMING; VARIOUS COUNTIES \- ALONG VARIOUS ROADS THROUGHOUT THE LAPORTE DISTRICT | IN | Various | 2026\-12\-09 | 2026\-12\-09 | None | None | None |
+| Structures \(3\-12x9 CIP or Precast RCBC &amp; 4\-12x8 CIP or Precast RCBC\), Approach Grading | SD | Jackson | 2026\-12\-02 | None | None | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| state | text |
-| letting\_date | text |
-| contract\_id | text |
-| project\_number | text |
 | description | text |
+| state | text |
 | county | text |
+| letting\_date | text |
+| bid\_due\_date | text |
+| estimate\_low | integer |
+| estimate\_high | integer |
+| status | text |
+| source\_url | text |
+| project\_number | text |
 | route | text |
 | district\_or\_region | text |
 | work\_type | text |
-| estimate\_low | integer |
-| estimate\_high | integer |
-| bid\_due\_date | text |
-| status | text |
-| source\_url | text |
 | source\_name | text |
 | first\_seen\_date | text |
+| contract\_id | text |
 
 ## How the pipeline works
 

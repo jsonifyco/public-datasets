@@ -1,5 +1,17 @@
 [
   {
+    "name": "product",
+    "type": "text"
+  },
+  {
+    "name": "metric",
+    "type": "text"
+  },
+  {
+    "name": "period",
+    "type": "text"
+  },
+  {
     "name": "category",
     "type": "text"
   },
@@ -9,18 +21,6 @@
   },
   {
     "name": "evidence",
-    "type": "text"
-  },
-  {
-    "name": "metric",
-    "type": "text"
-  },
-  {
-    "name": "observation_id",
-    "type": "text"
-  },
-  {
-    "name": "period",
     "type": "text"
   },
   {
@@ -34,10 +34,6 @@
   {
     "name": "prior_year_value",
     "type": "double precision"
-  },
-  {
-    "name": "product",
-    "type": "text"
   },
   {
     "name": "promotion_note",
@@ -70,5 +66,9 @@
   {
     "name": "value",
     "type": "double precision"
+  },
+  {
+    "name": "observation_id",
+    "type": "text"
   }
 ]

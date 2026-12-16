@@ -23,13 +23,13 @@ Published: 2026-10-17T17:35:55.531140Z · Producing pipeline version: 6
 
 [CSV sample](outputs/f5fba97fc3b2/contacts-aa5af4084f37/sample.csv) · [JSON sample](outputs/f5fba97fc3b2/contacts-aa5af4084f37/sample.json) · [Schema](outputs/f5fba97fc3b2/contacts-aa5af4084f37/schema.json)
 
-| contact\_url | country | email | email\_evidence | email\_owner | email\_source\_url | entity\_type | evidence |
+| name | organization | email | website | genres | working\_languages | submission\_guidelines | country |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | None | None | None | None | None | None |
-| None | None | None | None | None | None | None | None |
-| None | None | None | None | None | None | None | None |
-| [https://greyhoundliterary\.co\.uk/contact](<https://greyhoundliterary.co.uk/contact>) | United Kingdom | None | None | None | None | agent | Maria Brannan Agent, Translation Rights Manager Fiction, Non\-Fiction, Young Adult |
-| None | None | None | None | None | None | None | None |
+| None | None | None | None | \[\] | \[\] | None | None |
+| None | None | None | None | \[\] | \[\] | None | None |
+| None | None | None | None | \[\] | \[\] | None | None |
+| Maria Brannan | Greyhound Literary | None | [https://greyhoundliterary\.co\.uk/translation\-rights](<https://greyhoundliterary.co.uk/translation-rights>) | \["Fiction", "Non\-Fiction", "Young Adult"\] | \[\] | None | United Kingdom |
+| None | None | None | None | \[\] | \[\] | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,9 +37,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| contact\_url | text |
-| country | text |
+| name | text |
+| organization | text |
 | email | text |
+| website | text |
+| genres | jsonb |
+| working\_languages | jsonb |
+| submission\_guidelines | text |
+| country | text |
+| contact\_url | text |
 | email\_evidence | text |
 | email\_owner | text |
 | email\_source\_url | text |
@@ -47,17 +53,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | evidence | text |
 | fiction\_evidence | text |
 | fiction\_source\_url | text |
-| genres | jsonb |
 | languages\_evidence | text |
-| name | text |
 | observed\_at | text |
-| organization | text |
 | search\_language | text |
 | source\_url | text |
 | status | text |
-| submission\_guidelines | text |
-| website | text |
-| working\_languages | jsonb |
 
 ## How the pipeline works
 

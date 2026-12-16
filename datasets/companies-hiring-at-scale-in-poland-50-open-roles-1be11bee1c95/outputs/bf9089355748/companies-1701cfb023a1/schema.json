@@ -1,34 +1,6 @@
 [
   {
-    "name": "careers_page_url",
-    "type": "text"
-  },
-  {
-    "name": "company_domain",
-    "type": "text"
-  },
-  {
     "name": "company_name",
-    "type": "text"
-  },
-  {
-    "name": "example_job_titles",
-    "type": "jsonb"
-  },
-  {
-    "name": "hybrid_share",
-    "type": "double precision"
-  },
-  {
-    "name": "indeed_source_url",
-    "type": "text"
-  },
-  {
-    "name": "industry",
-    "type": "jsonb"
-  },
-  {
-    "name": "most_recent_posting_date",
     "type": "text"
   },
   {
@@ -36,15 +8,27 @@
     "type": "bigint"
   },
   {
+    "name": "website",
+    "type": "text"
+  },
+  {
     "name": "pracuj_count",
     "type": "bigint"
   },
   {
-    "name": "pracuj_distinct_job_groups",
-    "type": "bigint"
+    "name": "most_recent_posting_date",
+    "type": "text"
+  },
+  {
+    "name": "careers_page_url",
+    "type": "text"
   },
   {
     "name": "pracuj_source_url",
+    "type": "text"
+  },
+  {
+    "name": "indeed_source_url",
     "type": "text"
   },
   {
@@ -52,12 +36,16 @@
     "type": "text"
   },
   {
-    "name": "remote_share",
-    "type": "double precision"
+    "name": "company_domain",
+    "type": "text"
   },
   {
-    "name": "scraped_at",
-    "type": "text"
+    "name": "industry",
+    "type": "jsonb"
+  },
+  {
+    "name": "example_job_titles",
+    "type": "jsonb"
   },
   {
     "name": "top_3_job_functions",
@@ -68,7 +56,19 @@
     "type": "jsonb"
   },
   {
-    "name": "website",
+    "name": "pracuj_distinct_job_groups",
+    "type": "bigint"
+  },
+  {
+    "name": "remote_share",
+    "type": "double precision"
+  },
+  {
+    "name": "hybrid_share",
+    "type": "double precision"
+  },
+  {
+    "name": "scraped_at",
     "type": "text"
   }
 ]

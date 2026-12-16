@@ -23,13 +23,13 @@ Published: 2026-11-16T09:36:41.296141Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/bf9089355748/companies-1701cfb023a1/sample.csv) · [JSON sample](outputs/bf9089355748/companies-1701cfb023a1/sample.json) · [Schema](outputs/bf9089355748/companies-1701cfb023a1/schema.json)
 
-| careers\_page\_url | company\_domain | company\_name | example\_job\_titles | hybrid\_share | indeed\_source\_url | industry | most\_recent\_posting\_date |
+| company\_name | open\_roles\_total | website | pracuj\_count | most\_recent\_posting\_date | careers\_page\_url | pracuj\_source\_url | indeed\_source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [https://allianz\.pl/kariera](<https://allianz.pl/kariera>) | allianz\.pl | Allianz | \["Starszy Programista / Starsza Programistka PL/SQL", "Usługi programistyczne Java &amp; Angular \(Fullstack\)", "Usługi zarządzania projektami \(Senior Project Manager\)"\] | 0\.9702 | [https://pl\.indeed\.com/jobs?q=company%3A%22Allianz%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Allianz%22&amp;l=Polska>) | \["Bankowość/Finanse/Ekonomia", "Ubezpieczenia"\] | 2026\-11\-13 |
-| [https://astek\.pl/kariera/](<https://astek.pl/kariera/>) | astek\.pl | Astek | \["Administrator Baz Danych PostgreSQL \- K/M", "Grafik \- Projektant UX/UI \- \(M/K\)", "Starszy Analityk Systemowy \(K/M\)"\] | 0\.3 | [https://pl\.indeed\.com/jobs?q=company%3A%22Astek%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Astek%22&amp;l=Polska>) | \["Informatyka/Programowanie", "Informatyka/Administracja", "Inżynieria/Konstrukcje/Technologia"\] | 2026\-11\-13 |
-| [https://audiofon\.com\.pl/kariera\-oferty](<https://audiofon.com.pl/kariera-oferty>) | audiofon\.com\.pl | Audiofon | \["Osoba na stanowisko Manager ds\. Efektywności Sprzedaży", "Osoba na stanowisko Pracownik Biurowo\-Sprzedażowy", "Osoba na stanowisko Przedstawiciel Medyczny"\] | 0 | [https://pl\.indeed\.com/jobs?q=company%3A%22Audiofon%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Audiofon%22&amp;l=Polska>) | \["Protetyka słuchu", "Służba zdrowia / Medycyna / Weterynaria"\] | 2026\-11\-13 |
-| [https://budimex\.pl/kariera/oferty\-pracy/](<https://budimex.pl/kariera/oferty-pracy/>) | budimex\.pl | Budimex | \["Starszy Specjalista/Starsza Specjalistka ds\. Kadr", "Kierownik/Kierowniczka Projektów IT \(PM\)", "Inżynier/\-ka Budowy / Kierownik/\-czka Robót Drogowych/Mostowych – z jęz\. czeskim"\] | 0\.0986 | [https://pl\.indeed\.com/jobs?q=company%3A%22Budimex%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Budimex%22&amp;l=Polska>) | \["Budownictwo"\] | 2026\-11\-13 |
-| [https://calzpolska\.kariera\.pro/](<https://calzpolska.kariera.pro/>) | calzpolska\.kariera\.pro | CALZ POLSKA | \["Sprzedawca / Sprzedawczyni – TEZENIS – Arkadia \( ¾ etatu\)", "Sprzedawca / Sprzedawczyni – IUMAN – Sfera \( ½ etatu\)", "Sprzedawca / Sprzedawczyni – TEZENIS – Forum \(½ etatu\)"\] | 0 | [https://pl\.indeed\.com/jobs?q=company%3A%22CALZ\+POLSKA%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22CALZ+POLSKA%22&amp;l=Polska>) | \["Handel detaliczny", "Sprzedaż \- odzież, obuwie, dodatki", "Obsługa klienta \- sprzedawcy"\] | 2026\-11\-13 |
+| Allianz | 168 | [https://allianz\.pl](<https://allianz.pl>) | 168 | 2026\-11\-13 | [https://allianz\.pl/kariera](<https://allianz.pl/kariera>) | [https://www\.pracuj\.pl/praca?eid=18801659%2C20001585%2C20005767%2C1074113895&amp;ct=1](<https://www.pracuj.pl/praca?eid=18801659%2C20001585%2C20005767%2C1074113895&amp;ct=1>) | [https://pl\.indeed\.com/jobs?q=company%3A%22Allianz%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Allianz%22&amp;l=Polska>) |
+| Astek | 70 | [https://astek\.pl/](<https://astek.pl/>) | 70 | 2026\-11\-13 | [https://astek\.pl/kariera/](<https://astek.pl/kariera/>) | [https://www\.pracuj\.pl/praca?eid=20006857&amp;ct=1](<https://www.pracuj.pl/praca?eid=20006857&amp;ct=1>) | [https://pl\.indeed\.com/jobs?q=company%3A%22Astek%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Astek%22&amp;l=Polska>) |
+| Audiofon | 64 | [https://audiofon\.com\.pl/](<https://audiofon.com.pl/>) | 64 | 2026\-11\-13 | [https://audiofon\.com\.pl/kariera\-oferty](<https://audiofon.com.pl/kariera-oferty>) | [https://www\.pracuj\.pl/praca?eid=20289239&amp;ct=1](<https://www.pracuj.pl/praca?eid=20289239&amp;ct=1>) | [https://pl\.indeed\.com/jobs?q=company%3A%22Audiofon%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Audiofon%22&amp;l=Polska>) |
+| Budimex | 71 | [https://www\.budimex\.pl](<https://www.budimex.pl>) | 71 | 2026\-11\-13 | [https://budimex\.pl/kariera/oferty\-pracy/](<https://budimex.pl/kariera/oferty-pracy/>) | [https://www\.pracuj\.pl/praca?eid=15983330&amp;ct=1](<https://www.pracuj.pl/praca?eid=15983330&amp;ct=1>) | [https://pl\.indeed\.com/jobs?q=company%3A%22Budimex%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22Budimex%22&amp;l=Polska>) |
+| CALZ POLSKA | 77 | [https://calzpolska\.kariera\.pro/](<https://calzpolska.kariera.pro/>) | 77 | 2026\-11\-13 | [https://calzpolska\.kariera\.pro/](<https://calzpolska.kariera.pro/>) | [https://www\.pracuj\.pl/praca?eid=20013948&amp;ct=1](<https://www.pracuj.pl/praca?eid=20013948&amp;ct=1>) | [https://pl\.indeed\.com/jobs?q=company%3A%22CALZ\+POLSKA%22&amp;l=Polska](<https://pl.indeed.com/jobs?q=company%3A%22CALZ+POLSKA%22&amp;l=Polska>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| careers\_page\_url | text |
-| company\_domain | text |
 | company\_name | text |
-| example\_job\_titles | jsonb |
-| hybrid\_share | double precision |
-| indeed\_source\_url | text |
-| industry | jsonb |
-| most\_recent\_posting\_date | text |
 | open\_roles\_total | bigint |
+| website | text |
 | pracuj\_count | bigint |
-| pracuj\_distinct\_job\_groups | bigint |
+| most\_recent\_posting\_date | text |
+| careers\_page\_url | text |
 | pracuj\_source\_url | text |
+| indeed\_source\_url | text |
 | profile\_url | text |
-| remote\_share | double precision |
-| scraped\_at | text |
+| company\_domain | text |
+| industry | jsonb |
+| example\_job\_titles | jsonb |
 | top\_3\_job\_functions | jsonb |
 | top\_locations | jsonb |
-| website | text |
+| pracuj\_distinct\_job\_groups | bigint |
+| remote\_share | double precision |
+| hybrid\_share | double precision |
+| scraped\_at | text |
 
 ## How the pipeline works
 

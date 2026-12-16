@@ -1,30 +1,10 @@
 [
   {
-    "name": "baseline_date",
+    "name": "source_title",
     "type": "text"
-  },
-  {
-    "name": "change_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "change_pct",
-    "type": "double precision"
   },
   {
     "name": "change_type",
-    "type": "text"
-  },
-  {
-    "name": "evidence",
-    "type": "text"
-  },
-  {
-    "name": "listing_id",
-    "type": "text"
-  },
-  {
-    "name": "municipality",
     "type": "text"
   },
   {
@@ -36,7 +16,11 @@
     "type": "integer"
   },
   {
-    "name": "snapshot_date",
+    "name": "change_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
@@ -44,15 +28,31 @@
     "type": "text"
   },
   {
-    "name": "source_title",
+    "name": "municipality",
     "type": "text"
+  },
+  {
+    "name": "change_pct",
+    "type": "double precision"
   },
   {
     "name": "status",
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "evidence",
+    "type": "text"
+  },
+  {
+    "name": "baseline_date",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "listing_id",
     "type": "text"
   }
 ]

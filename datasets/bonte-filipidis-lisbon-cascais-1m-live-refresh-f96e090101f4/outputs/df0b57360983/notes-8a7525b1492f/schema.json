@@ -1,10 +1,10 @@
 [
   {
-    "name": "note",
+    "name": "topic",
     "type": "text"
   },
   {
-    "name": "topic",
+    "name": "note",
     "type": "text"
   }
 ]

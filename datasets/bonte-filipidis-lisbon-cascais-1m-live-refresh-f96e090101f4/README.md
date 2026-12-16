@@ -23,13 +23,13 @@ Published: 2026-11-30T13:26:01.766640Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/df0b57360983/listings-5009238dba6b/sample.csv) · [JSON sample](outputs/df0b57360983/listings-5009238dba6b/sample.json) · [Schema](outputs/df0b57360983/listings-5009238dba6b/schema.json)
 
-| agency | area\_basis | area\_m2 | asking\_price\_eur | bedrooms | days\_on\_market | first\_listed\_date | history\_note |
+| source\_title | asking\_price\_eur | municipality | bedrooms | previous\_price\_eur | price\_cut\_amount\_eur | price\_per\_m2\_eur | url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JLL Portugal | Source area \(definition not specified\) | 819 | 5900000 | 5 | None | None | First\-listed date and days on market are not asserted from creation or update metadata\. |
-| Quintela \+ Penalva \| Knight Frank | Gross area | 122 | 1300000 | 3 | None | None | First\-listed date and days on market are not asserted from creation or update metadata\. |
-| Imojoy Real Estate | Gross area | 157 | 1075000 | 3 | None | None | First\-listed date and days on market are not asserted from creation or update metadata\. |
-| Hugo Glória | Gross area | 578 | 2999999 | 9 | None | None | First\-listed date and days on market are not asserted from creation or update metadata\. |
-| Engel &amp; Völkers Lisboa | Gross area | 540 | 3500000 | 5 | None | None | First\-listed date and days on market are not asserted from creation or update metadata\. |
+| Malveira da Serra | 5900000 | Cascais | 5 | None | None | 7203\.91 | [https://properties\.jll\.pt/resale\-villa/cascais\-oth130974](<https://properties.jll.pt/resale-villa/cascais-oth130974>) |
+| Apartamento T3 à venda na Avenida Marechal Carmona, 694 | 1300000 | Cascais | 3 | None | None | 10656 | [https://www\.idealista\.pt/imovel/35413378/](<https://www.idealista.pt/imovel/35413378/>) |
+| Apartamento T3 à venda na Avenida 25 de Abril C10 | 1075000 | Cascais | 3 | None | None | 6847 | [https://www\.idealista\.pt/imovel/34993207/](<https://www.idealista.pt/imovel/34993207/>) |
+| Moradia independente à venda na Rua Cidade de Évora | 2999999 | Cascais | 9 | None | None | 5190 | [https://www\.idealista\.pt/imovel/34742345/](<https://www.idealista.pt/imovel/34742345/>) |
+| Moradia independente à venda no Restelo | 3500000 | Lisboa | 5 | None | None | 6481 | [https://www\.idealista\.pt/imovel/35005074/](<https://www.idealista.pt/imovel/35005074/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,31 +37,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agency | text |
-| area\_basis | text |
-| area\_m2 | double precision |
+| source\_title | text |
 | asking\_price\_eur | double precision |
-| bedrooms | integer |
-| days\_on\_market | text |
-| first\_listed\_date | text |
-| history\_note | text |
-| listing\_id | text |
 | municipality | text |
-| parish | text |
-| parish\_original | text |
+| bedrooms | integer |
 | previous\_price\_eur | double precision |
 | price\_cut\_amount\_eur | double precision |
-| price\_per\_m2\_basis | text |
 | price\_per\_m2\_eur | double precision |
-| property\_type | text |
-| result\_page | integer |
-| result\_url | text |
-| snapshot\_date | text |
-| source | text |
-| source\_reference | text |
-| source\_title | text |
 | url | text |
+| result\_url | text |
+| agency | text |
+| source | text |
+| parish | text |
+| parish\_original | text |
+| property\_type | text |
+| area\_m2 | double precision |
+| area\_basis | text |
+| price\_per\_m2\_basis | text |
+| first\_listed\_date | text |
+| days\_on\_market | text |
+| snapshot\_date | text |
+| history\_note | text |
 | verification\_level | text |
+| source\_reference | text |
+| result\_page | integer |
+| listing\_id | text |
 
 ## Bonte Filipidis \| Lisbon &amp; Cascais €1M\+ live comparison / Changes since 7 Nov
 
@@ -70,13 +70,13 @@ Published: 2026-11-30T13:26:01.766640Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/df0b57360983/changes-since-7-nov-f7b1336aefee/sample.csv) · [JSON sample](outputs/df0b57360983/changes-since-7-nov-f7b1336aefee/sample.json) · [Schema](outputs/df0b57360983/changes-since-7-nov-f7b1336aefee/schema.json)
 
-| baseline\_date | change\_eur | change\_pct | change\_type | evidence | listing\_id | municipality | new\_asking\_price\_eur |
+| source\_title | change\_type | new\_asking\_price\_eur | old\_asking\_price\_eur | change\_eur | url | source | municipality |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-07 | \-370000 | \-6\.3248 | Price change | Detail page checked | OTH103323 | Cascais | 5480000 |
-| 2026\-11\-07 | None | None | New to sample | Detail page checked | 35049536 | Lisboa | 1725000 |
-| 2026\-11\-07 | None | None | No longer shown | Public listing URL returned HTTP 404\. | 34280888 | Lisboa | None |
-| 2026\-11\-07 | None | None | New to sample | Detail page checked | 33850759 | Lisboa | 1690000 |
-| 2026\-11\-07 | None | None | No longer shown | Public listing URL returned HTTP 404\. | 34996569 | Lisboa | None |
+| Cascais e Estoril Cascais | Price change | 5480000 | 5850000 | \-370000 | [https://properties\.jll\.pt/resale\-villa/cascais\-oth103323](<https://properties.jll.pt/resale-villa/cascais-oth103323>) | JLL Portugal | Cascais |
+| Apartamento T3 à venda na Rua Presidente Arriaga | New to sample | 1725000 | None | None | [https://www\.idealista\.pt/imovel/35049536/](<https://www.idealista.pt/imovel/35049536/>) | Idealista | Lisboa |
+| Apartamento T3 na Rua da Imprensa Nacional, Príncipe Real, Santo António | No longer shown | None | 2200000 | None | [https://www\.idealista\.pt/imovel/34280888/](<https://www.idealista.pt/imovel/34280888/>) | Idealista | Lisboa |
+| Apartamento T4 à venda na Rua Ferragial | New to sample | 1690000 | None | None | [https://www\.idealista\.pt/imovel/33850759/](<https://www.idealista.pt/imovel/33850759/>) | Idealista | Lisboa |
+| Apartamento T4 na Rua das Picoas, 3, São Sebastião da Pedreira, Avenidas Novas | No longer shown | None | 1450000 | None | [https://www\.idealista\.pt/imovel/34996569/](<https://www.idealista.pt/imovel/34996569/>) | Idealista | Lisboa |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -84,20 +84,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| baseline\_date | text |
-| change\_eur | double precision |
-| change\_pct | double precision |
+| source\_title | text |
 | change\_type | text |
-| evidence | text |
-| listing\_id | text |
-| municipality | text |
 | new\_asking\_price\_eur | double precision |
 | old\_asking\_price\_eur | integer |
-| snapshot\_date | text |
-| source | text |
-| source\_title | text |
-| status | text |
+| change\_eur | double precision |
 | url | text |
+| source | text |
+| municipality | text |
+| change\_pct | double precision |
+| status | text |
+| evidence | text |
+| baseline\_date | text |
+| snapshot\_date | text |
+| listing\_id | text |
 
 ## Bonte Filipidis \| Lisbon &amp; Cascais €1M\+ live comparison / Coverage
 
@@ -106,12 +106,12 @@ Published: 2026-11-30T13:26:01.766640Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/df0b57360983/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/df0b57360983/coverage-523487a5de21/sample.json) · [Schema](outputs/df0b57360983/coverage-523487a5de21/schema.json)
 
-| cascais | detail\_checks\_attempted | detail\_checks\_unverified | lisboa | listings | new\_to\_sample | no\_longer\_shown | pages\_requested |
+| listings | lisboa | cascais | source | source\_url | snapshot\_date | new\_to\_sample | no\_longer\_shown |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 90 | 211 | 0 | 90 | 180 | 31 | 31 | 6 |
-| 43 | 77 | 0 | 29 | 72 | 7 | 3 | 8 |
-| 30 | 44 | 0 | 8 | 38 | 3 | 6 | 6 |
-| 4 | 12 | 0 | 4 | 8 | 8 | 4 | 1 |
+| 180 | 90 | 90 | Idealista | [https://www\.idealista\.pt](<https://www.idealista.pt>) | 2026\-11\-30 | 31 | 31 |
+| 72 | 29 | 43 | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com](<https://www.sothebysrealtypt.com>) | 2026\-11\-30 | 7 | 3 |
+| 38 | 8 | 30 | JLL Portugal | [https://properties\.jll\.pt](<https://properties.jll.pt>) | 2026\-11\-30 | 3 | 6 |
+| 8 | 4 | 4 | Porta da Frente Christie's | [https://www\.portadafrente\.com](<https://www.portadafrente.com>) | 2026\-11\-30 | 8 | 4 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -119,26 +119,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| cascais | bigint |
-| detail\_checks\_attempted | bigint |
-| detail\_checks\_unverified | bigint |
-| lisboa | bigint |
 | listings | bigint |
-| new\_to\_sample | bigint |
-| no\_longer\_shown | bigint |
-| pages\_requested | bigint |
-| pages\_verified | bigint |
-| price\_changes | bigint |
-| price\_cuts\_shown | bigint |
-| rate\_limited\_listing\_checks | bigint |
-| rate\_limited\_result\_pages | bigint |
-| result\_card\_only | bigint |
-| sampling | text |
-| snapshot\_date | text |
+| lisboa | bigint |
+| cascais | bigint |
 | source | text |
 | source\_url | text |
+| snapshot\_date | text |
+| new\_to\_sample | bigint |
+| no\_longer\_shown | bigint |
+| price\_changes | bigint |
+| price\_cuts\_shown | bigint |
+| sampling | text |
+| pages\_requested | bigint |
+| pages\_verified | bigint |
+| detail\_checks\_attempted | bigint |
+| detail\_checks\_unverified | bigint |
+| result\_card\_only | bigint |
 | unresolved\_comparisons | bigint |
 | unverified\_result\_urls | text |
+| rate\_limited\_result\_pages | bigint |
+| rate\_limited\_listing\_checks | bigint |
 | access\_note | text |
 
 ## Bonte Filipidis \| Lisbon &amp; Cascais €1M\+ live comparison / Exclusions
@@ -148,10 +148,10 @@ Published: 2026-11-30T13:26:01.766640Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/df0b57360983/exclusions-fcc9f1f92978/sample.csv) · [JSON sample](outputs/df0b57360983/exclusions-fcc9f1f92978/sample.json) · [Schema](outputs/df0b57360983/exclusions-fcc9f1f92978/schema.json)
 
-| listing\_id | reason | source | url |
+| reason | url | source | listing\_id |
 | --- | --- | --- | --- |
-| 80480 | Non\-residential property or land package | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/properties/detached\-house\-carcavelos\-e\-parede\-cascais\_pt1\_80480](<https://www.sothebysrealtypt.com/properties/detached-house-carcavelos-e-parede-cascais_pt1_80480>) |
-| 75068 | Non\-residential property or land package | Sotheby's Portugal | [https://www\.sothebysrealtypt\.com/properties/flat\-chiado\-lisboa\_pt1\_75068](<https://www.sothebysrealtypt.com/properties/flat-chiado-lisboa_pt1_75068>) |
+| Non\-residential property or land package | [https://www\.sothebysrealtypt\.com/properties/detached\-house\-carcavelos\-e\-parede\-cascais\_pt1\_80480](<https://www.sothebysrealtypt.com/properties/detached-house-carcavelos-e-parede-cascais_pt1_80480>) | Sotheby's Portugal | 80480 |
+| Non\-residential property or land package | [https://www\.sothebysrealtypt\.com/properties/flat\-chiado\-lisboa\_pt1\_75068](<https://www.sothebysrealtypt.com/properties/flat-chiado-lisboa_pt1_75068>) | Sotheby's Portugal | 75068 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -159,10 +159,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| listing\_id | text |
 | reason | text |
-| source | text |
 | url | text |
+| source | text |
+| listing\_id | text |
 
 ## Bonte Filipidis \| Lisbon &amp; Cascais €1M\+ live comparison / Notes
 
@@ -171,13 +171,13 @@ Published: 2026-11-30T13:26:01.766640Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/df0b57360983/notes-8a7525b1492f/sample.csv) · [JSON sample](outputs/df0b57360983/notes-8a7525b1492f/sample.json) · [Schema](outputs/df0b57360983/notes-8a7525b1492f/schema.json)
 
-| note | topic |
+| topic | note |
 | --- | --- |
-| Idealista pages 1–3 per municipality; Sotheby's pages 1–4 per municipality; JLL national sale/resale pages 1–6 by descending price; Christie's first property result page filtered to sales\. | Sampling |
-| New to sample does not prove a first listing date\. No longer shown describes verified page or eligibility status and is not evidence of a sale\. Unresolved comparisons are excluded from the no\-longer\-shown count\. | Changes |
-| Live cards are identified separately if listing detail cannot be checked\. Rate limits and page gaps are recorded in Coverage\. Area basis differs across publishers\. | Evidence |
-| Exact source and listing ID; no cross\-agency property matching\. No scheduled refresh\. | Identity |
-| Baseline 7 November 2026; live observation dated 2026\-11\-30 in Lisbon time\. | Dates |
+| Sampling | Idealista pages 1–3 per municipality; Sotheby's pages 1–4 per municipality; JLL national sale/resale pages 1–6 by descending price; Christie's first property result page filtered to sales\. |
+| Changes | New to sample does not prove a first listing date\. No longer shown describes verified page or eligibility status and is not evidence of a sale\. Unresolved comparisons are excluded from the no\-longer\-shown count\. |
+| Evidence | Live cards are identified separately if listing detail cannot be checked\. Rate limits and page gaps are recorded in Coverage\. Area basis differs across publishers\. |
+| Identity | Exact source and listing ID; no cross\-agency property matching\. No scheduled refresh\. |
+| Dates | Baseline 7 November 2026; live observation dated 2026\-11\-30 in Lisbon time\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -185,8 +185,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| note | text |
 | topic | text |
+| note | text |
 
 ## How the pipeline works
 

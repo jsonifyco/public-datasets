@@ -1,42 +1,46 @@
 [
   {
-    "name": "agency",
+    "name": "source_title",
     "type": "text"
-  },
-  {
-    "name": "area_basis",
-    "type": "text"
-  },
-  {
-    "name": "area_m2",
-    "type": "double precision"
   },
   {
     "name": "asking_price_eur",
     "type": "double precision"
   },
   {
+    "name": "municipality",
+    "type": "text"
+  },
+  {
     "name": "bedrooms",
     "type": "integer"
   },
   {
-    "name": "days_on_market",
+    "name": "previous_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "price_cut_amount_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "price_per_m2_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
-    "name": "first_listed_date",
+    "name": "result_url",
     "type": "text"
   },
   {
-    "name": "history_note",
+    "name": "agency",
     "type": "text"
   },
   {
-    "name": "listing_id",
-    "type": "text"
-  },
-  {
-    "name": "municipality",
+    "name": "source",
     "type": "text"
   },
   {
@@ -48,31 +52,27 @@
     "type": "text"
   },
   {
-    "name": "previous_price_eur",
+    "name": "property_type",
+    "type": "text"
+  },
+  {
+    "name": "area_m2",
     "type": "double precision"
   },
   {
-    "name": "price_cut_amount_eur",
-    "type": "double precision"
+    "name": "area_basis",
+    "type": "text"
   },
   {
     "name": "price_per_m2_basis",
     "type": "text"
   },
   {
-    "name": "price_per_m2_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "property_type",
+    "name": "first_listed_date",
     "type": "text"
   },
   {
-    "name": "result_page",
-    "type": "integer"
-  },
-  {
-    "name": "result_url",
+    "name": "days_on_market",
     "type": "text"
   },
   {
@@ -80,7 +80,11 @@
     "type": "text"
   },
   {
-    "name": "source",
+    "name": "history_note",
+    "type": "text"
+  },
+  {
+    "name": "verification_level",
     "type": "text"
   },
   {
@@ -88,15 +92,11 @@
     "type": "text"
   },
   {
-    "name": "source_title",
-    "type": "text"
+    "name": "result_page",
+    "type": "integer"
   },
   {
-    "name": "url",
-    "type": "text"
-  },
-  {
-    "name": "verification_level",
+    "name": "listing_id",
     "type": "text"
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "name": "apply_url",
+    "name": "job_title",
     "type": "text"
   },
   {
@@ -8,44 +8,12 @@
     "type": "text"
   },
   {
-    "name": "company_website",
-    "type": "text"
-  },
-  {
-    "name": "description_snippet",
-    "type": "text"
-  },
-  {
-    "name": "employment_type",
-    "type": "text"
-  },
-  {
-    "name": "first_seen_date",
-    "type": "text"
-  },
-  {
-    "name": "function",
-    "type": "text"
-  },
-  {
-    "name": "job_title",
-    "type": "text"
-  },
-  {
     "name": "location",
     "type": "text"
   },
   {
-    "name": "posted_date",
-    "type": "text"
-  },
-  {
-    "name": "posting_source_kind",
-    "type": "text"
-  },
-  {
-    "name": "recruiter_name",
-    "type": "text"
+    "name": "salary_min",
+    "type": "double precision"
   },
   {
     "name": "salary_currency",
@@ -56,19 +24,11 @@
     "type": "double precision"
   },
   {
-    "name": "salary_min",
-    "type": "double precision"
-  },
-  {
     "name": "salary_period",
     "type": "text"
   },
   {
-    "name": "seniority_level",
-    "type": "text"
-  },
-  {
-    "name": "source_type",
+    "name": "apply_url",
     "type": "text"
   },
   {
@@ -76,7 +36,47 @@
     "type": "text"
   },
   {
+    "name": "company_website",
+    "type": "text"
+  },
+  {
+    "name": "function",
+    "type": "text"
+  },
+  {
+    "name": "seniority_level",
+    "type": "text"
+  },
+  {
+    "name": "employment_type",
+    "type": "text"
+  },
+  {
     "name": "work_mode",
+    "type": "text"
+  },
+  {
+    "name": "posted_date",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "recruiter_name",
+    "type": "text"
+  },
+  {
+    "name": "description_snippet",
+    "type": "text"
+  },
+  {
+    "name": "posting_source_kind",
+    "type": "text"
+  },
+  {
+    "name": "source_type",
     "type": "text"
   }
 ]

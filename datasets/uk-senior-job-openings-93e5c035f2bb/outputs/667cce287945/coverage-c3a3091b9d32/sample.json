@@ -1,82 +1,82 @@
 [
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
+    "category": "source_type",
+    "measure": "Greenhouse",
+    "note": null,
+    "share_percent": 32.96,
+    "total": 439
+  },
+  {
+    "as_of": "2026-12-15",
+    "category": "function",
+    "measure": "tech/software",
+    "note": null,
+    "share_percent": 25.38,
+    "total": 338
+  },
+  {
+    "as_of": "2026-12-15",
     "category": "seniority_level",
-    "measure": "c-level",
+    "measure": "head",
     "note": null,
-    "share_percent": 0.27,
-    "total": 2
+    "share_percent": 7.66,
+    "total": 102
   },
   {
-    "as_of": "2026-12-14",
-    "category": "Sample",
-    "measure": "Postings",
+    "as_of": "2026-12-15",
+    "category": "seniority_level",
+    "measure": "vp",
     "note": null,
-    "share_percent": 100,
-    "total": 752
+    "share_percent": 2.78,
+    "total": 37
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
+    "category": "function",
+    "measure": "data",
+    "note": null,
+    "share_percent": 14.19,
+    "total": 189
+  },
+  {
+    "as_of": "2026-12-15",
+    "category": "seniority_level",
+    "measure": "senior",
+    "note": null,
+    "share_percent": 45.05,
+    "total": 600
+  },
+  {
+    "as_of": "2026-12-15",
     "category": "Sample",
     "measure": "Employers represented directly",
     "note": null,
     "share_percent": null,
-    "total": 104
+    "total": 170
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
+    "category": "source_type",
+    "measure": "iCIMS",
+    "note": null,
+    "share_percent": 6.31,
+    "total": 84
+  },
+  {
+    "as_of": "2026-12-15",
     "category": "seniority_level",
     "measure": "director",
     "note": null,
-    "share_percent": 14.89,
-    "total": 112
+    "share_percent": 22.45,
+    "total": 299
   },
   {
-    "as_of": "2026-12-14",
-    "category": "Sample",
-    "measure": "Employers checked",
-    "note": "Employers checked counts successful direct board reads. Recruitment and executive search pages may withhold the client; anonymous listings are distinct by URL. City unavailable: United Kingdom. Blank fields are unconfirmed. Pay coverage counts identified GBP amounts as displayed, without annualisation, not benefits or estimates; other formats may be missed.",
-    "share_percent": null,
-    "total": 161
-  },
-  {
-    "as_of": "2026-12-14",
-    "category": "function",
-    "measure": "data",
+    "as_of": "2026-12-15",
+    "category": "source_type",
+    "measure": "Workday",
     "note": null,
-    "share_percent": 13.96,
-    "total": 105
-  },
-  {
-    "as_of": "2026-12-14",
-    "category": "function",
-    "measure": "finance",
-    "note": null,
-    "share_percent": 15.82,
-    "total": 119
-  },
-  {
-    "as_of": "2026-12-14",
-    "category": "seniority_level",
-    "measure": "vp",
-    "note": null,
-    "share_percent": 2.66,
-    "total": 20
-  },
-  {
-    "as_of": "2026-12-14",
-    "category": "function",
-    "measure": "engineering",
-    "note": null,
-    "share_percent": 13.16,
-    "total": 99
-  },
-  {
-    "as_of": "2026-12-14",
-    "category": "function",
-    "measure": "media",
-    "note": null,
-    "share_percent": 0.8,
-    "total": 6
+    "share_percent": 15.92,
+    "total": 212
   }
 ]

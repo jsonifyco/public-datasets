@@ -1,9 +1,5 @@
 [
   {
-    "name": "as_of",
-    "type": "text"
-  },
-  {
     "name": "category",
     "type": "text"
   },
@@ -12,15 +8,19 @@
     "type": "text"
   },
   {
-    "name": "note",
-    "type": "text"
+    "name": "total",
+    "type": "integer"
   },
   {
     "name": "share_percent",
     "type": "double precision"
   },
   {
-    "name": "total",
-    "type": "integer"
+    "name": "as_of",
+    "type": "text"
+  },
+  {
+    "name": "note",
+    "type": "text"
   }
 ]

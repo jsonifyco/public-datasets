@@ -1,11 +1,11 @@
-as_of,category,measure,note,share_percent,total
-2026-12-14,seniority_level,c-level,,0.27,2
-2026-12-14,Sample,Postings,,100,752
-2026-12-14,Sample,Employers represented directly,,,104
-2026-12-14,seniority_level,director,,14.89,112
-2026-12-14,Sample,Employers checked,"Employers checked counts successful direct board reads. Recruitment and executive search pages may withhold the client; anonymous listings are distinct by URL. City unavailable: United Kingdom. Blank fields are unconfirmed. Pay coverage counts identified GBP amounts as displayed, without annualisation, not benefits or estimates; other formats may be missed.",,161
-2026-12-14,function,data,,13.96,105
-2026-12-14,function,finance,,15.82,119
-2026-12-14,seniority_level,vp,,2.66,20
-2026-12-14,function,engineering,,13.16,99
-2026-12-14,function,media,,0.8,6
+category,measure,total,share_percent,as_of,note
+source_type,Greenhouse,439,32.96,2026-12-15,
+function,tech/software,338,25.38,2026-12-15,
+seniority_level,head,102,7.66,2026-12-15,
+seniority_level,vp,37,2.78,2026-12-15,
+function,data,189,14.19,2026-12-15,
+seniority_level,senior,600,45.05,2026-12-15,
+Sample,Employers represented directly,170,,2026-12-15,
+source_type,iCIMS,84,6.31,2026-12-15,
+seniority_level,director,299,22.45,2026-12-15,
+source_type,Workday,212,15.92,2026-12-15,

@@ -23,13 +23,13 @@ Published: 2026-12-14T08:14:44.714413Z · Producing pipeline version: 2
 
 [CSV sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/e71016acd6f7/prices-fe81f9390ffe/sample.json) · [Schema](outputs/e71016acd6f7/prices-fe81f9390ffe/schema.json)
 
-| billing\_unit | captured\_at | headline\_limit | is\_contact\_sales | plan\_name | price\_annual\_billing\_usd\_per\_month | price\_monthly\_billing\_usd | pricing\_page\_url |
+| product | plan\_name | price\_monthly\_billing\_usd | price\_annual\_billing\_usd\_per\_month | billing\_unit | headline\_limit | pricing\_page\_url | is\_contact\_sales |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| flat | 2026\-12\-07T08:00:58\.648505\+00:00 | Starts at 50 seats | False | Enterprise | 1250 | None | [https://calendly\.com/pricing](<https://calendly.com/pricing>) |
-| per user | 2026\-12\-07T08:00:58\.648505\+00:00 | 10 GB cloud storage per user | False | Pro | 14\.16 | 16\.99 | [https://www\.zoom\.com/en/pricing/](<https://www.zoom.com/en/pricing/>) |
-| seat | 2026\-11\-30T08:01:05\.036703\+00:00 | 3,000 AI credits / month | False | Pro | 19 | 24 | [https://monday\.com/pricing](<https://monday.com/pricing>) |
-| Full seat | 2026\-11\-16T22:01:16\.418716\+00:00 | 3,000 AI credits/mo | False | Professional | 16 | 20 | [https://www\.figma\.com/pricing/](<https://www.figma.com/pricing/>) |
-| None | 2026\-12\-07T08:00:58\.648505\+00:00 | 99\.95% uptime SLA | True | Enterprise | None | None | [https://www\.loom\.com/pricing](<https://www.loom.com/pricing>) |
+| Calendly | Enterprise | None | 1250 | flat | Starts at 50 seats | [https://calendly\.com/pricing](<https://calendly.com/pricing>) | False |
+| Zoom | Pro | 16\.99 | 14\.16 | per user | 10 GB cloud storage per user | [https://www\.zoom\.com/en/pricing/](<https://www.zoom.com/en/pricing/>) | False |
+| monday\.com | Pro | 24 | 19 | seat | 3,000 AI credits / month | [https://monday\.com/pricing](<https://monday.com/pricing>) | False |
+| Figma | Professional | 20 | 16 | Full seat | 3,000 AI credits/mo | [https://www\.figma\.com/pricing/](<https://www.figma.com/pricing/>) | False |
+| Loom | Enterprise | None | None | None | 99\.95% uptime SLA | [https://www\.loom\.com/pricing](<https://www.loom.com/pricing>) | True |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,15 +37,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| billing\_unit | text |
-| captured\_at | text |
-| headline\_limit | text |
-| is\_contact\_sales | boolean |
-| plan\_name | text |
-| price\_annual\_billing\_usd\_per\_month | double precision |
-| price\_monthly\_billing\_usd | double precision |
-| pricing\_page\_url | text |
 | product | text |
+| plan\_name | text |
+| price\_monthly\_billing\_usd | double precision |
+| price\_annual\_billing\_usd\_per\_month | double precision |
+| billing\_unit | text |
+| headline\_limit | text |
+| pricing\_page\_url | text |
+| is\_contact\_sales | boolean |
+| captured\_at | text |
 
 ## How the pipeline works
 

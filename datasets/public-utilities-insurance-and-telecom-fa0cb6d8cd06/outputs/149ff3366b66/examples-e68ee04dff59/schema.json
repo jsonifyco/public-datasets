@@ -1,0 +1,258 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "monthly_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "advertised_price",
+    "type": "double precision"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
+    "name": "price_per_28_days",
+    "type": "double precision"
+  },
+  {
+    "name": "price_per_kwh",
+    "type": "double precision"
+  },
+  {
+    "name": "off_peak_price_per_kwh",
+    "type": "double precision"
+  },
+  {
+    "name": "maximum_price_per_kwh",
+    "type": "integer"
+  },
+  {
+    "name": "monthly_delivery_charge",
+    "type": "double precision"
+  },
+  {
+    "name": "additional_delivery_price_per_kwh",
+    "type": "double precision"
+  },
+  {
+    "name": "out_of_bundle_price_per_minute",
+    "type": "double precision"
+  },
+  {
+    "name": "standard_call_setup_fee",
+    "type": "double precision"
+  },
+  {
+    "name": "setup_fee",
+    "type": "integer"
+  },
+  {
+    "name": "activation_fee",
+    "type": "integer"
+  },
+  {
+    "name": "one_time_fee",
+    "type": "double precision"
+  },
+  {
+    "name": "reward_card_value",
+    "type": "integer"
+  },
+  {
+    "name": "annual_public_charging_voucher",
+    "type": "integer"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_category",
+    "type": "text"
+  },
+  {
+    "name": "provider",
+    "type": "text"
+  },
+  {
+    "name": "country_code",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "region",
+    "type": "text"
+  },
+  {
+    "name": "price_period",
+    "type": "text"
+  },
+  {
+    "name": "price_basis",
+    "type": "text"
+  },
+  {
+    "name": "monthly_price_is_from",
+    "type": "boolean"
+  },
+  {
+    "name": "price_is_starting_from",
+    "type": "boolean"
+  },
+  {
+    "name": "minimum_term_months",
+    "type": "integer"
+  },
+  {
+    "name": "plan_period_days",
+    "type": "integer"
+  },
+  {
+    "name": "data_gb",
+    "type": "integer"
+  },
+  {
+    "name": "base_data_gb",
+    "type": "integer"
+  },
+  {
+    "name": "promotional_data_gb",
+    "type": "integer"
+  },
+  {
+    "name": "mobile_data_gb",
+    "type": "jsonb"
+  },
+  {
+    "name": "unlimited_data",
+    "type": "boolean"
+  },
+  {
+    "name": "prepaid",
+    "type": "boolean"
+  },
+  {
+    "name": "network_generation",
+    "type": "text"
+  },
+  {
+    "name": "download_mbps",
+    "type": "integer"
+  },
+  {
+    "name": "average_download_mbps",
+    "type": "integer"
+  },
+  {
+    "name": "typical_download_mbps",
+    "type": "integer"
+  },
+  {
+    "name": "max_download_mbps",
+    "type": "integer"
+  },
+  {
+    "name": "upload_mbps",
+    "type": "integer"
+  },
+  {
+    "name": "download_speed_basis",
+    "type": "text"
+  },
+  {
+    "name": "included_kwh_monthly",
+    "type": "integer"
+  },
+  {
+    "name": "home_charging_kwh_per_month",
+    "type": "integer"
+  },
+  {
+    "name": "off_peak_start_local",
+    "type": "text"
+  },
+  {
+    "name": "off_peak_end_local",
+    "type": "text"
+  },
+  {
+    "name": "hours_day",
+    "type": "text"
+  },
+  {
+    "name": "opens_local",
+    "type": "text"
+  },
+  {
+    "name": "closes_local",
+    "type": "text"
+  },
+  {
+    "name": "accidental_damage_cover",
+    "type": "boolean"
+  },
+  {
+    "name": "windscreen_repair_cover",
+    "type": "boolean"
+  },
+  {
+    "name": "windscreen_repairs_included",
+    "type": "boolean"
+  },
+  {
+    "name": "replacement_car_cover",
+    "type": "text"
+  },
+  {
+    "name": "vehicle_recovery_cover",
+    "type": "boolean"
+  },
+  {
+    "name": "covers_hail",
+    "type": "boolean"
+  },
+  {
+    "name": "covers_falling_branches",
+    "type": "boolean"
+  },
+  {
+    "name": "covers_animal_collisions",
+    "type": "boolean"
+  },
+  {
+    "name": "parking_available",
+    "type": "boolean"
+  },
+  {
+    "name": "appointments_available",
+    "type": "boolean"
+  },
+  {
+    "name": "sponsored_placement",
+    "type": "boolean"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_id",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_version",
+    "type": "integer"
+  }
+]

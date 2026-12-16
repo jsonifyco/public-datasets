@@ -1,0 +1,22 @@
+[
+  {
+    "name": "job_title",
+    "type": "text"
+  },
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "workplace_type",
+    "type": "text"
+  },
+  {
+    "name": "posted_date",
+    "type": "text"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  }
+]

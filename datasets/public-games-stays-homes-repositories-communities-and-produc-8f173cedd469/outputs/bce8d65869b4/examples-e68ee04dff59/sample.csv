@@ -1,7 +1,0 @@
-title,offer_price,offer_currency,source_url,provenance_url,source_slug,steam_featured_section,steam_platforms,steam_discount_percent,city,region,airbnb_accommodation_type,airbnb_guest_capacity,airbnb_rating_out_of_5,airbnb_review_count,listing_status,zillow_bedrooms,zillow_bathrooms,zillow_area_sqft,github_license,github_primary_language,github_stars,github_forks,reddit_community,reddit_created_utc,reddit_score,reddit_comment_count,etsy_search_term
-r/blender post metrics,,,https://www.reddit.com/r/blender/,https://www.reddit.com/r/blender/,reddit,,,,,,,,,,,,,,,,,,r/blender,2026-12-15T06:24:02.856000+00:00,185,32,
-Grand Theft Auto V Enhanced,74.5,CNY,https://store.steampowered.com/app/3240220/,https://store.steampowered.com/api/featuredcategories,steam,Top Sellers,Windows,50,,,,,,,,,,,,,,,,,,,
-apache/arrow,,,https://github.com/apache/arrow,https://api.github.com/repos/apache/arrow,github,,,,,,,,,,,,,,Apache-2.0,C++,17448,4554,,,,,
-Handmade Ceramic Coffee Mug: Porcelain Espresso Cup,36.37,USD,https://www.etsy.com/listing/837615700/handmade-ceramic-coffee-mug-large,https://www.etsy.com/search?q=ceramic+mug,etsy,,,,,,,,,,,,,,,,,,,,,,ceramic mug
-"3-bedroom home for sale — Portland, OR",595000,USD,https://www.zillow.com/portland-or/,https://www.zillow.com/portland-or/,zillow,,,,Portland,Oregon,,,,,For sale,3,3,2803,,,,,,,,,
-Floating home — Portland,,,https://www.airbnb.com/rooms/1618429087041801055,https://www.airbnb.com/s/Portland--OR/homes,airbnb,,,,Portland,Oregon,Entire home,5,4.82,45,,,,,,,,,,,,,

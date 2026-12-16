@@ -1,6 +1,22 @@
 [
   {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "pack_size",
+    "type": "text"
+  },
+  {
     "name": "Aldi_NL_price",
+    "type": "text"
+  },
+  {
+    "name": "currency",
     "type": "text"
   },
   {
@@ -13,10 +29,6 @@
   },
   {
     "name": "Dirk_promo_price",
-    "type": "text"
-  },
-  {
-    "name": "EAN",
     "type": "text"
   },
   {
@@ -44,11 +56,7 @@
     "type": "text"
   },
   {
-    "name": "brand",
-    "type": "text"
-  },
-  {
-    "name": "canonical_product_id",
+    "name": "EAN",
     "type": "text"
   },
   {
@@ -56,23 +64,15 @@
     "type": "text"
   },
   {
-    "name": "currency",
-    "type": "text"
+    "name": "retailer_count",
+    "type": "integer"
   },
   {
     "name": "match_method",
     "type": "text"
   },
   {
-    "name": "pack_size",
+    "name": "canonical_product_id",
     "type": "text"
-  },
-  {
-    "name": "product_name",
-    "type": "text"
-  },
-  {
-    "name": "retailer_count",
-    "type": "integer"
   }
 ]

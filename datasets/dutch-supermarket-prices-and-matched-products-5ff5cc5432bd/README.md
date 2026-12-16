@@ -23,13 +23,13 @@ Published: 2026-11-13T16:02:24.087625Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3624f6928de2/prices-5a6e4f56c0a2/sample.csv) · [JSON sample](outputs/3624f6928de2/prices-5a6e4f56c0a2/sample.json) · [Schema](outputs/3624f6928de2/prices-5a6e4f56c0a2/schema.json)
 
-| EAN | URL | availability | brand | canonical\_product\_id | captured\_date | category | currency |
+| product\_name | brand | price | currency | promo\_price | unit\_price | pack\_size | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5414359922022 | [https://www\.jumbo\.com/producten/croky\-bolognese\-flavour\-200\-g\-651802ZK](<https://www.jumbo.com/producten/croky-bolognese-flavour-200-g-651802ZK>) | AVAILABLE | Croky |  | 2026\-11\-09 | snacks | EUR |
-| 8726900023766 | [https://www\.jumbo\.com/producten/jumbo\-allesreiniger\-bloemen\-1,25l\-447831FLS](<https://www.jumbo.com/producten/jumbo-allesreiniger-bloemen-1,25l-447831FLS>) | AVAILABLE | Jumbo |  | 2026\-11\-09 | household | EUR |
-|  | [https://www\.aldi\.nl/product/roze\-koeken\-mini\-1224043\.html](<https://www.aldi.nl/product/roze-koeken-mini-1224043.html>) | available in assortment | HEERLIJCK BANKET |  | 2026\-11\-09 | snacks | EUR |
-| 8718452468034 | [https://www\.jumbo\.com/producten/jumbo\-goed\-begin\-500\-g\-383449CUP](<https://www.jumbo.com/producten/jumbo-goed-begin-500-g-383449CUP>) | AVAILABLE | Jumbo |  | 2026\-11\-09 | dairy | EUR |
-|  | [https://www\.dirk\.nl/boodschappen/aardappelen\-groente\-fruit/sla\-verse\-kruiden/basilicum%20grote%20pot/58243](<https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/basilicum%20grote%20pot/58243>) | listed; store stock unknown |  |  | 2026\-11\-09 | fresh | EUR |
+| Croky Bolognese Flavour 200 g | Croky | 2\.29 | EUR | None | EUR 11\.45/kg | 200 G | [https://www\.jumbo\.com/producten/croky\-bolognese\-flavour\-200\-g\-651802ZK](<https://www.jumbo.com/producten/croky-bolognese-flavour-200-g-651802ZK>) |
+| Jumbo Allesreiniger Bloemen 1,25L | Jumbo | 0\.79 | EUR | None | EUR 0\.63/l | 1250 ml | [https://www\.jumbo\.com/producten/jumbo\-allesreiniger\-bloemen\-1,25l\-447831FLS](<https://www.jumbo.com/producten/jumbo-allesreiniger-bloemen-1,25l-447831FLS>) |
+| Roze koeken mini | HEERLIJCK BANKET | 1\.48 | EUR | None | EUR 0\.18/st | 8 stuks | [https://www\.aldi\.nl/product/roze\-koeken\-mini\-1224043\.html](<https://www.aldi.nl/product/roze-koeken-mini-1224043.html>) |
+| Jumbo Goed Begin 500 g | Jumbo | 0\.93 | EUR | None | EUR 1\.86/kg | 500 g | [https://www\.jumbo\.com/producten/jumbo\-goed\-begin\-500\-g\-383449CUP](<https://www.jumbo.com/producten/jumbo-goed-begin-500-g-383449CUP>) |
+| Basilicum grote pot |  | 1\.89 | EUR | None |  | Per stuk | [https://www\.dirk\.nl/boodschappen/aardappelen\-groente\-fruit/sla\-verse\-kruiden/basilicum%20grote%20pot/58243](<https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/basilicum%20grote%20pot/58243>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| EAN | text |
-| URL | text |
-| availability | text |
-| brand | text |
-| canonical\_product\_id | text |
-| captured\_date | text |
-| category | text |
-| currency | text |
-| match\_method | text |
-| pack\_size | text |
-| price | text |
-| price\_context | text |
 | product\_name | text |
+| brand | text |
+| price | text |
+| currency | text |
 | promo\_price | text |
-| promo\_text\_mechanic | text |
-| retailer | text |
-| source\_category | text |
-| source\_product\_id | text |
 | unit\_price | text |
+| pack\_size | text |
+| URL | text |
+| retailer | text |
+| availability | text |
+| category | text |
+| source\_category | text |
+| price\_context | text |
+| captured\_date | text |
+| EAN | text |
+| promo\_text\_mechanic | text |
 | unit\_price\_basis | text |
+| match\_method | text |
+| source\_product\_id | text |
+| canonical\_product\_id | text |
 
 ## Dutch supermarket prices and matched products / Matched products
 
@@ -65,13 +65,13 @@ Published: 2026-11-13T16:02:24.087625Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3624f6928de2/matched-products-3cf034c164ec/sample.csv) · [JSON sample](outputs/3624f6928de2/matched-products-3cf034c164ec/sample.json) · [Schema](outputs/3624f6928de2/matched-products-3cf034c164ec/schema.json)
 
-| Aldi\_NL\_price | Aldi\_NL\_promo\_price | Dirk\_price | Dirk\_promo\_price | EAN | Jumbo\_price | Jumbo\_promo\_price | Lidl\_NL\_price |
+| product\_name | brand | pack\_size | Aldi\_NL\_price | currency | Aldi\_NL\_promo\_price | Dirk\_price | Dirk\_promo\_price |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | 2\.29 | None | 5000112646115 | 2\.55 | None | None |
-| None | None | 1\.69 | None | 7622210656490 | None | None | None |
-| None | None | None | None | 8712800147008 | 1\.79 | None | None |
-| None | None | 2\.15 | None | 8720157401223 | None | None | None |
-| None | None | 1\.87 | 0\.99 | 8712800035626 | 1\.99 | None | None |
+| Fanta Orange | Fanta | 1\.5 L | None | EUR | None | 2\.29 | None |
+| Milka Chocoladereep oreo | Milka | 100 g | None | EUR | None | 1\.69 | None |
+| Campina Langlekker halfvolle melk | Campina | 1 liter | None | EUR | None | None | None |
+| Coolbest Fruitdrink mango | Coolbest | 1 liter | None | EUR | None | 2\.15 | None |
+| Optimel Drinkyoghurt framboos 0% vet | Optimel | 1L | None | EUR | None | 1\.87 | 0\.99 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -79,25 +79,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| product\_name | text |
+| brand | text |
+| pack\_size | text |
 | Aldi\_NL\_price | text |
+| currency | text |
 | Aldi\_NL\_promo\_price | text |
 | Dirk\_price | text |
 | Dirk\_promo\_price | text |
-| EAN | text |
 | Jumbo\_price | text |
 | Jumbo\_promo\_price | text |
 | Lidl\_NL\_price | text |
 | Lidl\_NL\_promo\_price | text |
 | PLUS\_price | text |
 | PLUS\_promo\_price | text |
-| brand | text |
-| canonical\_product\_id | text |
+| EAN | text |
 | captured\_date | text |
-| currency | text |
-| match\_method | text |
-| pack\_size | text |
-| product\_name | text |
 | retailer\_count | integer |
+| match\_method | text |
+| canonical\_product\_id | text |
 
 ## Dutch supermarket prices and matched products / Coverage
 
@@ -106,13 +106,13 @@ Published: 2026-11-13T16:02:24.087625Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3624f6928de2/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/3624f6928de2/coverage-523487a5de21/sample.json) · [Schema](outputs/3624f6928de2/coverage-523487a5de21/schema.json)
 
-| coverage\_note | dairy\_rows | drinks\_rows | ean\_rows | fresh\_rows | household\_rows | matched\_products | price\_rows |
+| coverage\_note | price\_rows | retailer | matched\_products | ean\_rows | dairy\_rows | drinks\_rows | fresh\_rows |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Priced public assortment/offer subset; unpriced listings excluded; no exact matches in this sample | 1 | 5 | 31 | 86 | 0 | 0 | 107 |
-| Public default online/in\-store prices; no selected postcode or local stock guarantee | 140 | 137 | 645 | 129 | 100 | 47 | 656 |
-| Public default online/in\-store prices; no selected postcode or local stock guarantee | 177 | 177 | 0 | 178 | 177 | 51 | 888 |
-| Public pages direct customers to the app for current offers; no current product\-price catalogue collected | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Public default online/in\-store prices; no selected postcode or local stock guarantee | 120 | 125 | 594 | 103 | 120 | 59 | 594 |
+| Priced public assortment/offer subset; unpriced listings excluded; no exact matches in this sample | 107 | Lidl NL | 0 | 31 | 1 | 5 | 86 |
+| Public default online/in\-store prices; no selected postcode or local stock guarantee | 656 | Jumbo | 47 | 645 | 140 | 137 | 129 |
+| Public default online/in\-store prices; no selected postcode or local stock guarantee | 888 | Dirk | 51 | 0 | 177 | 177 | 178 |
+| Public pages direct customers to the app for current offers; no current product\-price catalogue collected | 0 | Picnic | 0 | 0 | 0 | 0 | 0 |
+| Public default online/in\-store prices; no selected postcode or local stock guarantee | 594 | PLUS | 59 | 594 | 120 | 125 | 103 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -121,14 +121,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | coverage\_note | text |
-| dairy\_rows | integer |
-| drinks\_rows | integer |
-| ean\_rows | integer |
-| fresh\_rows | integer |
-| household\_rows | integer |
-| matched\_products | integer |
 | price\_rows | integer |
 | retailer | text |
+| matched\_products | integer |
+| ean\_rows | integer |
+| dairy\_rows | integer |
+| drinks\_rows | integer |
+| fresh\_rows | integer |
+| household\_rows | integer |
 | snacks\_rows | integer |
 
 ## How the pipeline works

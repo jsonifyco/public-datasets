@@ -1,18 +1,14 @@
 [
   {
-    "name": "brand",
-    "type": "text"
-  },
-  {
     "name": "product",
     "type": "text"
   },
   {
-    "name": "model",
+    "name": "brand",
     "type": "text"
   },
   {
-    "name": "category",
+    "name": "model",
     "type": "text"
   },
   {
@@ -21,10 +17,6 @@
   },
   {
     "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "payment_basis",
     "type": "text"
   },
   {
@@ -40,7 +32,11 @@
     "type": "double precision"
   },
   {
-    "name": "availability",
+    "name": "payment_basis",
+    "type": "text"
+  },
+  {
+    "name": "payment_terms",
     "type": "text"
   },
   {
@@ -52,15 +48,19 @@
     "type": "text"
   },
   {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "availability",
+    "type": "text"
+  },
+  {
     "name": "observed_at_utc",
     "type": "text"
   },
   {
     "name": "price_evidence",
-    "type": "text"
-  },
-  {
-    "name": "payment_terms",
     "type": "text"
   },
   {

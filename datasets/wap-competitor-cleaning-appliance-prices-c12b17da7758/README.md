@@ -23,13 +23,13 @@ Published: 2026-11-12T09:31:50.891447Z · Producing pipeline version: 2
 
 [CSV sample](outputs/35ef0c0660a0/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/35ef0c0660a0/prices-fe81f9390ffe/sample.json) · [Schema](outputs/35ef0c0660a0/prices-fe81f9390ffe/schema.json)
 
-| brand | product | model | category | price\_brl | currency | payment\_basis | retail\_price\_brl |
+| product | brand | model | price\_brl | currency | retail\_price\_brl | additional\_verified\_pix\_price\_brl | upfront\_price\_brl |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mondial | Robô Aspirador de Pó Pratic Clean Mondial Preto Bivolt RB\-12\-ST\-BL | RB\-12\-ST\-BL | Robot vacuum | 492\.21 | BRL | Upfront | 546\.9 |
-| Britânia | Aspirador de Pó Britânia 2 tubos prolongadores 1250W Bas1430 | BAS1430 | Vacuum cleaner | 209\.9 | BRL | Retail/card total | 209\.9 |
-| Britânia | Aspirador de Pó Vertical Britânia 2 em 1 1250W BAS1290V | BAS1290V | Vacuum cleaner | 179\.9 | BRL | Retail/card total | 179\.9 |
-| Kärcher | Lavadora de Alta pressão Kärcher Compacta 1500 PSI 1400W | Compacta | Pressure washer | 319\.9 | BRL | Pix, paid in full | None |
-| Philco | Aspirador de Pó Vertical Philco Deep Cleaning 2 em 1 1600W PAS31 | PAS31 | Vacuum cleaner | 319\.9 | BRL | Retail/card total | 319\.9 |
+| Robô Aspirador de Pó Pratic Clean Mondial Preto Bivolt RB\-12\-ST\-BL | Mondial | RB\-12\-ST\-BL | 492\.21 | BRL | 546\.9 | None | 492\.21 |
+| Aspirador de Pó Britânia 2 tubos prolongadores 1250W Bas1430 | Britânia | BAS1430 | 209\.9 | BRL | 209\.9 | None | None |
+| Aspirador de Pó Vertical Britânia 2 em 1 1250W BAS1290V | Britânia | BAS1290V | 179\.9 | BRL | 179\.9 | None | None |
+| Lavadora de Alta pressão Kärcher Compacta 1500 PSI 1400W | Kärcher | Compacta | 319\.9 | BRL | None | 319\.9 | None |
+| Aspirador de Pó Vertical Philco Deep Cleaning 2 em 1 1600W PAS31 | Philco | PAS31 | 319\.9 | BRL | 319\.9 | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| brand | text |
 | product | text |
+| brand | text |
 | model | text |
-| category | text |
 | price\_brl | double precision |
 | currency | text |
-| payment\_basis | text |
 | retail\_price\_brl | double precision |
 | additional\_verified\_pix\_price\_brl | double precision |
 | upfront\_price\_brl | double precision |
-| availability | text |
+| payment\_basis | text |
+| payment\_terms | text |
 | product\_url | text |
 | price\_source\_url | text |
+| category | text |
+| availability | text |
 | observed\_at\_utc | text |
 | price\_evidence | text |
-| payment\_terms | text |
 | notes | text |
 
 ## How the pipeline works

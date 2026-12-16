@@ -23,13 +23,13 @@ Published: 2026-11-09T06:12:01.246329Z · Producing pipeline version: 13
 
 [CSV sample](outputs/879448a0654f/publications-82b2eb07aaea/sample.csv) · [JSON sample](outputs/879448a0654f/publications-82b2eb07aaea/sample.json) · [Schema](outputs/879448a0654f/publications-82b2eb07aaea/schema.json)
 
-| title | Issuer | Document type | Published date | Consultation deadline | Summary | source | Reference |
+| title | Issuer | Published date | Summary | Document type | Consultation deadline | source | Reference |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consultation on the draft Supervisory Statement on IBIP Sales Processes | European Insurance and Occupational Pensions Authority \(EIOPA\) | Consultation | 2026\-10\-08 | 2027\-01\-04 | EIOPA is consulting on a draft Supervisory Statement to promote consistent, proportionate and risk\-based supervision of IBIP sales processes and pre\-contractual disclosures without introducing new regulatory requirements or prescribed supervisory methods\. | [https://www\.eiopa\.europa\.eu/consultations/consultation\-draft\-supervisory\-statement\-ibip\-sales\-processes\_en](<https://www.eiopa.europa.eu/consultations/consultation-draft-supervisory-statement-ibip-sales-processes_en>) | None |
-| Regulatory Technical Standards on prudential requirements for central securities depositories \(CSDs\) designated credit institutions offering ‘banking\-type ancillary services’ | European Banking Authority \(EBA\) | Final report | 2026\-10\-12 | None | The EBA’s final report proposes amendments to the prudential standards for central securities depositories and designated credit institutions, addressing risks arising when banking CSDs provide banking\-type ancillary services to participants of other CSDs and updating references to reflect changes in EU legislation\. | [https://www\.eba\.europa\.eu/sites/default/files/2026\-10/2500fd3b\-78b4\-4ebc\-9316\-0c8e209047a4/Final%20Report%20Amending%20RTS%20on%20Prudential%20Requirements%20CSDR\.pdf](<https://www.eba.europa.eu/sites/default/files/2026-10/2500fd3b-78b4-4ebc-9316-0c8e209047a4/Final%20Report%20Amending%20RTS%20on%20Prudential%20Requirements%20CSDR.pdf>) | EBA/RTS/2026/08 |
-| Final report on the Regulatory Standards on the requirements for Post\-Trade Risk Reduction services for the purpose of the clearing obligation exemption under EMIR | European Securities and Markets Authority \(ESMA\) | Final report | 2026\-10\-20 | None | ESMA’s final report sets out regulatory technical standards specifying requirements for post\-trade risk reduction services and exercises to qualify for the clearing obligation exemption under EMIR\. | [https://www\.esma\.europa\.eu/sites/default/files/2026\-10/ESMA74\-1049116226\-981\_Final\_Report\_on\_post\_trade\_risk\_reduction\_services\_RTS\_Exemption\_CO\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-1049116226-981_Final_Report_on_post_trade_risk_reduction_services_RTS_Exemption_CO.pdf>) | ESMA74\-1049116226\-981 |
-| Final report on the revised CSDR Guidelines on standardised procedures and messaging protocols used between investment firms and their professional clients | European Securities and Markets Authority \(ESMA\) | Final report | 2026\-10\-16 | None | ESMA’s final report presents revised CSDR guidelines to standardise procedures and messaging protocols between investment firms and professional clients, including requirements for electronic communications and international open standards\. | [https://www\.esma\.europa\.eu/sites/default/files/2026\-10/ESMA74\-2119945926\-3749\_Final\_report\_revised\_CSDR\_GL\_on\_standardised\_procedures\_and\_messaging\_protocols\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-2119945926-3749_Final_report_revised_CSDR_GL_on_standardised_procedures_and_messaging_protocols.pdf>) | ESMA74\-2119945926\-3749 |
-| Final Report on the Guidelines on supplements which introduce new securities to a base prospectus | European Securities and Markets Authority \(ESMA\) | Final report | 2026\-09\-09 | None | The report presents ESMA’s final guidelines specifying when a supplement to a base prospectus is considered to introduce a new type of security, aiming to promote consistent supervision and investor protection across the EU\. | [https://www\.esma\.europa\.eu/sites/default/files/2026\-09/ESMA32\-753890202\-3034\_Final\_Report\_Guidelines\_on\_supplements\_which\_introduce\_new\_securities\_to\_a\_base\_prospectus\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-09/ESMA32-753890202-3034_Final_Report_Guidelines_on_supplements_which_introduce_new_securities_to_a_base_prospectus.pdf>) | ESMA32\-753890202\-3034 |
+| Consultation on the draft Supervisory Statement on IBIP Sales Processes | European Insurance and Occupational Pensions Authority \(EIOPA\) | 2026\-10\-08 | EIOPA is consulting on a draft Supervisory Statement to promote consistent, proportionate and risk\-based supervision of IBIP sales processes and pre\-contractual disclosures without introducing new regulatory requirements or prescribed supervisory methods\. | Consultation | 2027\-01\-04 | [https://www\.eiopa\.europa\.eu/consultations/consultation\-draft\-supervisory\-statement\-ibip\-sales\-processes\_en](<https://www.eiopa.europa.eu/consultations/consultation-draft-supervisory-statement-ibip-sales-processes_en>) | None |
+| Regulatory Technical Standards on prudential requirements for central securities depositories \(CSDs\) designated credit institutions offering ‘banking\-type ancillary services’ | European Banking Authority \(EBA\) | 2026\-10\-12 | The EBA’s final report proposes amendments to the prudential standards for central securities depositories and designated credit institutions, addressing risks arising when banking CSDs provide banking\-type ancillary services to participants of other CSDs and updating references to reflect changes in EU legislation\. | Final report | None | [https://www\.eba\.europa\.eu/sites/default/files/2026\-10/2500fd3b\-78b4\-4ebc\-9316\-0c8e209047a4/Final%20Report%20Amending%20RTS%20on%20Prudential%20Requirements%20CSDR\.pdf](<https://www.eba.europa.eu/sites/default/files/2026-10/2500fd3b-78b4-4ebc-9316-0c8e209047a4/Final%20Report%20Amending%20RTS%20on%20Prudential%20Requirements%20CSDR.pdf>) | EBA/RTS/2026/08 |
+| Final report on the Regulatory Standards on the requirements for Post\-Trade Risk Reduction services for the purpose of the clearing obligation exemption under EMIR | European Securities and Markets Authority \(ESMA\) | 2026\-10\-20 | ESMA’s final report sets out regulatory technical standards specifying requirements for post\-trade risk reduction services and exercises to qualify for the clearing obligation exemption under EMIR\. | Final report | None | [https://www\.esma\.europa\.eu/sites/default/files/2026\-10/ESMA74\-1049116226\-981\_Final\_Report\_on\_post\_trade\_risk\_reduction\_services\_RTS\_Exemption\_CO\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-1049116226-981_Final_Report_on_post_trade_risk_reduction_services_RTS_Exemption_CO.pdf>) | ESMA74\-1049116226\-981 |
+| Final report on the revised CSDR Guidelines on standardised procedures and messaging protocols used between investment firms and their professional clients | European Securities and Markets Authority \(ESMA\) | 2026\-10\-16 | ESMA’s final report presents revised CSDR guidelines to standardise procedures and messaging protocols between investment firms and professional clients, including requirements for electronic communications and international open standards\. | Final report | None | [https://www\.esma\.europa\.eu/sites/default/files/2026\-10/ESMA74\-2119945926\-3749\_Final\_report\_revised\_CSDR\_GL\_on\_standardised\_procedures\_and\_messaging\_protocols\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-2119945926-3749_Final_report_revised_CSDR_GL_on_standardised_procedures_and_messaging_protocols.pdf>) | ESMA74\-2119945926\-3749 |
+| Final Report on the Guidelines on supplements which introduce new securities to a base prospectus | European Securities and Markets Authority \(ESMA\) | 2026\-09\-09 | The report presents ESMA’s final guidelines specifying when a supplement to a base prospectus is considered to introduce a new type of security, aiming to promote consistent supervision and investor protection across the EU\. | Final report | None | [https://www\.esma\.europa\.eu/sites/default/files/2026\-09/ESMA32\-753890202\-3034\_Final\_Report\_Guidelines\_on\_supplements\_which\_introduce\_new\_securities\_to\_a\_base\_prospectus\.pdf](<https://www.esma.europa.eu/sites/default/files/2026-09/ESMA32-753890202-3034_Final_Report_Guidelines_on_supplements_which_introduce_new_securities_to_a_base_prospectus.pdf>) | ESMA32\-753890202\-3034 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,10 +39,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | title | text |
 | Issuer | text |
-| Document type | text |
 | Published date | text |
-| Consultation deadline | text |
 | Summary | text |
+| Document type | text |
+| Consultation deadline | text |
 | source | text |
 | Reference | text |
 | Language | text |
@@ -54,13 +54,13 @@ Published: 2026-11-09T06:12:01.246329Z · Producing pipeline version: 13
 
 [CSV sample](outputs/879448a0654f/regulatory-publications-pt-d11c605f6d84/sample.csv) · [JSON sample](outputs/879448a0654f/regulatory-publications-pt-d11c605f6d84/sample.json) · [Schema](outputs/879448a0654f/regulatory-publications-pt-d11c605f6d84/schema.json)
 
-| consultation\_deadline | document\_type | issuer | language | published\_date | reference\_number | summary | title |
+| title | issuer | published\_date | summary | consultation\_deadline | document\_type | language | reference\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | carta circular | Banco de Portugal | pt | 2026\-08\-17 | CC/2026/00000021 | The circular informs institutions of FATF countermeasures proportionate to the very high money\-laundering and terrorist\-financing risks associated with North Korea and Iran, and notes that Russia’s membership suspension remains in place\. | Carta Circular n\.º CC/2026/00000021 |
-| None | circular | ASF | pt | 2026\-08\-17 | 8/2026 | The ASF circular publicises FATF statements following its June plenary and maintains enhanced due diligence for North Korea, Iran and Myanmar, as well as risk\-proportionate countermeasures for North Korea and Iran\. | Circular n\.º 8/2026, de 14 de julho \- Prevenção do Branqueamento de Capitais e do Financiamento do Terrorismo |
-| None | instrução | Banco de Portugal | pt | 2026\-08\-17 | 6/2026 | This instruction amends Instruction No\. 16/2022, which governs the operation of TARGET\-PT, the national component of TARGET\. | Instrução \(Histórico\) n\.º 6/2026 |
-| None | circular | CMVM | pt | 2026\-08\-17 | 006/2026 | CMVM Circular 006/2026 concerns the prevention and combating of money laundering and terrorist financing in connection with GAFI\. | Circular 006/2026 \- GAFI \- Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo |
-| 2026\-10\-12 | consultation | ESMA | en | 2026\-08\-18 | ESMA12\-2121844265\-6008 | ESMA consults on draft regulatory and implementing technical standards specifying the scope, content, consolidation level and format of reporting on clearing activity at recognised third\-country CCPs under EMIR Article 7d\. | Consultation on the reporting framework under EMIR for clearing activity at recognised third\-country CCPs |
+| Carta Circular n\.º CC/2026/00000021 | Banco de Portugal | 2026\-08\-17 | The circular informs institutions of FATF countermeasures proportionate to the very high money\-laundering and terrorist\-financing risks associated with North Korea and Iran, and notes that Russia’s membership suspension remains in place\. | None | carta circular | pt | CC/2026/00000021 |
+| Circular n\.º 8/2026, de 14 de julho \- Prevenção do Branqueamento de Capitais e do Financiamento do Terrorismo | ASF | 2026\-08\-17 | The ASF circular publicises FATF statements following its June plenary and maintains enhanced due diligence for North Korea, Iran and Myanmar, as well as risk\-proportionate countermeasures for North Korea and Iran\. | None | circular | pt | 8/2026 |
+| Instrução \(Histórico\) n\.º 6/2026 | Banco de Portugal | 2026\-08\-17 | This instruction amends Instruction No\. 16/2022, which governs the operation of TARGET\-PT, the national component of TARGET\. | None | instrução | pt | 6/2026 |
+| Circular 006/2026 \- GAFI \- Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo | CMVM | 2026\-08\-17 | CMVM Circular 006/2026 concerns the prevention and combating of money laundering and terrorist financing in connection with GAFI\. | None | circular | pt | 006/2026 |
+| Consultation on the reporting framework under EMIR for clearing activity at recognised third\-country CCPs | ESMA | 2026\-08\-18 | ESMA consults on draft regulatory and implementing technical standards specifying the scope, content, consolidation level and format of reporting on clearing activity at recognised third\-country CCPs under EMIR Article 7d\. | 2026\-10\-12 | consultation | en | ESMA12\-2121844265\-6008 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -68,14 +68,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
+| issuer | text |
+| published\_date | text |
+| summary | text |
 | consultation\_deadline | text |
 | document\_type | text |
-| issuer | text |
 | language | text |
-| published\_date | text |
 | reference\_number | text |
-| summary | text |
-| title | text |
 | url | text |
 
 ## How the pipeline works

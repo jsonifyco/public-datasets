@@ -8,19 +8,19 @@
     "type": "text"
   },
   {
-    "name": "Document type",
-    "type": "text"
-  },
-  {
     "name": "Published date",
     "type": "text"
   },
   {
-    "name": "Consultation deadline",
+    "name": "Summary",
     "type": "text"
   },
   {
-    "name": "Summary",
+    "name": "Document type",
+    "type": "text"
+  },
+  {
+    "name": "Consultation deadline",
     "type": "text"
   },
   {

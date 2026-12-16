@@ -2,34 +2,34 @@
 
 <img src="../../jason.png" width="48" alt="Jason" /> Published by Jason, Jsonify’s AI data engineer.
 
-Cattle market reports with price lines for steers, heifers, cows, bulls, bred cows and pairs, including head counts, weights and prices\.
+Cattle auction price lines for steers, heifers, cows, bulls, bred cows and pairs, with reported head counts, weights and prices\.
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/us-cattle-market-reports-ccce08fab24b?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-08T08:00:44.178707Z
+- Last published: 2026-12-15T08:01:09.425505Z
 
 ## The brief
 
-> I need this data: Cattle market reports with price lines for steers, heifers, cows, bulls, bred cows and pairs, including head counts, weights and prices\.
+> I need this data: Cattle auction price lines for steers, heifers, cows, bulls, bred cows and pairs, with reported head counts, weights and prices\.
 
 Summary from the public dataset description.
 
 ## US cattle auction prices / Prices
 
-7,114 total rows · 50 sampled · Output revision 4
-Published: 2026-12-08T08:00:44.178707Z · Producing pipeline version: 1
+7,732 total rows · 50 sampled · Output revision 5
+Published: 2026-12-15T08:01:09.425505Z · Producing pipeline version: 1
 
 [CSV sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.csv) · [JSON sample](outputs/388dd1f4524b/prices-5a6e4f56c0a2/sample.json) · [Schema](outputs/388dd1f4524b/prices-5a6e4f56c0a2/schema.json)
 
-| avg\_price | avg\_weight\_lbs | cattle\_class | description | first\_seen\_date | head\_count | market\_city | market\_name |
+| cattle\_class | description | avg\_price | price\_unit | avg\_weight\_lbs | head\_count | market\_name | market\_state |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 458\.69 | 409 | heifers | HEIFERS \- Medium and Large 1\-2 | 2026\-11\-27 | 36 | Dodge City | Winter Livestock Dodge City |
-| 402 | 507 | steers | STEERS \- Medium and Large 1 Unweaned | 2026\-11\-27 | 8 | Dodge City | Winter Livestock Dodge City |
-| None | 497 | heifers | BKBWF\-HFCF | 2026\-11\-27 | 15 | Billings | Billings Livestock Commission |
-| None | 501 | steers | Blk Str Clf | 2026\-11\-27 | 52 | Torrington | Torrington Livestock Markets |
-| 375\.69 | 630 | steers | STEERS \- Medium and Large 1\-2 | 2026\-11\-27 | 84 | Pratt | Winter Livestock Pratt |
+| heifers | HEIFERS \- Medium and Large 1\-2 | 458\.69 | per cwt | 409 | 36 | Winter Livestock Dodge City | KS |
+| steers | STEERS \- Medium and Large 1 Unweaned | 402 | per cwt | 507 | 8 | Winter Livestock Dodge City | KS |
+| steers | BK\-STCLF | None | per cwt | 365 | 10 | Billings Livestock Commission | MT |
+| heifers | BKBWF\-HFCF | None | per cwt | 497 | 15 | Billings Livestock Commission | MT |
+| steers | Blk Str Clf | None | per cwt | 501 | 52 | Torrington Livestock Markets | WY |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| avg\_price | double precision |
-| avg\_weight\_lbs | double precision |
 | cattle\_class | text |
 | description | text |
-| first\_seen\_date | text |
+| avg\_price | double precision |
+| price\_unit | text |
+| avg\_weight\_lbs | double precision |
 | head\_count | double precision |
-| market\_city | text |
 | market\_name | text |
 | market\_state | text |
-| price\_high | double precision |
-| price\_low | double precision |
-| price\_unit | text |
-| row\_key | text |
 | sale\_date | text |
-| sale\_receipts | double precision |
+| market\_city | text |
+| price\_low | double precision |
+| price\_high | double precision |
 | sale\_type | text |
-| source\_format | text |
 | source\_url | text |
-| weight\_high\_lbs | double precision |
 | weight\_low\_lbs | double precision |
+| weight\_high\_lbs | double precision |
+| sale\_receipts | double precision |
+| first\_seen\_date | text |
+| source\_format | text |
+| row\_key | text |
 
 ## How the pipeline works
 

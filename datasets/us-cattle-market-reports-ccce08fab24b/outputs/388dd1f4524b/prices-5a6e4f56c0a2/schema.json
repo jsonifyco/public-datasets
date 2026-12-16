@@ -1,13 +1,5 @@
 [
   {
-    "name": "avg_price",
-    "type": "double precision"
-  },
-  {
-    "name": "avg_weight_lbs",
-    "type": "double precision"
-  },
-  {
     "name": "cattle_class",
     "type": "text"
   },
@@ -16,16 +8,20 @@
     "type": "text"
   },
   {
-    "name": "first_seen_date",
+    "name": "avg_price",
+    "type": "double precision"
+  },
+  {
+    "name": "price_unit",
     "type": "text"
+  },
+  {
+    "name": "avg_weight_lbs",
+    "type": "double precision"
   },
   {
     "name": "head_count",
     "type": "double precision"
-  },
-  {
-    "name": "market_city",
-    "type": "text"
   },
   {
     "name": "market_name",
@@ -36,27 +32,19 @@
     "type": "text"
   },
   {
-    "name": "price_high",
-    "type": "double precision"
+    "name": "sale_date",
+    "type": "text"
+  },
+  {
+    "name": "market_city",
+    "type": "text"
   },
   {
     "name": "price_low",
     "type": "double precision"
   },
   {
-    "name": "price_unit",
-    "type": "text"
-  },
-  {
-    "name": "row_key",
-    "type": "text"
-  },
-  {
-    "name": "sale_date",
-    "type": "text"
-  },
-  {
-    "name": "sale_receipts",
+    "name": "price_high",
     "type": "double precision"
   },
   {
@@ -64,19 +52,31 @@
     "type": "text"
   },
   {
-    "name": "source_format",
+    "name": "source_url",
     "type": "text"
   },
   {
-    "name": "source_url",
-    "type": "text"
+    "name": "weight_low_lbs",
+    "type": "double precision"
   },
   {
     "name": "weight_high_lbs",
     "type": "double precision"
   },
   {
-    "name": "weight_low_lbs",
+    "name": "sale_receipts",
     "type": "double precision"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "source_format",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
+    "type": "text"
   }
 ]

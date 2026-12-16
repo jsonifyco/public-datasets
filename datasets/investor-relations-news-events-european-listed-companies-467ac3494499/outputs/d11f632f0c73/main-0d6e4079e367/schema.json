@@ -8,20 +8,52 @@
     "type": "text"
   },
   {
-    "name": "discovery_evidence_at",
+    "name": "discovery_status",
     "type": "text"
   },
   {
-    "name": "discovery_status",
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "ric",
+    "type": "text"
+  },
+  {
+    "name": "membership_date",
+    "type": "text"
+  },
+  {
+    "name": "ir_url",
+    "type": "text"
+  },
+  {
+    "name": "membership_source_url",
+    "type": "text"
+  },
+  {
+    "name": "identity_source_url",
+    "type": "text"
+  },
+  {
+    "name": "news_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "events_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "discovery_evidence_at",
     "type": "text"
   },
   {
     "name": "events_stale",
     "type": "boolean"
-  },
-  {
-    "name": "events_urls",
-    "type": "jsonb"
   },
   {
     "name": "events_verified_at",
@@ -32,19 +64,7 @@
     "type": "text"
   },
   {
-    "name": "identity_source_url",
-    "type": "text"
-  },
-  {
     "name": "identity_verified_at",
-    "type": "text"
-  },
-  {
-    "name": "ir_url",
-    "type": "text"
-  },
-  {
-    "name": "isin",
     "type": "text"
   },
   {
@@ -64,31 +84,11 @@
     "type": "text"
   },
   {
-    "name": "membership_date",
-    "type": "text"
-  },
-  {
-    "name": "membership_source_url",
-    "type": "text"
-  },
-  {
     "name": "news_stale",
     "type": "boolean"
   },
   {
-    "name": "news_urls",
-    "type": "jsonb"
-  },
-  {
     "name": "news_verified_at",
-    "type": "text"
-  },
-  {
-    "name": "ric",
-    "type": "text"
-  },
-  {
-    "name": "ticker",
     "type": "text"
   },
   {

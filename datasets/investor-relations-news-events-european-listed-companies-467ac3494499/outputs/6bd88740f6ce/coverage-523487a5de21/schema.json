@@ -1,9 +1,5 @@
 [
   {
-    "name": "blocked_sources",
-    "type": "text"
-  },
-  {
     "name": "company",
     "type": "text"
   },
@@ -16,15 +12,7 @@
     "type": "text"
   },
   {
-    "name": "event_rows",
-    "type": "integer"
-  },
-  {
-    "name": "failure_reasons",
-    "type": "jsonb"
-  },
-  {
-    "name": "ir_url",
+    "name": "ticker",
     "type": "text"
   },
   {
@@ -32,16 +20,40 @@
     "type": "text"
   },
   {
-    "name": "lei",
+    "name": "ir_url",
     "type": "text"
+  },
+  {
+    "name": "news_rows",
+    "type": "integer"
+  },
+  {
+    "name": "event_rows",
+    "type": "integer"
+  },
+  {
+    "name": "pages_read",
+    "type": "integer"
   },
   {
     "name": "membership_date",
     "type": "text"
   },
   {
-    "name": "news_rows",
-    "type": "integer"
+    "name": "platforms",
+    "type": "jsonb"
+  },
+  {
+    "name": "failure_reasons",
+    "type": "jsonb"
+  },
+  {
+    "name": "blocked_sources",
+    "type": "text"
+  },
+  {
+    "name": "lei",
+    "type": "text"
   },
   {
     "name": "news_unresolved_date",
@@ -50,14 +62,6 @@
   {
     "name": "news_verified_in_window",
     "type": "integer"
-  },
-  {
-    "name": "pages_read",
-    "type": "integer"
-  },
-  {
-    "name": "platforms",
-    "type": "jsonb"
   },
   {
     "name": "replaced_sources",
@@ -69,10 +73,6 @@
   },
   {
     "name": "source_access_status",
-    "type": "text"
-  },
-  {
-    "name": "ticker",
     "type": "text"
   },
   {

@@ -1,6 +1,42 @@
 [
   {
+    "name": "event_name",
+    "type": "text"
+  },
+  {
     "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "event_date",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "event_time",
+    "type": "text"
+  },
+  {
+    "name": "timezone",
+    "type": "text"
+  },
+  {
+    "name": "event_type",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "webcast_url",
     "type": "text"
   },
   {
@@ -16,19 +52,7 @@
     "type": "text"
   },
   {
-    "name": "event_date",
-    "type": "text"
-  },
-  {
     "name": "event_date_raw",
-    "type": "text"
-  },
-  {
-    "name": "event_name",
-    "type": "text"
-  },
-  {
-    "name": "event_time",
     "type": "text"
   },
   {
@@ -36,35 +60,11 @@
     "type": "text"
   },
   {
-    "name": "event_type",
-    "type": "text"
-  },
-  {
-    "name": "isin",
-    "type": "text"
-  },
-  {
     "name": "lei",
     "type": "text"
   },
   {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "ticker",
-    "type": "text"
-  },
-  {
-    "name": "timezone",
-    "type": "text"
-  },
-  {
     "name": "timezone_raw",
-    "type": "text"
-  },
-  {
-    "name": "webcast_url",
     "type": "text"
   }
 ]

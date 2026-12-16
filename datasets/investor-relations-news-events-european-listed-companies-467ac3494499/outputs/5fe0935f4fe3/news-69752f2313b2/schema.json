@@ -1,22 +1,54 @@
 [
   {
-    "name": "alt_urls",
-    "type": "jsonb"
+    "name": "headline",
+    "type": "text"
+  },
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "publication_date",
+    "type": "text"
   },
   {
     "name": "article_url",
     "type": "text"
   },
   {
-    "name": "attachments",
-    "type": "jsonb"
+    "name": "source_ir_page_url",
+    "type": "text"
+  },
+  {
+    "name": "original_language_url",
+    "type": "text"
+  },
+  {
+    "name": "item_type",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "isin",
+    "type": "text"
+  },
+  {
+    "name": "ticker",
+    "type": "text"
+  },
+  {
+    "name": "language",
+    "type": "text"
   },
   {
     "name": "body_language",
     "type": "text"
   },
   {
-    "name": "body_notes",
+    "name": "body_status",
     "type": "text"
   },
   {
@@ -28,32 +60,20 @@
     "type": "text"
   },
   {
-    "name": "body_status",
-    "type": "text"
+    "name": "attachments",
+    "type": "jsonb"
   },
   {
     "name": "body_text",
     "type": "text"
   },
   {
-    "name": "company",
+    "name": "body_notes",
     "type": "text"
   },
   {
-    "name": "content_hash",
-    "type": "text"
-  },
-  {
-    "name": "content_hash_basis",
-    "type": "text"
-  },
-  {
-    "name": "content_hash_raw",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
+    "name": "alt_urls",
+    "type": "jsonb"
   },
   {
     "name": "date_evidence",
@@ -72,35 +92,11 @@
     "type": "text"
   },
   {
-    "name": "headline",
-    "type": "text"
-  },
-  {
-    "name": "isin",
-    "type": "text"
-  },
-  {
-    "name": "item_type",
-    "type": "text"
-  },
-  {
     "name": "item_type_raw",
     "type": "text"
   },
   {
-    "name": "language",
-    "type": "text"
-  },
-  {
     "name": "lei",
-    "type": "text"
-  },
-  {
-    "name": "original_language_url",
-    "type": "text"
-  },
-  {
-    "name": "publication_date",
     "type": "text"
   },
   {
@@ -124,11 +120,15 @@
     "type": "jsonb"
   },
   {
-    "name": "source_ir_page_url",
+    "name": "content_hash",
     "type": "text"
   },
   {
-    "name": "ticker",
+    "name": "content_hash_basis",
+    "type": "text"
+  },
+  {
+    "name": "content_hash_raw",
     "type": "text"
   }
 ]

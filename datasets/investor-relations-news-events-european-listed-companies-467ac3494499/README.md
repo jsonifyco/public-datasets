@@ -23,13 +23,13 @@ Published: 2026-12-15T03:02:35.129316Z · Producing pipeline version: 32
 
 [CSV sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/news-69752f2313b2/sample.json) · [Schema](outputs/5fe0935f4fe3/news-69752f2313b2/schema.json)
 
-| alt\_urls | article\_url | attachments | body\_language | body\_notes | body\_source\_type | body\_source\_url | body\_status |
+| headline | company | publication\_date | article\_url | source\_ir\_page\_url | original\_language\_url | item\_type | country |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| \["[https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025/?lang=fra](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025/?lang=fra>)"\] | [https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025\-516460/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025-516460/?lang=eng>) | \[\] | en | Text recovered, but complete article boundaries or all PDF pages could not be verified | html | [https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025\-516460/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025-516460/?lang=eng>) | partial |
-| \[\] | [https://thales\-group\.prezly\.com/thales\-enters\-into\-exclusive\-negotiations\-to\-acquire\-a\-controlling\-stake\-in\-lumibird\-and\-lay\-the\-foundations\-of\-a\-european\-photonics\-platform](<https://thales-group.prezly.com/thales-enters-into-exclusive-negotiations-to-acquire-a-controlling-stake-in-lumibird-and-lay-the-foundations-of-a-european-photonics-platform>) | \[\] | None | Release text unavailable; see Coverage for the denied source | None | None | unavailable |
-| \[\] | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2122854](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2122854>) | \[\] | en | None | html | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2122854](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2122854>) | complete |
-| \[\] | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2121663&amp;culture=en\-GB](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2121663&amp;culture=en-GB>) | \[\] | en | None | html | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2121663&amp;culture=en\-GB](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2121663&amp;culture=en-GB>) | complete |
-| \[\] | [https://www\.essilorluxottica\.com/en/newsroom/press\-releases/q3\-2026\-revenue/](<https://www.essilorluxottica.com/en/newsroom/press-releases/q3-2026-revenue/>) | \[\] | en | None | html | [https://www\.essilorluxottica\.com/en/newsroom/press\-releases/q3\-2026\-revenue/](<https://www.essilorluxottica.com/en/newsroom/press-releases/q3-2026-revenue/>) | complete |
+| TotalEnergies decides the distribution of a third interim dividend of €0\.90/share for fiscal year 2026, an increase of 5\.9% compared to 2025 | TOTALENERGIES | 2026\-10\-29 | [https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025\-516460/?lang=eng](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025-516460/?lang=eng>) | [https://totalenergies\.com/newsroom/section/communiques\-de\-presse/?lang=eng&amp;topic=all\-themes&amp;pages=2](<https://totalenergies.com/newsroom/section/communiques-de-presse/?lang=eng&amp;topic=all-themes&amp;pages=2>) | [https://totalenergies\.com/newsroom/totalenergies\-decide\-la\-distribution\-dun\-troisieme\-acompte\-sur\-dividende\-de\-090\-euraction\-au\-titre\-de\-lexercice\-2026\-en\-hausse\-de\-59\-par\-rapport\-a\-2025/?lang=fra](<https://totalenergies.com/newsroom/totalenergies-decide-la-distribution-dun-troisieme-acompte-sur-dividende-de-090-euraction-au-titre-de-lexercice-2026-en-hausse-de-59-par-rapport-a-2025/?lang=fra>) | dividend | FR |
+| Thales enters into exclusive negotiations to acquire a controlling stake in Lumibird and lay the foundations of a European photonics platform | THALES | 2026\-11\-27 | [https://thales\-group\.prezly\.com/thales\-enters\-into\-exclusive\-negotiations\-to\-acquire\-a\-controlling\-stake\-in\-lumibird\-and\-lay\-the\-foundations\-of\-a\-european\-photonics\-platform](<https://thales-group.prezly.com/thales-enters-into-exclusive-negotiations-to-acquire-a-controlling-stake-in-lumibird-and-lay-the-foundations-of-a-european-photonics-platform>) | [https://thales\-group\.prezly\.com/category/investor\-relations](<https://thales-group.prezly.com/category/investor-relations>) | None | M&amp;A | FR |
+| Form 8\.3 \- Prologis, Inc\. | SEGRO | 2026\-11\-16 | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2122854](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2122854>) | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-news\.aspx?culture=en\-GB](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-news.aspx?culture=en-GB>) | None | governance/AGM | GB |
+| Form 8\.3 Segro plc | SEGRO | 2026\-11\-11 | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-story\.aspx?cid=913&amp;newsid=2121663&amp;culture=en\-GB](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-story.aspx?cid=913&amp;newsid=2121663&amp;culture=en-GB>) | [https://otp\.tools\.investis\.com/clients/uk/segro\_plc/rns/regulatory\-news\.aspx?culture=en\-GB](<https://otp.tools.investis.com/clients/uk/segro_plc/rns/regulatory-news.aspx?culture=en-GB>) | None | governance/AGM | GB |
+| Q3 2026 REVENUE | ESSILORLUXOTTICA | 2026\-10\-20 | [https://www\.essilorluxottica\.com/en/newsroom/press\-releases/q3\-2026\-revenue/](<https://www.essilorluxottica.com/en/newsroom/press-releases/q3-2026-revenue/>) | [https://www\.essilorluxottica\.com/en/newsroom/press\-releases/](<https://www.essilorluxottica.com/en/newsroom/press-releases/>) | None | trading update | FR |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,39 +37,39 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| alt\_urls | jsonb |
+| headline | text |
+| company | text |
+| publication\_date | text |
 | article\_url | text |
-| attachments | jsonb |
+| source\_ir\_page\_url | text |
+| original\_language\_url | text |
+| item\_type | text |
+| country | text |
+| isin | text |
+| ticker | text |
+| language | text |
 | body\_language | text |
-| body\_notes | text |
+| body\_status | text |
 | body\_source\_type | text |
 | body\_source\_url | text |
-| body\_status | text |
+| attachments | jsonb |
 | body\_text | text |
-| company | text |
-| content\_hash | text |
-| content\_hash\_basis | text |
-| content\_hash\_raw | text |
-| country | text |
+| body\_notes | text |
+| alt\_urls | jsonb |
 | date\_evidence | text |
 | date\_issue | text |
 | date\_status | text |
 | dedup\_status | text |
-| headline | text |
-| isin | text |
-| item\_type | text |
 | item\_type\_raw | text |
-| language | text |
 | lei | text |
-| original\_language\_url | text |
-| publication\_date | text |
 | publication\_date\_raw | text |
 | publication\_datetime | text |
 | publication\_time\_raw | text |
 | publication\_timezone\_raw | text |
 | release\_companies | jsonb |
-| source\_ir\_page\_url | text |
-| ticker | text |
+| content\_hash | text |
+| content\_hash\_basis | text |
+| content\_hash\_raw | text |
 
 ## European investor relations news and events / Events
 
@@ -78,13 +78,13 @@ Published: 2026-12-15T03:02:35.129316Z · Producing pipeline version: 32
 
 [CSV sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.csv) · [JSON sample](outputs/5fe0935f4fe3/events-8d14f6e72de8/sample.json) · [Schema](outputs/5fe0935f4fe3/events-8d14f6e72de8/schema.json)
 
-| company | date\_evidence | date\_issue | date\_status | event\_date | event\_date\_raw | event\_name | event\_time |
+| event\_name | company | event\_date | ticker | isin | event\_time | timezone | event\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACKERMANS &amp; VAN HAAREN | November 25, 2027 | None | normalized | 2027\-11\-25 | November 25, 2027 | Interim statement Q3 2027 | None |
-| CIE FINANCIERE RICHEMONT | None | The item is listed under the '2027 CALENDAR YEAR' heading on the Richemont corporate calendar page\. The source gives only the month and year \(May 2027\) and states 'Exact date to be confirmed', so no day is available and date\_iso must remain null\. The page is a calendar, not a publication record, so no publication or modification date was used\. | ambiguous | None | May 2027 | FY27 \- Annual Report and Accounts publication \(web version only\) | None |
-| SWEDBANK | 16 July 2027 | None | normalized | 2027\-07\-16 | 16 July 2027 | Interim report January \- June 2027 | None |
-| SIKA | Friday, 19 February 2027 | None | normalized | 2027\-02\-19 | Friday, 19 February 2027 | Media conference/analyst presentation full\-year 2026 results | None |
-| ABN AMRO BANK | None | The provided content is empty \(only an escape sequence with no text\)\. The raw date '07:00 \- 04 August' gives a day and month but no year, and no source context establishes the year, so the event date cannot be normalized to YYYY\-MM\-DD\. | ambiguous | None | 07:00 \- 04 August | Publication second quarter 2027 results | 07:00:00 |
+| Interim statement Q3 2027 | ACKERMANS &amp; VAN HAAREN | 2027\-11\-25 | ACKB | BE0003764785 | None | None | results |
+| FY27 \- Annual Report and Accounts publication \(web version only\) | CIE FINANCIERE RICHEMONT | None | CFR | CH0210483332 | None | None | results |
+| Interim report January \- June 2027 | SWEDBANK | 2027\-07\-16 | SWED A | SE0000242455 | None | None | results |
+| Media conference/analyst presentation full\-year 2026 results | SIKA | 2027\-02\-19 | SIKA | CH0418792922 | None | None | results |
+| Publication second quarter 2027 results | ABN AMRO BANK | None | ABN | NL0011540547 | 07:00:00 | None | results |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -92,23 +92,23 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| event\_name | text |
 | company | text |
+| event\_date | text |
+| ticker | text |
+| isin | text |
+| event\_time | text |
+| timezone | text |
+| event\_type | text |
+| source\_url | text |
+| webcast\_url | text |
 | date\_evidence | text |
 | date\_issue | text |
 | date\_status | text |
-| event\_date | text |
 | event\_date\_raw | text |
-| event\_name | text |
-| event\_time | text |
 | event\_time\_raw | text |
-| event\_type | text |
-| isin | text |
 | lei | text |
-| source\_url | text |
-| ticker | text |
-| timezone | text |
 | timezone\_raw | text |
-| webcast\_url | text |
 
 ## European investor relations coverage / Coverage
 
@@ -117,13 +117,13 @@ Published: 2026-12-15T03:02:35.150141Z · Producing pipeline version: 32
 
 [CSV sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/6bd88740f6ce/coverage-523487a5de21/sample.json) · [Schema](outputs/6bd88740f6ce/coverage-523487a5de21/schema.json)
 
-| blocked\_sources | company | country | coverage\_status | event\_rows | failure\_reasons | ir\_url | isin |
+| company | country | coverage\_status | ticker | isin | ir\_url | news\_rows | event\_rows |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | ACS | ES | covered | 14 | \["Body [https://pressroom\.grupoacs\.com/en/news/leighton\-asia\-awarded\-subsea\-pipelines\-contract\-offshore\-gas\-development\-india](<https://pressroom.grupoacs.com/en/news/leighton-asia-awarded-subsea-pipelines-contract-offshore-gas-development-india>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/hochtief\-acs\-and\-rwth\-aachen\-launch\-education\-and\-innovation\-partnership](<https://pressroom.grupoacs.com/en/news/hochtief-acs-and-rwth-aachen-launch-education-and-innovation-partnership>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/hyundai\-ec\-and\-hochtief\-and\-turner\-join\-forces\-nuclear\-energy\-opportunities](<https://pressroom.grupoacs.com/en/news/hyundai-ec-and-hochtief-and-turner-join-forces-nuclear-energy-opportunities>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/turner\-completes\-concourse\-at\-washington\-dulles\-international\-airport](<https://pressroom.grupoacs.com/en/news/turner-completes-concourse-at-washington-dulles-international-airport>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/cimics\-cpb\-contractors\-to\-build\-clinical\-services\-building\-for\-albury\-wodonga\-regional\-hospital](<https://pressroom.grupoacs.com/en/news/cimics-cpb-contractors-to-build-clinical-services-building-for-albury-wodonga-regional-hospital>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/cimics\-cpb\-contractors\-and\-ugl\-awarded\-design\-and\-preconstruction\-for\-sunshine\-coasts\-the\-wave\-stage\-2\-greenfield\-package](<https://pressroom.grupoacs.com/en/news/cimics-cpb-contractors-and-ugl-awarded-design-and-preconstruction-for-sunshine-coasts-the-wave-stage-2-greenfield-package>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/leighton\-asia\-acquires\-lwe\-expanding\-advanced\-technology\-and\-cleanroom\-capabilities](<https://pressroom.grupoacs.com/en/news/leighton-asia-acquires-lwe-expanding-advanced-technology-and-cleanroom-capabilities>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/acs\-group\-strengthens\-global\-leadership\-with\-the\-second\-edition\-of\-its\-executive\-leadership\-program](<https://pressroom.grupoacs.com/en/news/acs-group-strengthens-global-leadership-with-the-second-edition-of-its-executive-leadership-program>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/acs\-sets\-2030\-growth\-strategy\-to\-capture\-global\-infrastructure\-investment\-supercycle](<https://pressroom.grupoacs.com/en/news/acs-sets-2030-growth-strategy-to-capture-global-infrastructure-investment-supercycle>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/acs\-group\-reports\-net\-profit\-of\-789\-million\-euros\-in\-the\-first\-9\-months\-of\-2026](<https://pressroom.grupoacs.com/en/news/acs-group-reports-net-profit-of-789-million-euros-in-the-first-9-months-of-2026>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://pressroom\.grupoacs\.com/en/news/acs\-group\-acquires\-voltan\-group](<https://pressroom.grupoacs.com/en/news/acs-group-acquires-voltan-group>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Unresolved item date: Junta General de Accionistas", "Unresolved item date: Capital Markets Day", "Unresolved item date: 9M 2026 Results Presentation", "Unresolved item date: Q3 2026 Presentation", "Unresolved item date: H1 2026 Presentation", "Unresolved item date: Q1 2026 Presentation", "Unresolved item date: 9M 2026 Results Release and Presentation", "Unresolved item date: Annual General Shareholders’ Meeting", "Unresolved item date: H1 2026 Results Release and Presentation", "9 items have unresolved source dates"\] | [https://www\.grupoacs\.com/accionistas\-e\-inversores](<https://www.grupoacs.com/accionistas-e-inversores>) | ES0167050915 |
-| None | VOLKSWAGEN PREF | DE | covered | 21 | \["Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-accelerates\-implementation\-of\-future\-plan\-and\-raises\-forecast\-for\-2026\-20906](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-and\-accenture\-to\-form\-ai\-driven\-engineering\-joint\-venture\-20905](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/articles/brand\-group\-core\-holds\-its\-own\-in\-a\-difficult\-environment\-special\-items\-significantly\-impact\-overall\-result\-20811](<https://www.volkswagen-group.com/en/articles/brand-group-core-holds-its-own-in-a-difficult-environment-special-items-significantly-impact-overall-result-20811>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-nine\-month\-results\-underline\-urgent\-need\-for\-action\-20799](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-nine-month-results-underline-urgent-need-for-action-20799>): No unambiguous full release PDF could be selected / Substantive release text was not available", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-delivers\-6\-million\-vehicles\-through\-september\-around\-40\-percent\-of\-the\-order\-book\-in\-europe\-are\-all\-electric\-models\-20737](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-6-million-vehicles-through-september-around-40-percent-of-the-order-book-in-europe-are-all-electric-models-20737>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified / Identical saved body content occurs under distinct release titles or dates / retained separately pending source verification", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-powerco\-and\-gotion\-deepen\-strategic\-partnership\-20710](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-powerco-and-gotion-deepen-strategic-partnership-20710>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/ad\-hoc/volkswagen\-ag\-updates\-its\-forecast\-for\-the\-2026\-financial\-year\-20907](<https://www.volkswagen-group.com/en/ad-hoc/volkswagen-ag-updates-its-forecast-for-the-2026-financial-year-20907>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/ad\-hoc/volkswagen\-ag\-updates\-its\-forecast\-for\-fiscal\-year\-2026\-20701](<https://www.volkswagen-group.com/en/ad-hoc/volkswagen-ag-updates-its-forecast-for-fiscal-year-2026-20701>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-plans\-to\-develop\-tailor\-made\-chips\-for\-next\-generation\-vehicles\-with\-technology\-partners\-20911](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-ag\-continues\-its\-workforce\-restructuring\-voluntary\-termination\-agreements\-with\-an\-additional\-sprint\-bonus\-20908](<https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/start\-of\-negotiations\-in\-emden\-volkswagen\-ag\-reaffirms\-its\-demands\-and\-the\-need\-for\-action\-20888](<https://www.volkswagen-group.com/en/press-releases/start-of-negotiations-in-emden-volkswagen-ag-reaffirms-its-demands-and-the-need-for-action-20888>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/2026\-collective\-bargaining\-negotiations\-volkswagen\-ag\-calls\-for\-significant\-relief\-in\-labor\-costs\-20874](<https://www.volkswagen-group.com/en/press-releases/2026-collective-bargaining-negotiations-volkswagen-ag-calls-for-significant-relief-in-labor-costs-20874>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/volkswagen\-group\-strengthens\-its\-strategic\-semiconductor\-ecosystem\-through\-partnership\-with\-nxp\-20761](<https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-its-strategic-semiconductor-ecosystem-through-partnership-with-nxp-20761>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/second\-revision\-talk\-volkswagen\-ag\-and\-ig\-metall\-agree\-to\-open\-negotiations\-20757](<https://www.volkswagen-group.com/en/press-releases/second-revision-talk-volkswagen-ag-and-ig-metall-agree-to-open-negotiations-20757>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/for\-europe\-volkswagen\-group\-shows\-how\-europes\-strengths\-can\-be\-turned\-into\-an\-agenda\-for\-the\-future\-20734](<https://www.volkswagen-group.com/en/press-releases/for-europe-volkswagen-group-shows-how-europes-strengths-can-be-turned-into-an-agenda-for-the-future-20734>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified / Identical saved body content occurs under distinct release titles or dates / retained separately pending source verification", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/for\-europe\-volkswagen\-group\-is\-committed\-to\-europes\-future\-and\-competitiveness\-20715](<https://www.volkswagen-group.com/en/press-releases/for-europe-volkswagen-group-is-committed-to-europes-future-and-competitiveness-20715>): No unambiguous full release PDF could be selected / Text recovered, but complete article boundaries or all PDF pages could not be verified / Identical saved body content occurs under distinct release titles or dates / retained separately pending source verification", "Body [https://www\.volkswagen\-group\.com/en/press\-releases/revision\-talks\-underway\-volkswagen\-ag\-to\-terminate\-several\-collective\-agreements\-at\-year\-end\-20714](<https://www.volkswagen-group.com/en/press-releases/revision-talks-underway-volkswagen-ag-to-terminate-several-collective-agreements-at-year-end-20714>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Detail [https://www\.volkswagen\-group\.com/en/events/goldman\-sachs\-autos\-conference\-london\-554](<https://www.volkswagen-group.com/en/events/goldman-sachs-autos-conference-london-554>): Linked detail date did not match the dated listing", "listing date retained", "Shared non\-specific body content needs source verification", "distinct releases retained"\] | [https://www\.volkswagen\-group\.com/en/investors\-15766](<https://www.volkswagen-group.com/en/investors-15766>) | DE0007664039 |
-| None | IMPERIAL BRANDS | GB | covered | 4 | \["The Key Announcements listing shows a YEAR filter set to 'All Years' and a 'Load More' control, but no news release rows, dates, or individual release links are present in the captured content\. The listing appears to load its items dynamically, and no pagination URL was observed for the Load More control\.", "Interactive pagination requires site\-specific verification", "The page is titled STOCK EXCHANGE ANNOUNCEMENTS and describes live Regulatory News Service feeds, but the supplied content contains no rendered announcement rows, dates, or pagination links\. The feed appears to load dynamically and is not available in the provided content\.", "The Key announcements section on the homepage shows a 'View all' link but no individual release records, so the key announcements list is not visible in the supplied content\.", "Body [https://www\.imperialbrandsplc\.com/investor\-hub/annual\-report\-2026](<https://www.imperialbrandsplc.com/investor-hub/annual-report-2026>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.imperialbrandsplc\.com/investor\-hub/full\-year\-results\-2026](<https://www.imperialbrandsplc.com/investor-hub/full-year-results-2026>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2131350](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2131350>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2131350](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2131350>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130949](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130949>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130949](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130949>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130919](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130919>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130919](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130919>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130460](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130460>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130460](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130460>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130013](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130013>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2130013](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2130013>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2129613](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2129613>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2129613](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2129613>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2129177](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2129177>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2129177](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2129177>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2128807](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2128807>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2128807](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2128807>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2128346](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2128346>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2128346](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2128346>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2127838](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2127838>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2127838](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2127838>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2127256](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2127256>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2127256](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2127256>): Source request or page interpretation failed", "Body [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2122993](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2122993>): Release text unavailable: Source request or page interpretation failed", "Detail [https://otp\.tools\.investis\.com/clients/uk/imperial\_tobacco/rns/regulatory\-story\.aspx?cid=436&amp;newsid=2122993](<https://otp.tools.investis.com/clients/uk/imperial_tobacco/rns/regulatory-story.aspx?cid=436&amp;newsid=2122993>): Source request or page interpretation failed"\] | [https://www\.imperialbrandsplc\.com](<https://www.imperialbrandsplc.com>) | GB0004544929 |
-| None | LUFTHANSA | DE | covered | 2 | \["Interactive pagination requires site\-specific verification", "[https://investor\-relations\.lufthansagroup\.com/en/events/financial\-calendar\.html](<https://investor-relations.lufthansagroup.com/en/events/financial-calendar.html>): Source request timed out"\] | [https://investor\-relations\.lufthansagroup\.com/en/investor\-relations\.html](<https://investor-relations.lufthansagroup.com/en/investor-relations.html>) | DE0008232125 |
-| None | RHEINMETALL | DE | covered | 13 | \["Interactive pagination requires site\-specific verification", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/12/2026\-12\-11\-rheinmetall\-giga\-ptx\-as\-a\-solution\-for\-securing\-the\-energy\-supply](<https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-11-rheinmetall-giga-ptx-as-a-solution-for-securing-the-energy-supply>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/12/2026\-12\-07\-the\-bundeswehr\-orders\-mobile\-medical\-facilities\-from\-rheinmetall](<https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-07-the-bundeswehr-orders-mobile-medical-facilities-from-rheinmetall>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/12/2026\-12\-04\-the\-bundeswehr\-have\-placed\-an\-order\-with\-rheinmetall\-for\-30mm\-training\-ammunition](<https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-04-the-bundeswehr-have-placed-an-order-with-rheinmetall-for-30mm-training-ammunition>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/11/2026\-11\-27\-rheinmetall\-receives\-major\-contract\-for\-the\-lynx\-in\-romania](<https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-27-rheinmetall-receives-major-contract-for-the-lynx-in-romania>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/11/2026\-11\-19\-rheinmetall\-and\-the\-netherlands\-advance\-military\-vehicle\-technology](<https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-19-rheinmetall-and-the-netherlands-advance-military-vehicle-technology>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/11/2026\-11\-09\-rheinmetall\-strengthens\-belgian\-air\-defence](<https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-09-rheinmetall-strengthens-belgian-air-defence>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/11/2026\-11\-05\-rheinmetall\-news\-quarterly\-statement\-q3](<https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-05-rheinmetall-news-quarterly-statement-q3>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Body [https://www\.rheinmetall\.com/en/media/news\-watch/news/2026/12/2026\-12\-10\-rheinmetall\-unveils\-its\-new\-air\-defence\-missile\-vehicle\-for\-the\-first\-time](<https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-10-rheinmetall-unveils-its-new-air-defence-missile-vehicle-for-the-first-time>): Text recovered, but complete article boundaries or all PDF pages could not be verified", "Detail [https://www\.rheinmetall\.com/en/events/2026/ir/morgan\-stanley\-laguna\-conference](<https://www.rheinmetall.com/en/events/2026/ir/morgan-stanley-laguna-conference>): Linked detail date did not match the dated listing", "listing date retained", "Unresolved item date: European Parliament: Rheinmetall’s Giga PtX concept as an effective solution for securing Europe’s energy supply and defence readiness", "Unresolved item date: Another major contract for Rheinmetall: Bundeswehr orders protected medical facilities \- contract value in the higher three\-digit million\-euro\-range", "Unresolved item date: Rheinmetall strengthens air defence in Europe: Skyranger air defence systems for Belgium – major contract worth several hundred million euros", "Unresolved item date: Rheinmetall in the first nine months of 2026: Record growth and a high level of profitability – Operating result in excess of €1\.3 billion", "Unresolved item date: Restructuring of the Bundeswehr’s air defence force: Rheinmetall unveils new air defence missile vehicle for the first time", "Unresolved item date: Publication of quarterly results Q3 2026", "Unresolved item date: WOOD's Winter Wonderland EMEA Conference", "Unresolved item date: Publication of the Annual Report 2026 of Rheinmetall AG", "Unresolved item date: Publication of quarterly results Q2 2027", "Unresolved item date: Publication of quarterly results Q3 2027", "10 items have unresolved source dates"\] | [https://www\.rheinmetall\.com/en/investor\-relations/overview](<https://www.rheinmetall.com/en/investor-relations/overview>) | DE0007030009 |
+| ACS | ES | covered | ACS | ES0167050915 | [https://www\.grupoacs\.com/accionistas\-e\-inversores](<https://www.grupoacs.com/accionistas-e-inversores>) | 11 | 14 |
+| VOLKSWAGEN PREF | DE | covered | VOW3 | DE0007664039 | [https://www\.volkswagen\-group\.com/en/investors\-15766](<https://www.volkswagen-group.com/en/investors-15766>) | 17 | 21 |
+| IMPERIAL BRANDS | GB | covered | IMB | GB0004544929 | [https://www\.imperialbrandsplc\.com](<https://www.imperialbrandsplc.com>) | 272 | 4 |
+| LUFTHANSA | DE | covered | LHA | DE0008232125 | [https://investor\-relations\.lufthansagroup\.com/en/investor\-relations\.html](<https://investor-relations.lufthansagroup.com/en/investor-relations.html>) | 9 | 2 |
+| RHEINMETALL | DE | covered | RHM | DE0007030009 | [https://www\.rheinmetall\.com/en/investor\-relations/overview](<https://www.rheinmetall.com/en/investor-relations/overview>) | 8 | 13 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -131,25 +131,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| blocked\_sources | text |
 | company | text |
 | country | text |
 | coverage\_status | text |
-| event\_rows | integer |
-| failure\_reasons | jsonb |
-| ir\_url | text |
+| ticker | text |
 | isin | text |
-| lei | text |
-| membership\_date | text |
+| ir\_url | text |
 | news\_rows | integer |
+| event\_rows | integer |
+| pages\_read | integer |
+| membership\_date | text |
+| platforms | jsonb |
+| failure\_reasons | jsonb |
+| blocked\_sources | text |
+| lei | text |
 | news\_unresolved\_date | integer |
 | news\_verified\_in\_window | integer |
-| pages\_read | integer |
-| platforms | jsonb |
 | replaced\_sources | text |
 | source\_access\_paths | text |
 | source\_access\_status | text |
-| ticker | text |
 | verification\_notes | jsonb |
 | verified\_empty\_as\_of | text |
 | verified\_empty\_window\_start | text |
@@ -161,13 +161,13 @@ Published: 2026-12-15T03:02:35.135696Z · Producing pipeline version: 32
 
 [CSV sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/d11f632f0c73/main-0d6e4079e367/sample.json) · [Schema](outputs/d11f632f0c73/main-0d6e4079e367/schema.json)
 
-| company | country | discovery\_evidence\_at | discovery\_status | events\_stale | events\_urls | events\_verified\_at | identifier\_status |
+| company | country | discovery\_status | ticker | isin | ric | membership\_date | ir\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| BCA GENERALI | IT | 2026\-11\-02 | Verified | False | \["[https://www\.bancagenerali\.com/en/investors/financial\-calendar](<https://www.bancagenerali.com/en/investors/financial-calendar>)", "[https://www\.bancagenerali\.com/en/investors/investor\-contacts](<https://www.bancagenerali.com/en/investors/investor-contacts>)"\] | 2026\-11\-23 | None |
-| SECURITAS B | SE | 2026\-11\-02 | Verified | False | \["[https://www\.securitas\.com/en/investors/financial\-calendar/](<https://www.securitas.com/en/investors/financial-calendar/>)", "[https://www\.securitas\.com/en/investors/](<https://www.securitas.com/en/investors/>)"\] | 2026\-11\-22 | None |
-| SACYR | ES | 2026\-11\-02 | Verified | False | \["[https://sacyr\.com/en/investor\-calendar](<https://sacyr.com/en/investor-calendar>)", "[https://sacyr\.com/en/calendario\-del\-inversor](<https://sacyr.com/en/calendario-del-inversor>)", "[https://sacyr\.com/en/shareholders\-investors/economic\-financial\-information/financial\-presentations/results\-presentation](<https://sacyr.com/en/shareholders-investors/economic-financial-information/financial-presentations/results-presentation>)", "[https://sacyr\.com/en/investor\-day\-2024](<https://sacyr.com/en/investor-day-2024>)", "[https://sacyr\.com/en/investor\-day\-2021](<https://sacyr.com/en/investor-day-2021>)", "[https://sacyr\.com/en/investor\-day\-2019](<https://sacyr.com/en/investor-day-2019>)", "[https://sacyr\.com/accionistas\-inversores/informacion\-general](<https://sacyr.com/accionistas-inversores/informacion-general>)"\] | 2026\-11\-29 | None |
-| LINDT &amp; SPRUENGLI P | CH | 2026\-11\-21 | Verified | False | \["[https://www\.lindt\-spruengli\.com/investors/corporate\-calendar\-events/](<https://www.lindt-spruengli.com/investors/corporate-calendar-events/>)", "[https://www\.lindt\-spruengli\.com/media/corporate\-calendar/](<https://www.lindt-spruengli.com/media/corporate-calendar/>)", "[https://www\.lindt\-spruengli\.com/investors/](<https://www.lindt-spruengli.com/investors/>)"\] | None | None |
-| GRIFOLS | ES | 2026\-11\-02 | Verified | False | \["[https://www\.grifols\.com/en/presentations\-and\-events](<https://www.grifols.com/en/presentations-and-events>)", "[https://www\.grifols\.com/en/q3\-2026\-financial\-results](<https://www.grifols.com/en/q3-2026-financial-results>)", "[https://www\.grifols\.com/en/general\-shareholders\-meeting](<https://www.grifols.com/en/general-shareholders-meeting>)", "[https://www\.grifols\.com/en/general\-shareholders\-meeting\-2026](<https://www.grifols.com/en/general-shareholders-meeting-2026>)", "[https://tools\.eurolandir\.com/tools/ticker/fincalendar/?companycode=es\-ozt&amp;lang=en\-GB](<https://tools.eurolandir.com/tools/ticker/fincalendar/?companycode=es-ozt&amp;lang=en-GB>)", "[https://www\.grifols\.com/en/investors](<https://www.grifols.com/en/investors>)"\] | 2026\-11\-23 | None |
+| BCA GENERALI | IT | Verified | BGN | IT0001031084 | BGN\.MI | 2026\-11\-02 | [https://www\.bancagenerali\.com/en/investors/investor\-contacts](<https://www.bancagenerali.com/en/investors/investor-contacts>) |
+| SECURITAS B | SE | Verified | SECU B | SE0000163594 | SECUb\.ST | 2026\-11\-02 | [https://www\.securitas\.com/en/investors/](<https://www.securitas.com/en/investors/>) |
+| SACYR | ES | Verified | SCYR | ES0182870214 | SCYR\.MC | 2026\-11\-02 | [https://sacyr\.com/accionistas\-inversores/informacion\-general](<https://sacyr.com/accionistas-inversores/informacion-general>) |
+| LINDT &amp; SPRUENGLI P | CH | Verified | LISP | CH0010570767 | LISP\.S | 2026\-11\-02 | [https://www\.lindt\-spruengli\.com/investors/](<https://www.lindt-spruengli.com/investors/>) |
+| GRIFOLS | ES | Verified | GRF | ES0171996087 | GRLS\.MC | 2026\-11\-02 | [https://www\.grifols\.com/en/investors](<https://www.grifols.com/en/investors>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -177,27 +177,27 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | company | text |
 | country | text |
-| discovery\_evidence\_at | text |
 | discovery\_status | text |
-| events\_stale | boolean |
+| ticker | text |
+| isin | text |
+| ric | text |
+| membership\_date | text |
+| ir\_url | text |
+| membership\_source\_url | text |
+| identity\_source\_url | text |
+| news\_urls | jsonb |
 | events\_urls | jsonb |
+| discovery\_evidence\_at | text |
+| events\_stale | boolean |
 | events\_verified\_at | text |
 | identifier\_status | text |
-| identity\_source\_url | text |
 | identity\_verified\_at | text |
-| ir\_url | text |
-| isin | text |
 | isin\_source\_date | text |
 | isin\_source\_url | text |
 | lei | text |
 | lei\_source\_url | text |
-| membership\_date | text |
-| membership\_source\_url | text |
 | news\_stale | boolean |
-| news\_urls | jsonb |
 | news\_verified\_at | text |
-| ric | text |
-| ticker | text |
 | ticker\_source\_url | text |
 | verified\_at | text |
 

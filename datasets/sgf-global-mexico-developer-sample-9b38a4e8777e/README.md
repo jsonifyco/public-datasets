@@ -23,13 +23,13 @@ Published: 2026-12-09T16:29:35.783889Z · Producing pipeline version: 2
 
 [CSV sample](outputs/8f88456c9f3f/candidates-ba159dbf9d2f/sample.csv) · [JSON sample](outputs/8f88456c9f3f/candidates-ba159dbf9d2f/sample.json) · [Schema](outputs/8f88456c9f3f/candidates-ba159dbf9d2f/schema.json)
 
-| city | contact\_route | contactability | country | display\_name | english\_level | headline | last\_active |
+| display\_name | headline | city | rate\_or\_availability | years\_experience | profile\_url | contact\_route | country |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tijuana | [https://torre\.ai/emmanuelfriasavina](<https://torre.ai/emmanuelfriasavina>) | contact via platform | Mexico | Emmanuel Frías Aviña | Fully fluent | Software engineer | None |
-| None | [https://torre\.ai/davidsanluisaguirre](<https://torre.ai/davidsanluisaguirre>) | contact via platform | Mexico | David San Luis Aguirre | Conversational | Fullstack Developer · Angular, NestJS, TypeScript | None |
-| None | [https://www\.workana\.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c](<https://www.workana.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c>) | contact via platform | Mexico | Jesus G\. P\. P\. | Intermedio | Trabajando por mi pasion | 16 Mayo, 2026 21:50 |
-| Mexico City | [https://torre\.ai/95juce](<https://torre.ai/95juce>) | contact via platform | Mexico | Julio Cesar Garcia Sabogal | Conversational | Desarrollador de software | None |
-| Guadalajara | [https://torre\.ai/mariefrantzjoseealcenat](<https://torre.ai/mariefrantzjoseealcenat>) | contact via platform | Mexico | Marie Frantz Josee Alcenat | Fully fluent | Software Developer | None |
+| Emmanuel Frías Aviña | Software engineer | Tijuana | Full\-time jobs Starting at MXN 30k/month \~USD 1\.51k/month | 3 years of experience | [https://torre\.ai/emmanuelfriasavina](<https://torre.ai/emmanuelfriasavina>) | [https://torre\.ai/emmanuelfriasavina](<https://torre.ai/emmanuelfriasavina>) | Mexico |
+| David San Luis Aguirre | Fullstack Developer · Angular, NestJS, TypeScript | None | None | None | [https://torre\.ai/davidsanluisaguirre](<https://torre.ai/davidsanluisaguirre>) | [https://torre\.ai/davidsanluisaguirre](<https://torre.ai/davidsanluisaguirre>) | Mexico |
+| Jesus G\. P\. P\. | Trabajando por mi pasion | None | 157\.00 MXN/hour | 5 años de experiencia | [https://www\.workana\.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c](<https://www.workana.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c>) | [https://www\.workana\.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c](<https://www.workana.com/freelancer/9d94c3955c99290d9311a2aef1da7f4c>) | Mexico |
+| Julio Cesar Garcia Sabogal | Desarrollador de software | Mexico City | Full\-time jobs Starting at USD 5\.5k/month | None | [https://torre\.ai/95juce](<https://torre.ai/95juce>) | [https://torre\.ai/95juce](<https://torre.ai/95juce>) | Mexico |
+| Marie Frantz Josee Alcenat | Software Developer | Guadalajara | Full\-time jobs Starting at USD 2k/month | None | [https://torre\.ai/mariefrantzjoseealcenat](<https://torre.ai/mariefrantzjoseealcenat>) | [https://torre\.ai/mariefrantzjoseealcenat](<https://torre.ai/mariefrantzjoseealcenat>) | Mexico |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| city | text |
-| contact\_route | text |
-| contactability | text |
-| country | text |
 | display\_name | text |
-| english\_level | text |
 | headline | text |
-| last\_active | text |
-| profile\_url | text |
+| city | text |
 | rate\_or\_availability | text |
-| skills | jsonb |
-| source | text |
 | years\_experience | text |
+| profile\_url | text |
+| contact\_route | text |
+| country | text |
+| skills | jsonb |
+| english\_level | text |
+| contactability | text |
+| last\_active | text |
+| source | text |
 
 ## How the pipeline works
 

@@ -1,26 +1,6 @@
 [
   {
-    "name": "city",
-    "type": "text"
-  },
-  {
-    "name": "contact_route",
-    "type": "text"
-  },
-  {
-    "name": "contactability",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
     "name": "display_name",
-    "type": "text"
-  },
-  {
-    "name": "english_level",
     "type": "text"
   },
   {
@@ -28,11 +8,7 @@
     "type": "text"
   },
   {
-    "name": "last_active",
-    "type": "text"
-  },
-  {
-    "name": "profile_url",
+    "name": "city",
     "type": "text"
   },
   {
@@ -40,15 +16,39 @@
     "type": "text"
   },
   {
+    "name": "years_experience",
+    "type": "text"
+  },
+  {
+    "name": "profile_url",
+    "type": "text"
+  },
+  {
+    "name": "contact_route",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
     "name": "skills",
     "type": "jsonb"
   },
   {
-    "name": "source",
+    "name": "english_level",
     "type": "text"
   },
   {
-    "name": "years_experience",
+    "name": "contactability",
+    "type": "text"
+  },
+  {
+    "name": "last_active",
+    "type": "text"
+  },
+  {
+    "name": "source",
     "type": "text"
   }
 ]

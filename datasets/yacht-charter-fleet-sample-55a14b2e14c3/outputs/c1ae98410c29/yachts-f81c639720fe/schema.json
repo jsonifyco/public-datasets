@@ -1,6 +1,14 @@
 [
   {
-    "name": "area",
+    "name": "yacht_name",
+    "type": "text"
+  },
+  {
+    "name": "yacht_model",
+    "type": "text"
+  },
+  {
+    "name": "weekly_search_price_eur",
     "type": "text"
   },
   {
@@ -8,27 +16,35 @@
     "type": "text"
   },
   {
+    "name": "weekly_price_low_season_eur",
+    "type": "text"
+  },
+  {
+    "name": "weekly_price_high_season_eur",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "yacht_type",
+    "type": "text"
+  },
+  {
+    "name": "source_yacht_type",
+    "type": "text"
+  },
+  {
     "name": "cabins",
     "type": "integer"
   },
   {
-    "name": "captured_date",
-    "type": "text"
+    "name": "length_m",
+    "type": "double precision"
   },
   {
-    "name": "charter_company",
-    "type": "text"
-  },
-  {
-    "name": "check_in",
-    "type": "text"
-  },
-  {
-    "name": "check_out",
-    "type": "text"
-  },
-  {
-    "name": "city",
+    "name": "area",
     "type": "text"
   },
   {
@@ -40,15 +56,27 @@
     "type": "text"
   },
   {
-    "name": "length_m",
-    "type": "double precision"
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "charter_company",
+    "type": "text"
   },
   {
     "name": "marketplace",
     "type": "text"
   },
   {
-    "name": "price_notes",
+    "name": "check_in",
+    "type": "text"
+  },
+  {
+    "name": "check_out",
+    "type": "text"
+  },
+  {
+    "name": "captured_date",
     "type": "text"
   },
   {
@@ -56,39 +84,11 @@
     "type": "text"
   },
   {
-    "name": "source_yacht_type",
-    "type": "text"
-  },
-  {
-    "name": "url",
-    "type": "text"
-  },
-  {
     "name": "vat_excluded",
     "type": "boolean"
   },
   {
-    "name": "weekly_price_high_season_eur",
-    "type": "text"
-  },
-  {
-    "name": "weekly_price_low_season_eur",
-    "type": "text"
-  },
-  {
-    "name": "weekly_search_price_eur",
-    "type": "text"
-  },
-  {
-    "name": "yacht_model",
-    "type": "text"
-  },
-  {
-    "name": "yacht_name",
-    "type": "text"
-  },
-  {
-    "name": "yacht_type",
+    "name": "price_notes",
     "type": "text"
   }
 ]

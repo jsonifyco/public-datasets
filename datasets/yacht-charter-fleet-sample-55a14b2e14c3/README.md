@@ -23,13 +23,13 @@ Published: 2026-11-10T11:15:01.714669Z · Producing pipeline version: 2
 
 [CSV sample](outputs/c1ae98410c29/yachts-f81c639720fe/sample.csv) · [JSON sample](outputs/c1ae98410c29/yachts-f81c639720fe/sample.json) · [Schema](outputs/c1ae98410c29/yachts-f81c639720fe/schema.json)
 
-| area | base\_marina | cabins | captured\_date | charter\_company | check\_in | check\_out | city |
+| yacht\_name | yacht\_model | weekly\_search\_price\_eur | base\_marina | weekly\_price\_low\_season\_eur | weekly\_price\_high\_season\_eur | url | yacht\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Greece | Lefkas Marina | 6 | 2026\-11\-10 | AF Yachting | 2027\-07\-10 | 2027\-07\-17 | Lefkada town |
-| Greece | Lefkas Marina | 3 | 2026\-11\-10 | AF Yachting | 2027\-07\-10 | 2027\-07\-17 | Lefkada town |
-| Greece | Olympic Marina | 5 | 2026\-11\-10 | Hellenic Yachting | 2027\-07\-10 | 2027\-07\-17 | Lávrion |
-| Balearics | Marina Naviera Balear | 3 | 2026\-11\-10 | First Class Sailing Spain | 2027\-07\-10 | 2027\-07\-17 | Palma de Mallorca |
-| Greece | Lefkas Marina | 6 | 2026\-11\-10 | AF Yachting | 2027\-07\-10 | 2027\-07\-17 | Lefkada town |
+| Eftychia 40 | Lagoon 40 | 5491\.00 | Lefkas Marina |  |  | [https://www\.boataround\.com/boat/lagoon\-40\-eftychia\-40?checkIn=2027\-07\-10&amp;checkOut=2027\-07\-17](<https://www.boataround.com/boat/lagoon-40-eftychia-40?checkIn=2027-07-10&amp;checkOut=2027-07-17>) | catamaran |
+| Fearless | Jeanneau Sun Odyssey 379 | 2422\.50 | Lefkas Marina |  |  | [https://www\.boataround\.com/boat/jeanneau\-sun\-odyssey\-379\-fearless?checkIn=2027\-07\-10&amp;checkOut=2027\-07\-17](<https://www.boataround.com/boat/jeanneau-sun-odyssey-379-fearless?checkIn=2027-07-10&amp;checkOut=2027-07-17>) | sailboat |
+| Ostraco | Lagoon 46 | 8788\.50 | Olympic Marina |  |  | [https://www\.boataround\.com/boat/lagoon\-46\-ostraco?checkIn=2027\-07\-10&amp;checkOut=2027\-07\-17](<https://www.boataround.com/boat/lagoon-46-ostraco?checkIn=2027-07-10&amp;checkOut=2027-07-17>) | catamaran |
+| Naoussa | Jeanneau Sun Odyssey 410 | 4122\.50 | Marina Naviera Balear |  |  | [https://www\.boataround\.com/boat/jeanneau\-sun\-odyssey\-410\-naoussa?checkIn=2027\-07\-10&amp;checkOut=2027\-07\-17](<https://www.boataround.com/boat/jeanneau-sun-odyssey-410-naoussa?checkIn=2027-07-10&amp;checkOut=2027-07-17>) | sailboat |
+| Sunrise | Lagoon 380 | 4284\.50 | Lefkas Marina |  |  | [https://www\.boataround\.com/boat/lagoon\-380\-sunrise\-2?checkIn=2027\-07\-10&amp;checkOut=2027\-07\-17](<https://www.boataround.com/boat/lagoon-380-sunrise-2?checkIn=2027-07-10&amp;checkOut=2027-07-17>) | catamaran |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| area | text |
+| yacht\_name | text |
+| yacht\_model | text |
+| weekly\_search\_price\_eur | text |
 | base\_marina | text |
+| weekly\_price\_low\_season\_eur | text |
+| weekly\_price\_high\_season\_eur | text |
+| url | text |
+| yacht\_type | text |
+| source\_yacht\_type | text |
 | cabins | integer |
-| captured\_date | text |
-| charter\_company | text |
-| check\_in | text |
-| check\_out | text |
-| city | text |
+| length\_m | double precision |
+| area | text |
 | country | text |
 | island\_or\_region | text |
-| length\_m | double precision |
+| city | text |
+| charter\_company | text |
 | marketplace | text |
-| price\_notes | text |
+| check\_in | text |
+| check\_out | text |
+| captured\_date | text |
 | source\_price\_basis | text |
-| source\_yacht\_type | text |
-| url | text |
 | vat\_excluded | boolean |
-| weekly\_price\_high\_season\_eur | text |
-| weekly\_price\_low\_season\_eur | text |
-| weekly\_search\_price\_eur | text |
-| yacht\_model | text |
-| yacht\_name | text |
-| yacht\_type | text |
+| price\_notes | text |
 
 ## How the pipeline works
 

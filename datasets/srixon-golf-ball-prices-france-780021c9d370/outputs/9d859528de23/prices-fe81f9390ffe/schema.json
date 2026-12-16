@@ -1,19 +1,7 @@
 [
   {
-    "name": "source",
-    "type": "text"
-  },
-  {
-    "name": "url",
-    "type": "text"
-  },
-  {
     "name": "item",
     "type": "text"
-  },
-  {
-    "name": "variant_qty",
-    "type": "integer"
   },
   {
     "name": "price",
@@ -21,6 +9,18 @@
   },
   {
     "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "variant_qty",
+    "type": "integer"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {

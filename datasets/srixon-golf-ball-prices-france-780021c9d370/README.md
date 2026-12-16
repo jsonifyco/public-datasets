@@ -23,13 +23,13 @@ Published: 2026-11-09T08:05:37.744570Z · Producing pipeline version: 1
 
 [CSV sample](outputs/9d859528de23/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/9d859528de23/prices-fe81f9390ffe/sample.json) · [Schema](outputs/9d859528de23/prices-fe81f9390ffe/schema.json)
 
-| source | url | item | variant\_qty | price | currency | fetched\_at\_utc | notes |
+| item | price | currency | variant\_qty | source | url | fetched\_at\_utc | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Espace Golf | [https://espace\-golf\.fr/10352419\-balles\-de\-golf\-femme\-dunlop\-srx\-soft\-feel\-x12\-pink\-tu](<https://espace-golf.fr/10352419-balles-de-golf-femme-dunlop-srx-soft-feel-x12-pink-tu>) | Balles de golf femme Dunlop SRX Soft Feel \(x12\) | 12 | 29 | EUR | 2026\-11\-09T08:04:45\.493693Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: pink; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
-| Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10352365\-balles\-de\-golf\-dunlop\-srx\-soft\-feel\-x12\-brite\-red\-tu](<https://boulevard-du-golf.fr/10352365-balles-de-golf-dunlop-srx-soft-feel-x12-brite-red-tu>) | Balles de golf Dunlop SRX Soft Feel \(x12\) | 12 | 29 | EUR | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: brite\-red; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
-| Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10360123\-balles\-de\-golf\-dunlop\-srx\-z\-star\-xv\-9\-tyl\-x12\-tour\-yellow\-tu](<https://boulevard-du-golf.fr/10360123-balles-de-golf-dunlop-srx-z-star-xv-9-tyl-x12-tour-yellow-tu>) | Balles de golf Dunlop SRX Z\-Star XV 9 TYL \(x12\) | 12 | 59 | EUR | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: tour\-yellow; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
-| Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10352307\-balles\-de\-golf\-femme\-dunlop\-srx\-soft\-feel\-x12\-soft\-white\-tu](<https://boulevard-du-golf.fr/10352307-balles-de-golf-femme-dunlop-srx-soft-feel-x12-soft-white-tu>) | Balles de golf femme Dunlop SRX Soft Feel \(x12\) | 12 | 29 | EUR | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: soft\-white; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
-| Espace Golf | [https://espace\-golf\.fr/lot\-3\-10352300\-lot\-de\-3\-boites\-de\-balles\-de\-golf\-dunlop\-srx\-soft\-feel\-3x12\-softwhite](<https://espace-golf.fr/lot-3-10352300-lot-de-3-boites-de-balles-de-golf-dunlop-srx-soft-feel-3x12-softwhite>) | Lot de 3 boîtes de balles de golf Dunlop SRX Soft Feel \(3x12\) | 36 | 54\.6 | EUR | 2026\-11\-09T08:04:45\.493693Z | Prix TTC France; connexion française; frais de livraison non inclus; Prix précédent/barré: 84\.00 EUR; remise: 35\.00%; Indicateur de stock du catalogue: non; Variante couleur: softwhite; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
+| Balles de golf femme Dunlop SRX Soft Feel \(x12\) | 29 | EUR | 12 | Espace Golf | [https://espace\-golf\.fr/10352419\-balles\-de\-golf\-femme\-dunlop\-srx\-soft\-feel\-x12\-pink\-tu](<https://espace-golf.fr/10352419-balles-de-golf-femme-dunlop-srx-soft-feel-x12-pink-tu>) | 2026\-11\-09T08:04:45\.493693Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: pink; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
+| Balles de golf Dunlop SRX Soft Feel \(x12\) | 29 | EUR | 12 | Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10352365\-balles\-de\-golf\-dunlop\-srx\-soft\-feel\-x12\-brite\-red\-tu](<https://boulevard-du-golf.fr/10352365-balles-de-golf-dunlop-srx-soft-feel-x12-brite-red-tu>) | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: brite\-red; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
+| Balles de golf Dunlop SRX Z\-Star XV 9 TYL \(x12\) | 59 | EUR | 12 | Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10360123\-balles\-de\-golf\-dunlop\-srx\-z\-star\-xv\-9\-tyl\-x12\-tour\-yellow\-tu](<https://boulevard-du-golf.fr/10360123-balles-de-golf-dunlop-srx-z-star-xv-9-tyl-x12-tour-yellow-tu>) | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: tour\-yellow; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
+| Balles de golf femme Dunlop SRX Soft Feel \(x12\) | 29 | EUR | 12 | Boulevard du Golf | [https://boulevard\-du\-golf\.fr/10352307\-balles\-de\-golf\-femme\-dunlop\-srx\-soft\-feel\-x12\-soft\-white\-tu](<https://boulevard-du-golf.fr/10352307-balles-de-golf-femme-dunlop-srx-soft-feel-x12-soft-white-tu>) | 2026\-11\-09T08:04:45\.493810Z | Prix TTC France; connexion française; frais de livraison non inclus; Indicateur de stock du catalogue: oui; Variante couleur: soft\-white; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
+| Lot de 3 boîtes de balles de golf Dunlop SRX Soft Feel \(3x12\) | 54\.6 | EUR | 36 | Espace Golf | [https://espace\-golf\.fr/lot\-3\-10352300\-lot\-de\-3\-boites\-de\-balles\-de\-golf\-dunlop\-srx\-soft\-feel\-3x12\-softwhite](<https://espace-golf.fr/lot-3-10352300-lot-de-3-boites-de-balles-de-golf-dunlop-srx-soft-feel-3x12-softwhite>) | 2026\-11\-09T08:04:45\.493693Z | Prix TTC France; connexion française; frais de livraison non inclus; Prix précédent/barré: 84\.00 EUR; remise: 35\.00%; Indicateur de stock du catalogue: non; Variante couleur: softwhite; Offre affichée sur le site: 2 boîtes achetées, la 3e offerte avec code 2=3; non appliquée au prix unitaire |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,12 +37,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| source | text |
-| url | text |
 | item | text |
-| variant\_qty | integer |
 | price | double precision |
 | currency | text |
+| variant\_qty | integer |
+| source | text |
+| url | text |
 | fetched\_at\_utc | text |
 | notes | text |
 

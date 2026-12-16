@@ -1,13 +1,5 @@
 [
   {
-    "name": "notice_id",
-    "type": "text"
-  },
-  {
-    "name": "notice_code",
-    "type": "text"
-  },
-  {
     "name": "grant_name",
     "type": "text"
   },
@@ -16,11 +8,31 @@
     "type": "text"
   },
   {
-    "name": "source_status",
+    "name": "allocation_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "opening_date",
     "type": "text"
   },
   {
+    "name": "closing_date",
+    "type": "text"
+  },
+  {
+    "name": "programmes",
+    "type": "jsonb"
+  },
+  {
     "name": "grant_url",
+    "type": "text"
+  },
+  {
+    "name": "notice_code",
+    "type": "text"
+  },
+  {
+    "name": "source_status",
     "type": "text"
   },
   {
@@ -36,24 +48,12 @@
     "type": "text"
   },
   {
-    "name": "opening_date",
-    "type": "text"
-  },
-  {
-    "name": "closing_date",
-    "type": "text"
-  },
-  {
     "name": "original_closing_date",
     "type": "text"
   },
   {
     "name": "source_updated_at",
     "type": "text"
-  },
-  {
-    "name": "programmes",
-    "type": "jsonb"
   },
   {
     "name": "programme_codes",
@@ -72,11 +72,11 @@
     "type": "boolean"
   },
   {
-    "name": "allocation_eur",
-    "type": "double precision"
-  },
-  {
     "name": "documents",
     "type": "jsonb"
+  },
+  {
+    "name": "notice_id",
+    "type": "text"
   }
 ]

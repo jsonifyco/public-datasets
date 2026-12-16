@@ -1,14 +1,6 @@
 [
   {
-    "name": "act_number",
-    "type": "text"
-  },
-  {
-    "name": "act_type",
-    "type": "text"
-  },
-  {
-    "name": "celex",
+    "name": "title",
     "type": "text"
   },
   {
@@ -16,7 +8,15 @@
     "type": "text"
   },
   {
-    "name": "document_date_basis",
+    "name": "act_type",
+    "type": "text"
+  },
+  {
+    "name": "act_number",
+    "type": "text"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
@@ -24,11 +24,11 @@
     "type": "text"
   },
   {
-    "name": "gazette_reference",
+    "name": "celex",
     "type": "text"
   },
   {
-    "name": "issuing_body",
+    "name": "nor",
     "type": "text"
   },
   {
@@ -36,7 +36,27 @@
     "type": "text"
   },
   {
+    "name": "issuing_body",
+    "type": "text"
+  },
+  {
+    "name": "publication_date",
+    "type": "text"
+  },
+  {
+    "name": "gazette_reference",
+    "type": "text"
+  },
+  {
+    "name": "document_date_basis",
+    "type": "text"
+  },
+  {
     "name": "language",
+    "type": "text"
+  },
+  {
+    "name": "source",
     "type": "text"
   },
   {
@@ -48,27 +68,7 @@
     "type": "text"
   },
   {
-    "name": "nor",
-    "type": "text"
-  },
-  {
-    "name": "publication_date",
-    "type": "text"
-  },
-  {
-    "name": "source",
-    "type": "text"
-  },
-  {
     "name": "source_id",
-    "type": "text"
-  },
-  {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "url",
     "type": "text"
   }
 ]

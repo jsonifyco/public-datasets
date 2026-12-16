@@ -23,13 +23,13 @@ Published: 2026-11-16T10:32:46.914250Z · Producing pipeline version: 1
 
 [CSV sample](outputs/0f4423c42df2/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/0f4423c42df2/main-0d6e4079e367/sample.json) · [Schema](outputs/0f4423c42df2/main-0d6e4079e367/schema.json)
 
-| act\_number | act\_type | celex | document\_date | document\_date\_basis | eli | gazette\_reference | issuing\_body |
+| title | document\_date | act\_type | act\_number | url | eli | celex | nor |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026/2466 | Implementing regulation | 32026R2466 | 2026\-10\-28 | Cellar document date | [http://data\.europa\.eu/eli/reg\_impl/2026/2466/oj](<http://data.europa.eu/eli/reg_impl/2026/2466/oj>) | OJ L, 2026/2466, 2026\-10\-29 | European Commission; Directorate\-General for Health and Food Safety |
-| 2026/2395 | Implementing decision | 32026D2395 | 2026\-10\-22 | Cellar document date | [http://data\.europa\.eu/eli/dec\_impl/2026/2395/oj](<http://data.europa.eu/eli/dec_impl/2026/2395/oj>) | OJ L, 2026/2395, 2026\-10\-26 | European Commission; Directorate\-General for Health and Food Safety |
-|  | Arrêté |  | 2026\-11\-03 | Date in official act title | [https://www\.legifrance\.gouv\.fr/eli/arrete/2026/11/3/JUSF2629462A/jo/texte](<https://www.legifrance.gouv.fr/eli/arrete/2026/11/3/JUSF2629462A/jo/texte>) | JORF n° 0260 du 6 novembre 2026; texte n° 10 | Ministère de la justice |
-| 2026/2370 | Implementing decision | 32026D2370 | 2026\-10\-28 | Cellar document date | [http://data\.europa\.eu/eli/dec\_impl/2026/2370/oj](<http://data.europa.eu/eli/dec_impl/2026/2370/oj>) | OJ L, 2026/2370, 2026\-10\-29 | European Commission; Directorate\-General for Energy |
-| 2023\-715 | Arrêté |  | 2026\-11\-03 | Date in official act title | [https://www\.legifrance\.gouv\.fr/eli/arrete/2026/11/3/MICB2624362A/jo/texte](<https://www.legifrance.gouv.fr/eli/arrete/2026/11/3/MICB2624362A/jo/texte>) | JORF n° 0260 du 6 novembre 2026; texte n° 36 | Ministère de la culture |
+| Commission Implementing Regulation \(EU\) 2026/2466 of 28 October 2026 amending Annexes V and XIV to Implementing Regulation \(EU\) 2021/404 as regards the entries for Canada, the United Kingdom and the United States in the lists of third countries, territories, or zones thereof authorised for the entry into the Union of consignments of poultry and germinal products of poultry, and of fresh meat of poultry and game birds | 2026\-10\-28 | Implementing regulation | 2026/2466 | [https://eur\-lex\.europa\.eu/legal\-content/EN/TXT/?uri=CELEX:32026R2466](<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2466>) | [http://data\.europa\.eu/eli/reg\_impl/2026/2466/oj](<http://data.europa.eu/eli/reg_impl/2026/2466/oj>) | 32026R2466 |  |
+| Commission Implementing Decision \(EU\) 2026/2395 of 22 October 2026 amending the Annex to Implementing Decision \(EU\) 2023/2447 concerning emergency measures in relation to outbreaks of highly pathogenic avian influenza in certain Member States \(notified under document C\(2026\) 7673\) | 2026\-10\-22 | Implementing decision | 2026/2395 | [https://eur\-lex\.europa\.eu/legal\-content/EN/TXT/?uri=CELEX:32026D2395](<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2395>) | [http://data\.europa\.eu/eli/dec\_impl/2026/2395/oj](<http://data.europa.eu/eli/dec_impl/2026/2395/oj>) | 32026D2395 |  |
+| Arrêté du 3 novembre 2026 autorisant l'ouverture au titre de l'année 2027 de l'examen professionnel pour l'accès au grade d'éducateur principal de la protection judiciaire de la jeunesse | 2026\-11\-03 | Arrêté |  | [https://www\.legifrance\.gouv\.fr/jorf/id/JORFTEXT000055063855](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055063855>) | [https://www\.legifrance\.gouv\.fr/eli/arrete/2026/11/3/JUSF2629462A/jo/texte](<https://www.legifrance.gouv.fr/eli/arrete/2026/11/3/JUSF2629462A/jo/texte>) |  | JUSF2629462A |
+| Commission Implementing Decision \(EU\) 2026/2370 of 28 October 2026 on harmonised standards for household tumble dryers drafted in support of Regulation \(EU\) 2023/2533 and Delegated Regulation \(EU\) 2023/2534 | 2026\-10\-28 | Implementing decision | 2026/2370 | [https://eur\-lex\.europa\.eu/legal\-content/EN/TXT/?uri=CELEX:32026D2370](<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2370>) | [http://data\.europa\.eu/eli/dec\_impl/2026/2370/oj](<http://data.europa.eu/eli/dec_impl/2026/2370/oj>) | 32026D2370 |  |
+| Arrêté du 3 novembre 2026 modifiant l'arrêté du 9 juillet 2025 fixant le montant annuel de la composante indemnitaire créée par le 1° de l'article 2 du décret n° 2023\-715 du 2 août 2023 portant création du régime indemnitaire des personnels enseignants\-chercheurs des écoles nationales supérieures d'architecture | 2026\-11\-03 | Arrêté | 2023\-715 | [https://www\.legifrance\.gouv\.fr/jorf/id/JORFTEXT000055064142](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055064142>) | [https://www\.legifrance\.gouv\.fr/eli/arrete/2026/11/3/MICB2624362A/jo/texte](<https://www.legifrance.gouv.fr/eli/arrete/2026/11/3/MICB2624362A/jo/texte>) |  | MICB2624362A |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| act\_number | text |
-| act\_type | text |
-| celex | text |
+| title | text |
 | document\_date | text |
-| document\_date\_basis | text |
+| act\_type | text |
+| act\_number | text |
+| url | text |
 | eli | text |
-| gazette\_reference | text |
-| issuing\_body | text |
+| celex | text |
+| nor | text |
 | jurisdiction | text |
+| issuing\_body | text |
+| publication\_date | text |
+| gazette\_reference | text |
+| document\_date\_basis | text |
 | language | text |
+| source | text |
 | metadata\_url | text |
 | missing\_fields | text |
-| nor | text |
-| publication\_date | text |
-| source | text |
 | source\_id | text |
-| title | text |
-| url | text |
 
 ## How the pipeline works
 

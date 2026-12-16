@@ -23,13 +23,13 @@ Published: 2026-12-14T08:15:08.729818Z · Producing pipeline version: 1
 
 [CSV sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/519131a8bf0c/listings-8a836f245cd6/sample.json) · [Schema](outputs/519131a8bf0c/listings-8a836f245cd6/schema.json)
 
-| annual\_net\_profit\_usd | annual\_revenue\_usd | asking\_price\_usd | business\_type | captured\_at | displayed\_multiple | listed\_date | listing\_id |
+| title | asking\_price\_usd | annual\_revenue\_usd | annual\_net\_profit\_usd | listing\_url | marketplace | business\_type | monetization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 207522 | 672500 | 498052 | Amazon FBA | 2026\-12\-14T08:14:56\.573901\+00:00 | 2\.4x annual SDE; 29x monthly SDE | 2026\-10\-08T13:00:00\.973Z | 97751 |
-| 33315 | 386669 | 66630 | Amazon FBA | 2026\-12\-14T08:14:56\.573901\+00:00 | 2\.0x annual SDE; 24x monthly SDE | 2025\-11\-19T17:00:20\.078Z | 88948 |
-| None | 2004 | None | Ecommerce | 2026\-12\-14T08:14:56\.573901\+00:00 | None | None | 15243986 |
-| 56154 | 69707 | 168465 | eCommerce, Digital Product | 2026\-12\-14T08:14:56\.573901\+00:00 | 3\.0x annual SDE; 36x monthly SDE | 2026\-09\-11T16:00:00\.618Z | 96846 |
-| 346946 | 1921487 | 1006145 | Amazon FBA, eCommerce, Amazon FBM | 2026\-12\-14T08:14:56\.573901\+00:00 | 2\.9x annual SDE; 35x monthly SDE | 2025\-09\-26T16:00:01\.062Z | 87554 |
+| $56\.0K Per Month Amazon FBA Business in the Hobbies Niche | 498052 | 672500 | 207522 | [https://empireflippers\.com/listing/97751/](<https://empireflippers.com/listing/97751/>) | Empire Flippers | Amazon FBA | \["Amazon FBA"\] |
+| $32\.2K Per Month Amazon FBA Business in the Automotive Niche | 66630 | 386669 | 33315 | [https://empireflippers\.com/listing/88948/](<https://empireflippers.com/listing/88948/>) | Empire Flippers | Amazon FBA | \["Amazon FBA"\] |
+| Colivance | None | 2004 | None | [https://flippa\.com/15243986\-boutique\-shopify\-colivance\-boites\-a\-colis\-et\-boites\-aux\-lettres\-fournisseur\-inclus\-domaine\-com\-google\-shopping\-actif\-seo\-en\-place\-prete\-a\-reprendre](<https://flippa.com/15243986-boutique-shopify-colivance-boites-a-colis-et-boites-aux-lettres-fournisseur-inclus-domaine-com-google-shopping-actif-seo-en-place-prete-a-reprendre>) | Flippa | Ecommerce | None |
+| $5\.8K Per Month eCommerce Business in the Gaming Niche | 168465 | 69707 | 56154 | [https://empireflippers\.com/listing/96846/](<https://empireflippers.com/listing/96846/>) | Empire Flippers | eCommerce, Digital Product | \["eCommerce", "Digital Product"\] |
+| $160\.1K Per Month Amazon FBA Business in the Supplements Niche | 1006145 | 1921487 | 346946 | [https://empireflippers\.com/listing/87554/](<https://empireflippers.com/listing/87554/>) | Empire Flippers | Amazon FBA, eCommerce, Amazon FBM | \["Amazon FBA", "eCommerce", "Amazon FBM"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| annual\_net\_profit\_usd | double precision |
-| annual\_revenue\_usd | double precision |
+| title | text |
 | asking\_price\_usd | double precision |
-| business\_type | text |
-| captured\_at | text |
-| displayed\_multiple | text |
-| listed\_date | text |
-| listing\_id | text |
+| annual\_revenue\_usd | double precision |
+| annual\_net\_profit\_usd | double precision |
 | listing\_url | text |
 | marketplace | text |
+| business\_type | text |
 | monetization | jsonb |
+| status | text |
+| displayed\_multiple | text |
+| multiple\_period | text |
+| site\_age | text |
+| listed\_date | text |
+| revenue\_period | text |
+| net\_profit\_period | text |
 | monthly\_traffic | double precision |
 | monthly\_traffic\_metric | text |
 | monthly\_traffic\_period | text |
-| multiple\_period | text |
-| net\_profit\_period | text |
-| revenue\_period | text |
-| site\_age | text |
-| status | text |
-| title | text |
+| captured\_at | text |
+| listing\_id | text |
 
 ## How the pipeline works
 

@@ -23,13 +23,13 @@ Published: 2026-12-14T10:08:47.799084Z · Producing pipeline version: 2
 
 [CSV sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.csv) · [JSON sample](outputs/1602d1c4c5ce/requests-ec72420df5df/sample.json) · [Schema](outputs/1602d1c4c5ce/requests-ec72420df5df/schema.json)
 
-| capacity\_mw | county | first\_seen\_date | fuel\_type | interconnection\_customer | operator | point\_of\_interconnection | project\_name |
+| project\_name | interconnection\_customer | capacity\_mw | fuel\_type | status | state | county | queue\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 650 | LOS ANGELES | 2026\-11\-14 | Battery; Solar | None | CAISO | Antelope Substation 220kV | ANTELOPE SOLAR 2 |
-| 100 | MERCED | 2026\-11\-14 | Battery | None | CAISO | Le Grand Substation 115 kV | ELBRUS ENERGY STORAGE |
-| 444 | SAN DIEGO | 2026\-11\-14 | Battery; Natural Gas | None | CAISO | San Luis Rey Substation 230 kV | NCC HYBRID POWER |
-| 300 | SAN DIEGO | 2026\-11\-14 | Battery | None | CAISO | Suncrest Substation 230 kV | JAPATUL VALLEY STORAGE |
-| 20 | SAN JOAQUIN | 2026\-11\-14 | Natural Gas | None | CAISO | Schulte Switching Station 115kV bus | TRACY \- ADDITIONAL CAPACITY |
+| ANTELOPE SOLAR 2 | None | 650 | Battery; Solar | ACTIVE | CA | LOS ANGELES | 2015\-04\-30 |
+| ELBRUS ENERGY STORAGE | None | 100 | Battery | WITHDRAWN | CA | MERCED | 2021\-04\-15 |
+| NCC HYBRID POWER | None | 444 | Battery; Natural Gas | WITHDRAWN | CA | SAN DIEGO | 2014\-04\-30 |
+| JAPATUL VALLEY STORAGE | None | 300 | Battery | WITHDRAWN | CA | SAN DIEGO | 2021\-04\-15 |
+| TRACY \- ADDITIONAL CAPACITY | None | 20 | Natural Gas | ACTIVE | CA | SAN JOAQUIN | 2010\-02\-01 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,27 +37,27 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capacity\_mw | double precision |
-| county | text |
-| first\_seen\_date | text |
-| fuel\_type | text |
+| project\_name | text |
 | interconnection\_customer | text |
+| capacity\_mw | double precision |
+| fuel\_type | text |
+| status | text |
+| state | text |
+| county | text |
+| queue\_date | text |
+| winter\_mw | double precision |
+| source\_url | text |
+| queue\_position | text |
 | operator | text |
 | point\_of\_interconnection | text |
-| project\_name | text |
-| proposed\_in\_service\_date | text |
-| queue\_date | text |
-| queue\_position | text |
-| request\_date | text |
-| source\_name | text |
-| source\_updated\_date | text |
-| source\_url | text |
-| state | text |
-| status | text |
-| study\_process | text |
 | transmission\_owner | text |
-| winter\_mw | double precision |
+| study\_process | text |
+| request\_date | text |
+| proposed\_in\_service\_date | text |
 | withdrawn\_date | text |
+| first\_seen\_date | text |
+| source\_updated\_date | text |
+| source\_name | text |
 
 ## How the pipeline works
 

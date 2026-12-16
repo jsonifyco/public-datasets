@@ -1,22 +1,46 @@
 [
   {
+    "name": "project_name",
+    "type": "text"
+  },
+  {
+    "name": "interconnection_customer",
+    "type": "text"
+  },
+  {
     "name": "capacity_mw",
     "type": "double precision"
-  },
-  {
-    "name": "county",
-    "type": "text"
-  },
-  {
-    "name": "first_seen_date",
-    "type": "text"
   },
   {
     "name": "fuel_type",
     "type": "text"
   },
   {
-    "name": "interconnection_customer",
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "county",
+    "type": "text"
+  },
+  {
+    "name": "queue_date",
+    "type": "text"
+  },
+  {
+    "name": "winter_mw",
+    "type": "double precision"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "queue_position",
     "type": "text"
   },
   {
@@ -28,43 +52,7 @@
     "type": "text"
   },
   {
-    "name": "project_name",
-    "type": "text"
-  },
-  {
-    "name": "proposed_in_service_date",
-    "type": "text"
-  },
-  {
-    "name": "queue_date",
-    "type": "text"
-  },
-  {
-    "name": "queue_position",
-    "type": "text"
-  },
-  {
-    "name": "request_date",
-    "type": "text"
-  },
-  {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "source_updated_date",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "state",
-    "type": "text"
-  },
-  {
-    "name": "status",
+    "name": "transmission_owner",
     "type": "text"
   },
   {
@@ -72,15 +60,27 @@
     "type": "text"
   },
   {
-    "name": "transmission_owner",
+    "name": "request_date",
     "type": "text"
   },
   {
-    "name": "winter_mw",
-    "type": "double precision"
+    "name": "proposed_in_service_date",
+    "type": "text"
   },
   {
     "name": "withdrawn_date",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "source_updated_date",
+    "type": "text"
+  },
+  {
+    "name": "source_name",
     "type": "text"
   }
 ]

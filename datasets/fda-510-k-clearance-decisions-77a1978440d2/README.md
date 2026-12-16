@@ -23,13 +23,13 @@ Published: 2026-12-09T06:01:15.527403Z · Producing pipeline version: 2
 
 [CSV sample](outputs/31779f403f5f/decisions-3183d37be506/sample.csv) · [JSON sample](outputs/31779f403f5f/decisions-3183d37be506/sample.json) · [Schema](outputs/31779f403f5f/decisions-3183d37be506/schema.json)
 
-| applicant | applicant\_city | applicant\_country | applicant\_state | clearance\_type | date\_received | decision | decision\_date |
+| device\_name | applicant | decision | decision\_date | medical\_specialty | device\_class | k\_number | fda\_record\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tianjin Huahong Technology Co\., Ltd\. | Tianjin | CN |  | Traditional | 2026\-06\-25 | Substantially Equivalent | 2026\-08\-18 |
-| GE Medical Systems | Waukesha | US | WI | Traditional | 2025\-11\-28 | Substantially Equivalent | 2026\-08\-13 |
-| Tianjin Huahong Technology Co\., Ltd\. | Tianjin | CN |  | Special | 2026\-06\-30 | Substantially Equivalent | 2026\-07\-22 |
-| Shenzhen Root Innovation Technology Co\., Ltd\. | Shenzhen | CN |  | Traditional | 2025\-12\-08 | Substantially Equivalent | 2026\-04\-29 |
-| Endovascular Engineering, Inc\. | Menlo Park | US | CA | Traditional | 2025\-09\-16 | Substantially Equivalent | 2025\-12\-18 |
+| Lancing device | Tianjin Huahong Technology Co\., Ltd\. | Substantially Equivalent | 2026\-08\-18 | General, Plastic Surgery | 2 | K262135 | [https://www\.accessdata\.fda\.gov/scripts/cdrh/cfdocs/cfpmn/pmn\.cfm?ID=K262135](<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262135>) |
+| AIR Recon DL | GE Medical Systems | Substantially Equivalent | 2026\-08\-13 | Radiology | 2 | K253808 | [https://www\.accessdata\.fda\.gov/scripts/cdrh/cfdocs/cfpmn/pmn\.cfm?ID=K253808](<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253808>) |
+| Lancet | Tianjin Huahong Technology Co\., Ltd\. | Substantially Equivalent | 2026\-07\-22 | General, Plastic Surgery | 2 | K262211 | [https://www\.accessdata\.fda\.gov/scripts/cdrh/cfdocs/cfpmn/pmn\.cfm?ID=K262211](<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262211>) |
+| Momcozy Wearable Breast Pump \(Model: BP334, BP334\-A, BP334\-B, BP334\-C, BP334\-D, BP434\) | Shenzhen Root Innovation Technology Co\., Ltd\. | Substantially Equivalent | 2026\-04\-29 | Obstetrics/Gynecology | 2 | K253914 | [https://www\.accessdata\.fda\.gov/scripts/cdrh/cfdocs/cfpmn/pmn\.cfm?ID=K253914](<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253914>) |
+| Helo Thrombectomy System | Endovascular Engineering, Inc\. | Substantially Equivalent | 2025\-12\-18 | Cardiovascular | 2 | K252956 | [https://www\.accessdata\.fda\.gov/scripts/cdrh/cfdocs/cfpmn/pmn\.cfm?ID=K252956](<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252956>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| device\_name | text |
 | applicant | text |
+| decision | text |
+| decision\_date | text |
+| medical\_specialty | text |
+| device\_class | text |
+| k\_number | text |
+| fda\_record\_url | text |
 | applicant\_city | text |
 | applicant\_country | text |
 | applicant\_state | text |
 | clearance\_type | text |
 | date\_received | text |
-| decision | text |
-| decision\_date | text |
-| device\_class | text |
-| device\_name | text |
-| fda\_record\_url | text |
-| k\_number | text |
-| medical\_specialty | text |
 | product\_code | text |
 
 ## How the pipeline works

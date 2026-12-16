@@ -23,13 +23,13 @@ Published: 2026-10-21T14:32:02.901284Z · Producing pipeline version: 2
 
 [CSV sample](outputs/6d130e1215b0/posts-a44f1b975171/sample.csv) · [JSON sample](outputs/6d130e1215b0/posts-a44f1b975171/sample.json) · [Schema](outputs/6d130e1215b0/posts-a44f1b975171/schema.json)
 
-| artist | audio\_id | audio\_label | audio\_media\_url | audio\_owner | audio\_page\_url | audio\_status | caption |
+| song\_title | artist | creator\_name | caption | audio\_label | audio\_media\_url | audio\_owner | audio\_page\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sabrina Carpenter | 358293566706433 | Sabrina Carpenter • Espresso | None | Sabrina Carpenter | [https://www\.instagram\.com/reels/audio/358293566706433/](<https://www.instagram.com/reels/audio/358293566706433/>) | credited\_song | Sabrina Carpenter \- Espresso \#espresso \#sabrinacarpenter \#letrasdecanciones \#lyrics \#ferchismejia |
-| Miley Cyrus | 7187816271247853569 | Flowers | [https://sf16\-music\.tiktokcdn\-eu\.com/obj/tos\-alisg\-ve\-2774/oMXWwbf4UIz6uHOBBRcwt6hGxAUysH7Ao1OCQA](<https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oMXWwbf4UIz6uHOBBRcwt6hGxAUysH7Ao1OCQA>) | Miley Cyrus | [https://www\.tiktok\.com/music/Flowers\-7187816271247853569](<https://www.tiktok.com/music/Flowers-7187816271247853569>) | credited\_song | I can love me better than you can…\. FLOWERS SINGLE \+ VIDEO OUT NOW\.  |
-| Billie Eilish | 1583440292443189 | Billie Eilish • BIRDS OF A FEATHER | None | Billie Eilish | [https://www\.instagram\.com/reels/audio/1583440292443189/](<https://www.instagram.com/reels/audio/1583440292443189/>) | credited\_song | BIRDS OF A FEATHER VIDEO OUT NOWWWWWWW &amp; aidan directed it\!\!😭love you so much twin @aidanzamiri 🦆🐥 |
-| Taylor Swift | 7211414788142794754 | Cruel Summer | [https://sf16\-music\.tiktokcdn\-eu\.com/obj/tos\-alisg\-ve\-2774/o4U21zgOfCQJ7hZedDZmTPBG8EBQFtHxb3qYR4](<https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/o4U21zgOfCQJ7hZedDZmTPBG8EBQFtHxb3qYR4>) | Taylor Swift | [https://www\.tiktok\.com/music/Cruel\-Summer\-7211414788142794754](<https://www.tiktok.com/music/Cruel-Summer-7211414788142794754>) | credited\_song | Summer forecast: Cruel\. 😎 |
-| Calvin Harris \(ft\. Ellie Goulding\) | None | Outside · Calvin Harris \(ft\. Ellie Goulding\) | None | Calvin Harris \(ft\. Ellie Goulding\) | None | credited\_song | Calvin Harris ft\. Ellie Goulding \- Outside \#music \#song \#shorts |
+| Espresso | Sabrina Carpenter | 𝕱𝖊𝖗𝖈𝖍𝖎𝖘 𝕸𝖊𝖏𝖎𝖆 | Sabrina Carpenter \- Espresso \#espresso \#sabrinacarpenter \#letrasdecanciones \#lyrics \#ferchismejia | Sabrina Carpenter • Espresso | None | Sabrina Carpenter | [https://www\.instagram\.com/reels/audio/358293566706433/](<https://www.instagram.com/reels/audio/358293566706433/>) |
+| Flowers | Miley Cyrus | Miley Cyrus | I can love me better than you can…\. FLOWERS SINGLE \+ VIDEO OUT NOW\.  | Flowers | [https://sf16\-music\.tiktokcdn\-eu\.com/obj/tos\-alisg\-ve\-2774/oMXWwbf4UIz6uHOBBRcwt6hGxAUysH7Ao1OCQA](<https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oMXWwbf4UIz6uHOBBRcwt6hGxAUysH7Ao1OCQA>) | Miley Cyrus | [https://www\.tiktok\.com/music/Flowers\-7187816271247853569](<https://www.tiktok.com/music/Flowers-7187816271247853569>) |
+| BIRDS OF A FEATHER | Billie Eilish | BILLIE EILISH | BIRDS OF A FEATHER VIDEO OUT NOWWWWWWW &amp; aidan directed it\!\!😭love you so much twin @aidanzamiri 🦆🐥 | Billie Eilish • BIRDS OF A FEATHER | None | Billie Eilish | [https://www\.instagram\.com/reels/audio/1583440292443189/](<https://www.instagram.com/reels/audio/1583440292443189/>) |
+| Cruel Summer | Taylor Swift | Taylor Swift | Summer forecast: Cruel\. 😎 | Cruel Summer | [https://sf16\-music\.tiktokcdn\-eu\.com/obj/tos\-alisg\-ve\-2774/o4U21zgOfCQJ7hZedDZmTPBG8EBQFtHxb3qYR4](<https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/o4U21zgOfCQJ7hZedDZmTPBG8EBQFtHxb3qYR4>) | Taylor Swift | [https://www\.tiktok\.com/music/Cruel\-Summer\-7211414788142794754](<https://www.tiktok.com/music/Cruel-Summer-7211414788142794754>) |
+| Outside | Calvin Harris \(ft\. Ellie Goulding\) | Chill &amp; Dream Music | Calvin Harris ft\. Ellie Goulding \- Outside \#music \#song \#shorts | Outside · Calvin Harris \(ft\. Ellie Goulding\) | None | Calvin Harris \(ft\. Ellie Goulding\) | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,28 +37,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| song\_title | text |
 | artist | text |
-| audio\_id | text |
+| creator\_name | text |
+| caption | text |
 | audio\_label | text |
 | audio\_media\_url | text |
 | audio\_owner | text |
 | audio\_page\_url | text |
 | audio\_status | text |
-| caption | text |
 | collected\_at | text |
 | creator | text |
-| creator\_name | text |
 | discovery\_query | text |
 | duration\_seconds | integer |
 | evidence\_method | text |
 | media\_note | text |
 | platform | text |
-| post\_id | text |
 | post\_media\_url | text |
 | post\_url | text |
 | published\_at | text |
-| song\_title | text |
 | thumbnail\_url | text |
+| audio\_id | text |
+| post\_id | text |
 
 ## How the pipeline works
 

@@ -1,10 +1,18 @@
 [
   {
+    "name": "song_title",
+    "type": "text"
+  },
+  {
     "name": "artist",
     "type": "text"
   },
   {
-    "name": "audio_id",
+    "name": "creator_name",
+    "type": "text"
+  },
+  {
+    "name": "caption",
     "type": "text"
   },
   {
@@ -28,19 +36,11 @@
     "type": "text"
   },
   {
-    "name": "caption",
-    "type": "text"
-  },
-  {
     "name": "collected_at",
     "type": "text"
   },
   {
     "name": "creator",
-    "type": "text"
-  },
-  {
-    "name": "creator_name",
     "type": "text"
   },
   {
@@ -64,10 +64,6 @@
     "type": "text"
   },
   {
-    "name": "post_id",
-    "type": "text"
-  },
-  {
     "name": "post_media_url",
     "type": "text"
   },
@@ -80,11 +76,15 @@
     "type": "text"
   },
   {
-    "name": "song_title",
+    "name": "thumbnail_url",
     "type": "text"
   },
   {
-    "name": "thumbnail_url",
+    "name": "audio_id",
+    "type": "text"
+  },
+  {
+    "name": "post_id",
     "type": "text"
   }
 ]

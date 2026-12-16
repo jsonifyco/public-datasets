@@ -1,6 +1,42 @@
 [
   {
+    "name": "show_name",
+    "type": "text"
+  },
+  {
     "name": "app",
+    "type": "text"
+  },
+  {
+    "name": "original_title",
+    "type": "text"
+  },
+  {
+    "name": "name_locale",
+    "type": "text"
+  },
+  {
+    "name": "cover_url",
+    "type": "text"
+  },
+  {
+    "name": "genres",
+    "type": "jsonb"
+  },
+  {
+    "name": "total_episodes",
+    "type": "integer"
+  },
+  {
+    "name": "free_episodes",
+    "type": "integer"
+  },
+  {
+    "name": "release_date",
+    "type": "text"
+  },
+  {
+    "name": "displayed_views",
     "type": "text"
   },
   {
@@ -8,16 +44,20 @@
     "type": "integer"
   },
   {
-    "name": "available_locales",
-    "type": "jsonb"
+    "name": "views_locale",
+    "type": "text"
   },
   {
-    "name": "chart_appearances",
-    "type": "jsonb"
+    "name": "views_observed_on",
+    "type": "text"
   },
   {
-    "name": "chart_list_appearances",
-    "type": "integer"
+    "name": "views_note",
+    "type": "text"
+  },
+  {
+    "name": "unlock_model",
+    "type": "text"
   },
   {
     "name": "coins_per_episode",
@@ -28,6 +68,10 @@
     "type": "integer"
   },
   {
+    "name": "cost_note",
+    "type": "text"
+  },
+  {
     "name": "conflicting_cost_observations",
     "type": "boolean"
   },
@@ -36,7 +80,7 @@
     "type": "text"
   },
   {
-    "name": "cost_note",
+    "name": "cost_observed_on",
     "type": "text"
   },
   {
@@ -44,47 +88,27 @@
     "type": "jsonb"
   },
   {
-    "name": "cost_observed_on",
-    "type": "text"
-  },
-  {
-    "name": "cover_url",
-    "type": "text"
-  },
-  {
-    "name": "data_note",
-    "type": "text"
-  },
-  {
-    "name": "displayed_views",
-    "type": "text"
-  },
-  {
-    "name": "first_seen",
-    "type": "text"
-  },
-  {
-    "name": "free_episodes",
-    "type": "integer"
-  },
-  {
-    "name": "genres",
+    "name": "available_locales",
     "type": "jsonb"
-  },
-  {
-    "name": "last_seen",
-    "type": "text"
   },
   {
     "name": "localised_details",
     "type": "jsonb"
   },
   {
-    "name": "name_locale",
+    "name": "chart_list_appearances",
+    "type": "integer"
+  },
+  {
+    "name": "chart_appearances",
+    "type": "jsonb"
+  },
+  {
+    "name": "first_seen",
     "type": "text"
   },
   {
-    "name": "name_observed_on",
+    "name": "last_seen",
     "type": "text"
   },
   {
@@ -92,19 +116,11 @@
     "type": "text"
   },
   {
-    "name": "original_title",
+    "name": "name_observed_on",
     "type": "text"
   },
   {
-    "name": "release_date",
-    "type": "text"
-  },
-  {
-    "name": "show_key",
-    "type": "text"
-  },
-  {
-    "name": "show_name",
+    "name": "data_note",
     "type": "text"
   },
   {
@@ -112,23 +128,7 @@
     "type": "text"
   },
   {
-    "name": "total_episodes",
-    "type": "integer"
-  },
-  {
-    "name": "unlock_model",
-    "type": "text"
-  },
-  {
-    "name": "views_locale",
-    "type": "text"
-  },
-  {
-    "name": "views_note",
-    "type": "text"
-  },
-  {
-    "name": "views_observed_on",
+    "name": "show_key",
     "type": "text"
   }
 ]

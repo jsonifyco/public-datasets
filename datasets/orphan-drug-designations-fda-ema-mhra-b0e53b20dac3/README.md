@@ -23,13 +23,13 @@ Published: 2026-12-11T09:24:06.324874Z · Producing pipeline version: 2
 
 [CSV sample](outputs/8742ac6726f7/designations-0172d6315fc3/sample.csv) · [JSON sample](outputs/8742ac6726f7/designations-0172d6315fc3/sample.json) · [Schema](outputs/8742ac6726f7/designations-0172d6315fc3/schema.json)
 
-| row\_key | regulator | record\_id | substance | trade\_name | condition | approved\_indication | designation\_status |
+| substance | trade\_name | condition | designation\_status | approval\_status | sponsor | regulator | designation\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4934ee4ce299a85d678db1c801ee5317425eac8f91a51348cbcbc3c7b728fb2c | FDA | 177703 | ipilimumab | Yervoy | Treatment of high risk Stage II, Stage III, and Stage IV melanoma | For the adjuvant treatment of patients with cutaneous melanoma with pathologic involvement of regional lymph nodes of more than 1 mm, who have undergone complete resection including total lymphadenectomy\. | Designated/Approved |
-| 91abb093eb911b50986fe93f485673e2325480c9b7f4746d35c9e9f81a42c86b | FDA | 393413 | daunorubicin citrate liposome |  | Treatment of acute myeloid leukemia |  | Designated/Designation Withdrawn or Revoked |
-| 4b68b83984167f1329825ddb85c0eafa9c6be81907cce30c61215f0adb952c64 | FDA | 19787 | Interferon alfa\-2b \(recombinant\) |  | Treatment of metastatic renal cell carcinoma\. |  | Designated/Designation Withdrawn or Revoked |
-| 2290fc0f8c051fe108a285f93f7978f296d29de5fc9d5fda5e4c36c4dcae871a | FDA | 629418 | avadomide |  | Treatment of follicular lymphoma |  | Designated/Designation Withdrawn or Revoked |
-| 864ef9e65ff3cb9dc361f3bbed5d08284255b44cae2602a265501fabc03c6801 | FDA | 29188 | Piritrexim isethionate |  | Treatment of infections caused by Pneumocystis carinii, Toxoplasma gondii, and Mycobacterium avium\-intracellulare\. |  | Designated/Designation Withdrawn or Revoked |
+| ipilimumab | Yervoy | Treatment of high risk Stage II, Stage III, and Stage IV melanoma | Designated/Approved |  | Bristol\-Myers Squibb Company | FDA | 2004\-06\-03 |
+| daunorubicin citrate liposome |  | Treatment of acute myeloid leukemia | Designated/Designation Withdrawn or Revoked | Not FDA Approved for Orphan Indication | Galen Limited | FDA | 2013\-04\-15 |
+| Interferon alfa\-2b \(recombinant\) |  | Treatment of metastatic renal cell carcinoma\. | Designated/Designation Withdrawn or Revoked | Not FDA Approved for Orphan Indication | Schering Corporation | FDA | 1987\-06\-22 |
+| avadomide |  | Treatment of follicular lymphoma | Designated/Designation Withdrawn or Revoked | Not FDA Approved for Orphan Indication | Celgene, a wholly owned subsidiary of Bristol\-Myers Squibb | FDA | 2018\-03\-12 |
+| Piritrexim isethionate |  | Treatment of infections caused by Pneumocystis carinii, Toxoplasma gondii, and Mycobacterium avium\-intracellulare\. | Designated/Designation Withdrawn or Revoked | Not FDA Approved for Orphan Indication | Burroughs Wellcome Company | FDA | 1988\-06\-13 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| row\_key | text |
-| regulator | text |
-| record\_id | text |
 | substance | text |
 | trade\_name | text |
 | condition | text |
-| approved\_indication | text |
 | designation\_status | text |
 | approval\_status | text |
+| sponsor | text |
+| regulator | text |
 | designation\_date | text |
 | approval\_date | text |
+| approved\_indication | text |
 | exclusivity\_end\_date | text |
 | withdrawn\_date | text |
-| sponsor | text |
 | sponsor\_country | text |
 | source\_url | text |
 | first\_seen\_at | text |
 | updated\_at | text |
+| record\_id | text |
+| row\_key | text |
 
 ## How the pipeline works
 

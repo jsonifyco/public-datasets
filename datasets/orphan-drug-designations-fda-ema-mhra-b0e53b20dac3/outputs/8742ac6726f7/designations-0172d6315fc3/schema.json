@@ -1,17 +1,5 @@
 [
   {
-    "name": "row_key",
-    "type": "text"
-  },
-  {
-    "name": "regulator",
-    "type": "text"
-  },
-  {
-    "name": "record_id",
-    "type": "text"
-  },
-  {
     "name": "substance",
     "type": "text"
   },
@@ -24,15 +12,19 @@
     "type": "text"
   },
   {
-    "name": "approved_indication",
-    "type": "text"
-  },
-  {
     "name": "designation_status",
     "type": "text"
   },
   {
     "name": "approval_status",
+    "type": "text"
+  },
+  {
+    "name": "sponsor",
+    "type": "text"
+  },
+  {
+    "name": "regulator",
     "type": "text"
   },
   {
@@ -44,15 +36,15 @@
     "type": "text"
   },
   {
+    "name": "approved_indication",
+    "type": "text"
+  },
+  {
     "name": "exclusivity_end_date",
     "type": "text"
   },
   {
     "name": "withdrawn_date",
-    "type": "text"
-  },
-  {
-    "name": "sponsor",
     "type": "text"
   },
   {
@@ -69,6 +61,14 @@
   },
   {
     "name": "updated_at",
+    "type": "text"
+  },
+  {
+    "name": "record_id",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
     "type": "text"
   }
 ]

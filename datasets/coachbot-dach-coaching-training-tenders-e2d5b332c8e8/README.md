@@ -8,7 +8,7 @@ Public coaching, leadership development, training and e\-learning tender notices
 
 - Refresh: daily
 - Active pipeline version: 8
-- Last published: 2026-12-14T09:07:07.139183Z
+- Last published: 2026-12-15T07:56:28.775196Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Coachbot \| DACH Coaching &amp; Training Tenders / Tenders
 
-311 total rows · 50 sampled · Output revision 14
-Published: 2026-12-14T09:07:07.139183Z · Producing pipeline version: 8
+312 total rows · 50 sampled · Output revision 15
+Published: 2026-12-15T07:56:28.775196Z · Producing pipeline version: 8
 
 [CSV sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.csv) · [JSON sample](outputs/adb23efa953e/tenders-7e626c78fe5c/sample.json) · [Schema](outputs/adb23efa953e/tenders-7e626c78fe5c/schema.json)
 
-| buyer | category | country | cpv\_codes | currency | deadline\_date | estimated\_value | notice\_url |
+| title | buyer | estimated\_value | currency | category | country | cpv\_codes | deadline\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Niedersachsen\.next GmbH | training &amp; L&amp;D | DE | \["80500000", "92110000", "92111200"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25919858&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25919858&amp;noticeVersion=1>) |
-| Landratsamt Bautzen | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25907270&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25907270&amp;noticeVersion=1>) |
-| BAPersBw I 1\.5\.2\.3 Team Beschaffung BFD/ZAW | e\-learning | DE | \["80000000"\] | None | 2026\-11\-11 | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=94bfad44\-a316\-45f2\-a9fb\-d99fb475789d&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=94bfad44-a316-45f2-a9fb-d99fb475789d&amp;noticeVersion=1>) |
-| Landkreis Havelland \- Der Landrat \- | training &amp; L&amp;D | DE | \["79951000", "80000000", "80310000", "80500000", "80521000", "80522000", "80570000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=25903684&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25903684&amp;noticeVersion=1>) |
-| Stadt Halle \(Saale\), FB Recht, Team Submission | training &amp; L&amp;D | DE | \["80320000"\] | None | None | None | [https://oeffentlichevergabe\.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1](<https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26069298&amp;noticeVersion=1>) |
+| Environment Agency Austria / TRATOLOW II \- Capacity Building for EU ETS, MRVA and carbon pricing 2027 – 2029 | Umweltbundesamt Gesellschaft mit beschränkter Haftung \(UBA\-GmbH\) / Environment Agency Austria | None | None | training &amp; L&amp;D | AT | \["79951000", "80510000", "80540000", "90713000"\] | 2026\-11\-27 |
+| Formation des équipes de cuisine des établissements de restauration collective de l’Etat de Vaud en gestion directe | Etat de vaud \- Département de l'agriculture, de la durabilité, du climat et du numérique \- Secrétariat général \- Office cantonal de la durabilité et du climat | None | None | training &amp; L&amp;D | CH | \["80530000"\] | 2027\-02\-02 |
+| Abschluss eines Vertrages für Dolmetscherdienste des Gesundheitsreferates München | Landeshauptstadt München, Gesundheitsreferat | 574789\.93 | EUR | training &amp; L&amp;D | DE | \["79540000"\] | None |
+| Aufbau\-Fahrsicherheitstraining mit PKWs | Deutscher Bundestag \- Vergabereferat | None | None | training &amp; L&amp;D | DE | \["80410000"\] | 2026\-11\-11 |
+| B\.A\.C\.K\. Beruflicher Einstieg, Angebote nutzen, Chancen ergreifen, Kompromisse finden \- Merseburg | Eigenbetrieb für Arbeit \- Jobcenter Saalekreis | None | None | coaching | DE | \["50", "51", "55", "66", "70", "71", "75", "77", "79", "80", "85", "90", "92", "98"\] | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,17 +37,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
 | buyer | text |
+| estimated\_value | double precision |
+| currency | text |
 | category | text |
 | country | text |
 | cpv\_codes | jsonb |
-| currency | text |
 | deadline\_date | text |
-| estimated\_value | double precision |
 | notice\_url | text |
 | published\_date | text |
 | short\_description | text |
-| title | text |
 | title\_en | text |
 
 ## How the pipeline works

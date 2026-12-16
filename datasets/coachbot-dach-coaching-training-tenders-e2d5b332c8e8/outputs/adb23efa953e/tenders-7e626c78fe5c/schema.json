@@ -1,6 +1,18 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
     "name": "buyer",
+    "type": "text"
+  },
+  {
+    "name": "estimated_value",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
     "type": "text"
   },
   {
@@ -16,16 +28,8 @@
     "type": "jsonb"
   },
   {
-    "name": "currency",
-    "type": "text"
-  },
-  {
     "name": "deadline_date",
     "type": "text"
-  },
-  {
-    "name": "estimated_value",
-    "type": "double precision"
   },
   {
     "name": "notice_url",
@@ -37,10 +41,6 @@
   },
   {
     "name": "short_description",
-    "type": "text"
-  },
-  {
-    "name": "title",
     "type": "text"
   },
   {

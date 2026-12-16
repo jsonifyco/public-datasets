@@ -1,22 +1,6 @@
 [
   {
-    "name": "active_status",
-    "type": "text"
-  },
-  {
-    "name": "ad_id",
-    "type": "text"
-  },
-  {
-    "name": "ad_library_url",
-    "type": "text"
-  },
-  {
     "name": "advertiser",
-    "type": "text"
-  },
-  {
-    "name": "advertiser_id",
     "type": "text"
   },
   {
@@ -24,27 +8,11 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
+    "name": "active_status",
     "type": "text"
   },
   {
-    "name": "countries_regions",
-    "type": "jsonb"
-  },
-  {
-    "name": "creative_url",
-    "type": "text"
-  },
-  {
-    "name": "cta",
-    "type": "text"
-  },
-  {
-    "name": "first_seen",
-    "type": "text"
-  },
-  {
-    "name": "format",
+    "name": "thumbnail_url",
     "type": "text"
   },
   {
@@ -52,7 +20,11 @@
     "type": "text"
   },
   {
-    "name": "impression_range",
+    "name": "primary_text",
+    "type": "text"
+  },
+  {
+    "name": "ad_library_url",
     "type": "text"
   },
   {
@@ -60,7 +32,7 @@
     "type": "text"
   },
   {
-    "name": "last_seen",
+    "name": "creative_url",
     "type": "text"
   },
   {
@@ -68,15 +40,11 @@
     "type": "text"
   },
   {
-    "name": "primary_text",
+    "name": "format",
     "type": "text"
   },
   {
-    "name": "qa_notes",
-    "type": "text"
-  },
-  {
-    "name": "qa_status",
+    "name": "cta",
     "type": "text"
   },
   {
@@ -84,7 +52,15 @@
     "type": "text"
   },
   {
+    "name": "impression_range",
+    "type": "text"
+  },
+  {
     "name": "regional_reach",
+    "type": "jsonb"
+  },
+  {
+    "name": "countries_regions",
     "type": "jsonb"
   },
   {
@@ -92,11 +68,35 @@
     "type": "jsonb"
   },
   {
-    "name": "thumbnail_url",
+    "name": "first_seen",
+    "type": "text"
+  },
+  {
+    "name": "last_seen",
+    "type": "text"
+  },
+  {
+    "name": "qa_status",
+    "type": "text"
+  },
+  {
+    "name": "qa_notes",
     "type": "text"
   },
   {
     "name": "verified_at",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "ad_id",
+    "type": "text"
+  },
+  {
+    "name": "advertiser_id",
     "type": "text"
   }
 ]

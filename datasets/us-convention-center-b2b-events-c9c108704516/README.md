@@ -23,13 +23,13 @@ Published: 2026-12-14T09:11:57.794648Z · Producing pipeline version: 2
 
 [CSV sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.csv) · [JSON sample](outputs/3b2851726f69/upcoming-events-54b6d8b38960/sample.json) · [Schema](outputs/3b2851726f69/upcoming-events-54b6d8b38960/schema.json)
 
-| city | end\_date | event\_name | event\_type | event\_website | expected\_attendance | first\_seen\_date | industry |
+| event\_name | start\_date | end\_date | venue\_name | city | state | organizer | event\_website |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| San Antonio | 2027\-06\-24 | Texas Education Technology Leaders /2027 TETL Conference | Conference | None | None | 2026\-11\-26 | None |
-| San Diego | 2027\-02\-11 | INTERSOLAR &amp; ENERGY STORAGE NORTH AMERICA 2027 | Convention with Trade Show | [https://www\.iesna\.com/](<https://www.iesna.com/>) | 4357 | 2026\-11\-26 | None |
-| Orlando | 2027\-04\-07 | AACR American Association for Cancer Research 2027 Annual Convention | Convention | None | None | 2026\-11\-26 | None |
-| San Antonio | 2027\-09\-25 | American Association of Oral &amp; Maxillofacial Surgeons / Annual Meeting, Scientific Sessions and Exhibition | None | None | None | 2026\-11\-26 | None |
-| Pittsburgh | 2027\-06\-17 | U\.S\. Coal Show | None | None | None | 2026\-11\-26 | None |
+| Texas Education Technology Leaders /2027 TETL Conference | 2027\-06\-22 | 2027\-06\-24 | Henry B\. González Convention Center | San Antonio | TX | None | None |
+| INTERSOLAR &amp; ENERGY STORAGE NORTH AMERICA 2027 | 2027\-02\-08 | 2027\-02\-11 | San Diego Convention Center | San Diego | CA | None | [https://www\.iesna\.com/](<https://www.iesna.com/>) |
+| AACR American Association for Cancer Research 2027 Annual Convention | 2027\-04\-04 | 2027\-04\-07 | Orange County Convention Center | Orlando | FL | None | None |
+| American Association of Oral &amp; Maxillofacial Surgeons / Annual Meeting, Scientific Sessions and Exhibition | 2027\-09\-20 | 2027\-09\-25 | Henry B\. González Convention Center | San Antonio | TX | None | None |
+| U\.S\. Coal Show | 2027\-06\-15 | 2027\-06\-17 | David L\. Lawrence Convention Center | Pittsburgh | PA | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| city | text |
-| end\_date | text |
 | event\_name | text |
-| event\_type | text |
-| event\_website | text |
-| expected\_attendance | integer |
-| first\_seen\_date | text |
-| industry | text |
-| last\_seen\_date | text |
-| open\_to | text |
-| organizer | text |
-| source\_name | text |
-| source\_url | text |
 | start\_date | text |
-| state | text |
+| end\_date | text |
 | venue\_name | text |
+| city | text |
+| state | text |
+| organizer | text |
+| event\_website | text |
+| source\_url | text |
+| event\_type | text |
+| industry | text |
+| open\_to | text |
+| expected\_attendance | integer |
+| source\_name | text |
+| first\_seen\_date | text |
+| last\_seen\_date | text |
 | event\_key | text |
 
 ## How the pipeline works

@@ -23,13 +23,13 @@ Published: 2026-11-02T11:10:55.955034Z · Producing pipeline version: 21
 
 [CSV sample](outputs/02a6e71cfebc/meeting-actions-7c510d42b127/sample.csv) · [JSON sample](outputs/02a6e71cfebc/meeting-actions-7c510d42b127/sample.json) · [Schema](outputs/02a6e71cfebc/meeting-actions-7c510d42b127/schema.json)
 
-| agenda\_item | board | checked\_at | county | evidence\_quote | meeting\_date | meeting\_location | meeting\_summary |
+| board | county | state | meeting\_date | agenda\_item | motion | outcome | votes\_for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| X\.A\. Hear challenges to the qualifications of voters — August 26, 2026 Bartelski Challenge | Board of Voter Registrations and Elections | 2026\-11\-02T11:07:57\.494370\+00:00 | Forsyth | Vice Chairman Natt with a second from Secretary Tucker made a motion to dismiss from the challenge voter \#19 London Shannon\. Motion carried unanimously\. | 2026\-09\-01 | Forsyth County Voter Registrations &amp; Elections Office, 1201 Sawnee Drive, Cumming, Georgia 30040 | The board adopted its agenda and August minutes, set conditional advance\-voting hours for a December runoff, added a standing State Election Board activity agenda item, and heard voter challenges\. It voted on challenges involving individual voters, then adjourned\. |
-| Disposition of challenged/provisional ballots \(attached roll\-call chart\) | Board of Voter Registrations and Elections | 2026\-11\-01T21:22:08\.471464\+00:00 | Gwinnett | Code: OP \| Challenged: TIFFANY EBLING \| Action: Accept Aceptar \| Motion: O'Lenick \| Second: Mirandola \| Vote: 5 \- 0 \- 0 \| Result: Passes Pases \| Hancock: Yes / Sí \| Mirandola: Yes / Sí \| O'Lenick: Yes / Sí \| Porter: Yes / Sí \| Bray: Yes / Sí | 2026\-05\-23 | Gwinnett County Voter Registrations &amp; Elections Beauty P\. Baldwin Building, 455 Grayson Hwy, Suite 200, Lawrenceville, Georgia 30046 | The board approved the agenda, voted to table a provisional registration pending additional information, voted to take it off the table after receiving information, and adjourned\. The attached roll\-call chart also records 133 individual challenged/provisional ballot decisions\. |
-| 13\. Adjournment of Board Meeting | Board of Elections and Registration | 2026\-11\-02T10:57:52\.199594\+00:00 | Clayton | A motion was made by Chair Grant and seconded by Vice Chair Walker to adjourn the Regular Board Meeting\. The vote was unanimous, and the motion carried\. | 2026\-05\-12 | 7946 North McDonough Street, Jonesboro, GA 30236 | The board amended and adopted the agenda, approved April 14 minutes, approved advance voting locations and hours for the June 16 runoff, scheduled May 22 special called meetings, authorized removal of 124 deceased voters from the rolls, and entered and returned from executive session before adjourning\. |
-| 10\. Executive Session | Board of Elections and Registration | 2026\-11\-02T10:58:55\.243160\+00:00 | Clayton | Chair Grant made a motion to close the regular session at 5:10 PM and convene into executive session to discuss litigation and personnel matters\. The motion was seconded by Vice Chair Walker and passed by a unanimous vote of 5\-0\. | 2026\-06\-22 | 7946 North McDonough Street, Jonesboro, GA 30236 | The board amended and adopted the agenda, approved minutes from three prior meetings, and received operational and legislative updates\. It convened an executive session to discuss litigation and personnel matters, reconvened in open meeting, and adjourned\. |
-| V\.D\. Special called meeting of June 19, 2026 \(precinct and polling place changes\) | Board of Voter Registrations and Elections | 2026\-11\-02T11:05:55\.716126\+00:00 | Forsyth | Secretary Tucker with a second from Vice Chairman Natt made a motion to adopt the minutes as prepared by staff\. Motion carried unanimously\. | 2026\-07\-07 | Forsyth County Voter Registrations &amp; Elections Office, 1201 Sawnee Drive, Cumming, Georgia 30040 | The board approved an amended agenda and five sets of prior minutes; set advance voting locations, hours, drop box arrangements and certification meeting dates for the November general election and December runoff; addressed special elections, candidate qualifying and bylaws; and adjourned\. |
+| Board of Voter Registrations and Elections | Forsyth | Georgia | 2026\-09\-01 | X\.A\. Hear challenges to the qualifications of voters — August 26, 2026 Bartelski Challenge | Dismiss the challenge for voter \#19 London Shannon\. | passed | None |
+| Board of Voter Registrations and Elections | Gwinnett | Georgia | 2026\-05\-23 | Disposition of challenged/provisional ballots \(attached roll\-call chart\) | Accept challenged/provisional ballot for TIFFANY EBLING \(OP\) | passed | 5 |
+| Board of Elections and Registration | Clayton | Georgia | 2026\-05\-12 | 13\. Adjournment of Board Meeting | Adjourn the regular board meeting\. | passed | None |
+| Board of Elections and Registration | Clayton | Georgia | 2026\-06\-22 | 10\. Executive Session | Close the regular session at 5:10 PM and convene an executive session to discuss litigation and personnel matters\. | passed | 5 |
+| Board of Voter Registrations and Elections | Forsyth | Georgia | 2026\-07\-07 | V\.D\. Special called meeting of June 19, 2026 \(precinct and polling place changes\) | Adopt the June 19, 2026 special called meeting minutes concerning precinct and polling place changes as prepared by staff\. | passed | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,12 +37,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agenda\_item | text |
 | board | text |
-| checked\_at | text |
 | county | text |
-| evidence\_quote | text |
+| state | text |
 | meeting\_date | text |
+| agenda\_item | text |
+| motion | text |
+| outcome | text |
+| votes\_for | integer |
+| votes\_against | integer |
+| votes\_abstained | integer |
+| checked\_at | text |
+| evidence\_quote | text |
 | meeting\_location | text |
 | meeting\_summary | text |
 | meeting\_time | text |
@@ -50,25 +56,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | members\_present | jsonb |
 | minutes\_status | text |
 | minutes\_url | text |
-| motion | text |
 | motion\_number | integer |
 | named\_votes | jsonb |
-| outcome | text |
 | proposed\_by | text |
-| record\_id | text |
 | record\_type | text |
 | schedule\_url | text |
 | seconded\_by | text |
 | source\_index\_url | text |
 | source\_notes | text |
-| state | text |
 | video\_timestamp | text |
 | video\_url | text |
 | vote\_tally\_text | text |
-| votes\_abstained | integer |
-| votes\_against | integer |
-| votes\_for | integer |
 | voting\_record\_status | text |
+| record\_id | text |
 
 ## How the pipeline works
 

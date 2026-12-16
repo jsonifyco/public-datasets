@@ -1,14 +1,6 @@
 [
   {
-    "name": "agenda_item",
-    "type": "text"
-  },
-  {
     "name": "board",
-    "type": "text"
-  },
-  {
-    "name": "checked_at",
     "type": "text"
   },
   {
@@ -16,11 +8,43 @@
     "type": "text"
   },
   {
-    "name": "evidence_quote",
+    "name": "state",
     "type": "text"
   },
   {
     "name": "meeting_date",
+    "type": "text"
+  },
+  {
+    "name": "agenda_item",
+    "type": "text"
+  },
+  {
+    "name": "motion",
+    "type": "text"
+  },
+  {
+    "name": "outcome",
+    "type": "text"
+  },
+  {
+    "name": "votes_for",
+    "type": "integer"
+  },
+  {
+    "name": "votes_against",
+    "type": "integer"
+  },
+  {
+    "name": "votes_abstained",
+    "type": "integer"
+  },
+  {
+    "name": "checked_at",
+    "type": "text"
+  },
+  {
+    "name": "evidence_quote",
     "type": "text"
   },
   {
@@ -52,10 +76,6 @@
     "type": "text"
   },
   {
-    "name": "motion",
-    "type": "text"
-  },
-  {
     "name": "motion_number",
     "type": "integer"
   },
@@ -64,15 +84,7 @@
     "type": "jsonb"
   },
   {
-    "name": "outcome",
-    "type": "text"
-  },
-  {
     "name": "proposed_by",
-    "type": "text"
-  },
-  {
-    "name": "record_id",
     "type": "text"
   },
   {
@@ -96,10 +108,6 @@
     "type": "text"
   },
   {
-    "name": "state",
-    "type": "text"
-  },
-  {
     "name": "video_timestamp",
     "type": "text"
   },
@@ -112,19 +120,11 @@
     "type": "text"
   },
   {
-    "name": "votes_abstained",
-    "type": "integer"
-  },
-  {
-    "name": "votes_against",
-    "type": "integer"
-  },
-  {
-    "name": "votes_for",
-    "type": "integer"
-  },
-  {
     "name": "voting_record_status",
+    "type": "text"
+  },
+  {
+    "name": "record_id",
     "type": "text"
   }
 ]

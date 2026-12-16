@@ -1,0 +1,38 @@
+[
+  {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "vendor_name",
+    "type": "text"
+  },
+  {
+    "name": "robot_type",
+    "type": "text"
+  },
+  {
+    "name": "payload_kg",
+    "type": "double precision"
+  },
+  {
+    "name": "max_speed_m_s",
+    "type": "double precision"
+  },
+  {
+    "name": "navigation",
+    "type": "text"
+  },
+  {
+    "name": "launch_or_announce_date",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "evidence_quote",
+    "type": "text"
+  }
+]

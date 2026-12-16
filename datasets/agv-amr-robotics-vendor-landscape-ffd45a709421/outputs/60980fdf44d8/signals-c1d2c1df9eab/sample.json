@@ -1,0 +1,92 @@
+[
+  {
+    "counterparty": "BUDDE Group",
+    "date": "2026-12-02",
+    "evidence_quote": "Unbox Robotics has partnered with BUDDE Group, one of Europe's leading intralogistics technology companies, to strengthen its European presence",
+    "headline": "Unbox Robotics partners with BUDDE Group to expand in Europe",
+    "signal_type": "partnership",
+    "source_url": "https://unboxrobotics.com/newsroom/unbox-robotics-expands-presence-in-europe-partners-with-budde-group-to-automate-warehouses",
+    "vendor_name": "Unbox Robotics"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-30",
+    "evidence_quote": "Recently, ZOWELL successfully deployed its multidirectional AGV forklift at a major aluminum profile manufacturer.",
+    "headline": "Zowell deploys multidirectional AGV forklift at major aluminum profile manufacturer",
+    "signal_type": "customer deployment",
+    "source_url": "https://www.zowellforklifts.com/news_nc1",
+    "vendor_name": "Zowell"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-25",
+    "evidence_quote": "Doog will exhibit at ROBODEX Nagoya from November 25 to 27. Please visit us at Booth N23-68.",
+    "headline": "Doog exhibits THOUZER at ROBODEX Nagoya 2026",
+    "signal_type": "trade-show exhibitor",
+    "source_url": "https://doog-inc.com/en/information/exhibition/25-27-november-2026-robodex-nagoya-2026",
+    "vendor_name": "Doog Inc."
+  },
+  {
+    "counterparty": "Fnac Darty",
+    "date": "2026-11-25",
+    "evidence_quote": "Exotec Helps Fnac Darty Increase Logistics Capacity Ahead of Black Friday",
+    "headline": "Exotec helps Fnac Darty increase logistics capacity ahead of Black Friday",
+    "signal_type": "customer deployment",
+    "source_url": "https://www.exotec.com/news/a-successful-launch-for-exotec-in-north-america/",
+    "vendor_name": "Exotec"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-18",
+    "evidence_quote": "PAL Robotics is joining ROBOT2026, the 9th Iberian Robotics Conference, taking place from November 18 to 20 in Barcelona.",
+    "headline": "PAL Robotics joins ROBOT2026 in Barcelona as Silver Sponsor",
+    "signal_type": "trade-show exhibitor",
+    "source_url": "https://pal-robotics.com/event/robot-2026/",
+    "vendor_name": "PAL Robotics"
+  },
+  {
+    "counterparty": "Tsubaki",
+    "date": "2026-11-17",
+    "evidence_quote": "With two mobile robots from Jungheinrich, Tsubaki is automating internal goods transport at its European headquarters in Dordrecht.",
+    "headline": "Tsubaki automates internal goods transport with two Jungheinrich mobile robots",
+    "signal_type": "customer deployment",
+    "source_url": "https://jungheinrich.com/en/newsroom/-best-of-the-best--1618070",
+    "vendor_name": "Jungheinrich"
+  },
+  {
+    "counterparty": "Numina Group",
+    "date": "2026-11-17",
+    "evidence_quote": "Rapyuta Robotics Partners with Numina Group to Expand U.S. Adoption of Goods-to-Person ASRS Automation",
+    "headline": "Rapyuta Robotics partners with Numina Group as first U.S. systems integrator",
+    "signal_type": "partnership",
+    "source_url": "https://www.rapyuta-robotics.com/category/press-release/",
+    "vendor_name": "Rapyuta Robotics"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-11",
+    "evidence_quote": "ZOWELL successfully concluded its participation in EXPO METAL 2026, the Metalworking Machinery Exhibition held from November 11 to 13 at Exposalão in Batalha, Portugal.",
+    "headline": "Zowell exhibits at EXPO METAL 2026 in Batalha, Portugal",
+    "signal_type": "trade-show exhibitor",
+    "source_url": "https://www.zowellforklifts.com/news_nc1",
+    "vendor_name": "Zowell"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-10",
+    "evidence_quote": "CeMAT Logistics Automation New Zealand 2026 November 10, 2026 9:00 am",
+    "headline": "HWArobotics at CeMAT Logistics Automation New Zealand 2026",
+    "signal_type": "trade-show exhibitor",
+    "source_url": "https://hwarobotics.com/about-hwarobotics",
+    "vendor_name": "HWArobotics"
+  },
+  {
+    "counterparty": null,
+    "date": "2026-11-03",
+    "evidence_quote": "CeMAT ASIA Shanghai 2026 November 3, 2026 12:00 am",
+    "headline": "HWArobotics at CeMAT ASIA Shanghai 2026",
+    "signal_type": "trade-show exhibitor",
+    "source_url": "https://hwarobotics.com/about-hwarobotics",
+    "vendor_name": "HWArobotics"
+  }
+]

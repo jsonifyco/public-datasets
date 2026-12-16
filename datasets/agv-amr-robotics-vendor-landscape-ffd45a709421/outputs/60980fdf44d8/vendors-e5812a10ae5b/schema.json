@@ -1,0 +1,50 @@
+[
+  {
+    "name": "vendor_name",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "hq_country",
+    "type": "text"
+  },
+  {
+    "name": "hq_city",
+    "type": "text"
+  },
+  {
+    "name": "founded_year",
+    "type": "bigint"
+  },
+  {
+    "name": "robot_categories",
+    "type": "jsonb"
+  },
+  {
+    "name": "max_payload_kg",
+    "type": "double precision"
+  },
+  {
+    "name": "target_industries",
+    "type": "jsonb"
+  },
+  {
+    "name": "employee_band",
+    "type": "text"
+  },
+  {
+    "name": "parent_company",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "evidence_quote",
+    "type": "text"
+  }
+]

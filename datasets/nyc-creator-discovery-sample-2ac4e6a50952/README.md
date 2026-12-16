@@ -23,13 +23,13 @@ Published: 2026-10-20T17:13:13.139377Z · Producing pipeline version: 2
 
 [CSV sample](outputs/fe696f5fb895/options-a793ab8fcc2a/sample.csv) · [JSON sample](outputs/fe696f5fb895/options-a793ab8fcc2a/sample.json) · [Schema](outputs/fe696f5fb895/options-a793ab8fcc2a/schema.json)
 
-| area | category | checked\_at | context\_note | creator | creator\_handle | creator\_take | creator\_url |
+| place\_name | area | category | creator\_take | checked\_at | context\_note | creator | creator\_handle |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| New York | nightlife | 2026\-10\-20T17:13:04\.267723\+00:00 | Post date: 2026\-10\-15T03:35:47\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Becca \| NYC Restaurants | @boujeebitesonly | The creator says Bar Ambra has a “sick cocktail menu\.” | [https://www\.tiktok\.com/@boujeebitesonly](<https://www.tiktok.com/@boujeebitesonly>) |
-| None | art | 2026\-10\-20T17:13:04\.348028\+00:00 | Post date: 2025\-08\-06T18:13:17\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. The supporting speech text is auto\-generated\. | Faith Hill | @iamtoothlessandruthless | The creator says they love art but do not understand it, and that it is meant to be felt, even if it leaves them confused\. | [https://www\.tiktok\.com/@iamtoothlessandruthless](<https://www.tiktok.com/@iamtoothlessandruthless>) |
-| West Village | food | 2026\-10\-20T17:13:00\.962078\+00:00 | Post date: 2026\-09\-27T23:01:01\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Becca \| NYC Restaurants | @boujeebitesonly | The creator calls its pizza some of the best in NYC and says it is sneakily at Slicehaus\. | [https://www\.tiktok\.com/@boujeebitesonly](<https://www.tiktok.com/@boujeebitesonly>) |
-| Lower East Side | nightlife | 2026\-10\-20T17:13:00\.903597\+00:00 | Post date: 2025\-05\-03T01:51:04\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Paula \| NYC Travel &amp; Lifestyle | @xoxopaula620 | The creator presents it as a hidden speakeasy with cocktails served in teacups and paper bags, plus jazz\. | [https://www\.tiktok\.com/@xoxopaula620](<https://www.tiktok.com/@xoxopaula620>) |
-| Elmhurst, Queens | food | 2026\-10\-20T17:13:02\.981211\+00:00 | Post date: 2025\-08\-31\. This is a creator\-content observation, not a current venue\-status or trend check\. | Food and Footprints\- Greg and Jumi | @foodandfootprints | The creator presents Elmhurst as a source of authentic, underrated food spots and a diverse range of cuisines\. | [https://www\.youtube\.com/@foodandfootprints](<https://www.youtube.com/@foodandfootprints>) |
+| Bar Ambra | New York | nightlife | The creator says Bar Ambra has a “sick cocktail menu\.” | 2026\-10\-20T17:13:04\.267723\+00:00 | Post date: 2026\-10\-15T03:35:47\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Becca \| NYC Restaurants | @boujeebitesonly |
+| Whitney Museum | None | art | The creator says they love art but do not understand it, and that it is meant to be felt, even if it leaves them confused\. | 2026\-10\-20T17:13:04\.348028\+00:00 | Post date: 2025\-08\-06T18:13:17\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. The supporting speech text is auto\-generated\. | Faith Hill | @iamtoothlessandruthless |
+| Slicehaus Pizzeria | West Village | food | The creator calls its pizza some of the best in NYC and says it is sneakily at Slicehaus\. | 2026\-10\-20T17:13:00\.962078\+00:00 | Post date: 2026\-09\-27T23:01:01\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Becca \| NYC Restaurants | @boujeebitesonly |
+| The Back Room | Lower East Side | nightlife | The creator presents it as a hidden speakeasy with cocktails served in teacups and paper bags, plus jazz\. | 2026\-10\-20T17:13:00\.903597\+00:00 | Post date: 2025\-05\-03T01:51:04\+00:00\. This is a creator\-content observation, not a current venue\-status or trend check\. | Paula \| NYC Travel &amp; Lifestyle | @xoxopaula620 |
+| Elmhurst | Elmhurst, Queens | food | The creator presents Elmhurst as a source of authentic, underrated food spots and a diverse range of cuisines\. | 2026\-10\-20T17:13:02\.981211\+00:00 | Post date: 2025\-08\-31\. This is a creator\-content observation, not a current venue\-status or trend check\. | Food and Footprints\- Greg and Jumi | @foodandfootprints |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| place\_name | text |
 | area | text |
 | category | text |
+| creator\_take | text |
 | checked\_at | text |
 | context\_note | text |
 | creator | text |
 | creator\_handle | text |
-| creator\_take | text |
 | creator\_url | text |
 | evidence\_type | text |
 | evidence\_url | text |
 | fact\_status | text |
 | location\_evidence\_type | text |
 | location\_quote | text |
-| place\_name | text |
 | platform | text |
 | post\_comments | integer |
 | post\_likes | integer |
@@ -61,13 +61,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | published\_at | text |
 | quote | text |
 | quote\_timestamp | text |
-| record\_id | text |
 | scope\_note | text |
 | sentiment | text |
 | source\_url | text |
 | sponsorship\_disclosure | text |
 | transcript\_status | text |
 | why\_it\_matters | text |
+| record\_id | text |
 
 ## How the pipeline works
 

@@ -1,5 +1,21 @@
 [
   {
+    "name": "event_name",
+    "type": "text"
+  },
+  {
+    "name": "firm",
+    "type": "text"
+  },
+  {
+    "name": "event_date",
+    "type": "text"
+  },
+  {
+    "name": "event_time",
+    "type": "text"
+  },
+  {
     "name": "date_note",
     "type": "text"
   },
@@ -12,23 +28,7 @@
     "type": "text"
   },
   {
-    "name": "event_date",
-    "type": "text"
-  },
-  {
-    "name": "event_name",
-    "type": "text"
-  },
-  {
-    "name": "event_time",
-    "type": "text"
-  },
-  {
     "name": "event_url",
-    "type": "text"
-  },
-  {
-    "name": "firm",
     "type": "text"
   },
   {

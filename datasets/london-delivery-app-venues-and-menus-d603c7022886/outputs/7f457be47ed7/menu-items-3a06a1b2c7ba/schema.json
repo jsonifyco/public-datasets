@@ -1,27 +1,11 @@
 [
   {
-    "name": "media",
-    "type": "jsonb"
-  },
-  {
     "name": "item_name",
     "type": "text"
   },
   {
     "name": "venue_name",
     "type": "text"
-  },
-  {
-    "name": "description",
-    "type": "text"
-  },
-  {
-    "name": "categories",
-    "type": "jsonb"
-  },
-  {
-    "name": "category_context",
-    "type": "jsonb"
   },
   {
     "name": "base_price",
@@ -32,7 +16,31 @@
     "type": "text"
   },
   {
+    "name": "app_name",
+    "type": "text"
+  },
+  {
+    "name": "description",
+    "type": "text"
+  },
+  {
     "name": "availability",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "media",
+    "type": "jsonb"
+  },
+  {
+    "name": "categories",
+    "type": "jsonb"
+  },
+  {
+    "name": "category_context",
     "type": "jsonb"
   },
   {
@@ -46,14 +54,6 @@
   {
     "name": "price_details",
     "type": "jsonb"
-  },
-  {
-    "name": "app_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
   },
   {
     "name": "canonical_venue_id",

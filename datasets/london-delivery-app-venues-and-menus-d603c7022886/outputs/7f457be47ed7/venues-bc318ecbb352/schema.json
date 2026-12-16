@@ -4,14 +4,6 @@
     "type": "text"
   },
   {
-    "name": "app_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "categories",
     "type": "jsonb"
   },
@@ -24,11 +16,19 @@
     "type": "jsonb"
   },
   {
-    "name": "delivery",
-    "type": "jsonb"
+    "name": "app_name",
+    "type": "text"
   },
   {
     "name": "hours",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "delivery",
     "type": "jsonb"
   },
   {
@@ -44,11 +44,11 @@
     "type": "text"
   },
   {
-    "name": "canonical_venue_id",
-    "type": "text"
-  },
-  {
     "name": "venue_match",
     "type": "jsonb"
+  },
+  {
+    "name": "canonical_venue_id",
+    "type": "text"
   }
 ]

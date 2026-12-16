@@ -23,13 +23,13 @@ Published: 2026-11-12T05:07:43.947520Z · Producing pipeline version: 11
 
 [CSV sample](outputs/11031619bf36/venues-bc318ecbb352/sample.csv) · [JSON sample](outputs/11031619bf36/venues-bc318ecbb352/sample.json) · [Schema](outputs/11031619bf36/venues-bc318ecbb352/schema.json)
 
-| address | amenities | categories | collected\_at | collected\_review\_count | collection\_area | credit\_cards\_accepted | description |
+| title | address | categories | website | amenities | collected\_at | collected\_review\_count | collection\_area |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rubro Avenida, R\. Rodrigues Sampaio 33 35, 1150\-278 Lisboa | \[\{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible toilet", "group": "Accessibility", "enabled": true}\] | \["Restaurant", "Event venue"\] | 2026\-11\-08T21:51:22\.761887\+00:00 | 30 | Lisbon | None | None |
-| Grupo Desportivo e Recreativo Dona Leonor, R\. Mateus Vicente, 1500\-000 Lisboa | \[\{"name": "Wheelchair\-accessible car park", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}\] | \["Portuguese restaurant"\] | 2026\-11\-08T04:27:19\.922518\+00:00 | 11 | Lisbon | None | None |
-| Madam Bo – Dumpling Bar, R\. Maestro Pedro de Freitas Branco 26B, 1250\-158 Lisboa | \[\{"name": "Wheelchair\-accessible car park", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible toilet", "group": "Accessibility", "enabled": false}\] | \["Dumpling restaurant", "Asian restaurant", "Bar", "Brunch restaurant", "Chinese restaurant", "Chinese takeaway", "Dim sum restaurant", "Lunch restaurant", "Pan\-Asian restaurant", "Restaurant"\] | 2026\-11\-10T23:22:22\.083097\+00:00 | 30 | Lisbon | None | None |
-| Cais no Bacalhau, Rua do Arsenal 158, 1100\-041 Lisboa | \[\] | \["Restaurant", "Portuguese restaurant"\] | 2026\-11\-08T22:29:02\.274823\+00:00 | 30 | Lisbon | None | None |
-| Mezze, R\. Ângela Pinto 40D 22/23, 1900\-069 Lisboa | \[\{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}\] | \["Middle Eastern restaurant", "Restaurant"\] | 2026\-11\-08T09:35:15\.645173\+00:00 | 30 | Lisbon | None | None |
+| Rubro Avenida | Rubro Avenida, R\. Rodrigues Sampaio 33 35, 1150\-278 Lisboa | \["Restaurant", "Event venue"\] | [http://www\.restauranterubro\.com/](<http://www.restauranterubro.com/>) | \[\{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible toilet", "group": "Accessibility", "enabled": true}\] | 2026\-11\-08T21:51:22\.761887\+00:00 | 30 | Lisbon |
+| Grupo Desportivo e Recreativo Dona Leonor | Grupo Desportivo e Recreativo Dona Leonor, R\. Mateus Vicente, 1500\-000 Lisboa | \["Portuguese restaurant"\] | None | \[\{"name": "Wheelchair\-accessible car park", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}\] | 2026\-11\-08T04:27:19\.922518\+00:00 | 11 | Lisbon |
+| Madam Bo – Dumpling Bar | Madam Bo – Dumpling Bar, R\. Maestro Pedro de Freitas Branco 26B, 1250\-158 Lisboa | \["Dumpling restaurant", "Asian restaurant", "Bar", "Brunch restaurant", "Chinese restaurant", "Chinese takeaway", "Dim sum restaurant", "Lunch restaurant", "Pan\-Asian restaurant", "Restaurant"\] | [http://www\.madambo\.pt/](<http://www.madambo.pt/>) | \[\{"name": "Wheelchair\-accessible car park", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": false}, \{"name": "Wheelchair\-accessible toilet", "group": "Accessibility", "enabled": false}\] | 2026\-11\-10T23:22:22\.083097\+00:00 | 30 | Lisbon |
+| Cais no Bacalhau | Cais no Bacalhau, Rua do Arsenal 158, 1100\-041 Lisboa | \["Restaurant", "Portuguese restaurant"\] | [https://reservation\.umai\.io/pt/partner/cais\-no\-bacalhau](<https://reservation.umai.io/pt/partner/cais-no-bacalhau>) | \[\] | 2026\-11\-08T22:29:02\.274823\+00:00 | 30 | Lisbon |
+| Mezze | Mezze, R\. Ângela Pinto 40D 22/23, 1900\-069 Lisboa | \["Middle Eastern restaurant", "Restaurant"\] | [http://mezze\.pt/](<http://mezze.pt/>) | \[\{"name": "Wheelchair\-accessible entrance", "group": "Accessibility", "enabled": true}, \{"name": "Wheelchair\-accessible seating", "group": "Accessibility", "enabled": true}\] | 2026\-11\-08T09:35:15\.645173\+00:00 | 30 | Lisbon |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,9 +37,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
 | address | text |
-| amenities | jsonb |
 | categories | jsonb |
+| website | text |
+| amenities | jsonb |
 | collected\_at | text |
 | collected\_review\_count | bigint |
 | collection\_area | text |
@@ -71,10 +73,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | reviews\_link | text |
 | service\_links | jsonb |
 | timezone | text |
-| title | text |
-| venue\_id | text |
 | videos | jsonb |
-| website | text |
+| venue\_id | text |
 
 ## How the pipeline works
 

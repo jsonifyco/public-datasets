@@ -1,14 +1,22 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
     "name": "address",
     "type": "text"
   },
   {
-    "name": "amenities",
+    "name": "categories",
     "type": "jsonb"
   },
   {
-    "name": "categories",
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "amenities",
     "type": "jsonb"
   },
   {
@@ -136,19 +144,11 @@
     "type": "text"
   },
   {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "venue_id",
-    "type": "text"
-  },
-  {
     "name": "videos",
     "type": "jsonb"
   },
   {
-    "name": "website",
+    "name": "venue_id",
     "type": "text"
   }
 ]

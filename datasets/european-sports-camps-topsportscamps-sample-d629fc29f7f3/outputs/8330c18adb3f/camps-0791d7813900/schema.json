@@ -1,21 +1,5 @@
 [
   {
-    "name": "age_max",
-    "type": "integer"
-  },
-  {
-    "name": "age_min",
-    "type": "integer"
-  },
-  {
-    "name": "availability_status",
-    "type": "text"
-  },
-  {
-    "name": "booking_url",
-    "type": "text"
-  },
-  {
     "name": "camp_name",
     "type": "text"
   },
@@ -24,23 +8,23 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
+    "name": "price",
+    "type": "double precision"
   },
   {
     "name": "currency",
     "type": "text"
   },
   {
-    "name": "duration_days",
+    "name": "age_min",
     "type": "integer"
   },
   {
-    "name": "end_date",
+    "name": "age_max",
+    "type": "integer"
+  },
+  {
+    "name": "booking_url",
     "type": "text"
   },
   {
@@ -52,15 +36,11 @@
     "type": "text"
   },
   {
-    "name": "price",
-    "type": "double precision"
-  },
-  {
-    "name": "residential",
-    "type": "boolean"
-  },
-  {
     "name": "sport",
+    "type": "text"
+  },
+  {
+    "name": "country",
     "type": "text"
   },
   {
@@ -68,7 +48,27 @@
     "type": "text"
   },
   {
+    "name": "end_date",
+    "type": "text"
+  },
+  {
+    "name": "duration_days",
+    "type": "integer"
+  },
+  {
+    "name": "residential",
+    "type": "boolean"
+  },
+  {
+    "name": "availability_status",
+    "type": "text"
+  },
+  {
     "name": "whats_included",
     "type": "jsonb"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
   }
 ]

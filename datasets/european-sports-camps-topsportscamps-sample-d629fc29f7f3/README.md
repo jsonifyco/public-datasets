@@ -23,13 +23,13 @@ Published: 2026-11-09T06:30:10.521922Z · Producing pipeline version: 3
 
 [CSV sample](outputs/8330c18adb3f/camps-0791d7813900/sample.csv) · [JSON sample](outputs/8330c18adb3f/camps-0791d7813900/sample.json) · [Schema](outputs/8330c18adb3f/camps-0791d7813900/schema.json)
 
-| age\_max | age\_min | availability\_status | booking\_url | camp\_name | city\_venue | collected\_at | country |
+| camp\_name | city\_venue | price | currency | age\_min | age\_max | booking\_url | organiser |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 7 | upcoming; Date conflict: the page’s 2027 dates list gives 12–16 July 2027, while another session\-date line says 12–16 July 2026\. The page’s repeated 2027 schedule identifies this as the 2027 session\. Registration by phone or email; no online booking link provided\. Minimum 15 children; full activity programme published two weeks before camp\. | [https://www\.facebook\.com/stuntthekids](<https://www.facebook.com/stuntthekids>) | Stunt The Kids – July session | Jelgava — Sporta un atpūtas komplekss “Ideju Pilna Sala”, Aku ceļš 2A | 2026\-11\-09T06:29:28\.846041\+00:00 | Latvia |
-| None | None | ended; archived organiser listing; team/academy registration required; Applications open; team/academy registration required\. Edition\-specific price is €1,960 per athlete; generic FAQ price of €1,950 conflicts and is not used\. | [https://www\.slbenfica\.pt/en\-us/atividades/road\-to\-benfica\-campus](<https://www.slbenfica.pt/en-us/atividades/road-to-benfica-campus>) | Road to Benfica Campus — Autumn Edition | Benfica Campus, Seixal; tournament in the Lisbon region | 2026\-11\-09T06:29:23\.010210\+00:00 | Portugal |
-| 17 | 9 | upcoming; Dates and registration listed for 2027\. | [https://campusexperienceformbuilder\-20114335218\.catalystserverless\.eu/app/?utm\_source=direct&amp;utm\_medium=](<https://campusexperienceformbuilder-20114335218.catalystserverless.eu/app/?utm_source=direct&amp;utm_medium=>) | Campus MAX Residential | Autónoma de Madrid and Universidad Europea de Madrid, Madrid | 2026\-11\-09T06:29:15\.756184\+00:00 | Spain |
-| 17 | 9 | upcoming; Dates and registration listed for 2027\. | [https://campusexperienceformbuilder\-20114335218\.catalystserverless\.eu/app/?utm\_source=direct&amp;utm\_medium=](<https://campusexperienceformbuilder-20114335218.catalystserverless.eu/app/?utm_source=direct&amp;utm_medium=>) | Campus ONE Residential | Autónoma de Madrid and Universidad Europea de Madrid, Madrid | 2026\-11\-09T06:29:15\.756184\+00:00 | Spain |
-| 16 | 7 | upcoming; Booking opening soon; registration interest link is an on\-page anchor, not a registration URL | None | Summer Skills Basketball Camp \- Wk 1 | William Ellis School, Highgate Road, London NW5 1RN | 2026\-11\-09T06:28:02\.233568\+00:00 | United Kingdom |
+| Stunt The Kids – July session | Jelgava — Sporta un atpūtas komplekss “Ideju Pilna Sala”, Aku ceļš 2A | 850 | EUR | 7 | 14 | [https://www\.facebook\.com/stuntthekids](<https://www.facebook.com/stuntthekids>) | GDMoto Stunt The Kids |
+| Road to Benfica Campus — Autumn Edition | Benfica Campus, Seixal; tournament in the Lisbon region | 1960 | EUR | None | None | [https://www\.slbenfica\.pt/en\-us/atividades/road\-to\-benfica\-campus](<https://www.slbenfica.pt/en-us/atividades/road-to-benfica-campus>) | Sport Lisboa e Benfica |
+| Campus MAX Residential | Autónoma de Madrid and Universidad Europea de Madrid, Madrid | 1940 | EUR | 9 | 17 | [https://campusexperienceformbuilder\-20114335218\.catalystserverless\.eu/app/?utm\_source=direct&amp;utm\_medium=](<https://campusexperienceformbuilder-20114335218.catalystserverless.eu/app/?utm_source=direct&amp;utm_medium=>) | Campus Experience Real Madrid Foundation |
+| Campus ONE Residential | Autónoma de Madrid and Universidad Europea de Madrid, Madrid | 1375 | EUR | 9 | 17 | [https://campusexperienceformbuilder\-20114335218\.catalystserverless\.eu/app/?utm\_source=direct&amp;utm\_medium=](<https://campusexperienceformbuilder-20114335218.catalystserverless.eu/app/?utm_source=direct&amp;utm_medium=>) | Campus Experience Real Madrid Foundation |
+| Summer Skills Basketball Camp \- Wk 1 | William Ellis School, Highgate Road, London NW5 1RN | 250 | GBP | 7 | 16 | None | London School of Basketball |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| age\_max | integer |
-| age\_min | integer |
-| availability\_status | text |
-| booking\_url | text |
 | camp\_name | text |
 | city\_venue | text |
-| collected\_at | text |
-| country | text |
+| price | double precision |
 | currency | text |
-| duration\_days | integer |
-| end\_date | text |
+| age\_min | integer |
+| age\_max | integer |
+| booking\_url | text |
 | organiser | text |
 | organiser\_url | text |
-| price | double precision |
-| residential | boolean |
 | sport | text |
+| country | text |
 | start\_date | text |
+| end\_date | text |
+| duration\_days | integer |
+| residential | boolean |
+| availability\_status | text |
 | whats\_included | jsonb |
+| collected\_at | text |
 
 ## How the pipeline works
 

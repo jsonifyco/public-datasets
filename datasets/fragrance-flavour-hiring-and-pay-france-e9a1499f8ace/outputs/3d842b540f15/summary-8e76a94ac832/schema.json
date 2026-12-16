@@ -1,10 +1,14 @@
 [
   {
-    "name": "Confidence",
+    "name": "Role",
     "type": "text"
   },
   {
     "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Confidence",
     "type": "text"
   },
   {
@@ -78,9 +82,5 @@
   {
     "name": "Range only postings",
     "type": "integer"
-  },
-  {
-    "name": "Role",
-    "type": "text"
   }
 ]

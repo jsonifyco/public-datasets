@@ -1,5 +1,13 @@
 [
   {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Coverage status",
+    "type": "text"
+  },
+  {
     "name": "Agency employer share",
     "type": "text"
   },
@@ -20,15 +28,7 @@
     "type": "text"
   },
   {
-    "name": "Country",
-    "type": "text"
-  },
-  {
     "name": "Coverage note",
-    "type": "text"
-  },
-  {
-    "name": "Coverage status",
     "type": "text"
   },
   {

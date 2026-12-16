@@ -1,5 +1,17 @@
 [
   {
+    "name": "Job title",
+    "type": "text"
+  },
+  {
+    "name": "Company name normalized",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
     "name": "Benchmark role",
     "type": "text"
   },
@@ -16,19 +28,11 @@
     "type": "text"
   },
   {
-    "name": "Company name normalized",
-    "type": "text"
-  },
-  {
     "name": "Contract type",
     "type": "text"
   },
   {
     "name": "Contract type as stated",
-    "type": "text"
-  },
-  {
-    "name": "Country",
     "type": "text"
   },
   {
@@ -101,10 +105,6 @@
   },
   {
     "name": "Job description",
-    "type": "text"
-  },
-  {
-    "name": "Job title",
     "type": "text"
   },
   {

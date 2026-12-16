@@ -1,5 +1,9 @@
 [
   {
+    "name": "Employer",
+    "type": "text"
+  },
+  {
     "name": "Country",
     "type": "text"
   },
@@ -10,10 +14,6 @@
   {
     "name": "Discovered listings",
     "type": "integer"
-  },
-  {
-    "name": "Employer",
-    "type": "text"
   },
   {
     "name": "Note",

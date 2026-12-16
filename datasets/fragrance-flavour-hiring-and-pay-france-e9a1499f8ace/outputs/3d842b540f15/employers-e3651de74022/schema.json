@@ -1,14 +1,18 @@
 [
   {
+    "name": "Employer",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
     "name": "Cities",
     "type": "text"
   },
   {
     "name": "Classification source links",
-    "type": "text"
-  },
-  {
-    "name": "Country",
     "type": "text"
   },
   {
@@ -21,10 +25,6 @@
   },
   {
     "name": "Earliest posted date",
-    "type": "text"
-  },
-  {
-    "name": "Employer",
     "type": "text"
   },
   {

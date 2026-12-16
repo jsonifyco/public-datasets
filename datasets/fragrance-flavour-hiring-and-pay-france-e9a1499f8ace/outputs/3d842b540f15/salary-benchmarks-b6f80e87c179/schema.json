@@ -1,5 +1,17 @@
 [
   {
+    "name": "Role",
+    "type": "text"
+  },
+  {
+    "name": "Country",
+    "type": "text"
+  },
+  {
+    "name": "Confidence",
+    "type": "text"
+  },
+  {
     "name": "25th percentile monthly pay (USD)",
     "type": "text"
   },
@@ -18,14 +30,6 @@
   {
     "name": "Approximate pay postings",
     "type": "integer"
-  },
-  {
-    "name": "Confidence",
-    "type": "text"
-  },
-  {
-    "name": "Country",
-    "type": "text"
   },
   {
     "name": "Currency units per USD",
@@ -126,9 +130,5 @@
   {
     "name": "Range only postings",
     "type": "integer"
-  },
-  {
-    "name": "Role",
-    "type": "text"
   }
 ]

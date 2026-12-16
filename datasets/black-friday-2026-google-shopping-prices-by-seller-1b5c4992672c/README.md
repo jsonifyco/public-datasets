@@ -8,7 +8,7 @@ Explore Google Shopping seller offers and product prices, with retail price comp
 
 - Refresh: daily
 - Active pipeline version: 4
-- Last published: 2026-12-14T18:09:04.943245Z
+- Last published: 2026-12-15T18:49:15.963774Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Black Friday 2026 prices / Offers
 
-101,267 total rows · 50 sampled · Output revision 24
-Published: 2026-12-14T18:09:04.943245Z · Producing pipeline version: 4
+105,926 total rows · 50 sampled · Output revision 25
+Published: 2026-12-15T18:49:15.963774Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.csv) · [JSON sample](outputs/4285477bd4a4/offers-e98bf0e26046/sample.json) · [Schema](outputs/4285477bd4a4/offers-e98bf0e26046/schema.json)
 
-| Availability | Category | Condition | Currency | Discount % | Discount badge | GTIN | MPN |
+| Product name | Price | Currency | Market | Availability | Category | Condition | Discount % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| in stock | Headphones | open box | USD | None | None | None | WH\-CH720N |
-| in stock | Beauty | None | EUR | None | None | None | PL7147 |
-| in stock | Toys | None | EUR | None | None | None | 10342 |
-| in stock | Toys | None | EUR | None | None | None | 10313 |
-| out of stock | Toys | None | EUR | None | None | None | 10343 |
+| JBL Tune 770NC black | 131\.82 | GBP | United Kingdom | out of stock | Headphones | None | None |
+| Sony WH\-CH720N black | 80 | USD | United States | in stock | Headphones | open box | None |
+| Braun Skin i\-expert IPL PL7147 | 465\.22 | EUR | Germany | in stock | Beauty | None | None |
+| LEGO Pretty Pink Flower Bouquet 10342 | 54\.99 | EUR | Germany | in stock | Toys | None | None |
+| LEGO Wildflower Bouquet 10313 | 54\.99 | EUR | Germany | in stock | Toys | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| Product name | text |
+| Price | double precision |
+| Currency | text |
+| Market | text |
 | Availability | text |
 | Category | text |
 | Condition | text |
-| Currency | text |
 | Discount % | double precision |
 | Discount badge | text |
 | GTIN | text |
 | MPN | text |
-| Market | text |
 | Observed at | text |
 | Offer URL | text |
-| Price | double precision |
-| Product name | text |
 | SKU | text |
 | Seller | text |
 | Seller product title | text |
@@ -60,18 +60,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Products
 
-5,700 total rows · 50 sampled · Output revision 24
-Published: 2026-12-14T18:09:04.943245Z · Producing pipeline version: 4
+6,000 total rows · 50 sampled · Output revision 25
+Published: 2026-12-15T18:49:15.963774Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/4285477bd4a4/products-4edc8bfafc6b/sample.json) · [Schema](outputs/4285477bd4a4/products-4edc8bfafc6b/schema.json)
 
-| Category | Cheapest seller | Coverage status | Currency | GTIN | Lowest price change | Lowest price change % | MPN |
+| Product name | Min price | Currency | Cheapest seller | Category | Coverage status | GTIN | Lowest price change |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gaming | GCC Gamers | partial | GBP | None | 53\.15 | 20\.85 | T300RS |
-| Headphones | A1 Tech Deals | found | GBP | None | None | None | TUNE770NC |
-| Air fryers | M\-Markt\.com | partial | EUR | None | 48\.5 | 47\.79 | AF300 |
-| Toys | Retired Sets | partial | GBP | None | \-62\.99 | \-39\.87 | 76426 |
-| Headphones | None | partial | GBP | None | None | None | 509266 |
+| Thrustmaster T300 RS GT Edition racing wheel | 308\.04 | GBP | GCC Gamers | Gaming | partial | None | 53\.15 |
+| JBL Tune 770NC black | 38\.99 | GBP | A1 Tech Deals | Headphones | found | None | None |
+| Ninja Foodi Dual Zone AF300 7\.6L black | 149\.99 | EUR | M\-Markt\.com | Air fryers | partial | None | 48\.5 |
+| LEGO Harry Potter Hogwarts Castle Boathouse 76426 | 95 | GBP | Retired Sets | Toys | partial | None | \-62\.99 |
+| Sennheiser Momentum 4 Wireless black | None | GBP | None | Headphones | partial | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -79,10 +79,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| Category | text |
-| Cheapest seller | text |
-| Coverage status | text |
+| Product name | text |
+| Min price | numeric |
 | Currency | text |
+| Cheapest seller | text |
+| Category | text |
+| Coverage status | text |
 | GTIN | text |
 | Lowest price change | numeric |
 | Lowest price change % | numeric |
@@ -90,13 +92,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Market | text |
 | Max price | numeric |
 | Median price | numeric |
-| Min price | numeric |
 | Observed at | text |
 | Offer count | bigint |
 | Previous coverage status | text |
 | Previous min price | numeric |
 | Price basis | text |
-| Product name | text |
 | Retail offer count | bigint |
 | Retail seller count | bigint |
 | SKU | text |
@@ -108,18 +108,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 ## Black Friday 2026 prices / Coverage
 
-5,700 total rows · 50 sampled · Output revision 24
-Published: 2026-12-14T18:09:04.943245Z · Producing pipeline version: 4
+6,000 total rows · 50 sampled · Output revision 25
+Published: 2026-12-15T18:49:15.963774Z · Producing pipeline version: 4
 
 [CSV sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/4285477bd4a4/coverage-523487a5de21/sample.json) · [Schema](outputs/4285477bd4a4/coverage-523487a5de21/schema.json)
 
-| Category | Complete | Currency | GTIN | MPN | Market | Observed at | Offer count |
+| Product name | Market | Offer count | Search URL | Currency | Category | Status | Complete |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Toys | False | EUR | None | 10369 | Germany | 2026\-12\-14T12:28:48\.109541\+00:00 | 4 |
-| Blenders | True | EUR | None | BN800 | Germany | 2026\-12\-03T09:55:43\.513813\+00:00 | 9 |
-| Headphones | False | GBP | None | WH\-CH720N | United Kingdom | 2026\-12\-13T06:06:00\.627293\+00:00 | 17 |
-| Toys | False | EUR | None | 42161 | Germany | 2026\-12\-04T16:31:46\.234100\+00:00 | 59 |
-| Blenders | False | USD | None | BN750 | United States | 2026\-12\-08T10:11:50\.369273\+00:00 | 0 |
+| LEGO Plum Blossom 10369 | Germany | 4 | [https://www\.google\.com/search?q=LEGO\+Plum\+Blossom\+10369&amp;udm=28&amp;gl=de&amp;hl=en](<https://www.google.com/search?q=LEGO+Plum+Blossom+10369&amp;udm=28&amp;gl=de&amp;hl=en>) | EUR | Toys | partial | False |
+| Ninja 3\-in\-1 Food Processor BN800 black silver | Germany | 9 | [https://www\.google\.com/search?q=Ninja\+3\-in\-1\+Food\+Processor\+BN800\+black\+silver&amp;udm=28&amp;gl=de&amp;hl=en](<https://www.google.com/search?q=Ninja+3-in-1+Food+Processor+BN800+black+silver&amp;udm=28&amp;gl=de&amp;hl=en>) | EUR | Blenders | found | True |
+| Sony WH\-CH720N black | United Kingdom | 17 | [https://www\.google\.com/search?q=Sony\+WH\-CH720N\+black&amp;udm=28&amp;gl=gb&amp;hl=en](<https://www.google.com/search?q=Sony+WH-CH720N+black&amp;udm=28&amp;gl=gb&amp;hl=en>) | GBP | Headphones | partial | False |
+| LEGO Star Wars Tantive IV 75376 | United States | 12 | [https://www\.google\.com/search?q=LEGO\+Star\+Wars\+Tantive\+IV\+75376&amp;udm=28&amp;gl=us&amp;hl=en](<https://www.google.com/search?q=LEGO+Star+Wars+Tantive+IV+75376&amp;udm=28&amp;gl=us&amp;hl=en>) | USD | Toys | partial | False |
+| LEGO Technic Lamborghini Huracan Tecnica 42161 | Germany | 59 | [https://www\.google\.com/search?q=LEGO\+Technic\+Lamborghini\+Huracan\+Tecnica\+42161&amp;udm=28&amp;gl=de&amp;hl=en](<https://www.google.com/search?q=LEGO+Technic+Lamborghini+Huracan+Tecnica+42161&amp;udm=28&amp;gl=de&amp;hl=en>) | EUR | Toys | partial | False |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -127,24 +127,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| Category | text |
-| Complete | boolean |
+| Product name | text |
+| Market | text |
+| Offer count | bigint |
+| Search URL | text |
 | Currency | text |
+| Category | text |
+| Status | text |
+| Complete | boolean |
+| Seller count | bigint |
+| Product groups | bigint |
+| Rejected offers | bigint |
+| Reason | text |
+| Observed at | text |
+| Snapshot | text |
 | GTIN | text |
 | MPN | text |
-| Market | text |
-| Observed at | text |
-| Offer count | bigint |
-| Product groups | bigint |
-| Product name | text |
-| Reason | text |
-| Rejected offers | bigint |
-| SKU | text |
-| Search URL | text |
 | Search query | text |
-| Seller count | bigint |
-| Snapshot | text |
-| Status | text |
+| SKU | text |
 
 ## How the pipeline works
 

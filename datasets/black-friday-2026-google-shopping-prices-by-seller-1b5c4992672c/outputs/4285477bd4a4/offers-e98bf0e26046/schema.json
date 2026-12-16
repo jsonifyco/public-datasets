@@ -1,5 +1,21 @@
 [
   {
+    "name": "Product name",
+    "type": "text"
+  },
+  {
+    "name": "Price",
+    "type": "double precision"
+  },
+  {
+    "name": "Currency",
+    "type": "text"
+  },
+  {
+    "name": "Market",
+    "type": "text"
+  },
+  {
     "name": "Availability",
     "type": "text"
   },
@@ -9,10 +25,6 @@
   },
   {
     "name": "Condition",
-    "type": "text"
-  },
-  {
-    "name": "Currency",
     "type": "text"
   },
   {
@@ -32,23 +44,11 @@
     "type": "text"
   },
   {
-    "name": "Market",
-    "type": "text"
-  },
-  {
     "name": "Observed at",
     "type": "text"
   },
   {
     "name": "Offer URL",
-    "type": "text"
-  },
-  {
-    "name": "Price",
-    "type": "double precision"
-  },
-  {
-    "name": "Product name",
     "type": "text"
   },
   {

@@ -1,6 +1,14 @@
 [
   {
-    "name": "Category",
+    "name": "Product name",
+    "type": "text"
+  },
+  {
+    "name": "Min price",
+    "type": "numeric"
+  },
+  {
+    "name": "Currency",
     "type": "text"
   },
   {
@@ -8,11 +16,11 @@
     "type": "text"
   },
   {
-    "name": "Coverage status",
+    "name": "Category",
     "type": "text"
   },
   {
-    "name": "Currency",
+    "name": "Coverage status",
     "type": "text"
   },
   {
@@ -44,10 +52,6 @@
     "type": "numeric"
   },
   {
-    "name": "Min price",
-    "type": "numeric"
-  },
-  {
     "name": "Observed at",
     "type": "text"
   },
@@ -65,10 +69,6 @@
   },
   {
     "name": "Price basis",
-    "type": "text"
-  },
-  {
-    "name": "Product name",
     "type": "text"
   },
   {

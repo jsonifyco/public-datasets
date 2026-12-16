@@ -1,5 +1,25 @@
 [
   {
+    "name": "tool",
+    "type": "text"
+  },
+  {
+    "name": "plan",
+    "type": "text"
+  },
+  {
+    "name": "price_monthly",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "price_annual_monthly",
+    "type": "double precision"
+  },
+  {
     "name": "billing_unit",
     "type": "text"
   },
@@ -8,23 +28,7 @@
     "type": "text"
   },
   {
-    "name": "currency",
-    "type": "text"
-  },
-  {
     "name": "included_units",
-    "type": "double precision"
-  },
-  {
-    "name": "plan",
-    "type": "text"
-  },
-  {
-    "name": "price_annual_monthly",
-    "type": "double precision"
-  },
-  {
-    "name": "price_monthly",
     "type": "double precision"
   },
   {
@@ -33,10 +37,6 @@
   },
   {
     "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "tool",
     "type": "text"
   }
 ]

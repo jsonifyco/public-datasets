@@ -23,13 +23,13 @@ Published: 2026-12-14T20:42:55.416710Z · Producing pipeline version: 41
 
 [CSV sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/eb6e054729e9/prices-fe81f9390ffe/sample.json) · [Schema](outputs/eb6e054729e9/prices-fe81f9390ffe/schema.json)
 
-| service | monthly\_price | billing\_currency | plan | country\_name | ad\_evidence | ad\_tier | billing\_period |
+| service | plan | monthly\_price | billing\_currency | country\_name | billing\_period | ad\_evidence | ad\_tier |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | None | None | None | Australia | None | unknown | None |
-| 3Cat | None | None | None | Spain | None | unknown | None |
-| 3sat | None | None | None | Germany | None | unknown | None |
-| 5 | None | None | None | United Kingdom | None | unknown | None |
-| 7plus | None | None | None | Australia | None | unknown | None |
+| 10 | None | None | None | Australia | None | None | unknown |
+| 3Cat | None | None | None | Spain | None | None | unknown |
+| 3sat | None | None | None | Germany | None | None | unknown |
+| 5 | None | None | None | United Kingdom | None | None | unknown |
+| 7plus | None | None | None | Australia | None | None | unknown |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,13 +38,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | service | text |
+| plan | text |
 | monthly\_price | double precision |
 | billing\_currency | text |
-| plan | text |
 | country\_name | text |
+| billing\_period | text |
 | ad\_evidence | text |
 | ad\_tier | text |
-| billing\_period | text |
 | bundle\_requirement | text |
 | country | text |
 | country\_evidence | text |
@@ -156,6 +156,7 @@ flowchart LR
 - 2026-12-07T14:44:00.158648Z: no change
 - 2026-12-07T14:47:28.802823Z: repaired
 - 2026-12-07T20:52:43.301439Z: repaired
+- 2026-12-15T10:51:08.461806Z: no change
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/streaming-subscription-prices-by-country-5b733a529030?action=get) — CSV or JSON · Email required
 

@@ -1,10 +1,18 @@
 [
   {
-    "name": "New since 16 Nov",
-    "type": "boolean"
+    "name": "site_address",
+    "type": "text"
   },
   {
     "name": "applicant",
+    "type": "text"
+  },
+  {
+    "name": "authority",
+    "type": "text"
+  },
+  {
+    "name": "country",
     "type": "text"
   },
   {
@@ -12,8 +20,52 @@
     "type": "text"
   },
   {
-    "name": "authority",
+    "name": "description",
     "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "status_detail",
+    "type": "text"
+  },
+  {
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "key_dates",
+    "type": "text"
+  },
+  {
+    "name": "qualifying_date",
+    "type": "text"
+  },
+  {
+    "name": "recency_basis",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "supporting_url",
+    "type": "text"
+  },
+  {
+    "name": "notes",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "New since 16 Nov",
+    "type": "boolean"
   },
   {
     "name": "baseline_comparison",
@@ -28,27 +80,11 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
     "name": "decision_date",
     "type": "text"
   },
   {
-    "name": "description",
-    "type": "text"
-  },
-  {
     "name": "floor_area",
-    "type": "text"
-  },
-  {
-    "name": "key_dates",
     "type": "text"
   },
   {
@@ -60,43 +96,7 @@
     "type": "double precision"
   },
   {
-    "name": "notes",
-    "type": "text"
-  },
-  {
-    "name": "qualifying_date",
-    "type": "text"
-  },
-  {
-    "name": "recency_basis",
-    "type": "text"
-  },
-  {
-    "name": "record_type",
-    "type": "text"
-  },
-  {
-    "name": "site_address",
-    "type": "text"
-  },
-  {
-    "name": "status",
-    "type": "text"
-  },
-  {
-    "name": "status_detail",
-    "type": "text"
-  },
-  {
     "name": "submitted_date",
-    "type": "text"
-  },
-  {
-    "name": "supporting_url",
-    "type": "text"
-  },
-  {
-    "name": "url",
     "type": "text"
   }
 ]

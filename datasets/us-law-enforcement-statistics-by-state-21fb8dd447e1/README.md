@@ -23,13 +23,13 @@ Published: 2026-12-14T08:00:59.987450Z · Producing pipeline version: 1
 
 [CSV sample](outputs/fb0c54c5501a/state-statistics-14c26838b7db/sample.csv) · [JSON sample](outputs/fb0c54c5501a/state-statistics-14c26838b7db/sample.json) · [Schema](outputs/fb0c54c5501a/state-statistics-14c26838b7db/schema.json)
 
-| agencies\_reporting | capture\_date | capture\_key | civilian\_employees | data\_year | estimated\_violent\_crime\_per\_100000 | nibrs\_participating\_agencies | officers\_per\_1000\_residents |
+| state | data\_year | sworn\_officers | officers\_per\_1000\_residents | estimated\_violent\_crime\_per\_100000 | state\_abbr | source\_name | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 423 | 2026\-12\-14 | 2026\-12\-14:2021:NC | 9876 | 2021 | 419\.54 | 423 | 2\.258 |
-| 138 | 2026\-12\-07 | 2026\-12\-07:2024:UT | 3388 | 2024 | 232\.79 | 138 | 1\.711 |
-| 649 | 2026\-12\-07 | 2026\-12\-07:2021:OH | 3843 | 2021 | 317\.41 | 649 | 2\.313 |
-| 133 | 2026\-12\-14 | 2026\-12\-14:2021:UT | 2196 | 2021 | 259\.14 | 136 | 1\.638 |
-| 406 | 2026\-12\-07 | 2026\-12\-07:2023:MN | 5864 | 2023 | 262\.92 | 406 | 1\.735 |
+| North Carolina | 2021 | 23788 | 2\.258 | 419\.54 | NC | FBI Crime Data Explorer / Uniform Crime Reporting Program | [https://cde\.ucr\.cjis\.gov/LATEST/webapp/\#/pages/downloads](<https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads>) |
+| Utah | 2024 | 5844 | 1\.711 | 232\.79 | UT | FBI Crime Data Explorer / Uniform Crime Reporting Program | [https://cde\.ucr\.cjis\.gov/LATEST/webapp/\#/pages/downloads](<https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads>) |
+| Ohio | 2021 | 10922 | 2\.313 | 317\.41 | OH | FBI Crime Data Explorer / Uniform Crime Reporting Program | [https://cde\.ucr\.cjis\.gov/LATEST/webapp/\#/pages/downloads](<https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads>) |
+| Utah | 2021 | 5446 | 1\.638 | 259\.14 | UT | FBI Crime Data Explorer / Uniform Crime Reporting Program | [https://cde\.ucr\.cjis\.gov/LATEST/webapp/\#/pages/downloads](<https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads>) |
+| Minnesota | 2023 | 9946 | 1\.735 | 262\.92 | MN | FBI Crime Data Explorer / Uniform Crime Reporting Program | [https://cde\.ucr\.cjis\.gov/LATEST/webapp/\#/pages/downloads](<https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,23 +37,23 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agencies\_reporting | integer |
-| capture\_date | text |
-| capture\_key | text |
-| civilian\_employees | integer |
+| state | text |
 | data\_year | integer |
-| estimated\_violent\_crime\_per\_100000 | double precision |
-| nibrs\_participating\_agencies | integer |
+| sworn\_officers | integer |
 | officers\_per\_1000\_residents | double precision |
-| population\_covered | integer |
+| estimated\_violent\_crime\_per\_100000 | double precision |
+| state\_abbr | text |
 | source\_name | text |
 | source\_url | text |
-| staffing\_reporting\_agencies | integer |
-| state | text |
-| state\_abbr | text |
-| sworn\_officers | integer |
-| total\_agencies | integer |
+| population\_covered | integer |
+| civilian\_employees | integer |
 | total\_law\_enforcement\_employees | integer |
+| total\_agencies | integer |
+| agencies\_reporting | integer |
+| staffing\_reporting\_agencies | integer |
+| nibrs\_participating\_agencies | integer |
+| capture\_date | text |
+| capture\_key | text |
 
 ## How the pipeline works
 

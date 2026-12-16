@@ -23,13 +23,13 @@ Published: 2026-11-11T20:42:25.162441Z · Producing pipeline version: 1
 
 [CSV sample](outputs/7f69123647d7/tariffs-3057902be319/sample.csv) · [JSON sample](outputs/7f69123647d7/tariffs-3057902be319/sample.json) · [Schema](outputs/7f69123647d7/tariffs-3057902be319/schema.json)
 
-| energy\_eur\_kwh | energy\_p1\_eur\_kwh | energy\_p2\_eur\_kwh | energy\_p3\_eur\_kwh | index\_formula | monthly\_fee\_eur | monthly\_fee\_taxes\_included | permanence\_contract |
+| plan\_name | provider | energy\_eur\_kwh | energy\_p1\_eur\_kwh | energy\_p2\_eur\_kwh | energy\_p3\_eur\_kwh | monthly\_fee\_eur | monthly\_fee\_taxes\_included |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0\.1199 | None | None | None | None | 4 | True | Sin permanencia\. |
-| 0\.105 | None | None | None | None | 6\.41791667 | False | Sin permanencia; precios fijos durante 12 meses |
-| 0\.114 | None | None | None | None | 22\.28 | False | Sin permanencia\. |
-| None | None | None | None | Precio variable sujeto a la evolución del mercado mayorista; cambia cada mes según la fórmula indexada descrita en las condiciones generales de contratación, más un margen de comercialización de 0\.007 €/kWh\. | 21\.32 | False | None |
-| 0\.12999 | None | None | None | None | None | None | Sin permanencia\. |
+| Tarifa Estable de Luz — clientes sin Pepephone | Pepeenergy | 0\.1199 | None | None | None | 4 | True |
+| Octopus Gas RL1 | Octopus Spain | 0\.105 | None | None | None | 6\.41791667 | False |
+| Tarifa de gas RL3 | Holaluz | 0\.114 | None | None | None | 22\.28 | False |
+| Tarifa Gas Mercado RL\.3 | Podo | None | None | None | None | 21\.32 | False |
+| Tarifa Conecta Luz | Endesa | 0\.12999 | None | None | None | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,31 +37,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| plan\_name | text |
+| provider | text |
 | energy\_eur\_kwh | double precision |
 | energy\_p1\_eur\_kwh | double precision |
 | energy\_p2\_eur\_kwh | double precision |
 | energy\_p3\_eur\_kwh | double precision |
-| index\_formula | text |
 | monthly\_fee\_eur | double precision |
 | monthly\_fee\_taxes\_included | boolean |
-| permanence\_contract | text |
-| plan\_id | text |
-| plan\_name | text |
 | power\_p1 | double precision |
 | power\_p2 | double precision |
 | power\_unit | text |
-| price\_evidence | text |
-| price\_notes | text |
-| price\_type | text |
-| product\_type | text |
-| promo\_discount | text |
-| provider | text |
-| scraped\_at | text |
-| source\_url | text |
-| taxes\_included | boolean |
 | telecom\_monthly\_price\_eur | text |
-| telecom\_speed\_data | text |
+| source\_url | text |
+| product\_type | text |
+| price\_type | text |
+| index\_formula | text |
+| permanence\_contract | text |
+| promo\_discount | text |
+| taxes\_included | boolean |
 | valid\_from | text |
+| price\_notes | text |
+| price\_evidence | text |
+| telecom\_speed\_data | text |
+| scraped\_at | text |
+| plan\_id | text |
 
 ## Spanish residential tariff sample / coverage
 
@@ -70,13 +70,13 @@ Published: 2026-11-11T20:42:25.162441Z · Producing pipeline version: 1
 
 [CSV sample](outputs/7f69123647d7/coverage-c3a3091b9d32/sample.csv) · [JSON sample](outputs/7f69123647d7/coverage-c3a3091b9d32/sample.json) · [Schema](outputs/7f69123647d7/coverage-c3a3091b9d32/schema.json)
 
-| detail | plans\_dropped | plans\_kept | provider | scraped\_at | source\_url | status |
+| provider | status | plans\_kept | source\_url | plans\_dropped | scraped\_at | detail |
 | --- | --- | --- | --- | --- | --- | --- |
-| Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. | 0 | 2 | Iberdrola | 2026\-11\-11T20:41:15\.682131\+00:00 | [https://www\.iberdrola\.es/luz/tarifas/plan\-online\-tres\-periodos](<https://www.iberdrola.es/luz/tarifas/plan-online-tres-periodos>) | collected |
-| Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. | 0 | 0 | Podo | 2026\-11\-11T20:42:00\.539587\+00:00 | [https://www\.mipodo\.com/tarifas\-luz/mercado](<https://www.mipodo.com/tarifas-luz/mercado>) | no\_readable\_core\_price |
-| Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. | 0 | 2 | Pepeenergy | 2026\-11\-11T20:41:10\.280209\+00:00 | [https://www\.pepeenergy\.com/tarifas\-luz/tarifa\-estable\-luz](<https://www.pepeenergy.com/tarifas-luz/tarifa-estable-luz>) | collected |
-| Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. | 0 | 0 | Repsol | 2026\-11\-11T20:40:58\.192366\+00:00 | [https://www\.repsol\.es/particulares/hogar/luz\-y\-gas/tarifas/tarifa\-sin\-horarios/](<https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-sin-horarios/>) | no\_readable\_core\_price |
-| Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. | 0 | 1 | Endesa | 2026\-11\-11T20:41:04\.145480\+00:00 | [https://www\.endesa\.com/es/luz\-y\-gas/luz/conecta\-de\-endesa](<https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa>) | collected |
+| Iberdrola | collected | 2 | [https://www\.iberdrola\.es/luz/tarifas/plan\-online\-tres\-periodos](<https://www.iberdrola.es/luz/tarifas/plan-online-tres-periodos>) | 0 | 2026\-11\-11T20:41:15\.682131\+00:00 | Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. |
+| Podo | no\_readable\_core\_price | 0 | [https://www\.mipodo\.com/tarifas\-luz/mercado](<https://www.mipodo.com/tarifas-luz/mercado>) | 0 | 2026\-11\-11T20:42:00\.539587\+00:00 | Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. |
+| Pepeenergy | collected | 2 | [https://www\.pepeenergy\.com/tarifas\-luz/tarifa\-estable\-luz](<https://www.pepeenergy.com/tarifas-luz/tarifa-estable-luz>) | 0 | 2026\-11\-11T20:41:10\.280209\+00:00 | Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. |
+| Repsol | no\_readable\_core\_price | 0 | [https://www\.repsol\.es/particulares/hogar/luz\-y\-gas/tarifas/tarifa\-sin\-horarios/](<https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-sin-horarios/>) | 0 | 2026\-11\-11T20:40:58\.192366\+00:00 | Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. |
+| Endesa | collected | 1 | [https://www\.endesa\.com/es/luz\-y\-gas/luz/conecta\-de\-endesa](<https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa>) | 0 | 2026\-11\-11T20:41:04\.145480\+00:00 | Complete core\-price offers retained; personalised quotes, historical averages and unreadable prices excluded\. |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -84,13 +84,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| detail | text |
-| plans\_dropped | integer |
-| plans\_kept | integer |
 | provider | text |
-| scraped\_at | text |
-| source\_url | text |
 | status | text |
+| plans\_kept | integer |
+| source\_url | text |
+| plans\_dropped | integer |
+| scraped\_at | text |
+| detail | text |
 
 ## How the pipeline works
 

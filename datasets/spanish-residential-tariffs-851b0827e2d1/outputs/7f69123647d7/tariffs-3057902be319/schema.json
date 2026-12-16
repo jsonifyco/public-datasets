@@ -1,5 +1,13 @@
 [
   {
+    "name": "plan_name",
+    "type": "text"
+  },
+  {
+    "name": "provider",
+    "type": "text"
+  },
+  {
     "name": "energy_eur_kwh",
     "type": "double precision"
   },
@@ -16,28 +24,12 @@
     "type": "double precision"
   },
   {
-    "name": "index_formula",
-    "type": "text"
-  },
-  {
     "name": "monthly_fee_eur",
     "type": "double precision"
   },
   {
     "name": "monthly_fee_taxes_included",
     "type": "boolean"
-  },
-  {
-    "name": "permanence_contract",
-    "type": "text"
-  },
-  {
-    "name": "plan_id",
-    "type": "text"
-  },
-  {
-    "name": "plan_name",
-    "type": "text"
   },
   {
     "name": "power_p1",
@@ -52,31 +44,7 @@
     "type": "text"
   },
   {
-    "name": "price_evidence",
-    "type": "text"
-  },
-  {
-    "name": "price_notes",
-    "type": "text"
-  },
-  {
-    "name": "price_type",
-    "type": "text"
-  },
-  {
-    "name": "product_type",
-    "type": "text"
-  },
-  {
-    "name": "promo_discount",
-    "type": "text"
-  },
-  {
-    "name": "provider",
-    "type": "text"
-  },
-  {
-    "name": "scraped_at",
+    "name": "telecom_monthly_price_eur",
     "type": "text"
   },
   {
@@ -84,11 +52,39 @@
     "type": "text"
   },
   {
+    "name": "product_type",
+    "type": "text"
+  },
+  {
+    "name": "price_type",
+    "type": "text"
+  },
+  {
+    "name": "index_formula",
+    "type": "text"
+  },
+  {
+    "name": "permanence_contract",
+    "type": "text"
+  },
+  {
+    "name": "promo_discount",
+    "type": "text"
+  },
+  {
     "name": "taxes_included",
     "type": "boolean"
   },
   {
-    "name": "telecom_monthly_price_eur",
+    "name": "valid_from",
+    "type": "text"
+  },
+  {
+    "name": "price_notes",
+    "type": "text"
+  },
+  {
+    "name": "price_evidence",
     "type": "text"
   },
   {
@@ -96,7 +92,11 @@
     "type": "text"
   },
   {
-    "name": "valid_from",
+    "name": "scraped_at",
+    "type": "text"
+  },
+  {
+    "name": "plan_id",
     "type": "text"
   }
 ]

@@ -4,6 +4,22 @@
     "type": "double precision"
   },
   {
+    "name": "method",
+    "type": "text"
+  },
+  {
+    "name": "radius_m",
+    "type": "integer"
+  },
+  {
+    "name": "planning_source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
     "name": "licence",
     "type": "text"
   },
@@ -12,7 +28,7 @@
     "type": "text"
   },
   {
-    "name": "method",
+    "name": "planning_licence_url",
     "type": "text"
   },
   {
@@ -20,23 +36,7 @@
     "type": "text"
   },
   {
-    "name": "planning_licence_url",
-    "type": "text"
-  },
-  {
-    "name": "planning_source_url",
-    "type": "text"
-  },
-  {
-    "name": "radius_m",
-    "type": "integer"
-  },
-  {
     "name": "sale_id",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
     "type": "text"
   }
 ]

@@ -8,7 +8,11 @@
     "type": "double precision"
   },
   {
-    "name": "licence",
+    "name": "longitude",
+    "type": "double precision"
+  },
+  {
+    "name": "source_url",
     "type": "text"
   },
   {
@@ -16,15 +20,11 @@
     "type": "text"
   },
   {
-    "name": "longitude",
-    "type": "double precision"
-  },
-  {
-    "name": "sale_id",
+    "name": "licence",
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "sale_id",
     "type": "text"
   }
 ]

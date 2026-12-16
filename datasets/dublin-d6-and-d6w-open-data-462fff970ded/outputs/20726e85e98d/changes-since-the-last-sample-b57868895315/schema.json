@@ -1,5 +1,9 @@
 [
   {
+    "name": "record_label",
+    "type": "text"
+  },
+  {
     "name": "change_type",
     "type": "text"
   },
@@ -8,11 +12,7 @@
     "type": "text"
   },
   {
-    "name": "record_key",
-    "type": "text"
-  },
-  {
-    "name": "record_label",
+    "name": "source_url",
     "type": "text"
   },
   {
@@ -28,11 +28,11 @@
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "comparison_scope",
     "type": "text"
   },
   {
-    "name": "comparison_scope",
+    "name": "record_key",
     "type": "text"
   }
 ]

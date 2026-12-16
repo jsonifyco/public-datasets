@@ -1,51 +1,51 @@
-agency_id,licence,licence_url,route_id,route_long_name,route_short_name,service_date,source_url,stop_id
-240,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,240_845_c,Birr - Dublin,845,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000908
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X32_c,Kildare Innovation Campus - UCD Belfield,X32,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000773
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_70_c_a,Dunboyne - Burlington Rd,70,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB007370
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_44_c_a,Enniskerry - DCU,44,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002902
-2,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2_133_e,Dublin - Wicklow,133,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000848
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_74,Dundrum Luas - Eden Quay,74,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB007293
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_70_c_a,Dunboyne - Burlington Rd,70,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB007333
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X25_c,Maynooth - Easton Rd - UCD,X25,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000758
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15B_c_a,Merrion Square - Stocking Avenue,15B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002916
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X30_d,Dodsboro - UCD,X30,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000773
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_38B_c_a,Damastown via Ballycoolin Ind Est - Burlington Rd,38B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000751
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_68A_c_a,Hawkins Street - Bulfin Road,68A,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001362
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_7B_c_a,Shankill - Mountjoy Square,7B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000842
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_7B_c_a,Shankill - Mountjoy Square,7B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000786
-290,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,290_181_d,Glendalough - Dublin,181,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000847
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15B_c_a,Merrion Square - Stocking Avenue,15B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB007577
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_E2_a,Dun Laoghaire - Harristown,E2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000848
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_F2_a,Charlestown SC - Rossmore,F2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8230DB001114
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_S2,Sean Moore Road - Heuston Station,S2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002473
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_37_c_a,Blanchardstown Shopping Centre - Wilton Terrace,37,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000784
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15D_c_a,Merrion Square - Whitechurch,15D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001080
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X2_a,Newcastle - Hawkins Street,X2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000772
-663,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,663_700,Dublin Airport - Leopardstown,700,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000759
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_51D_c_a,Aston Quay - Clondalkin,51D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000752
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15A_c_a,Merrion Square - Limekiln Avenue,15A,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001169
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X31_c,River Forest - UCD Belfield,X31,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000773
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_11_c_a,Phoenix Park - Sandyford Business District,11,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000846
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_F3_a,Charlestown SC - Limekiln Avenue,F3,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002388
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_7B_c_a,Shankill - Mountjoy Square,7B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000773
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_X28_d,Salesian College - Celbridge Main St - UCD,X28,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000757
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_65B_c_a,Poolbeg Street - Citywest,65B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001169
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_77X_c_a,Citywest - UCD Belfield,77X,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000760
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15A_c_a,Merrion Square - Limekiln Avenue,15A,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001081
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_41X_c_a,Swords - UCD Belfield,41X,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000775
-290,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,290_181_d,Glendalough - Dublin,181,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000908
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_S2,Sean Moore Road - Heuston Station,S2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002796
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_7D_c_a,Dalkey - Mountjoy Square,7D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000759
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_65_e,Poolbeg Street - Blessington/Ballymore,65,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001352
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_39_c_a,Ongar - Burlington Rd,39,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB007339
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_7D_c_a,Dalkey - Mountjoy Square,7D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000786
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_65B_c_a,Poolbeg Street - Citywest,65B,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001085
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_F2_a,Charlestown SC - Rossmore,F2,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002393
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_142_e_a,Portmarnock - UCD (Belfield),142,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB004528
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15D_c_a,Merrion Square - Whitechurch,15D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002914
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_44D_a,Dundrum - OCS,44D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002899
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15D_c_a,Merrion Square - Whitechurch,15D,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002986
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_F3_a,Charlestown SC - Limekiln Avenue,F3,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB002437
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_70_c_a,Dunboyne - Burlington Rd,70,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000751
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_15_c_a,Ballycullen Road - Clongriffin,15,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB001122
-1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,1_44_c_a,Enniskerry - DCU,44,2026-11-30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,8220DB000854
+route_long_name,route_short_name,source_url,licence,licence_url,service_date,stop_id,route_id,agency_id
+Birr - Dublin,845,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000908,240_845_c,240
+Kildare Innovation Campus - UCD Belfield,X32,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000773,1_X32_c,1
+Dunboyne - Burlington Rd,70,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB007370,1_70_c_a,1
+Enniskerry - DCU,44,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002902,1_44_c_a,1
+Dublin - Wicklow,133,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000848,2_133_e,2
+Dundrum Luas - Eden Quay,74,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB007293,1_74,1
+Dunboyne - Burlington Rd,70,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB007333,1_70_c_a,1
+Maynooth - Easton Rd - UCD,X25,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000758,1_X25_c,1
+Merrion Square - Stocking Avenue,15B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002916,1_15B_c_a,1
+Dodsboro - UCD,X30,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000773,1_X30_d,1
+Damastown via Ballycoolin Ind Est - Burlington Rd,38B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000751,1_38B_c_a,1
+Hawkins Street - Bulfin Road,68A,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001362,1_68A_c_a,1
+Shankill - Mountjoy Square,7B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000842,1_7B_c_a,1
+Shankill - Mountjoy Square,7B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000786,1_7B_c_a,1
+Glendalough - Dublin,181,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000847,290_181_d,290
+Merrion Square - Stocking Avenue,15B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB007577,1_15B_c_a,1
+Dun Laoghaire - Harristown,E2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000848,1_E2_a,1
+Charlestown SC - Rossmore,F2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8230DB001114,1_F2_a,1
+Sean Moore Road - Heuston Station,S2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002473,1_S2,1
+Blanchardstown Shopping Centre - Wilton Terrace,37,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000784,1_37_c_a,1
+Merrion Square - Whitechurch,15D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001080,1_15D_c_a,1
+Newcastle - Hawkins Street,X2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000772,1_X2_a,1
+Dublin Airport - Leopardstown,700,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000759,663_700,663
+Aston Quay - Clondalkin,51D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000752,1_51D_c_a,1
+Merrion Square - Limekiln Avenue,15A,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001169,1_15A_c_a,1
+River Forest - UCD Belfield,X31,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000773,1_X31_c,1
+Phoenix Park - Sandyford Business District,11,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000846,1_11_c_a,1
+Charlestown SC - Limekiln Avenue,F3,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002388,1_F3_a,1
+Shankill - Mountjoy Square,7B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000773,1_7B_c_a,1
+Salesian College - Celbridge Main St - UCD,X28,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000757,1_X28_d,1
+Poolbeg Street - Citywest,65B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001169,1_65B_c_a,1
+Citywest - UCD Belfield,77X,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000760,1_77X_c_a,1
+Merrion Square - Limekiln Avenue,15A,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001081,1_15A_c_a,1
+Swords - UCD Belfield,41X,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000775,1_41X_c_a,1
+Glendalough - Dublin,181,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000908,290_181_d,290
+Sean Moore Road - Heuston Station,S2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002796,1_S2,1
+Dalkey - Mountjoy Square,7D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000759,1_7D_c_a,1
+Poolbeg Street - Blessington/Ballymore,65,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001352,1_65_e,1
+Ongar - Burlington Rd,39,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB007339,1_39_c_a,1
+Dalkey - Mountjoy Square,7D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000786,1_7D_c_a,1
+Poolbeg Street - Citywest,65B,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001085,1_65B_c_a,1
+Charlestown SC - Rossmore,F2,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002393,1_F2_a,1
+Portmarnock - UCD (Belfield),142,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB004528,1_142_e_a,1
+Merrion Square - Whitechurch,15D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002914,1_15D_c_a,1
+Dundrum - OCS,44D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002899,1_44D_a,1
+Merrion Square - Whitechurch,15D,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002986,1_15D_c_a,1
+Charlestown SC - Limekiln Avenue,F3,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB002437,1_F3_a,1
+Dunboyne - Burlington Rd,70,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000751,1_70_c_a,1
+Ballycullen Road - Clongriffin,15,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB001122,1_15_c_a,1
+Enniskerry - DCU,44,https://www.transportforireland.ie/transitData/Data/GTFS_All.zip,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-11-30,8220DB000854,1_44_c_a,1

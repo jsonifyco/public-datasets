@@ -1,6 +1,6 @@
 [
   {
-    "name": "attribution",
+    "name": "name",
     "type": "text"
   },
   {
@@ -8,27 +8,15 @@
     "type": "double precision"
   },
   {
-    "name": "licence",
-    "type": "text"
-  },
-  {
-    "name": "licence_evidence_url",
-    "type": "text"
-  },
-  {
-    "name": "licence_url",
-    "type": "text"
-  },
-  {
     "name": "longitude",
     "type": "double precision"
   },
   {
-    "name": "name",
+    "name": "source_url",
     "type": "text"
   },
   {
-    "name": "record_type",
+    "name": "routes",
     "type": "text"
   },
   {
@@ -36,7 +24,11 @@
     "type": "integer"
   },
   {
-    "name": "routes",
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "stop_code",
     "type": "text"
   },
   {
@@ -44,11 +36,19 @@
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "licence",
     "type": "text"
   },
   {
-    "name": "stop_code",
+    "name": "licence_url",
+    "type": "text"
+  },
+  {
+    "name": "licence_evidence_url",
+    "type": "text"
+  },
+  {
+    "name": "attribution",
     "type": "text"
   },
   {

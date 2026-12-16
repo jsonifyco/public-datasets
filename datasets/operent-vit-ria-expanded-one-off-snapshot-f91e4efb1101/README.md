@@ -23,13 +23,13 @@ Published: 2026-11-09T21:12:18.908121Z · Producing pipeline version: 5
 
 [CSV sample](outputs/98daa1ec20b8/nightly-rates-115ea5b7fd74/sample.csv) · [JSON sample](outputs/98daa1ec20b8/nightly-rates-115ea5b7fd74/sample.json) · [Schema](outputs/98daa1ec20b8/nightly-rates-115ea5b7fd74/schema.json)
 
-| available | bedrooms | collected\_at | currency | date | listing\_id | listing\_url | max\_guests |
+| title | nightly\_price | currency | date | listing\_url | available | source | neighbourhood |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| True | 2 | 2026\-11\-09T20:57:28\.828480\+00:00 | BRL | 2026\-12\-05 | 575338422308214664 | [https://www\.airbnb\.com/rooms/575338422308214664](<https://www.airbnb.com/rooms/575338422308214664>) | 4 |
-| False | 1 | 2026\-11\-09T20:26:18\.472317\+00:00 | BRL | 2026\-11\-20 | 1003570746183939076 | [https://www\.airbnb\.com/rooms/1003570746183939076](<https://www.airbnb.com/rooms/1003570746183939076>) | 3 |
-| False | 1 | 2026\-11\-09T20:53:41\.409697\+00:00 | BRL | 2026\-12\-04 | 1605343771835530637 | [https://www\.airbnb\.com/rooms/1605343771835530637](<https://www.airbnb.com/rooms/1605343771835530637>) | 4 |
-| False | 1 | 2026\-11\-09T18:03:39\.846568\+00:00 | BRL | 2026\-11\-15 | 1303003515196813014 | [https://www\.airbnb\.com/rooms/1303003515196813014](<https://www.airbnb.com/rooms/1303003515196813014>) | 2 |
-| False | 1 | 2026\-11\-09T20:27:53\.986774\+00:00 | BRL | 2026\-11\-21 | 1699204827655414943 | [https://www\.airbnb\.com/rooms/1699204827655414943](<https://www.airbnb.com/rooms/1699204827655414943>) | 3 |
+| Lovely apartment in the Historic Center of Vitória | 388\.5 | BRL | 2026\-12\-05 | [https://www\.airbnb\.com/rooms/575338422308214664](<https://www.airbnb.com/rooms/575338422308214664>) | True | airbnb | Centro |
+| Luxury flat in Mata da Praia\. | None | BRL | 2026\-11\-20 | [https://www\.airbnb\.com/rooms/1003570746183939076](<https://www.airbnb.com/rooms/1003570746183939076>) | False | airbnb | Mata da Praia |
+| Next to the airport • 2 blocks from the sea • Air\-conditioned | None | BRL | 2026\-12\-04 | [https://www\.airbnb\.com/rooms/1605343771835530637](<https://www.airbnb.com/rooms/1605343771835530637>) | False | airbnb | None |
+| APART 1 en\-suite with air\-conditioning, Praia Do Canto 1 min to the beach\. | None | BRL | 2026\-11\-15 | [https://www\.airbnb\.com/rooms/1303003515196813014](<https://www.airbnb.com/rooms/1303003515196813014>) | False | airbnb | Praia do Canto |
+| Studio in Vitória | None | BRL | 2026\-11\-21 | [https://www\.airbnb\.com/rooms/1699204827655414943](<https://www.airbnb.com/rooms/1699204827655414943>) | False | airbnb | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| available | boolean |
-| bedrooms | integer |
-| collected\_at | text |
+| title | text |
+| nightly\_price | double precision |
 | currency | text |
 | date | text |
-| listing\_id | text |
 | listing\_url | text |
+| available | boolean |
+| source | text |
+| neighbourhood | text |
+| property\_type | text |
+| bedrooms | integer |
 | max\_guests | integer |
 | min\_nights | integer |
-| neighbourhood | text |
-| nightly\_price | double precision |
-| property\_type | text |
 | rating | double precision |
 | review\_count | integer |
-| source | text |
-| title | text |
+| collected\_at | text |
+| listing\_id | text |
 
 ## How the pipeline works
 

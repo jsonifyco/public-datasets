@@ -1,15 +1,11 @@
 [
   {
-    "name": "available",
-    "type": "boolean"
-  },
-  {
-    "name": "bedrooms",
-    "type": "integer"
-  },
-  {
-    "name": "collected_at",
+    "name": "title",
     "type": "text"
+  },
+  {
+    "name": "nightly_price",
+    "type": "double precision"
   },
   {
     "name": "currency",
@@ -20,12 +16,28 @@
     "type": "text"
   },
   {
-    "name": "listing_id",
+    "name": "listing_url",
     "type": "text"
   },
   {
-    "name": "listing_url",
+    "name": "available",
+    "type": "boolean"
+  },
+  {
+    "name": "source",
     "type": "text"
+  },
+  {
+    "name": "neighbourhood",
+    "type": "text"
+  },
+  {
+    "name": "property_type",
+    "type": "text"
+  },
+  {
+    "name": "bedrooms",
+    "type": "integer"
   },
   {
     "name": "max_guests",
@@ -36,18 +48,6 @@
     "type": "integer"
   },
   {
-    "name": "neighbourhood",
-    "type": "text"
-  },
-  {
-    "name": "nightly_price",
-    "type": "double precision"
-  },
-  {
-    "name": "property_type",
-    "type": "text"
-  },
-  {
     "name": "rating",
     "type": "double precision"
   },
@@ -56,11 +56,11 @@
     "type": "integer"
   },
   {
-    "name": "source",
+    "name": "collected_at",
     "type": "text"
   },
   {
-    "name": "title",
+    "name": "listing_id",
     "type": "text"
   }
 ]

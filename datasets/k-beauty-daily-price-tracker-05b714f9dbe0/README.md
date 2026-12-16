@@ -8,7 +8,7 @@ K\-beauty product price observations from public product pages on Olive Young Gl
 
 - Refresh: daily
 - Active pipeline version: 5
-- Last published: 2026-12-14T10:27:50.063827Z
+- Last published: 2026-12-15T09:09:54.224404Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## K\-beauty Daily Price History / prices
 
-793 total rows · 50 sampled · Output revision 27
-Published: 2026-12-14T10:27:50.063827Z · Producing pipeline version: 5
+832 total rows · 50 sampled · Output revision 28
+Published: 2026-12-15T09:09:54.224404Z · Producing pipeline version: 5
 
 [CSV sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/36aefab1c219/prices-fe81f9390ffe/sample.json) · [Schema](outputs/36aefab1c219/prices-fe81f9390ffe/schema.json)
 
-| capture\_date | retailer | brand | product | size | product\_key | product\_url | currency |
+| product | brand | current\_price | currency | list\_price | advertised\_discount\_pct | retailer | size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-02 | Olive Young Global | Torriden | DIVE\-IN Soothing Cream | 100ml | torriden\_dive\_in\_soothing\_cream\_100ml | [https://global\.oliveyoung\.com/product/detail?prdtNo=GA260540587](<https://global.oliveyoung.com/product/detail?prdtNo=GA260540587>) | USD |
-| 2026\-11\-22 | Olive Young Global | COSRX | Advanced Snail 96 Mucin Power Essence | 100ml | cosrx\_advanced\_snail\_96\_mucin\_power\_essence\_100ml | [https://global\.oliveyoung\.com/product/detail?prdtNo=GA210000530](<https://global.oliveyoung.com/product/detail?prdtNo=GA210000530>) | USD |
-| 2026\-12\-02 | Stylevana | Torriden | DIVE\-IN Soothing Cream | 100ml | torriden\_dive\_in\_soothing\_cream\_100ml | [https://www\.stylevana\.com/en\_US/deal\-torriden\-dive\-in\-low\-molecule\-hyaluronic\-acid\-soothing\-cream\-100ml\.html](<https://www.stylevana.com/en_US/deal-torriden-dive-in-low-molecule-hyaluronic-acid-soothing-cream-100ml.html>) | USD |
-| 2026\-12\-13 | Stylevana | Beauty of Joseon | Glow Serum Propolis \+ Niacinamide | 30ml | beauty\_of\_joseon\_glow\_serum\_propolis\_niacinamide\_30ml | [https://www\.stylevana\.com/en\_US/beauty\-of\-joseon\-glow\-serum\-propolis\-niacinamide\-30ml24182\.html](<https://www.stylevana.com/en_US/beauty-of-joseon-glow-serum-propolis-niacinamide-30ml24182.html>) | USD |
-| 2026\-12\-07 | Olive Young Global | COSRX | Advanced Snail 96 Mucin Power Essence | 100ml | cosrx\_advanced\_snail\_96\_mucin\_power\_essence\_100ml | [https://global\.oliveyoung\.com/product/detail?prdtNo=GA210000530](<https://global.oliveyoung.com/product/detail?prdtNo=GA210000530>) | USD |
+| DIVE\-IN Soothing Cream | Torriden | 18\.62 | USD | 28 | 33 | Olive Young Global | 100ml |
+| Advanced Snail 96 Mucin Power Essence | COSRX | 18\.8 | USD | 22 | 14 | Olive Young Global | 100ml |
+| DIVE\-IN Soothing Cream | Torriden | 21\.6 | USD | 27 | None | Stylevana | 100ml |
+| Glow Serum Propolis \+ Niacinamide | Beauty of Joseon | 13\.6 | USD | 17 | None | Stylevana | 30ml |
+| Advanced Snail 96 Mucin Power Essence | COSRX | 22 | USD | None | None | Olive Young Global | 100ml |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| retailer | text |
-| brand | text |
 | product | text |
-| size | text |
-| product\_key | text |
-| product\_url | text |
+| brand | text |
+| current\_price | double precision |
 | currency | text |
-| observation\_key | text |
 | list\_price | double precision |
 | advertised\_discount\_pct | double precision |
-| current\_price | double precision |
+| retailer | text |
+| size | text |
+| product\_url | text |
+| capture\_date | text |
 | in\_stock | boolean |
 | capture\_time | text |
+| product\_key | text |
+| observation\_key | text |
 
 ## How the pipeline works
 

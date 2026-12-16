@@ -23,13 +23,13 @@ Published: 2026-10-22T14:20:21.555858Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3b0a5677c0b5/practitioners-8bb9895cc443/sample.csv) · [JSON sample](outputs/3b0a5677c0b5/practitioners-8bb9895cc443/sample.json) · [Schema](outputs/3b0a5677c0b5/practitioners-8bb9895cc443/schema.json)
 
-| name | city | country | categories | roles | specialties | website | email |
+| name | specialties | city | country | website | email | phone | categories |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Irene TOLU | Lisbon | Portugal | \["Yoga"\] | \["teacher"\] | Yoga instruction | None | None |
-| Dr\.ª Rita Sousa | Porto | Portugal | \["Psychotherapy"\] | \["therapist"\] | Intervenção em trauma, vinculação e regulação emocional com adultos, crianças, adolescentes e famílias; EMDR\. | None | None |
-| Katya | London | United Kingdom | \["Massage"\] | \["therapist"\] | Massage | None | None |
-| Charli Van Ness | London | United Kingdom | \["Yoga"\] | \["teacher"\] | 200\-hour and 300\-hour yoga teacher training | None | None |
-| Zoe | London | United Kingdom | \["Meditation", "Psychotherapy"\] | \["teacher", "therapist"\] | Mindfulness and Mindful Self\-Compassion programmes; counselling\-psychotherapy; mindfulness teacher supervision | None | None |
+| Irene TOLU | Yoga instruction | Lisbon | Portugal | None | None | None | \["Yoga"\] |
+| Dr\.ª Rita Sousa | Intervenção em trauma, vinculação e regulação emocional com adultos, crianças, adolescentes e famílias; EMDR\. | Porto | Portugal | None | None | None | \["Psychotherapy"\] |
+| Katya | Massage | London | United Kingdom | None | None | None | \["Massage"\] |
+| Charli Van Ness | 200\-hour and 300\-hour yoga teacher training | London | United Kingdom | None | None | None | \["Yoga"\] |
+| Zoe | Mindfulness and Mindful Self\-Compassion programmes; counselling\-psychotherapy; mindfulness teacher supervision | London | United Kingdom | None | None | None | \["Meditation", "Psychotherapy"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,14 +38,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | name | text |
+| specialties | text |
 | city | text |
 | country | text |
-| categories | jsonb |
-| roles | jsonb |
-| specialties | text |
 | website | text |
 | email | text |
 | phone | text |
+| categories | jsonb |
+| roles | jsonb |
 | languages | jsonb |
 | qualifications | text |
 | profile\_urls | jsonb |

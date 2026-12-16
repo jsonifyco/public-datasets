@@ -4,23 +4,15 @@
     "type": "text"
   },
   {
+    "name": "specialties",
+    "type": "text"
+  },
+  {
     "name": "city",
     "type": "text"
   },
   {
     "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "categories",
-    "type": "jsonb"
-  },
-  {
-    "name": "roles",
-    "type": "jsonb"
-  },
-  {
-    "name": "specialties",
     "type": "text"
   },
   {
@@ -34,6 +26,14 @@
   {
     "name": "phone",
     "type": "text"
+  },
+  {
+    "name": "categories",
+    "type": "jsonb"
+  },
+  {
+    "name": "roles",
+    "type": "jsonb"
   },
   {
     "name": "languages",

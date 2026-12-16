@@ -1,42 +1,6 @@
 [
   {
-    "name": "best_offer_accepted",
-    "type": "boolean"
-  },
-  {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
     "name": "card",
-    "type": "text"
-  },
-  {
-    "name": "condition",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "grade",
-    "type": "text"
-  },
-  {
-    "name": "image_url",
-    "type": "text"
-  },
-  {
-    "name": "image_urls",
-    "type": "jsonb"
-  },
-  {
-    "name": "item_url",
-    "type": "text"
-  },
-  {
-    "name": "listing_format",
     "type": "text"
   },
   {
@@ -44,15 +8,27 @@
     "type": "text"
   },
   {
-    "name": "price_basis",
+    "name": "sold_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
     "type": "text"
   },
   {
-    "name": "row_key",
+    "name": "sold_date",
     "type": "text"
   },
   {
-    "name": "search_query",
+    "name": "grade",
+    "type": "text"
+  },
+  {
+    "name": "condition",
+    "type": "text"
+  },
+  {
+    "name": "item_url",
     "type": "text"
   },
   {
@@ -64,11 +40,35 @@
     "type": "text"
   },
   {
-    "name": "sold_date",
+    "name": "listing_format",
     "type": "text"
   },
   {
-    "name": "sold_price",
-    "type": "double precision"
+    "name": "best_offer_accepted",
+    "type": "boolean"
+  },
+  {
+    "name": "price_basis",
+    "type": "text"
+  },
+  {
+    "name": "search_query",
+    "type": "text"
+  },
+  {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "image_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "row_key",
+    "type": "text"
   }
 ]

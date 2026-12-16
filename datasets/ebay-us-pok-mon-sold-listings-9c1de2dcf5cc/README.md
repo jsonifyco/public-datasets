@@ -8,7 +8,7 @@ eBay US sold listings for Pokémon cards, with displayed sold price, shipping, s
 
 - Refresh: daily
 - Active pipeline version: 3
-- Last published: 2026-12-14T09:36:46.324926Z
+- Last published: 2026-12-15T09:11:53.701741Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## eBay Pokémon sold sales and summaries / listings
 
-26,233 total rows · 50 sampled · Output revision 32
-Published: 2026-12-14T09:36:46.324926Z · Producing pipeline version: 3
+27,123 total rows · 50 sampled · Output revision 33
+Published: 2026-12-15T09:11:53.701741Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.csv) · [JSON sample](outputs/77b8757ad9a2/listings-8a836f245cd6/sample.json) · [Schema](outputs/77b8757ad9a2/listings-8a836f245cd6/schema.json)
 
-| best\_offer\_accepted | captured\_at | card | condition | currency | grade | image\_url | image\_urls |
+| card | listing\_title | sold\_price | currency | sold\_date | grade | condition | item\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | 2026\-11\-19T09:00:14\.653814\+00:00 | Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/9SMAAeSwuRRq6LnG/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/9SMAAeSwuRRq6LnG/s-l1600.jpg>)"\] |
-| None | 2026\-12\-10T09:04:50\.269345\+00:00 | Lugia V Silver Tempest Alt Art 186/195 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/kHsAAeSwkn9rDky\~/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/kHsAAeSwkn9rDky~/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/kHsAAeSwkn9rDky\~/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/kHsAAeSwkn9rDky~/s-l1600.jpg>)"\] |
-| None | 2026\-12\-04T09:01:16\.373411\+00:00 | Espeon VMAX Fusion Strike Alt Art 270/264 \| PSA 10 | New \(Other\) | USD | PSA 10 | [https://i\.ebayimg\.com/images/g/d88AAeSwClZrC0ki/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/d88AAeSwClZrC0ki/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/d88AAeSwClZrC0ki/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/d88AAeSwClZrC0ki/s-l1600.jpg>)"\] |
-| None | 2026\-11\-25T09:01:00\.785634\+00:00 | Venusaur ex 151 SIR 198/165 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/Y7cAAeSwQBZq\~hze/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/Y7cAAeSwQBZq~hze/s-l1600.jpg>)"\] |
-| None | 2026\-12\-06T09:00:53\.355513\+00:00 | Charizard Base Set Unlimited 4/102 \| raw | Pre\-Owned | USD | raw \(no grading stated\) | [https://i\.ebayimg\.com/images/g/LCQAAeSwq1NrB1yl/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/LCQAAeSwq1NrB1yl/s-l1600.jpg>) | \["[https://i\.ebayimg\.com/images/g/LCQAAeSwq1NrB1yl/s\-l1600\.jpg](<https://i.ebayimg.com/images/g/LCQAAeSwq1NrB1yl/s-l1600.jpg>)"\] |
+| Glaceon VMAX Evolving Skies Alt Art 209/203 \| PSA 10 | 2021 Pokemon SWSH Evolving Skies Glaceon VMAX \#209/203 PSA 10 GEM MINT | 425 | USD | 2026\-11\-07 | PSA 10 | New \(Other\) | [https://www\.ebay\.com/itm/377615688482](<https://www.ebay.com/itm/377615688482>) |
+| Lugia V Silver Tempest Alt Art 186/195 \| raw | Lugia V \(Alternate Full Art\) 186/195 Swsh12: Sword &amp; Shield \- Silver Tempest\.\.\. | 330 | USD | 2026\-12\-08 | raw \(no grading stated\) | Pre\-Owned | [https://www\.ebay\.com/itm/920204090640](<https://www.ebay.com/itm/920204090640>) |
+| Espeon VMAX Fusion Strike Alt Art 270/264 \| PSA 10 | Pokemon Company 2021 Fusion Strike Espeon VMAX 270/264 Secret Rare PSA 10 | 585 | USD | 2026\-12\-03 | PSA 10 | New \(Other\) | [https://www\.ebay\.com/itm/206733309305](<https://www.ebay.com/itm/206733309305>) |
+| Venusaur ex 151 SIR 198/165 \| raw | Venusaur ex \- 198/165 151 Holo Special Illustration Pokemon \- NM/LP | 85 | USD | 2026\-11\-18 | raw \(no grading stated\) | Pre\-Owned | [https://www\.ebay\.com/itm/366820432843](<https://www.ebay.com/itm/366820432843>) |
+| Charizard Base Set Unlimited 4/102 \| raw | Wizards of the Coast Charizard Base Set 4/102 Unlimited Rare 120 HP | 365 | USD | 2026\-12\-02 | raw \(no grading stated\) | Pre\-Owned | [https://www\.ebay\.com/itm/147697990727](<https://www.ebay.com/itm/147697990727>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,39 +37,39 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| best\_offer\_accepted | boolean |
-| captured\_at | text |
 | card | text |
-| condition | text |
-| currency | text |
-| grade | text |
-| image\_url | text |
-| image\_urls | jsonb |
-| item\_url | text |
-| listing\_format | text |
 | listing\_title | text |
-| price\_basis | text |
-| row\_key | text |
-| search\_query | text |
+| sold\_price | double precision |
+| currency | text |
+| sold\_date | text |
+| grade | text |
+| condition | text |
+| item\_url | text |
 | shipping\_cost | double precision |
 | shipping\_text | text |
-| sold\_date | text |
-| sold\_price | double precision |
+| listing\_format | text |
+| best\_offer\_accepted | boolean |
+| price\_basis | text |
+| search\_query | text |
+| captured\_at | text |
+| image\_url | text |
+| image\_urls | jsonb |
+| row\_key | text |
 
 ## eBay Pokémon sold sales and summaries / summaries
 
-600 total rows · 50 sampled · Output revision 32
-Published: 2026-12-14T09:36:46.324926Z · Producing pipeline version: 3
+620 total rows · 50 sampled · Output revision 33
+Published: 2026-12-15T09:11:53.701741Z · Producing pipeline version: 3
 
 [CSV sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/77b8757ad9a2/summaries-c626a992e31b/sample.json) · [Schema](outputs/77b8757ad9a2/summaries-c626a992e31b/schema.json)
 
-| best\_offer\_count | captured\_at | card | coverage | currency | max\_sold\_price | median\_sold\_price | min\_sold\_price |
+| card | median\_sold\_price | currency | sales\_count | min\_sold\_price | max\_sold\_price | window\_start | window\_end |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | 2026\-12\-12T09:01:11\.229891\+00:00 | Charizard Base Set Unlimited 4/102 \| raw | sale limit reached | USD | 1300 | 334\.995 | 121\.99 |
-| 12 | 2026\-11\-23T09:00:30\.057543\+00:00 | Pikachu ex Surging Sparks SIR 238/191 \| PSA 10 | sale limit reached | USD | 900 | 699\.99 | 520 |
-| 11 | 2026\-12\-03T09:01:12\.826481\+00:00 | Gengar VMAX Fusion Strike Alt Art 271/264 \| raw | sale limit reached | USD | 1500 | 750 | 24 |
-| 10 | 2026\-11\-18T14:35:00\.474031\+00:00 | Pikachu VMAX Vivid Voltage Rainbow 188/185 \| raw | available results exhausted | USD | 265 | 139\.35 | 20 |
-| 14 | 2026\-12\-03T09:01:12\.826481\+00:00 | Magikarp Paldea Evolved Illustration Rare 203/193 \| raw | sale limit reached | USD | 575 | 187\.5 | 38\.32 |
+| Charizard Base Set Unlimited 4/102 \| raw | 334\.995 | USD | 50 | 121\.99 | 1300 | 2026\-11\-12 | 2026\-12\-12 |
+| Pikachu ex Surging Sparks SIR 238/191 \| PSA 10 | 699\.99 | USD | 50 | 520 | 900 | 2026\-10\-24 | 2026\-11\-23 |
+| Gengar VMAX Fusion Strike Alt Art 271/264 \| raw | 750 | USD | 50 | 24 | 1500 | 2026\-11\-03 | 2026\-12\-03 |
+| Pikachu VMAX Vivid Voltage Rainbow 188/185 \| raw | 139\.35 | USD | 45 | 20 | 265 | 2026\-10\-19 | 2026\-11\-18 |
+| Magikarp Paldea Evolved Illustration Rare 203/193 \| raw | 187\.5 | USD | 50 | 38\.32 | 575 | 2026\-11\-03 | 2026\-12\-03 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -77,23 +77,23 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| best\_offer\_count | integer |
-| captured\_at | text |
 | card | text |
-| coverage | text |
-| currency | text |
-| max\_sold\_price | double precision |
 | median\_sold\_price | double precision |
+| currency | text |
+| sales\_count | integer |
 | min\_sold\_price | double precision |
-| pages\_read | integer |
+| max\_sold\_price | double precision |
+| window\_start | text |
+| window\_end | text |
+| best\_offer\_count | integer |
+| unknown\_offer\_status\_count | integer |
+| captured\_at | text |
+| search\_query | text |
+| coverage | text |
 | price\_basis | text |
+| pages\_read | integer |
 | rejected\_results | integer |
 | row\_key | text |
-| sales\_count | integer |
-| search\_query | text |
-| unknown\_offer\_status\_count | integer |
-| window\_end | text |
-| window\_start | text |
 
 ## How the pipeline works
 

@@ -198,6 +198,28 @@
     "sold_price": 60
   },
   {
+    "best_offer_accepted": true,
+    "captured_at": "2026-12-15T09:01:17.620503+00:00",
+    "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/WrUAAeSwtZ1rGvil/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/WrUAAeSwtZ1rGvil/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/900161076971",
+    "listing_format": "best offer accepted",
+    "listing_title": "Greninja ex 214/167 SV06 Twilight Masquerade SIR Full Art Holo",
+    "price_basis": "asking price; accepted offer undisclosed",
+    "row_key": "2026-12-15T09:01:17.620503+00:00|Greninja ex Twilight Masquerade SIR 214/167 | raw|900161076971",
+    "search_query": "Greninja ex 214/167 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.63,
+    "shipping_text": "$6.63",
+    "sold_date": "2026-12-14",
+    "sold_price": 215
+  },
+  {
     "best_offer_accepted": null,
     "captured_at": "2026-12-03T09:01:12.826481+00:00",
     "card": "Sylveon VMAX Evolving Skies Alt Art 212/203 | PSA 10",
@@ -661,6 +683,28 @@
   },
   {
     "best_offer_accepted": null,
+    "captured_at": "2026-12-15T09:01:17.620503+00:00",
+    "card": "Blastoise ex 151 SIR 200/165 | raw",
+    "condition": "Pre-Owned",
+    "currency": "USD",
+    "grade": "raw (no grading stated)",
+    "image_url": "https://i.ebayimg.com/images/g/Mb0AAeSwrH1rFZl3/s-l1600.jpg",
+    "image_urls": [
+      "https://i.ebayimg.com/images/g/Mb0AAeSwrH1rFZl3/s-l1600.jpg"
+    ],
+    "item_url": "https://www.ebay.com/itm/237231447802",
+    "listing_format": "auction",
+    "listing_title": "Blastoise ex 2023 Pokemon SV 151 #200/165 SIR",
+    "price_basis": "displayed sold price",
+    "row_key": "2026-12-15T09:01:17.620503+00:00|Blastoise ex 151 SIR 200/165 | raw|237231447802",
+    "search_query": "Blastoise ex 200/165 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
+    "shipping_cost": 6.75,
+    "shipping_text": "$6.75",
+    "sold_date": "2026-12-13",
+    "sold_price": 76
+  },
+  {
+    "best_offer_accepted": null,
     "captured_at": "2026-12-12T09:01:11.229891+00:00",
     "card": "Charizard ex 151 SIR 199/165 | raw",
     "condition": "Pre-Owned",
@@ -1054,49 +1098,5 @@
     "shipping_text": "$14.05",
     "sold_date": "2026-11-16",
     "sold_price": 772.91
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-12-08T09:02:16.355598+00:00",
-    "card": "Greninja ex Twilight Masquerade SIR 214/167 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/7HUAAeSwf85rCc10/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/7HUAAeSwf85rCc10/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/137968277837",
-    "listing_format": "buy it now",
-    "listing_title": "2024 POKEMON GRENINJA EX TWILIGHT MASQUERADE SPECIAL ILLUSTRATION #214/167! MINT",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-12-08T09:02:16.355598+00:00|Greninja ex Twilight Masquerade SIR 214/167 | raw|137968277837",
-    "search_query": "Greninja ex 214/167 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 8.8,
-    "shipping_text": "$8.80",
-    "sold_date": "2026-12-01",
-    "sold_price": 225
-  },
-  {
-    "best_offer_accepted": null,
-    "captured_at": "2026-11-30T09:01:12.087150+00:00",
-    "card": "Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw",
-    "condition": "Pre-Owned",
-    "currency": "USD",
-    "grade": "raw (no grading stated)",
-    "image_url": "https://i.ebayimg.com/images/g/DCwAAeSwJUpq-w1s/s-l1600.jpg",
-    "image_urls": [
-      "https://i.ebayimg.com/images/g/DCwAAeSwJUpq-w1s/s-l1600.jpg"
-    ],
-    "item_url": "https://www.ebay.com/itm/327459590032",
-    "listing_format": "buy it now",
-    "listing_title": "Pokémon Company Arceus VSTAR GG70/GG70 Crown Zenith Galarian Gallery Holo",
-    "price_basis": "displayed price; offer status unknown",
-    "row_key": "2026-11-30T09:01:12.087150+00:00|Arceus VSTAR Crown Zenith Galarian Gallery GG70/GG70 | raw|327459590032",
-    "search_query": "Arceus VSTAR GG70/GG70 -PSA -CGC -BGS -graded -slab -proxy -jumbo -lot -Japanese",
-    "shipping_cost": 16.03,
-    "shipping_text": "$16.03",
-    "sold_date": "2026-11-16",
-    "sold_price": 65.48
   }
 ]

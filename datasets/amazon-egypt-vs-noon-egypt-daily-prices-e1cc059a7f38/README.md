@@ -8,7 +8,7 @@ Product offer data from Amazon\.eg and Noon Egypt, including prices in Egyptian 
 
 - Refresh: daily
 - Active pipeline version: 2
-- Last published: 2026-12-14T10:14:08.610618Z
+- Last published: 2026-12-15T09:03:38.568905Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Egypt Retail Price History / price\_history
 
-838 total rows · 50 sampled · Output revision 17
-Published: 2026-12-14T10:14:08.610618Z · Producing pipeline version: 2
+888 total rows · 50 sampled · Output revision 18
+Published: 2026-12-15T09:03:38.568905Z · Producing pipeline version: 2
 
 [CSV sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.csv) · [JSON sample](outputs/a022452a87f5/price-history-3b9b0d17ff6d/sample.json) · [Schema](outputs/a022452a87f5/price-history-3b9b0d17ff6d/schema.json)
 
-| capture\_date | retailer | brand | product\_name | model\_or\_size | price\_egp | was\_price\_egp | discount\_pct |
+| product\_name | brand | price\_egp | was\_price\_egp | discount\_pct | retailer | model\_or\_size | product\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-29 | amazon\_eg | Braun | Braun MultiQuick 5 Hand Blender | MQ5235 WH | 3890 | None | None |
-| 2026\-11\-29 | noon\_eg | Samsung | Galaxy A17 | 4G, 8 GB RAM / 256 GB, Gray | 16950 | 18888 | 10\.26 |
-| 2026\-11\-29 | amazon\_eg | Samsung | Galaxy A16 | 4G, 4 GB RAM / 128 GB, Gray | None | None | None |
-| 2026\-11\-29 | amazon\_eg | Pampers | Pampers Baby Dry Taped Diapers | Size 2, 60 diapers | 379\.99 | 392 | 3\.06 |
-| 2026\-11\-29 | amazon\_eg | Pampers | Pampers Premium Extra Care Taped Diapers | Size 4, 58 diapers | 398 | 504 | 21\.03 |
+| Braun MultiQuick 5 Hand Blender | Braun | 3890 | None | None | amazon\_eg | MQ5235 WH | [https://www\.amazon\.eg/dp/B0C9XNMLNP?language=en\_AE](<https://www.amazon.eg/dp/B0C9XNMLNP?language=en_AE>) |
+| Galaxy A17 | Samsung | 16950 | 18888 | 10\.26 | noon\_eg | 4G, 8 GB RAM / 256 GB, Gray | [https://www\.noon\.com/egypt\-en/galaxy\-a17\-dual\-sim\-4g\-gray\-8gb\-ram\-256gb\-middle\-east\-version/N70214274V/p/](<https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/>) |
+| Galaxy A16 | Samsung | None | None | None | amazon\_eg | 4G, 4 GB RAM / 128 GB, Gray | [https://www\.amazon\.eg/dp/B0DM1R9X2P?language=en\_AE](<https://www.amazon.eg/dp/B0DM1R9X2P?language=en_AE>) |
+| Pampers Baby Dry Taped Diapers | Pampers | 379\.99 | 392 | 3\.06 | amazon\_eg | Size 2, 60 diapers | [https://www\.amazon\.eg/dp/B08X68PNCQ?language=en\_AE](<https://www.amazon.eg/dp/B08X68PNCQ?language=en_AE>) |
+| Pampers Premium Extra Care Taped Diapers | Pampers | 398 | 504 | 21\.03 | amazon\_eg | Size 4, 58 diapers | [https://www\.amazon\.eg/dp/B0BF5DP9RN?language=en\_AE](<https://www.amazon.eg/dp/B0BF5DP9RN?language=en_AE>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| retailer | text |
-| brand | text |
 | product\_name | text |
-| model\_or\_size | text |
+| brand | text |
 | price\_egp | double precision |
 | was\_price\_egp | double precision |
 | discount\_pct | double precision |
+| retailer | text |
+| model\_or\_size | text |
+| product\_url | text |
+| capture\_date | text |
 | in\_stock | boolean |
 | offer\_status | text |
 | seller\_name | text |
 | fulfilled\_by | text |
-| product\_url | text |
 
 ## How the pipeline works
 

@@ -1,22 +1,10 @@
 [
   {
-    "name": "capture_date",
-    "type": "text"
-  },
-  {
-    "name": "retailer",
-    "type": "text"
-  },
-  {
-    "name": "brand",
-    "type": "text"
-  },
-  {
     "name": "product_name",
     "type": "text"
   },
   {
-    "name": "model_or_size",
+    "name": "brand",
     "type": "text"
   },
   {
@@ -32,6 +20,22 @@
     "type": "double precision"
   },
   {
+    "name": "retailer",
+    "type": "text"
+  },
+  {
+    "name": "model_or_size",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
     "name": "in_stock",
     "type": "boolean"
   },
@@ -45,10 +49,6 @@
   },
   {
     "name": "fulfilled_by",
-    "type": "text"
-  },
-  {
-    "name": "product_url",
     "type": "text"
   }
 ]

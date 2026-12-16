@@ -1,18 +1,10 @@
 [
   {
-    "name": "marketplace",
-    "type": "text"
-  },
-  {
     "name": "listing_title",
     "type": "text"
   },
   {
-    "name": "listing_url",
-    "type": "text"
-  },
-  {
-    "name": "seller",
+    "name": "marketplace",
     "type": "text"
   },
   {
@@ -21,6 +13,14 @@
   },
   {
     "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
+    "name": "seller",
     "type": "text"
   },
   {

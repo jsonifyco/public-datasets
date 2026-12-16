@@ -1,5 +1,21 @@
 [
   {
+    "name": "listing_title",
+    "type": "text"
+  },
+  {
+    "name": "marketplace",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
     "name": "captured_at",
     "type": "text"
   },
@@ -12,23 +28,11 @@
     "type": "text"
   },
   {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "listing_title",
-    "type": "text"
-  },
-  {
     "name": "listing_url",
     "type": "text"
   },
   {
     "name": "main_image_url",
-    "type": "text"
-  },
-  {
-    "name": "marketplace",
     "type": "text"
   },
   {
@@ -38,10 +42,6 @@
   {
     "name": "matched_jaanuu_url",
     "type": "text"
-  },
-  {
-    "name": "price",
-    "type": "double precision"
   },
   {
     "name": "seller",

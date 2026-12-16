@@ -1,14 +1,6 @@
 [
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "main_image_url",
+    "name": "product_name",
     "type": "text"
   },
   {
@@ -16,7 +8,15 @@
     "type": "double precision"
   },
   {
-    "name": "product_name",
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "main_image_url",
     "type": "text"
   },
   {

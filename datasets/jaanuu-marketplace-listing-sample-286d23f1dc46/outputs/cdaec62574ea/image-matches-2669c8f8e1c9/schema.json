@@ -1,18 +1,10 @@
 [
   {
-    "name": "marketplace",
-    "type": "text"
-  },
-  {
     "name": "listing_title",
     "type": "text"
   },
   {
-    "name": "listing_url",
-    "type": "text"
-  },
-  {
-    "name": "seller",
+    "name": "marketplace",
     "type": "text"
   },
   {
@@ -28,7 +20,15 @@
     "type": "text"
   },
   {
+    "name": "matched_jaanuu_image_url",
+    "type": "text"
+  },
+  {
     "name": "matched_jaanuu_product",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
     "type": "text"
   },
   {
@@ -36,12 +36,8 @@
     "type": "text"
   },
   {
-    "name": "matched_jaanuu_image_url",
+    "name": "seller",
     "type": "text"
-  },
-  {
-    "name": "similarity_score",
-    "type": "double precision"
   },
   {
     "name": "match_type",
@@ -50,6 +46,10 @@
   {
     "name": "confidence",
     "type": "text"
+  },
+  {
+    "name": "similarity_score",
+    "type": "double precision"
   },
   {
     "name": "visual_notes",

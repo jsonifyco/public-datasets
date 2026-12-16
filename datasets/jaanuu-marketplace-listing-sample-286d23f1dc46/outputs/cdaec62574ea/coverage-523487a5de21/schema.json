@@ -4,16 +4,16 @@
     "type": "text"
   },
   {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "status",
     "type": "text"
   },
   {
     "name": "lead_count",
     "type": "numeric"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
   },
   {
     "name": "official_count",

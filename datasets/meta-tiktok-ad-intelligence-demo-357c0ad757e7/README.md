@@ -23,13 +23,13 @@ Published: 2026-11-09T12:20:15.420061Z · Producing pipeline version: 5
 
 [CSV sample](outputs/0eb37107b8f9/ad-snapshots-3b139d619469/sample.csv) · [JSON sample](outputs/0eb37107b8f9/ad-snapshots-3b139d619469/sample.json) · [Schema](outputs/0eb37107b8f9/ad-snapshots-3b139d619469/schema.json)
 
-| ad\_id | ad\_key | ad\_url | advertiser | advertising\_objective | ai\_analysis | ai\_angle | ai\_hook |
+| product\_title | advertiser | price | app | ad\_url | advertising\_objective | ai\_analysis | ai\_angle |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1881367653830049 | TikTok:1881367653830049 | [https://library\.tiktok\.com/ads/detail/?ad\_id=1881367653830049](<https://library.tiktok.com/ads/detail/?ad_id=1881367653830049>) | COMFRT LLC | None | None | None | None |
-| 2201107990434306 | Meta:2201107990434306 | [https://www\.facebook\.com/ads/library/?id=2201107990434306](<https://www.facebook.com/ads/library/?id=2201107990434306>) | Jimmy Joy | None | None | None | None |
-| 1365469815244831 | Meta:1365469815244831 | [https://www\.facebook\.com/ads/library/?id=1365469815244831](<https://www.facebook.com/ads/library/?id=1365469815244831>) | Flare Audio | None | None | None | None |
-| 1156397686513440 | Meta:1156397686513440 | [https://www\.facebook\.com/ads/library/?id=1156397686513440](<https://www.facebook.com/ads/library/?id=1156397686513440>) | Gymshark | None | None | None | None |
-| 793010916668135 | Meta:793010916668135 | [https://www\.facebook\.com/ads/library/?id=793010916668135](<https://www.facebook.com/ads/library/?id=793010916668135>) | Flare Audio | None | None | None | None |
+| None | COMFRT LLC | None | None | [https://library\.tiktok\.com/ads/detail/?ad\_id=1881367653830049](<https://library.tiktok.com/ads/detail/?ad_id=1881367653830049>) | None | None | None |
+| None | Jimmy Joy | None | None | [https://www\.facebook\.com/ads/library/?id=2201107990434306](<https://www.facebook.com/ads/library/?id=2201107990434306>) | None | None | None |
+| None | Flare Audio | None | None | [https://www\.facebook\.com/ads/library/?id=1365469815244831](<https://www.facebook.com/ads/library/?id=1365469815244831>) | None | None | None |
+| None | Gymshark | None | None | [https://www\.facebook\.com/ads/library/?id=1156397686513440](<https://www.facebook.com/ads/library/?id=1156397686513440>) | None | None | None |
+| None | Flare Audio | None | None | [https://www\.facebook\.com/ads/library/?id=793010916668135](<https://www.facebook.com/ads/library/?id=793010916668135>) | None | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| ad\_id | text |
-| ad\_key | text |
-| ad\_url | text |
+| product\_title | text |
 | advertiser | text |
+| price | text |
+| app | text |
+| ad\_url | text |
 | advertising\_objective | text |
 | ai\_analysis | text |
 | ai\_angle | text |
 | ai\_hook | text |
 | ai\_language | text |
-| app | text |
 | apps\_detected | jsonb |
 | availability | text |
 | available\_variants | text |
 | catalogue\_products | jsonb |
-| cluster\_title\_key | text |
 | coverage | text |
 | creative\_format | text |
 | creative\_image\_url | text |
@@ -68,10 +67,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | observed\_at | text |
 | pixels\_detected | jsonb |
 | platform | text |
-| price | text |
-| product\_id | text |
 | product\_image\_url | text |
-| product\_title | text |
 | product\_url | text |
 | reach\_range | text |
 | refresh\_tier | text |
@@ -86,12 +82,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | shopify\_detected | text |
 | shortlist\_score | text |
 | snapshot\_date | text |
-| snapshot\_key | text |
 | source | text |
 | source\_status | text |
 | source\_url | text |
 | theme | text |
 | variant\_count | text |
+| ad\_id | text |
+| ad\_key | text |
+| cluster\_title\_key | text |
+| product\_id | text |
+| snapshot\_key | text |
 
 ## How the pipeline works
 

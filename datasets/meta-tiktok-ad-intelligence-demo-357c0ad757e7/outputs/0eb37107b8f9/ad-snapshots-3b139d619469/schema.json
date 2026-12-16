@@ -1,18 +1,22 @@
 [
   {
-    "name": "ad_id",
-    "type": "text"
-  },
-  {
-    "name": "ad_key",
-    "type": "text"
-  },
-  {
-    "name": "ad_url",
+    "name": "product_title",
     "type": "text"
   },
   {
     "name": "advertiser",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "text"
+  },
+  {
+    "name": "app",
+    "type": "text"
+  },
+  {
+    "name": "ad_url",
     "type": "text"
   },
   {
@@ -36,10 +40,6 @@
     "type": "text"
   },
   {
-    "name": "app",
-    "type": "text"
-  },
-  {
     "name": "apps_detected",
     "type": "jsonb"
   },
@@ -54,10 +54,6 @@
   {
     "name": "catalogue_products",
     "type": "jsonb"
-  },
-  {
-    "name": "cluster_title_key",
-    "type": "text"
   },
   {
     "name": "coverage",
@@ -124,19 +120,7 @@
     "type": "text"
   },
   {
-    "name": "price",
-    "type": "text"
-  },
-  {
-    "name": "product_id",
-    "type": "text"
-  },
-  {
     "name": "product_image_url",
-    "type": "text"
-  },
-  {
-    "name": "product_title",
     "type": "text"
   },
   {
@@ -196,10 +180,6 @@
     "type": "text"
   },
   {
-    "name": "snapshot_key",
-    "type": "text"
-  },
-  {
     "name": "source",
     "type": "text"
   },
@@ -217,6 +197,26 @@
   },
   {
     "name": "variant_count",
+    "type": "text"
+  },
+  {
+    "name": "ad_id",
+    "type": "text"
+  },
+  {
+    "name": "ad_key",
+    "type": "text"
+  },
+  {
+    "name": "cluster_title_key",
+    "type": "text"
+  },
+  {
+    "name": "product_id",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_key",
     "type": "text"
   }
 ]

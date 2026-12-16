@@ -1,26 +1,6 @@
 [
   {
-    "name": "billing_period",
-    "type": "text"
-  },
-  {
     "name": "competitor",
-    "type": "text"
-  },
-  {
-    "name": "confidence",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "fetched_at",
-    "type": "text"
-  },
-  {
-    "name": "included",
     "type": "text"
   },
   {
@@ -29,6 +9,26 @@
   },
   {
     "name": "price",
+    "type": "text"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "billing_period",
+    "type": "text"
+  },
+  {
+    "name": "confidence",
+    "type": "text"
+  },
+  {
+    "name": "fetched_at",
+    "type": "text"
+  },
+  {
+    "name": "included",
     "type": "text"
   },
   {

@@ -1,5 +1,17 @@
 [
   {
+    "name": "competitor",
+    "type": "text"
+  },
+  {
+    "name": "page",
+    "type": "text"
+  },
+  {
+    "name": "summary",
+    "type": "text"
+  },
+  {
     "name": "changed",
     "type": "text"
   },
@@ -8,27 +20,15 @@
     "type": "text"
   },
   {
-    "name": "competitor",
-    "type": "text"
-  },
-  {
-    "name": "hash",
-    "type": "text"
-  },
-  {
-    "name": "page",
-    "type": "text"
-  },
-  {
     "name": "previous",
     "type": "text"
   },
   {
-    "name": "summary",
+    "name": "url",
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "hash",
     "type": "text"
   }
 ]

@@ -23,13 +23,13 @@ Published: 2026-11-09T10:37:15.874612Z · Producing pipeline version: 10
 
 [CSV sample](outputs/de4b65c24d43/nightly-rates-115ea5b7fd74/sample.csv) · [JSON sample](outputs/de4b65c24d43/nightly-rates-115ea5b7fd74/sample.json) · [Schema](outputs/de4b65c24d43/nightly-rates-115ea5b7fd74/schema.json)
 
-| available | bedrooms | collected\_at | currency | date | listing\_id | listing\_url | max\_guests |
+| title | nightly\_price | currency | date | listing\_url | available | source | property\_type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| False | 1 | 2026\-11\-09T09:22:18\.056810\+00:00 | BRL | 2026\-11\-10 | 53531609 | [https://www\.airbnb\.com/rooms/53531609](<https://www.airbnb.com/rooms/53531609>) | 2 |
-| False | 1 | 2026\-11\-09T10:19:15\.711621\+00:00 | BRL | 2026\-12\-02 | 15035911 | [https://www\.booking\.com/hotel/br/flat\-praia\-comfort\-camburi\.html](<https://www.booking.com/hotel/br/flat-praia-comfort-camburi.html>) | 4 |
-| False | 1 | 2026\-11\-09T09:32:51\.082204\+00:00 | BRL | 2026\-11\-14 | 1694320411842196266 | [https://www\.airbnb\.com/rooms/1694320411842196266](<https://www.airbnb.com/rooms/1694320411842196266>) | 4 |
-| False | 1 | 2026\-11\-09T10:01:29\.312448\+00:00 | BRL | 2026\-11\-23 | 1216800404584520733 | [https://www\.airbnb\.com/rooms/1216800404584520733](<https://www.airbnb.com/rooms/1216800404584520733>) | 2 |
-| False | 1 | 2026\-11\-09T09:34:48\.613465\+00:00 | BRL | 2026\-11\-15 | 1728577633890495345 | [https://www\.airbnb\.com/rooms/1728577633890495345](<https://www.airbnb.com/rooms/1728577633890495345>) | 4 |
+| Beautiful APT sea view from Praia do Canto | None | BRL | 2026\-11\-10 | [https://www\.airbnb\.com/rooms/53531609](<https://www.airbnb.com/rooms/53531609>) | False | airbnb | Entire rental unit |
+| Flat by HOSPITALITY Praia Comfort Camburi | None | BRL | 2026\-12\-02 | [https://www\.booking\.com/hotel/br/flat\-praia\-comfort\-camburi\.html](<https://www.booking.com/hotel/br/flat-praia-comfort-camburi.html>) | False | booking | Entire apartment |
+| Enseada Vix: charm and comfort in Enseada do Suá | None | BRL | 2026\-11\-14 | [https://www\.airbnb\.com/rooms/1694320411842196266](<https://www.airbnb.com/rooms/1694320411842196266>) | False | airbnb | Entire rental unit |
+| Spacious, functional and well\-located apt | None | BRL | 2026\-11\-23 | [https://www\.airbnb\.com/rooms/1216800404584520733](<https://www.airbnb.com/rooms/1216800404584520733>) | False | airbnb | Entire rental unit |
+| Wonderful Studio with Pool \+ Garage | None | BRL | 2026\-11\-15 | [https://www\.airbnb\.com/rooms/1728577633890495345](<https://www.airbnb.com/rooms/1728577633890495345>) | False | airbnb | Entire rental unit |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| available | boolean |
-| bedrooms | integer |
-| collected\_at | text |
+| title | text |
+| nightly\_price | double precision |
 | currency | text |
 | date | text |
-| listing\_id | text |
 | listing\_url | text |
+| available | boolean |
+| source | text |
+| property\_type | text |
+| neighbourhood | text |
+| bedrooms | integer |
 | max\_guests | integer |
 | min\_nights | integer |
-| neighbourhood | text |
-| nightly\_price | double precision |
-| property\_type | text |
 | rating | double precision |
 | review\_count | integer |
-| source | text |
-| title | text |
+| collected\_at | text |
+| listing\_id | text |
 
 ## How the pipeline works
 

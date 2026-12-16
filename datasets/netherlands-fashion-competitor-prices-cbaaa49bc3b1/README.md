@@ -23,13 +23,13 @@ Published: 2026-11-11T02:25:33.742247Z · Producing pipeline version: 3
 
 [CSV sample](outputs/81ff836ef0b1/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/81ff836ef0b1/products-4edc8bfafc6b/sample.json) · [Schema](outputs/81ff836ef0b1/products-4edc8bfafc6b/schema.json)
 
-| availability | brand | captured\_at | category | colour | currency | current\_price | discount\_pct |
+| product\_name | brand | current\_price | currency | image\_url | original\_price | product\_url | category |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| in\_stock | Mango | 2026\-11\-11T02:08:01\.372691\+00:00 | Dresses &amp; jumpsuits | Off White | EUR | 39\.99 | 33\.34 |
-| in\_stock | Our Legacy | 2026\-11\-10T12:17:24\.537382\+00:00 | Outerwear &amp; tailoring | Deep Pangoa Issue Wool | EUR | 1100 | 0 |
-| in\_stock | Mango | 2026\-11\-11T02:21:55\.969862\+00:00 | Footwear | Silver | EUR | 39\.99 | 28\.58 |
-| in\_stock | Zara | 2026\-11\-10T13:42:18\.151836\+00:00 | Outerwear &amp; tailoring | Black / White | EUR | 25\.99 | 43\.44 |
-| in\_stock | Zara | 2026\-11\-10T12:46:53\.417499\+00:00 | Knitwear | Dark plum | EUR | 99\.95 | 0 |
+| Baggy jumpsuit with belt | Mango | 39\.99 | EUR | [https://media\.mango\.com/is/image/punto/37053278\-02\-001](<https://media.mango.com/is/image/punto/37053278-02-001>) | 59\.99 | [https://shop\.mango\.com/nl/en/p/women/dresses\-and\-jumpsuits/jumpsuits/baggy\-jumpsuit\-with\-belt/37053278/02/00](<https://shop.mango.com/nl/en/p/women/dresses-and-jumpsuits/jumpsuits/baggy-jumpsuit-with-belt/37053278/02/00>) | Dresses &amp; jumpsuits |
+| EXTENDED WHALE COAT | Our Legacy | 1100 | EUR | [https://ourlegacy\.centracdn\.net/client/dynamic/images/15356\_54374d273a\-m4261eds\_1\-rtail\-big\.jpg](<https://ourlegacy.centracdn.net/client/dynamic/images/15356_54374d273a-m4261eds_1-rtail-big.jpg>) | None | [https://www\.ourlegacy\.com/extended\-whale\-coat\-deep\-pangoa\-issue\-wool](<https://www.ourlegacy.com/extended-whale-coat-deep-pangoa-issue-wool>) | Outerwear &amp; tailoring |
+| Crochet ankle strap ballerinas | Mango | 39\.99 | EUR | [https://media\.mango\.com/is/image/punto/37061373\-PL\-052](<https://media.mango.com/is/image/punto/37061373-PL-052>) | 55\.99 | [https://shop\.mango\.com/nl/en/p/women/shoes/ballet\-flats/crochet\-ankle\-strap\-ballerinas/37061373/PL/00](<https://shop.mango.com/nl/en/p/women/shoes/ballet-flats/crochet-ankle-strap-ballerinas/37061373/PL/00>) | Footwear |
+| OVERSIZE HOUNDSTOOTH DOUBLE\-BREASTED BLAZER | Zara | 25\.99 | EUR | [https://static\.zara\.net/assets/public/58db/1b5c/05fc4b28b389/3b2e6e346eeb/02753622064\-f1/02753622064\-f1\.jpg?ts=1786974375497](<https://static.zara.net/assets/public/58db/1b5c/05fc4b28b389/3b2e6e346eeb/02753622064-f1/02753622064-f1.jpg?ts=1786974375497>) | 45\.95 | [https://www\.zara\.com/nl/en/oversized\-double\-breasted\-blazer\-p02753522\.html?v1=587000326](<https://www.zara.com/nl/en/oversized-double-breasted-blazer-p02753522.html?v1=587000326>) | Outerwear &amp; tailoring |
+| 100% CASHMERE REGULAR FIT JUMPER | Zara | 99\.95 | EUR | [https://static\.zara\.net/assets/public/8e81/8b6c/7d9c42a1b4cb/e605aa56328a/02893300672\-f1/02893300672\-f1\.jpg?ts=1793810750988](<https://static.zara.net/assets/public/8e81/8b6c/7d9c42a1b4cb/e605aa56328a/02893300672-f1/02893300672-f1.jpg?ts=1793810750988>) | None | [https://www\.zara\.com/nl/en/100\-cashmere\-regular\-fit\-jumper\-p02893300\.html?v1=560830070](<https://www.zara.com/nl/en/100-cashmere-regular-fit-jumper-p02893300.html?v1=560830070>) | Knitwear |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| availability | text |
+| product\_name | text |
 | brand | text |
-| captured\_at | text |
-| category | text |
-| colour | text |
-| currency | text |
 | current\_price | double precision |
-| discount\_pct | double precision |
-| gender | text |
+| currency | text |
 | image\_url | text |
+| original\_price | double precision |
+| product\_url | text |
+| category | text |
+| gender | text |
+| colour | text |
+| discount\_pct | double precision |
 | is\_new\_arrival | boolean |
 | is\_on\_sale | boolean |
-| original\_price | double precision |
-| product\_name | text |
-| product\_url | text |
+| storefront | text |
+| captured\_at | text |
+| source\_page | text |
+| source\_category | text |
+| availability | text |
 | size\_availability | jsonb |
 | sizes | jsonb |
-| source\_category | text |
-| source\_page | text |
-| storefront | text |
 
 ## How the pipeline works
 

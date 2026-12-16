@@ -1,6 +1,6 @@
 [
   {
-    "name": "availability",
+    "name": "product_name",
     "type": "text"
   },
   {
@@ -8,7 +8,23 @@
     "type": "text"
   },
   {
-    "name": "captured_at",
+    "name": "current_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "original_price",
+    "type": "double precision"
+  },
+  {
+    "name": "product_url",
     "type": "text"
   },
   {
@@ -16,28 +32,16 @@
     "type": "text"
   },
   {
-    "name": "colour",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "current_price",
-    "type": "double precision"
-  },
-  {
-    "name": "discount_pct",
-    "type": "double precision"
-  },
-  {
     "name": "gender",
     "type": "text"
   },
   {
-    "name": "image_url",
+    "name": "colour",
     "type": "text"
+  },
+  {
+    "name": "discount_pct",
+    "type": "double precision"
   },
   {
     "name": "is_new_arrival",
@@ -48,15 +52,23 @@
     "type": "boolean"
   },
   {
-    "name": "original_price",
-    "type": "double precision"
-  },
-  {
-    "name": "product_name",
+    "name": "storefront",
     "type": "text"
   },
   {
-    "name": "product_url",
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "source_page",
+    "type": "text"
+  },
+  {
+    "name": "source_category",
+    "type": "text"
+  },
+  {
+    "name": "availability",
     "type": "text"
   },
   {
@@ -66,17 +78,5 @@
   {
     "name": "sizes",
     "type": "jsonb"
-  },
-  {
-    "name": "source_category",
-    "type": "text"
-  },
-  {
-    "name": "source_page",
-    "type": "text"
-  },
-  {
-    "name": "storefront",
-    "type": "text"
   }
 ]

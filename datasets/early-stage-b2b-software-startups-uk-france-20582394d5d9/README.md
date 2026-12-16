@@ -23,13 +23,13 @@ Published: 2026-12-05T12:45:38.731737Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ef5d1d290f06/companies-1701cfb023a1/sample.csv) · [JSON sample](outputs/ef5d1d290f06/companies-1701cfb023a1/sample.json) · [Schema](outputs/ef5d1d290f06/companies-1701cfb023a1/schema.json)
 
-| company\_name | website | domain | hq\_country | hq\_city | year\_founded | linkedin\_url | registry\_id |
+| company\_name | website | hq\_country | domain | hq\_city | year\_founded | linkedin\_url | founder\_names |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2501 | [https://www\.2501\.ai/](<https://www.2501.ai/>) | 2501\.ai | France | Paris | 2024 | [https://www\.linkedin\.com/company/2501\-ai](<https://www.linkedin.com/company/2501-ai>) | None |
-| Achille\.ai | [https://www\.achille\.ai/](<https://www.achille.ai/>) | achille\.ai | France | Paris | 2024 | [https://www\.linkedin\.com/company/achilleai](<https://www.linkedin.com/company/achilleai>) | None |
-| Actable AI | [https://actable\.ai](<https://actable.ai>) | actable\.ai | United Kingdom | London | 2020 | [https://www\.linkedin\.com/company/actable\-ai](<https://www.linkedin.com/company/actable-ai>) | None |
-| AdvisoryAI | [https://advisoryai\.com](<https://advisoryai.com>) | advisoryai\.com | United Kingdom | London | 2023 | [https://www\.linkedin\.com/company/advisoryai](<https://www.linkedin.com/company/advisoryai>) | 14719918 |
-| AEMS | [https://aems\.ai/](<https://aems.ai/>) | aems\.ai | United Kingdom | London | 2020 | [https://www\.linkedin\.com/company/aems\-ai](<https://www.linkedin.com/company/aems-ai>) | None |
+| 2501 | [https://www\.2501\.ai/](<https://www.2501.ai/>) | France | 2501\.ai | Paris | 2024 | [https://www\.linkedin\.com/company/2501\-ai](<https://www.linkedin.com/company/2501-ai>) | \["Alexandre Pereira", "Alex Zhuk"\] |
+| Achille\.ai | [https://www\.achille\.ai/](<https://www.achille.ai/>) | France | achille\.ai | Paris | 2024 | [https://www\.linkedin\.com/company/achilleai](<https://www.linkedin.com/company/achilleai>) | \["Florian Boret", "Jean\-Christophe Bos"\] |
+| Actable AI | [https://actable\.ai](<https://actable.ai>) | United Kingdom | actable\.ai | London | 2020 | [https://www\.linkedin\.com/company/actable\-ai](<https://www.linkedin.com/company/actable-ai>) | \["Armen Poghosyan", "Trung Huynh"\] |
+| AdvisoryAI | [https://advisoryai\.com](<https://advisoryai.com>) | United Kingdom | advisoryai\.com | London | 2023 | [https://www\.linkedin\.com/company/advisoryai](<https://www.linkedin.com/company/advisoryai>) | \["Alan Gurung", "Roshan Tamil Sellvan"\] |
+| AEMS | [https://aems\.ai/](<https://aems.ai/>) | United Kingdom | aems\.ai | London | 2020 | [https://www\.linkedin\.com/company/aems\-ai](<https://www.linkedin.com/company/aems-ai>) | \["William Weam Aridi"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,12 +39,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | company\_name | text |
 | website | text |
-| domain | text |
 | hq\_country | text |
+| domain | text |
 | hq\_city | text |
 | year\_founded | integer |
 | linkedin\_url | text |
-| registry\_id | text |
 | founder\_names | jsonb |
 | founder\_profile\_urls | jsonb |
 | founder\_background | text |
@@ -93,6 +92,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | score\_basis | text |
 | operating\_presence\_evidence | text |
 | other\_reported\_financing | jsonb |
+| registry\_id | text |
 
 ## How the pipeline works
 

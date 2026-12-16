@@ -8,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "domain",
+    "name": "hq_country",
     "type": "text"
   },
   {
-    "name": "hq_country",
+    "name": "domain",
     "type": "text"
   },
   {
@@ -25,10 +25,6 @@
   },
   {
     "name": "linkedin_url",
-    "type": "text"
-  },
-  {
-    "name": "registry_id",
     "type": "text"
   },
   {
@@ -222,5 +218,9 @@
   {
     "name": "other_reported_financing",
     "type": "jsonb"
+  },
+  {
+    "name": "registry_id",
+    "type": "text"
   }
 ]

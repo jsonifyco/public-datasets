@@ -1,5 +1,9 @@
 [
   {
+    "name": "description",
+    "type": "text"
+  },
+  {
     "name": "address",
     "type": "text"
   },
@@ -12,26 +16,6 @@
     "type": "text"
   },
   {
-    "name": "date_type",
-    "type": "text"
-  },
-  {
-    "name": "description",
-    "type": "text"
-  },
-  {
-    "name": "description_truncated",
-    "type": "boolean"
-  },
-  {
-    "name": "first_seen",
-    "type": "text"
-  },
-  {
-    "name": "postcode_district",
-    "type": "text"
-  },
-  {
     "name": "reference",
     "type": "text"
   },
@@ -40,7 +24,23 @@
     "type": "text"
   },
   {
+    "name": "date_type",
+    "type": "text"
+  },
+  {
     "name": "url",
     "type": "text"
+  },
+  {
+    "name": "postcode_district",
+    "type": "text"
+  },
+  {
+    "name": "first_seen",
+    "type": "text"
+  },
+  {
+    "name": "description_truncated",
+    "type": "boolean"
   }
 ]

@@ -1,22 +1,14 @@
 [
   {
-    "name": "data_type",
-    "type": "text"
-  },
-  {
-    "name": "notes",
-    "type": "text"
-  },
-  {
     "name": "postcode_district",
     "type": "text"
   },
   {
-    "name": "rows",
-    "type": "integer"
+    "name": "data_type",
+    "type": "text"
   },
   {
-    "name": "snapshot_date",
+    "name": "status",
     "type": "text"
   },
   {
@@ -28,7 +20,15 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "rows",
+    "type": "integer"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "notes",
     "type": "text"
   }
 ]

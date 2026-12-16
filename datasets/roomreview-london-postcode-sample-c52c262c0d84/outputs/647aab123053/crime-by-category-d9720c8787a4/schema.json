@@ -1,22 +1,6 @@
 [
   {
-    "name": "category",
-    "type": "text"
-  },
-  {
     "name": "category_name",
-    "type": "text"
-  },
-  {
-    "name": "crime_count",
-    "type": "integer"
-  },
-  {
-    "name": "geography_basis",
-    "type": "text"
-  },
-  {
-    "name": "month",
     "type": "text"
   },
   {
@@ -24,7 +8,15 @@
     "type": "text"
   },
   {
-    "name": "snapshot_date",
+    "name": "crime_count",
+    "type": "integer"
+  },
+  {
+    "name": "month",
+    "type": "text"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
@@ -32,7 +24,15 @@
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "geography_basis",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "category",
     "type": "text"
   }
 ]

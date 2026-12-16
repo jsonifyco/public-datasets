@@ -1,10 +1,10 @@
 [
   {
-    "name": "boundary_source",
+    "name": "postcode_district",
     "type": "text"
   },
   {
-    "name": "crime_caveat",
+    "name": "nearest_station",
     "type": "text"
   },
   {
@@ -12,7 +12,27 @@
     "type": "integer"
   },
   {
+    "name": "nearest_station_distance_metres",
+    "type": "integer"
+  },
+  {
+    "name": "rental_rows",
+    "type": "integer"
+  },
+  {
     "name": "crime_month",
+    "type": "text"
+  },
+  {
+    "name": "crime_caveat",
+    "type": "text"
+  },
+  {
+    "name": "planning_rows",
+    "type": "integer"
+  },
+  {
+    "name": "planning_coverage",
     "type": "text"
   },
   {
@@ -24,35 +44,15 @@
     "type": "double precision"
   },
   {
-    "name": "nearest_station",
+    "name": "snapshot_date",
     "type": "text"
-  },
-  {
-    "name": "nearest_station_distance_metres",
-    "type": "integer"
-  },
-  {
-    "name": "planning_coverage",
-    "type": "text"
-  },
-  {
-    "name": "planning_rows",
-    "type": "integer"
   },
   {
     "name": "point_source",
     "type": "text"
   },
   {
-    "name": "postcode_district",
-    "type": "text"
-  },
-  {
-    "name": "rental_rows",
-    "type": "integer"
-  },
-  {
-    "name": "snapshot_date",
+    "name": "boundary_source",
     "type": "text"
   }
 ]

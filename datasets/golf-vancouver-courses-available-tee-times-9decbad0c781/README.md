@@ -23,13 +23,13 @@ Published: 2026-11-02T15:13:21.865652Z · Producing pipeline version: 9
 
 [CSV sample](outputs/b58ceed3e9d3/availability-f95dac581e9b/sample.csv) · [JSON sample](outputs/b58ceed3e9d3/availability-f95dac581e9b/sample.json) · [Schema](outputs/b58ceed3e9d3/availability-f95dac581e9b/schema.json)
 
-| availability | checked\_at | course\_holes | course\_id | course\_name | currency | displayed\_price | holes |
+| course\_name | search\_date | tee\_time | timezone | displayed\_price | currency | availability | holes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| available | 2026\-11\-02T14:55:22\.956711\+00:00 | 18 | \-3317204933973836 | Mylora Executive Golf Club | CAD | 32 | 18 |
-| available | 2026\-11\-02T14:24:30\.341439\+00:00 | 18 | \-3002716816583376 | Newlands Golf &amp; Country Club | CAD | 42\.86 | 18 |
-| available | 2026\-11\-02T14:56:34\.805550\+00:00 | 18 | \-4268008489813251 | Swaneset Links Course | CAD | 62 | 18 |
-| available | 2026\-11\-02T14:41:58\.882435\+00:00 | 18 | \-3002716816583376 | Newlands Golf &amp; Country Club | CAD | 33\.33 | 18 |
-| available | 2026\-11\-02T14:56:34\.805550\+00:00 | 18 | \-2122859699495798 | Belmont Golf Course | CAD | 57 | 18 |
+| Mylora Executive Golf Club | 2026\-11\-06 | 2026\-11\-06T10:36:00\-07:00 | America/Vancouver | 32 | CAD | available | 18 |
+| Newlands Golf &amp; Country Club | 2026\-11\-03 | 2026\-11\-03T09:26:00\-07:00 | America/Vancouver | 42\.86 | CAD | available | 18 |
+| Swaneset Links Course | 2026\-11\-06 | 2026\-11\-06T11:54:00\-07:00 | America/Vancouver | 62 | CAD | available | 18 |
+| Newlands Golf &amp; Country Club | 2026\-11\-05 | 2026\-11\-05T16:46:00\-07:00 | America/Vancouver | 33\.33 | CAD | available | 18 |
+| Belmont Golf Course | 2026\-11\-06 | 2026\-11\-06T12:40:00\-07:00 | America/Vancouver | 57 | CAD | available | 18 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| course\_name | text |
+| search\_date | text |
+| tee\_time | text |
+| timezone | text |
+| displayed\_price | double precision |
+| currency | text |
 | availability | text |
+| holes | integer |
+| min\_players | integer |
+| max\_players | integer |
+| source\_url | text |
 | checked\_at | text |
 | course\_holes | integer |
 | course\_id | jsonb |
-| course\_name | text |
-| currency | text |
-| displayed\_price | double precision |
-| holes | integer |
-| max\_players | integer |
-| min\_players | integer |
-| search\_date | text |
-| source\_url | text |
-| tee\_time | text |
 | tee\_time\_id | jsonb |
-| timezone | text |
 
 ## How the pipeline works
 

@@ -1,6 +1,46 @@
 [
   {
+    "name": "course_name",
+    "type": "text"
+  },
+  {
+    "name": "search_date",
+    "type": "text"
+  },
+  {
+    "name": "tee_time",
+    "type": "text"
+  },
+  {
+    "name": "timezone",
+    "type": "text"
+  },
+  {
+    "name": "displayed_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
     "name": "availability",
+    "type": "text"
+  },
+  {
+    "name": "holes",
+    "type": "integer"
+  },
+  {
+    "name": "min_players",
+    "type": "integer"
+  },
+  {
+    "name": "max_players",
+    "type": "integer"
+  },
+  {
+    "name": "source_url",
     "type": "text"
   },
   {
@@ -16,47 +56,7 @@
     "type": "jsonb"
   },
   {
-    "name": "course_name",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "displayed_price",
-    "type": "double precision"
-  },
-  {
-    "name": "holes",
-    "type": "integer"
-  },
-  {
-    "name": "max_players",
-    "type": "integer"
-  },
-  {
-    "name": "min_players",
-    "type": "integer"
-  },
-  {
-    "name": "search_date",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "tee_time",
-    "type": "text"
-  },
-  {
     "name": "tee_time_id",
     "type": "jsonb"
-  },
-  {
-    "name": "timezone",
-    "type": "text"
   }
 ]

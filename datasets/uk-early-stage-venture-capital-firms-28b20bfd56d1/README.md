@@ -23,13 +23,13 @@ Published: 2026-11-13T16:00:54.241404Z · Producing pipeline version: 1
 
 [CSV sample](outputs/180d7f4cb807/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/180d7f4cb807/main-0d6e4079e367/sample.json) · [Schema](outputs/180d7f4cb807/main-0d6e4079e367/schema.json)
 
-| checked\_date | evidence\_urls | focus | name | notes | stages | uk\_location | website |
+| name | focus | website | evidence\_urls | stages | uk\_location | notes | checked\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-12 | [https://dawncapital\.com](<https://dawncapital.com>) | B2B technology | Dawn Capital | Website describes investing in early founders and states a London address; precise initial rounds not stated\. | Early stage \(precise rounds not stated\) | London | [https://dawncapital\.com](<https://dawncapital.com>) |
-| 2026\-11\-12 | [https://localglobe\.vc](<https://localglobe.vc>); [https://ukiz\.co\.uk/investors](<https://ukiz.co.uk/investors>) | UK and European technology | LocalGlobe | Official website plus UKIZ directory corroboration for location and/or stages\. | Pre\-seed; seed | London | [https://localglobe\.vc](<https://localglobe.vc>) |
-| 2026\-11\-12 | [https://firstminute\.capital](<https://firstminute.capital>) | European technology founders, particularly AI and deep tech | firstminute capital | London address and investment stage stated on official website\. | Inception; seed | London | [https://firstminute\.capital](<https://firstminute.capital>) |
-| 2026\-11\-12 | [https://northstarventures\.co\.uk](<https://northstarventures.co.uk>); [https://ukiz\.co\.uk/investors](<https://ukiz.co.uk/investors>); [https://seedtable\.com/investors/northstar\-ventures?sector=health](<https://seedtable.com/investors/northstar-ventures?sector=health>) | Early\-stage technology, life sciences and climate businesses in the North East | Northstar Ventures | Official site and linked public directory/news evidence\. Broader\-stage mandate where indicated\. | Pre\-seed; seed | Newcastle upon Tyne | [https://northstarventures\.co\.uk](<https://northstarventures.co.uk>) |
-| 2026\-11\-12 | [https://oxfordscienceenterprises\.com](<https://oxfordscienceenterprises.com>) | Deep tech, life sciences, and healthtech | Oxford Science Enterprises | Official website states Oxford base and investment range\. | Pre\-seed to growth | Oxford | [https://oxfordscienceenterprises\.com](<https://oxfordscienceenterprises.com>) |
+| Dawn Capital | B2B technology | [https://dawncapital\.com](<https://dawncapital.com>) | [https://dawncapital\.com](<https://dawncapital.com>) | Early stage \(precise rounds not stated\) | London | Website describes investing in early founders and states a London address; precise initial rounds not stated\. | 2026\-11\-12 |
+| LocalGlobe | UK and European technology | [https://localglobe\.vc](<https://localglobe.vc>) | [https://localglobe\.vc](<https://localglobe.vc>); [https://ukiz\.co\.uk/investors](<https://ukiz.co.uk/investors>) | Pre\-seed; seed | London | Official website plus UKIZ directory corroboration for location and/or stages\. | 2026\-11\-12 |
+| firstminute capital | European technology founders, particularly AI and deep tech | [https://firstminute\.capital](<https://firstminute.capital>) | [https://firstminute\.capital](<https://firstminute.capital>) | Inception; seed | London | London address and investment stage stated on official website\. | 2026\-11\-12 |
+| Northstar Ventures | Early\-stage technology, life sciences and climate businesses in the North East | [https://northstarventures\.co\.uk](<https://northstarventures.co.uk>) | [https://northstarventures\.co\.uk](<https://northstarventures.co.uk>); [https://ukiz\.co\.uk/investors](<https://ukiz.co.uk/investors>); [https://seedtable\.com/investors/northstar\-ventures?sector=health](<https://seedtable.com/investors/northstar-ventures?sector=health>) | Pre\-seed; seed | Newcastle upon Tyne | Official site and linked public directory/news evidence\. Broader\-stage mandate where indicated\. | 2026\-11\-12 |
+| Oxford Science Enterprises | Deep tech, life sciences, and healthtech | [https://oxfordscienceenterprises\.com](<https://oxfordscienceenterprises.com>) | [https://oxfordscienceenterprises\.com](<https://oxfordscienceenterprises.com>) | Pre\-seed to growth | Oxford | Official website states Oxford base and investment range\. | 2026\-11\-12 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| checked\_date | text |
-| evidence\_urls | text |
-| focus | text |
 | name | text |
-| notes | text |
+| focus | text |
+| website | text |
+| evidence\_urls | text |
 | stages | text |
 | uk\_location | text |
-| website | text |
+| notes | text |
+| checked\_date | text |
 
 ## How the pipeline works
 

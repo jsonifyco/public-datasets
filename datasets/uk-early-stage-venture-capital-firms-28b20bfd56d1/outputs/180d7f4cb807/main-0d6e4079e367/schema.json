@@ -1,10 +1,6 @@
 [
   {
-    "name": "checked_date",
-    "type": "text"
-  },
-  {
-    "name": "evidence_urls",
+    "name": "name",
     "type": "text"
   },
   {
@@ -12,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "name",
+    "name": "website",
     "type": "text"
   },
   {
-    "name": "notes",
+    "name": "evidence_urls",
     "type": "text"
   },
   {
@@ -28,7 +24,11 @@
     "type": "text"
   },
   {
-    "name": "website",
+    "name": "notes",
+    "type": "text"
+  },
+  {
+    "name": "checked_date",
     "type": "text"
   }
 ]

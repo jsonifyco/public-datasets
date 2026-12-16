@@ -1,10 +1,10 @@
 [
   {
-    "name": "applicant",
+    "name": "site_address",
     "type": "text"
   },
   {
-    "name": "application_reference",
+    "name": "applicant",
     "type": "text"
   },
   {
@@ -12,15 +12,7 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "decision_date",
+    "name": "application_reference",
     "type": "text"
   },
   {
@@ -28,35 +20,11 @@
     "type": "text"
   },
   {
-    "name": "floor_area",
-    "type": "text"
-  },
-  {
-    "name": "key_dates",
-    "type": "text"
-  },
-  {
-    "name": "mw_it_load",
-    "type": "text"
-  },
-  {
-    "name": "notes",
-    "type": "text"
-  },
-  {
-    "name": "qualifying_date",
-    "type": "text"
-  },
-  {
-    "name": "recency_basis",
+    "name": "country",
     "type": "text"
   },
   {
     "name": "record_type",
-    "type": "text"
-  },
-  {
-    "name": "site_address",
     "type": "text"
   },
   {
@@ -72,11 +40,43 @@
     "type": "text"
   },
   {
-    "name": "supporting_url",
+    "name": "decision_date",
+    "type": "text"
+  },
+  {
+    "name": "key_dates",
+    "type": "text"
+  },
+  {
+    "name": "qualifying_date",
+    "type": "text"
+  },
+  {
+    "name": "recency_basis",
+    "type": "text"
+  },
+  {
+    "name": "floor_area",
+    "type": "text"
+  },
+  {
+    "name": "mw_it_load",
     "type": "text"
   },
   {
     "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "supporting_url",
+    "type": "text"
+  },
+  {
+    "name": "notes",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
     "type": "text"
   }
 ]

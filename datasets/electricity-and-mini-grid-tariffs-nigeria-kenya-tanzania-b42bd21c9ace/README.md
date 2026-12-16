@@ -23,13 +23,13 @@ Published: 2026-12-09T12:47:20.112598Z · Producing pipeline version: 2
 
 [CSV sample](outputs/f0c6b24f2e67/tariffs-390568fb2196/sample.csv) · [JSON sample](outputs/f0c6b24f2e67/tariffs-390568fb2196/sample.json) · [Schema](outputs/f0c6b24f2e67/tariffs-390568fb2196/schema.json)
 
-| amount\_local | amount\_usd | applicability | band | charge\_type | checked\_date | conditions | country |
+| operator\_project | country | charge\_type | amount\_local | currency | amount\_usd | applicability | band |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 209\.5 | 0\.15790108 | confirmed in source | Band A | energy | 2026\-12\-09 | None | NG |
-| 55\.43 | 0\.04177784 | confirmed in source | Band D | energy | 2026\-12\-09 | None | NG |
-| 88\.4 | 0\.68246738 | confirmed in source | None | energy | 2026\-12\-09 | Three\-year site approval\.  Narrative: Kataboi; column: Kotaboi\. | KE |
-| None | None | Published methodology assumption, not an electricity price | None | methodology | 2026\-12\-09 | Not more than 8% of CAPEX | TZ |
-| 25\.42 | 0\.19624797 | confirmed in source | None | energy | 2026\-12\-09 | Three\-year site approval\. Non\-Members | KE |
+| Yola Electricity Distribution Plc | NG | energy | 209\.5 | NGN | 0\.15790108 | confirmed in source | Band A |
+| Port Harcourt Electricity Distribution Plc | NG | energy | 55\.43 | NGN | 0\.04177784 | confirmed in source | Band D |
+| NAL Offgrid Limited | KE | energy | 88\.4 | KES | 0\.68246738 | confirmed in source | None |
+| None | TZ | methodology | None | None | None | Published methodology assumption, not an electricity price | None |
+| Hydrobox Kenya Limited | KE | energy | 25\.42 | KES | 0\.19624797 | confirmed in source | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,15 +37,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| operator\_project | text |
+| country | text |
+| charge\_type | text |
 | amount\_local | double precision |
+| currency | text |
 | amount\_usd | double precision |
 | applicability | text |
 | band | text |
-| charge\_type | text |
 | checked\_date | text |
 | conditions | text |
-| country | text |
-| currency | text |
 | customer\_class | text |
 | decision\_reference | text |
 | demand\_charge | double precision |
@@ -63,7 +64,6 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | fx\_source\_url | text |
 | local\_currency | text |
 | local\_currency\_per\_usd | double precision |
-| operator\_project | text |
 | published\_amount | double precision |
 | regulator | text |
 | service\_area | text |
@@ -81,13 +81,13 @@ Published: 2026-12-09T12:47:20.112598Z · Producing pipeline version: 2
 
 [CSV sample](outputs/f0c6b24f2e67/coverage-523487a5de21/sample.csv) · [JSON sample](outputs/f0c6b24f2e67/coverage-523487a5de21/sample.json) · [Schema](outputs/f0c6b24f2e67/coverage-523487a5de21/schema.json)
 
-| checked\_date | country | document\_title | note | regulator | source\_page | source\_url | status |
+| document\_title | country | status | source\_url | tariff\_type | regulator | checked\_date | source\_page |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-09 | KE | Kenya Gazette 2026\-09\-25 | The end of the published issue was not confirmed\. Verified notices are retained; later pages may contain other approvals\. This issue is not recorded as completely checked\. | EPRA | None | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-09\-25/171/eng@2026\-09\-25](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-25/171/eng@2026-09-25>) | Gazette issue completeness not verified |
-| 2026\-12\-09 | KE | Kenya Gazette 2026\-10\-29 | The end of the published issue was not confirmed\. Verified notices are retained; later pages may contain other approvals\. This issue is not recorded as completely checked\. | EPRA | None | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-10\-29/189/eng@2026\-10\-29](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-10-29/189/eng@2026-10-29>) | Gazette issue completeness not verified |
-| 2026\-12\-09 | KE | Kenya Gazette 2026\-11\-19 | Public issue text could not be checked for tariff decisions; no absence of approvals is inferred\. | EPRA | None | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-11\-19/206/eng@2026\-11\-19](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-11-19/206/eng@2026-11-19>) | Gazette issue check incomplete |
-| 2026\-12\-09 | KE | Kenya Gazette 2026\-09\-21 | The end of the published issue was not confirmed\. Verified notices are retained; later pages may contain other approvals\. This issue is not recorded as completely checked\. | EPRA | None | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-09\-21/167/eng@2026\-09\-21](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-21/167/eng@2026-09-21>) | Gazette issue completeness not verified |
-| 2026\-12\-09 | KE | register | The public listing did not expose a qualifying tariff decision in the inspected entries\. This does not establish that no approvals exist\. | EPRA | None | [https://www\.epra\.go\.ke/electricity\-tariff\-registers](<https://www.epra.go.ke/electricity-tariff-registers>) | no qualifying document located |
+| Kenya Gazette 2026\-09\-25 | KE | Gazette issue completeness not verified | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-09\-25/171/eng@2026\-09\-25](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-25/171/eng@2026-09-25>) | None | EPRA | 2026\-12\-09 | None |
+| Kenya Gazette 2026\-10\-29 | KE | Gazette issue completeness not verified | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-10\-29/189/eng@2026\-10\-29](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-10-29/189/eng@2026-10-29>) | None | EPRA | 2026\-12\-09 | None |
+| Kenya Gazette 2026\-11\-19 | KE | Gazette issue check incomplete | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-11\-19/206/eng@2026\-11\-19](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-11-19/206/eng@2026-11-19>) | None | EPRA | 2026\-12\-09 | None |
+| Kenya Gazette 2026\-09\-21 | KE | Gazette issue completeness not verified | [https://new\.kenyalaw\.org/akn/ke/officialGazette/2026\-09\-21/167/eng@2026\-09\-21](<https://new.kenyalaw.org/akn/ke/officialGazette/2026-09-21/167/eng@2026-09-21>) | None | EPRA | 2026\-12\-09 | None |
+| register | KE | no qualifying document located | [https://www\.epra\.go\.ke/electricity\-tariff\-registers](<https://www.epra.go.ke/electricity-tariff-registers>) | grid retail | EPRA | 2026\-12\-09 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -95,15 +95,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| checked\_date | text |
-| country | text |
 | document\_title | text |
-| note | text |
-| regulator | text |
-| source\_page | text |
-| source\_url | text |
+| country | text |
 | status | text |
+| source\_url | text |
 | tariff\_type | text |
+| regulator | text |
+| checked\_date | text |
+| source\_page | text |
+| note | text |
 
 ## How the pipeline works
 

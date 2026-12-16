@@ -1,7 +1,23 @@
 [
   {
+    "name": "operator_project",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "charge_type",
+    "type": "text"
+  },
+  {
     "name": "amount_local",
     "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
   },
   {
     "name": "amount_usd",
@@ -16,23 +32,11 @@
     "type": "text"
   },
   {
-    "name": "charge_type",
-    "type": "text"
-  },
-  {
     "name": "checked_date",
     "type": "text"
   },
   {
     "name": "conditions",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "currency",
     "type": "text"
   },
   {
@@ -102,10 +106,6 @@
   {
     "name": "local_currency_per_usd",
     "type": "double precision"
-  },
-  {
-    "name": "operator_project",
-    "type": "text"
   },
   {
     "name": "published_amount",

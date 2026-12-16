@@ -1,6 +1,6 @@
 [
   {
-    "name": "checked_date",
+    "name": "document_title",
     "type": "text"
   },
   {
@@ -8,19 +8,7 @@
     "type": "text"
   },
   {
-    "name": "document_title",
-    "type": "text"
-  },
-  {
-    "name": "note",
-    "type": "text"
-  },
-  {
-    "name": "regulator",
-    "type": "text"
-  },
-  {
-    "name": "source_page",
+    "name": "status",
     "type": "text"
   },
   {
@@ -28,11 +16,23 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "tariff_type",
     "type": "text"
   },
   {
-    "name": "tariff_type",
+    "name": "regulator",
+    "type": "text"
+  },
+  {
+    "name": "checked_date",
+    "type": "text"
+  },
+  {
+    "name": "source_page",
+    "type": "text"
+  },
+  {
+    "name": "note",
     "type": "text"
   }
 ]

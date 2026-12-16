@@ -1,5 +1,17 @@
 [
   {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
+    "name": "merchant",
+    "type": "text"
+  },
+  {
+    "name": "price_gbp",
+    "type": "double precision"
+  },
+  {
     "name": "access_note",
     "type": "text"
   },
@@ -24,10 +36,6 @@
     "type": "integer"
   },
   {
-    "name": "merchant",
-    "type": "text"
-  },
-  {
     "name": "price_evidence",
     "type": "text"
   },
@@ -36,19 +44,11 @@
     "type": "double precision"
   },
   {
-    "name": "price_gbp",
-    "type": "double precision"
-  },
-  {
     "name": "price_inc_vat",
     "type": "double precision"
   },
   {
     "name": "product_family",
-    "type": "text"
-  },
-  {
-    "name": "product_name",
     "type": "text"
   },
   {

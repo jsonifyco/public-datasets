@@ -1,14 +1,6 @@
 [
   {
-    "name": "allergens",
-    "type": "text"
-  },
-  {
-    "name": "allergens_basis",
-    "type": "text"
-  },
-  {
-    "name": "barcode",
+    "name": "product_name",
     "type": "text"
   },
   {
@@ -16,11 +8,27 @@
     "type": "text"
   },
   {
-    "name": "captured_date",
+    "name": "category",
     "type": "text"
   },
   {
-    "name": "category",
+    "name": "allergens",
+    "type": "text"
+  },
+  {
+    "name": "product_url",
+    "type": "text"
+  },
+  {
+    "name": "ingredients",
+    "type": "text"
+  },
+  {
+    "name": "allergens_basis",
+    "type": "text"
+  },
+  {
+    "name": "retailer",
     "type": "text"
   },
   {
@@ -28,15 +36,19 @@
     "type": "text"
   },
   {
-    "name": "crosscheck_ingredient_comparison",
+    "name": "captured_date",
     "type": "text"
   },
   {
-    "name": "crosscheck_ingredients",
+    "name": "barcode",
     "type": "text"
   },
   {
     "name": "crosscheck_product_name",
+    "type": "text"
+  },
+  {
+    "name": "crosscheck_url",
     "type": "text"
   },
   {
@@ -48,11 +60,11 @@
     "type": "text"
   },
   {
-    "name": "crosscheck_url",
+    "name": "crosscheck_ingredient_comparison",
     "type": "text"
   },
   {
-    "name": "ingredients",
+    "name": "crosscheck_ingredients",
     "type": "text"
   },
   {
@@ -61,18 +73,6 @@
   },
   {
     "name": "ingredients_status",
-    "type": "text"
-  },
-  {
-    "name": "product_name",
-    "type": "text"
-  },
-  {
-    "name": "product_url",
-    "type": "text"
-  },
-  {
-    "name": "retailer",
     "type": "text"
   }
 ]

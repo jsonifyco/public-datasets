@@ -8,20 +8,16 @@
     "type": "text"
   },
   {
-    "name": "retailer",
-    "type": "text"
+    "name": "price_gbp",
+    "type": "double precision"
   },
   {
-    "name": "source_product_name",
+    "name": "retailer",
     "type": "text"
   },
   {
     "name": "size_ml",
     "type": "integer"
-  },
-  {
-    "name": "price_gbp",
-    "type": "double precision"
   },
   {
     "name": "price_per_100ml_gbp",
@@ -32,11 +28,15 @@
     "type": "text"
   },
   {
-    "name": "price_basis",
+    "name": "source_url",
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "source_product_name",
+    "type": "text"
+  },
+  {
+    "name": "price_basis",
     "type": "text"
   },
   {

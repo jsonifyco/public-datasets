@@ -1,7 +1,19 @@
 [
   {
+    "name": "query_or_prompt",
+    "type": "text"
+  },
+  {
     "name": "average_monthly_volume",
     "type": "double precision"
+  },
+  {
+    "name": "platform",
+    "type": "text"
+  },
+  {
+    "name": "geography",
+    "type": "text"
   },
   {
     "name": "collected_at",
@@ -17,10 +29,6 @@
   },
   {
     "name": "discovery_term",
-    "type": "text"
-  },
-  {
-    "name": "geography",
     "type": "text"
   },
   {
@@ -48,16 +56,8 @@
     "type": "text"
   },
   {
-    "name": "platform",
-    "type": "text"
-  },
-  {
     "name": "provider_matching_records",
     "type": "integer"
-  },
-  {
-    "name": "query_or_prompt",
-    "type": "text"
   },
   {
     "name": "query_type",

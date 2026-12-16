@@ -23,13 +23,13 @@ Published: 2026-10-31T11:20:11.061198Z · Producing pipeline version: 1
 
 [CSV sample](outputs/dce72f29ea55/volumes-5d2d96b881a9/sample.csv) · [JSON sample](outputs/dce72f29ea55/volumes-5d2d96b881a9/sample.json) · [Schema](outputs/dce72f29ea55/volumes-5d2d96b881a9/schema.json)
 
-| average\_monthly\_volume | collected\_at | coverage\_note | coverage\_status | discovery\_term | geography | language | latest\_reported\_volume |
+| query\_or\_prompt | average\_monthly\_volume | platform | geography | collected\_at | coverage\_note | coverage\_status | discovery\_term |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13\.58 | 2026\-10\-31T11:19:59\.979311\+00:00 | Provider estimates, not observed platform logs\. AI discovery is a ranked sample; irrelevant questions are excluded\. Missing months are unknown, not zero\. | complete\_12\_months | supermarket franchise cost | United States | English | 19 |
-| None | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | no\_reported\_volume | how to open a supermarket franchise | United States | English | None |
-| None | 2026\-10\-31T11:19:59\.979311\+00:00 | Provider estimates, not observed platform logs\. AI discovery is a ranked sample; irrelevant questions are excluded\. Missing months are unknown, not zero\. | partial\_history | supermarket franchise cost | United States | English | 1 |
-| None | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | no\_reported\_volume | how to start a super market business through franchise | United States | English | None |
-| 10 | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | complete\_12\_months | supermarket franchise cost | United States | English | 10 |
+| is econo supermarket a franchise? | 13\.58 | ChatGPT | United States | 2026\-10\-31T11:19:59\.979311\+00:00 | Provider estimates, not observed platform logs\. AI discovery is a ranked sample; irrelevant questions are excluded\. Missing months are unknown, not zero\. | complete\_12\_months | supermarket franchise cost |
+| how to open a supermarket franchise | None | Google Search | United States | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | no\_reported\_volume | how to open a supermarket franchise |
+| how much does it cost to open a grocery store in the usa? | None | ChatGPT | United States | 2026\-10\-31T11:19:59\.979311\+00:00 | Provider estimates, not observed platform logs\. AI discovery is a ranked sample; irrelevant questions are excluded\. Missing months are unknown, not zero\. | partial\_history | supermarket franchise cost |
+| how to start a super market business through franchise | None | Google Search | United States | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | no\_reported\_volume | how to start a super market business through franchise |
+| supermarket franchise cost | 10 | Google Search | United States | 2026\-10\-31T11:19:59\.512704\+00:00 | Provider keyword estimates may group close variants\. Do not sum overlapping keywords\. Missing months are unknown, not zero\. | complete\_12\_months | supermarket franchise cost |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| query\_or\_prompt | text |
 | average\_monthly\_volume | double precision |
+| platform | text |
+| geography | text |
 | collected\_at | text |
 | coverage\_note | text |
 | coverage\_status | text |
 | discovery\_term | text |
-| geography | text |
 | language | text |
 | latest\_reported\_volume | integer |
 | monthly\_volumes | text |
 | months\_observed | integer |
 | period\_end | text |
 | period\_start | text |
-| platform | text |
 | provider\_matching\_records | integer |
-| query\_or\_prompt | text |
 | query\_type | text |
 | volume\_source | text |
 

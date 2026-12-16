@@ -1,15 +1,15 @@
 [
   {
-    "name": "rank",
-    "type": "integer"
-  },
-  {
     "name": "title",
     "type": "text"
   },
   {
     "name": "publisher",
     "type": "text"
+  },
+  {
+    "name": "rank",
+    "type": "integer"
   },
   {
     "name": "published_at",

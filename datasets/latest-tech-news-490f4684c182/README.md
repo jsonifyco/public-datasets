@@ -23,13 +23,13 @@ Published: 2026-12-13T18:12:12.489096Z · Producing pipeline version: 1
 
 [CSV sample](outputs/c4d31f5aead1/stories-6d09cf574882/sample.csv) · [JSON sample](outputs/c4d31f5aead1/stories-6d09cf574882/sample.json) · [Schema](outputs/c4d31f5aead1/stories-6d09cf574882/schema.json)
 
-| rank | title | publisher | published\_at | url |
+| title | publisher | rank | published\_at | url |
 | --- | --- | --- | --- | --- |
-| 6 | Dune vs\. Avengers is a fight for the soul of blockbuster movies | The Verge | 2026\-12\-13T13:00:00\+00:00 | [https://www\.theverge\.com/column/1054706/dune\-iii\-avengers\-doomsday\-blockbuster\-opening\-weekend](<https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend>) |
-| 5 | Why I’m returning the hottest cameras of the year | The Verge | 2026\-12\-13T14:00:00\+00:00 | [https://www\.theverge\.com/tech/1055366/dji\-osmo\-pocket\-4p\-vs\-insta360\-luna\-ultra\-neither\-wins](<https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins>) |
-| 4 | Boox’s Picco takes the tiny e\-reader crown | The Verge | 2026\-12\-13T15:00:00\+00:00 | [https://www\.theverge\.com/tech/1051683/boox\-picco\-e\-ink\-reader\-crosspoint\-reader\-epub\-ebook\-hands\-on](<https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on>) |
-| 9 | I tested a bunch of Switch 2 screen protectors, and these are the best | The Verge | 2026\-12\-12T18:00:00\+00:00 | [https://www\.theverge\.com/reviews/694948/best\-switch\-2\-glass\-screen\-protector\-glossy\-matte](<https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte>) |
-| 1 | Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 2026\-12\-13T15:34:23\+00:00 | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) |
+| Dune vs\. Avengers is a fight for the soul of blockbuster movies | The Verge | 6 | 2026\-12\-13T13:00:00\+00:00 | [https://www\.theverge\.com/column/1054706/dune\-iii\-avengers\-doomsday\-blockbuster\-opening\-weekend](<https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend>) |
+| Why I’m returning the hottest cameras of the year | The Verge | 5 | 2026\-12\-13T14:00:00\+00:00 | [https://www\.theverge\.com/tech/1055366/dji\-osmo\-pocket\-4p\-vs\-insta360\-luna\-ultra\-neither\-wins](<https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins>) |
+| Boox’s Picco takes the tiny e\-reader crown | The Verge | 4 | 2026\-12\-13T15:00:00\+00:00 | [https://www\.theverge\.com/tech/1051683/boox\-picco\-e\-ink\-reader\-crosspoint\-reader\-epub\-ebook\-hands\-on](<https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on>) |
+| I tested a bunch of Switch 2 screen protectors, and these are the best | The Verge | 9 | 2026\-12\-12T18:00:00\+00:00 | [https://www\.theverge\.com/reviews/694948/best\-switch\-2\-glass\-screen\-protector\-glossy\-matte](<https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte>) |
+| Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 1 | 2026\-12\-13T15:34:23\+00:00 | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,9 +37,9 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| rank | integer |
 | title | text |
 | publisher | text |
+| rank | integer |
 | published\_at | text |
 | url | text |
 

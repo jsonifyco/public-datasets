@@ -23,10 +23,10 @@ Published: 2026-10-29T11:31:03.092480Z · Producing pipeline version: 1
 
 [CSV sample](outputs/d4d28abd141a/summaries-c626a992e31b/sample.csv) · [JSON sample](outputs/d4d28abd141a/summaries-c626a992e31b/sample.json) · [Schema](outputs/d4d28abd141a/summaries-c626a992e31b/schema.json)
 
-| keyword | result\_title | result\_url | summary | search\_rank | status | error |
+| keyword | result\_title | summary | search\_rank | result\_url | status | error |
 | --- | --- | --- | --- | --- | --- | --- |
-| urban gardening | Environmental and social drivers of urban garden biodiversity: a PRISMA\-ScR review | [https://www\.frontiersin\.org/journals/horticulture/articles/10\.3389/fhort\.2025\.1651999/full](<https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2025.1651999/full>) | This scoping review synthesizes 30 studies on how environmental conditions and gardeners’ social and management choices shape biodiversity in urban gardens\. Larger, structurally diverse gardens with varied plants and connections to natural habitats often support more species, while intensive maintenance and pesticide use can harm biodiversity; the authors note geographic and taxonomic gaps and call for integrated, inclusive garden planning and further research\. | 1 | summarized |  |
-| urban gardening | Urban Agriculture | [https://www\.climatehubs\.usda\.gov/hubs/international/topic/urban\-agriculture](<https://www.climatehubs.usda.gov/hubs/international/topic/urban-agriculture>) | The USDA Climate Hubs page describes urban agriculture—from community gardens and rooftop farms to indoor growing—as a way to supplement local food supplies and support climate resilience\. It can shorten food supply chains and emissions, store carbon, reduce urban heat, improve food access and biodiversity, and strengthen community education, though land costs and limited city guidance can hinder its growth\. | 2 | summarized |  |
+| urban gardening | Environmental and social drivers of urban garden biodiversity: a PRISMA\-ScR review | This scoping review synthesizes 30 studies on how environmental conditions and gardeners’ social and management choices shape biodiversity in urban gardens\. Larger, structurally diverse gardens with varied plants and connections to natural habitats often support more species, while intensive maintenance and pesticide use can harm biodiversity; the authors note geographic and taxonomic gaps and call for integrated, inclusive garden planning and further research\. | 1 | [https://www\.frontiersin\.org/journals/horticulture/articles/10\.3389/fhort\.2025\.1651999/full](<https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2025.1651999/full>) | summarized |  |
+| urban gardening | Urban Agriculture | The USDA Climate Hubs page describes urban agriculture—from community gardens and rooftop farms to indoor growing—as a way to supplement local food supplies and support climate resilience\. It can shorten food supply chains and emissions, store carbon, reduce urban heat, improve food access and biodiversity, and strengthen community education, though land costs and limited city guidance can hinder its growth\. | 2 | [https://www\.climatehubs\.usda\.gov/hubs/international/topic/urban\-agriculture](<https://www.climatehubs.usda.gov/hubs/international/topic/urban-agriculture>) | summarized |  |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -36,9 +36,9 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | keyword | text |
 | result\_title | text |
-| result\_url | text |
 | summary | text |
 | search\_rank | integer |
+| result\_url | text |
 | status | text |
 | error | text |
 

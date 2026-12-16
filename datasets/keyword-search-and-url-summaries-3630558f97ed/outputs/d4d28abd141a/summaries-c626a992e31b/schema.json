@@ -8,16 +8,16 @@
     "type": "text"
   },
   {
-    "name": "result_url",
-    "type": "text"
-  },
-  {
     "name": "summary",
     "type": "text"
   },
   {
     "name": "search_rank",
     "type": "integer"
+  },
+  {
+    "name": "result_url",
+    "type": "text"
   },
   {
     "name": "status",

@@ -1,0 +1,132 @@
+[
+  {
+    "facts": {
+      "categories": "Action; Arcade; Simulation",
+      "compatible_headsets": "Quest 2/Pro; Quest 3/3S",
+      "game_mode": "Singleplayer",
+      "release_date": "2026-09-24T00:00:00",
+      "topic": "VR game"
+    },
+    "original_dataset_id": "a16ade383e49",
+    "original_dataset_version": 1,
+    "source_slug": "queststoredb",
+    "source_url": "https://queststoredb.com/game/pinball-universe-vr-retro-arcade-games-1166548673213683/",
+    "title": "Pinball Universe VR: Retro Arcade Games"
+  },
+  {
+    "facts": {
+      "clinical_phase_count": 3,
+      "example_type": "Pipeline overview",
+      "therapy_modality": "RNA interference"
+    },
+    "original_dataset_id": "dfd958267fdf",
+    "original_dataset_version": 1,
+    "source_slug": "alnylam",
+    "source_url": "https://www.alnylam.com/alnylam-rnai-pipeline",
+    "title": "Alnylam clinical development pipeline"
+  },
+  {
+    "facts": {
+      "example_type": "Product overview",
+      "product_category": "Dermatology lasers"
+    },
+    "original_dataset_id": "dfd958267fdf",
+    "original_dataset_version": 1,
+    "source_slug": "aerolase",
+    "source_url": "https://www.aerolase.com/",
+    "title": "Aerolase dermatology laser overview"
+  },
+  {
+    "facts": {
+      "city": "New York",
+      "event_date": "2026-12-03T00:00:00",
+      "example_type": "Event",
+      "is_free": true,
+      "topic": "Artificial intelligence"
+    },
+    "original_dataset_id": "c021dbc3cab3",
+    "original_dataset_version": 1,
+    "source_slug": "garysguide",
+    "source_url": "https://www.garysguide.com/events/nqbocki/CUNY-IT-Conference-AI-Disruption-Opptys",
+    "title": "CUNY IT Conference"
+  },
+  {
+    "facts": {
+      "clinical_phase_count": 3,
+      "example_type": "Pipeline filters"
+    },
+    "original_dataset_id": "dfd958267fdf",
+    "original_dataset_version": 1,
+    "source_slug": "abbvie",
+    "source_url": "https://www.abbvie.com/science/pipeline.html",
+    "title": "AbbVie pipeline filters"
+  },
+  {
+    "facts": {
+      "city": "New York",
+      "event_date": "2026-12-19T00:00:00",
+      "example_type": "Event listing",
+      "free_entry": true
+    },
+    "original_dataset_id": "dfd958267fdf",
+    "original_dataset_version": 1,
+    "source_slug": "eventbrite",
+    "source_url": "https://www.eventbrite.com/e/banksy-museum-annual-holiday-fair-market-tickets-2004729099703",
+    "title": "Museum holiday fair and market"
+  },
+  {
+    "facts": {
+      "away_team": "San Antonio Spurs",
+      "event_date": "2026-12-15T00:00:00",
+      "home_team": "Cleveland Cavaliers",
+      "league": "NBA",
+      "topic": "Sports fixture"
+    },
+    "original_dataset_id": "a16ade383e49",
+    "original_dataset_version": 1,
+    "source_slug": "gambletron",
+    "source_url": "https://gambletron2000.com/nba/90135/san-antonio-spurs-at-cleveland-cavaliers",
+    "title": "San Antonio Spurs at Cleveland Cavaliers"
+  },
+  {
+    "facts": {
+      "city": "New York",
+      "event_date": "2026-12-15T00:00:00",
+      "example_type": "Event",
+      "is_free": false,
+      "topic": "Urban agriculture"
+    },
+    "original_dataset_id": "c021dbc3cab3",
+    "original_dataset_version": 1,
+    "source_slug": "luma",
+    "source_url": "https://luma.com/7797gsle",
+    "title": "Farms in New York City buildings"
+  },
+  {
+    "facts": {
+      "away_score": 0,
+      "away_team": "Devils",
+      "event_date": "2025-01-01T00:00:00",
+      "home_score": 3,
+      "home_team": "Kings",
+      "league": "NHL",
+      "topic": "Sports score"
+    },
+    "original_dataset_id": "a16ade383e49",
+    "original_dataset_version": 1,
+    "source_slug": "nhl",
+    "source_url": "https://api-web.nhle.com/v1/score/2025-01-01",
+    "title": "Devils at Kings"
+  },
+  {
+    "facts": {
+      "example_type": "Short course",
+      "topic": "Perfume structure"
+    },
+    "original_dataset_id": "c021dbc3cab3",
+    "original_dataset_version": 1,
+    "source_slug": "perfumersworld",
+    "source_url": "https://www.perfumersworld.com/introduction-perfumery.php",
+    "title": "Introduction to perfumery"
+  }
+]

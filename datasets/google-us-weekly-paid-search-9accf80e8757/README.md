@@ -23,13 +23,13 @@ Published: 2026-12-04T17:57:05.520561Z · Producing pipeline version: 4
 
 [CSV sample](outputs/53ce068c513e/text-ads-74d560e8a207/sample.csv) · [JSON sample](outputs/53ce068c513e/text-ads-74d560e8a207/sample.json) · [Schema](outputs/53ce068c513e/text-ads-74d560e8a207/schema.json)
 
-| advertiser\_domain | collected\_at | description | display\_url | headline | keyword | position\_block | position\_rank |
+| headline | advertiser\_domain | keyword | description | display\_url | sitelinks\_offers\_text | position\_block | position\_rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| chicagotribune\.com | 2026\-11\-24T14:11:08\.164789\+00:00 | We Compared TurboBlaze 6 QT Air Fryer 9\-in\-1 vs Air Fryer 9\-in\-1 vs\.\.\. Read more | [https://reviews\.chicagotribune\.com](<https://reviews.chicagotribune.com>) › air\_fryers | 5 Best Air Fryers 2026 \- There's One Clear Winner Now | air fryer | top | 1 |
-| amazon\.com | 2026\-11\-24T14:17:03\.831646\+00:00 | Shop the official VIOFO store for 4K dash cams with Sony STARVIS 2 sensors\. Read more | [https://www\.amazon\.com](<https://www.amazon.com>) › viofo › dash\-cam | Best Dash Cam Official Site \- VIOFO Black Friday Deals | dash cam | top | 2 |
-| consumerchoicereport\.com | 2026\-11\-24T14:15:35\.839766\+00:00 | Compare 2026's Top 5 Weighted Blankets\. Test Results, Rankings &amp; Clear Winner\. Read more | [https://www\.consumerchoicereport\.com](<https://www.consumerchoicereport.com>) | Top 5 Weighted Blankets \(2026\) \- Don't Waste Your Money | weighted blanket | top | 1 |
-| flexispot\.com | 2026\-11\-16T14:01:22\.423085\+00:00 | Alternate between sitting and standing to boost productivity and reduce daily\.\.\. | [https://www\.flexispot\.com](<https://www.flexispot.com>) | FlexiSpot Standing Desks \- Black Friday Sale | standing desk | top | 3 |
-| amazon\.com | 2026\-12\-04T17:54:00\.036567\+00:00 | Find deals and compare prices on weighted blanket at Amazon\.com | [https://www\.amazon\.com](<https://www.amazon.com>) | Low Prices Weighted Blanket \- Shop Weighted Blanket on\.\.\. | weighted blanket | top | 3 |
+| 5 Best Air Fryers 2026 \- There's One Clear Winner Now | chicagotribune\.com | air fryer | We Compared TurboBlaze 6 QT Air Fryer 9\-in\-1 vs Air Fryer 9\-in\-1 vs\.\.\. Read more | [https://reviews\.chicagotribune\.com](<https://reviews.chicagotribune.com>) › air\_fryers | ‎ 5 Best Air Fryers · ‎ Buying Guide for Air Fryers · ‎ \#1 Guide for Air Fryers · ‎ Air Fryers Reviews | top | 1 |
+| Best Dash Cam Official Site \- VIOFO Black Friday Deals | amazon\.com | dash cam | Shop the official VIOFO store for 4K dash cams with Sony STARVIS 2 sensors\. Read more | [https://www\.amazon\.com](<https://www.amazon.com>) › viofo › dash\-cam | None | top | 2 |
+| Top 5 Weighted Blankets \(2026\) \- Don't Waste Your Money | consumerchoicereport\.com | weighted blanket | Compare 2026's Top 5 Weighted Blankets\. Test Results, Rankings &amp; Clear Winner\. Read more | [https://www\.consumerchoicereport\.com](<https://www.consumerchoicereport.com>) | ‎ Top 5 Weighted Blankets · ‎ Best Weighted Blankets 2026 · ‎ There's One Clear Winner | top | 1 |
+| FlexiSpot Standing Desks \- Black Friday Sale | flexispot\.com | standing desk | Alternate between sitting and standing to boost productivity and reduce daily\.\.\. | [https://www\.flexispot\.com](<https://www.flexispot.com>) | Black Friday: Up to 80% off All Items | top | 3 |
+| Low Prices Weighted Blanket \- Shop Weighted Blanket on\.\.\. | amazon\.com | weighted blanket | Find deals and compare prices on weighted blanket at Amazon\.com | [https://www\.amazon\.com](<https://www.amazon.com>) | None | top | 3 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,15 +37,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| headline | text |
 | advertiser\_domain | text |
-| collected\_at | text |
+| keyword | text |
 | description | text |
 | display\_url | text |
-| headline | text |
-| keyword | text |
+| sitelinks\_offers\_text | text |
 | position\_block | text |
 | position\_rank | bigint |
-| sitelinks\_offers\_text | text |
+| collected\_at | text |
 
 ## Google US paid search observations / shopping\_ads
 
@@ -54,13 +54,13 @@ Published: 2026-12-04T17:57:05.520561Z · Producing pipeline version: 4
 
 [CSV sample](outputs/53ce068c513e/shopping-ads-21f812a8c390/sample.csv) · [JSON sample](outputs/53ce068c513e/shopping-ads-21f812a8c390/sample.json) · [Schema](outputs/53ce068c513e/shopping-ads-21f812a8c390/schema.json)
 
-| collected\_at | currency | keyword | merchant | original\_price | price | product\_title | rank |
+| product\_title | merchant | price | currency | original\_price | keyword | rank | rating |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-04T17:52:32\.840337\+00:00 | USD | yoga mat | DICK'S Sporting Goods | None | 24\.99 | Gaiam 10mm Fitness Mat, Purple | 8 |
-| 2026\-11\-14T21:19:58\.249590\+00:00 | USD | air fryer | Kroger | None | 34\.99 | Chefman TurboFry Touch 6\-Quart Easy\-View Air Fryer \- Thanksgiving Essentials | 7 |
-| 2026\-11\-14T21:46:39\.759306\+00:00 | USD | carry on luggage | NOBL Travel | None | 289 | Silver Carry On Luggage \- 20\.5" Best Multi Functional Carry On Suitcase with Polycarbonate Shell &amp; Battery Charger with Capacity 35L by NOBL Travel | 1 |
-| 2026\-12\-04T17:33:10\.078158\+00:00 | USD | standing desk | ModernMate | None | 269 | 48\-Inch Electric Standing Desk with Drawers \| ModernMate | 8 |
-| 2026\-11\-24T14:18:14\.089841\+00:00 | USD | portable power station | UDPower | None | 579\.99 | 1200W Portable power Station for Camping \| 1200W Solar Generator for RV Camping | 6 |
+| Gaiam 10mm Fitness Mat, Purple | DICK'S Sporting Goods | 24\.99 | USD | None | yoga mat | 8 | 4\.8 |
+| Chefman TurboFry Touch 6\-Quart Easy\-View Air Fryer \- Thanksgiving Essentials | Kroger | 34\.99 | USD | None | air fryer | 7 | 4\.5 |
+| Silver Carry On Luggage \- 20\.5" Best Multi Functional Carry On Suitcase with Polycarbonate Shell &amp; Battery Charger with Capacity 35L by NOBL Travel | NOBL Travel | 289 | USD | None | carry on luggage | 1 | None |
+| 48\-Inch Electric Standing Desk with Drawers \| ModernMate | ModernMate | 269 | USD | None | standing desk | 8 | None |
+| 1200W Portable power Station for Camping \| 1200W Solar Generator for RV Camping | UDPower | 579\.99 | USD | None | portable power station | 6 | 4\.6 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -68,16 +68,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| collected\_at | text |
-| currency | text |
-| keyword | text |
-| merchant | text |
-| original\_price | double precision |
-| price | double precision |
 | product\_title | text |
+| merchant | text |
+| price | double precision |
+| currency | text |
+| original\_price | double precision |
+| keyword | text |
 | rank | integer |
 | rating | double precision |
 | review\_count | text |
+| collected\_at | text |
 
 ## How the pipeline works
 

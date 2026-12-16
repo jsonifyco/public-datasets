@@ -1,10 +1,14 @@
 [
   {
+    "name": "headline",
+    "type": "text"
+  },
+  {
     "name": "advertiser_domain",
     "type": "text"
   },
   {
-    "name": "collected_at",
+    "name": "keyword",
     "type": "text"
   },
   {
@@ -16,11 +20,7 @@
     "type": "text"
   },
   {
-    "name": "headline",
-    "type": "text"
-  },
-  {
-    "name": "keyword",
+    "name": "sitelinks_offers_text",
     "type": "text"
   },
   {
@@ -32,7 +32,7 @@
     "type": "bigint"
   },
   {
-    "name": "sitelinks_offers_text",
+    "name": "collected_at",
     "type": "text"
   }
 ]

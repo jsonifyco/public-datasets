@@ -1,17 +1,5 @@
 [
   {
-    "name": "chart",
-    "type": "text"
-  },
-  {
-    "name": "chart_date",
-    "type": "text"
-  },
-  {
-    "name": "position",
-    "type": "integer"
-  },
-  {
     "name": "song_title",
     "type": "text"
   },
@@ -20,11 +8,23 @@
     "type": "text"
   },
   {
-    "name": "apple_music_song_id",
+    "name": "position",
+    "type": "integer"
+  },
+  {
+    "name": "chart",
+    "type": "text"
+  },
+  {
+    "name": "chart_date",
     "type": "text"
   },
   {
     "name": "apple_music_song_url",
+    "type": "text"
+  },
+  {
+    "name": "apple_music_song_id",
     "type": "text"
   },
   {

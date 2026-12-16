@@ -8,7 +8,7 @@ Apple Music Top 100 USA and Global chart dataset with chart position, song, arti
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-14T10:09:49.802708Z
+- Last published: 2026-12-15T10:01:01.628568Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Apple Music Daily Top 100 / daily\_charts
 
-5,600 total rows · 50 sampled · Output revision 29
-Published: 2026-12-14T10:09:49.802708Z · Producing pipeline version: 1
+5,800 total rows · 50 sampled · Output revision 30
+Published: 2026-12-15T10:01:01.628568Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.csv) · [JSON sample](outputs/a7335034808b/daily-charts-f8952c615818/sample.json) · [Schema](outputs/a7335034808b/daily-charts-f8952c615818/schema.json)
 
-| chart | chart\_date | position | song\_title | artist | apple\_music\_song\_id | apple\_music\_song\_url | snapshot\_key |
+| song\_title | artist | position | chart | chart\_date | apple\_music\_song\_url | apple\_music\_song\_id | snapshot\_key |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Global | 2026\-11\-27 | 9 | Nicole Kidman | ADÉLA | 6792884088 | [https://music\.apple\.com/us/song/nicole\-kidman/6792884088](<https://music.apple.com/us/song/nicole-kidman/6792884088>) | Global:2026\-11\-27:9 |
-| USA | 2026\-11\-17 | 75 | Passionfruit | Drake | 1440891494 | [https://music\.apple\.com/us/song/passionfruit/1440891494](<https://music.apple.com/us/song/passionfruit/1440891494>) | USA:2026\-11\-17:75 |
-| Global | 2026\-12\-09 | 100 | Shiwaawase | VAUNDY | 1714599822 | [https://music\.apple\.com/us/song/shiwaawase/1714599822](<https://music.apple.com/us/song/shiwaawase/1714599822>) | Global:2026\-12\-09:100 |
-| Global | 2026\-11\-26 | 74 | E85 | Don Toliver | 1871258330 | [https://music\.apple\.com/us/song/e85/1871258330](<https://music.apple.com/us/song/e85/1871258330>) | Global:2026\-11\-26:74 |
-| USA | 2026\-12\-12 | 20 | Party With The Boys | Don Toliver | 6842594067 | [https://music\.apple\.com/us/song/party\-with\-the\-boys/6842594067](<https://music.apple.com/us/song/party-with-the-boys/6842594067>) | USA:2026\-12\-12:20 |
+| Nicole Kidman | ADÉLA | 9 | Global | 2026\-11\-27 | [https://music\.apple\.com/us/song/nicole\-kidman/6792884088](<https://music.apple.com/us/song/nicole-kidman/6792884088>) | 6792884088 | Global:2026\-11\-27:9 |
+| Passionfruit | Drake | 75 | USA | 2026\-11\-17 | [https://music\.apple\.com/us/song/passionfruit/1440891494](<https://music.apple.com/us/song/passionfruit/1440891494>) | 1440891494 | USA:2026\-11\-17:75 |
+| Shiwaawase | VAUNDY | 100 | Global | 2026\-12\-09 | [https://music\.apple\.com/us/song/shiwaawase/1714599822](<https://music.apple.com/us/song/shiwaawase/1714599822>) | 1714599822 | Global:2026\-12\-09:100 |
+| CENTERSTAGE | Don Toliver | 34 | USA | 2026\-12\-15 | [https://music\.apple\.com/us/song/centerstage/6842594051](<https://music.apple.com/us/song/centerstage/6842594051>) | 6842594051 | USA:2026\-12\-15:34 |
+| E85 | Don Toliver | 74 | Global | 2026\-11\-26 | [https://music\.apple\.com/us/song/e85/1871258330](<https://music.apple.com/us/song/e85/1871258330>) | 1871258330 | Global:2026\-11\-26:74 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,13 +37,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| chart | text |
-| chart\_date | text |
-| position | integer |
 | song\_title | text |
 | artist | text |
-| apple\_music\_song\_id | text |
+| position | integer |
+| chart | text |
+| chart\_date | text |
 | apple\_music\_song\_url | text |
+| apple\_music\_song\_id | text |
 | snapshot\_key | text |
 
 ## How the pipeline works

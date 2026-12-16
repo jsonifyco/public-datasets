@@ -4,7 +4,7 @@
     "type": "text"
   },
   {
-    "name": "source",
+    "name": "explanation",
     "type": "text"
   },
   {
@@ -16,7 +16,7 @@
     "type": "text"
   },
   {
-    "name": "explanation",
+    "name": "source",
     "type": "text"
   },
   {

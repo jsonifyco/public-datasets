@@ -1,22 +1,6 @@
 [
   {
-    "name": "source",
-    "type": "text"
-  },
-  {
-    "name": "official_reference",
-    "type": "text"
-  },
-  {
-    "name": "official_url",
-    "type": "text"
-  },
-  {
     "name": "subject",
-    "type": "text"
-  },
-  {
-    "name": "cited_legislation",
     "type": "text"
   },
   {
@@ -24,15 +8,27 @@
     "type": "text"
   },
   {
+    "name": "official_reference",
+    "type": "text"
+  },
+  {
+    "name": "date_as_stated",
+    "type": "text"
+  },
+  {
     "name": "date_note",
     "type": "text"
   },
   {
-    "name": "full_text",
+    "name": "source",
     "type": "text"
   },
   {
-    "name": "consolidation_version",
+    "name": "official_url",
+    "type": "text"
+  },
+  {
+    "name": "cited_legislation",
     "type": "text"
   },
   {
@@ -40,23 +36,23 @@
     "type": "text"
   },
   {
+    "name": "consolidation_version",
+    "type": "text"
+  },
+  {
     "name": "version_url",
     "type": "text"
   },
   {
-    "name": "boe_version_history",
+    "name": "previous_versions",
     "type": "jsonb"
   },
   {
-    "name": "date_as_stated",
+    "name": "change_type",
     "type": "text"
   },
   {
-    "name": "document_key",
-    "type": "text"
-  },
-  {
-    "name": "content_sha256",
+    "name": "full_text",
     "type": "text"
   },
   {
@@ -68,12 +64,8 @@
     "type": "text"
   },
   {
-    "name": "previous_versions",
+    "name": "boe_version_history",
     "type": "jsonb"
-  },
-  {
-    "name": "change_type",
-    "type": "text"
   },
   {
     "name": "full_text_status",
@@ -105,6 +97,14 @@
   },
   {
     "name": "cited_legislation_note",
+    "type": "text"
+  },
+  {
+    "name": "document_key",
+    "type": "text"
+  },
+  {
+    "name": "content_sha256",
     "type": "text"
   }
 ]

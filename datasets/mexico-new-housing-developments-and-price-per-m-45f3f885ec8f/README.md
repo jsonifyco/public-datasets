@@ -23,13 +23,13 @@ Published: 2026-11-16T12:25:31.824093Z · Producing pipeline version: 1
 
 [CSV sample](outputs/8ea6cac86939/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/8ea6cac86939/main-0d6e4079e367/sample.json) · [Schema](outputs/8ea6cac86939/main-0d6e4079e367/schema.json)
 
-| advertiser\_name | amenities | area\_evidence | bedrooms\_from | bedrooms\_to | city | coordinate\_precision | currency |
+| development\_name | developer\_name | city | price\_from\_mxn | currency | price\_to\_mxn | price\_per\_m2\_mxn | paired\_model\_price\_mxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | Superficie 41 m²; Recámaras 1 | 1 | 1 | CDMX | None | MXN |
-| Grupo Guía | \["Jacuzzi", "Asador", "Lobby", "Gimnasio", "coffe station", "sport bar"\] | Desde: 42\.87 m² · Hasta: 87\.22 m² | 1 | 2 | Guadalajara | None | MXN |
-| Teukhein | \["Common\-use terraces", "Equipped gym", "Elevator", "24/7 security", "Video surveillance", "Cisterns", "LED lighting in common areas", "Solar water heaters", "Rainwater collection system"\] | 96 \- 190 m² | 2 | 3 | CDMX | approximate | MXN |
-| None | None | Departamento Con 1 Recámaras, 1 Baños, Estancia/Comedor/Cocineta,, Closet de lavado,, Desde $2,089,046\.00Elegir Departamentos \[\_\_\]\([https://api\.whatsapp\.com/send/?phone=5215550018397&amp;text=%C2%A1Hola\!%20Buen%20d%C3%ADa&amp;app\_absent=0](<https://api.whatsapp.com/send/?phone=5215550018397&amp;text=%C2%A1Hola!%20Buen%20d%C3%ADa&amp;app_absent=0>)\) \[Maqueta Virtual \_\_\]\([https://maquetas\.quierocasa\.com\.mx/maquetasWebGL/RC1/\)Elegir](<https://maquetas.quierocasa.com.mx/maquetasWebGL/RC1/)Elegir>) Departamentos \_\_Departamento A Departamento 0309\_\_1 \_\_1 \_\_0 0$2,089,046\.00  Generales Área habitable: 41\.45m² Área total: 41\.4m² Ubicación: N003 Estacionamientos: 0\.0 Edificio: RC1\-0A Características Departamento Con 1 Recámaras | 1 | 2 | CDMX | None | MXN |
-| None | \["Alberca", "Área de asadores", "Camastros", "Salón abierto para eventos", "Salón de working", "Gimnasio", "Terraza al aire libre", "Parques", "Cancha de pádel", "Andadores"\] | METROS DE CONSTRUCCIÓN: 114\.17 m² | 2 | 3 | Querétaro | None | MXN |
+| Casa Colón | GDC Desarrollos | CDMX | 3904841 | MXN | None | 95240\.02 | None |
+| Nuvola Juan Palomar | None | Guadalajara | 3693610 | MXN | 6512062 | 86158\.39 | None |
+| Empresa 66 | None | CDMX | 6394500 | MXN | 10170000 | 66609\.38 | 6394500 |
+| Quierocasa Río Consulado | Quierocasa | CDMX | 2089046 | MXN | 3324918 | 50399\.18 | 2089046 |
+| Amaia | Grupo CAISA | Querétaro | 3396140 | MXN | 5020538 | 35651\.27 | 4035443 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,51 +37,51 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| advertiser\_name | text |
-| amenities | text |
-| area\_evidence | text |
-| bedrooms\_from | integer |
-| bedrooms\_to | double precision |
-| city | text |
-| coordinate\_precision | text |
-| currency | text |
-| delivery\_date\_text | text |
-| developer\_name | text |
-| development\_key | text |
 | development\_name | text |
-| evidence\_url | text |
-| last\_updated | text |
-| latitude | double precision |
-| listing\_date | text |
-| longitude | double precision |
-| lot\_surface\_from\_m2 | integer |
-| lot\_surface\_to\_m2 | integer |
-| municipality | text |
-| neighbourhood | text |
-| number\_of\_units | integer |
-| paired\_model\_name | text |
+| developer\_name | text |
+| city | text |
+| price\_from\_mxn | double precision |
+| currency | text |
+| price\_to\_mxn | double precision |
+| price\_per\_m2\_mxn | double precision |
 | paired\_model\_price\_mxn | double precision |
 | paired\_model\_price\_per\_m2\_mxn | double precision |
-| paired\_model\_source\_url | text |
+| paired\_model\_name | text |
 | paired\_model\_surface\_m2 | double precision |
-| price\_evidence | text |
-| price\_from\_mxn | double precision |
-| price\_per\_m2\_basis | text |
-| price\_per\_m2\_mxn | double precision |
-| price\_to\_mxn | double precision |
-| property\_type | text |
-| quality\_notes | text |
-| range\_basis | text |
-| scraped\_at | text |
-| source | text |
-| source\_observation\_count | integer |
-| source\_type | text |
-| source\_url | text |
-| source\_urls | text |
-| stage | text |
-| surface\_basis | text |
 | surface\_from\_m2 | double precision |
 | surface\_to\_m2 | double precision |
+| surface\_basis | text |
+| bedrooms\_from | integer |
+| bedrooms\_to | double precision |
+| property\_type | text |
+| municipality | text |
+| neighbourhood | text |
+| stage | text |
+| delivery\_date\_text | text |
+| number\_of\_units | integer |
+| advertiser\_name | text |
+| amenities | text |
+| source\_url | text |
+| source\_urls | text |
+| paired\_model\_source\_url | text |
+| evidence\_url | text |
+| source | text |
+| source\_type | text |
+| price\_evidence | text |
+| area\_evidence | text |
+| price\_per\_m2\_basis | text |
+| range\_basis | text |
+| lot\_surface\_from\_m2 | integer |
+| lot\_surface\_to\_m2 | integer |
+| last\_updated | text |
+| listing\_date | text |
+| latitude | double precision |
+| longitude | double precision |
+| coordinate\_precision | text |
+| quality\_notes | text |
+| source\_observation\_count | integer |
+| scraped\_at | text |
+| development\_key | text |
 
 ## How the pipeline works
 

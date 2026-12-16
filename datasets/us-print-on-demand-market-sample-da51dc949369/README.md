@@ -23,13 +23,13 @@ Published: 2026-11-16T10:34:18.373859Z · Producing pipeline version: 1
 
 [CSV sample](outputs/9546f30b7ec7/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/9546f30b7ec7/products-4edc8bfafc6b/sample.json) · [Schema](outputs/9546f30b7ec7/products-4edc8bfafc6b/schema.json)
 
-| bestseller\_badge\_flags | collected\_at | marketplace | niche\_keyword | pod\_verification | price\_notes | price\_usd | product\_type |
+| title | shop\_brand | price\_usd | url | marketplace | product\_type | niche\_keyword | rating |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Star Seller | 2026\-11\-08T09:18:08\.972154\+00:00 | Etsy | teacher gift | physical printed\-product candidate; fulfilment model not verified | Displayed search offer or starting variant price; excludes shipping and tax | 21\.6 | hoodie |
-| None | 2026\-11\-08T09:18:18\.672124\+00:00 | Amazon Merch on Demand | nurse | Amazon Merch on Demand label on exact product page | Displayed search offer or starting variant price; excludes shipping and tax | 14\.99 | t\-shirt |
-| None | 2026\-11\-08T09:25:38\.882848\+00:00 | Amazon Merch on Demand | christmas | Amazon Merch on Demand label on exact product page | Displayed search offer or starting variant price; excludes shipping and tax | 16\.99 | t\-shirt |
-| Star Seller; Sponsored | 2026\-11\-08T09:19:01\.372992\+00:00 | Etsy | gardening | physical printed\-product candidate; fulfilment model not verified | Displayed search offer or starting variant price; excludes shipping and tax | 17\.5 | mug |
-| None | 2026\-11\-08T09:25:38\.882848\+00:00 | Amazon Merch on Demand | christmas | Amazon Merch on Demand label on exact product page | Displayed search offer or starting variant price; excludes shipping and tax | 16\.99 | t\-shirt |
+| Custom Teacher Name Floral Sweatshirt and Hoodie, Faux Patchwork Back To School Gift, Teacher Team Matching | CustomRapidTee | 21\.6 | [https://www\.etsy\.com/listing/4532650340/custom\-teacher\-name\-floral\-sweatshirt](<https://www.etsy.com/listing/4532650340/custom-teacher-name-floral-sweatshirt>) | Etsy | hoodie | teacher gift | 4\.8 |
+| Off to Do Nurse Things Funny Nurse Duck Tee T\-Shirt for ER Nurses and Healthcare Workers | Emergency Department ER Nurse Funny Shirt | 14\.99 | [https://www\.amazon\.com/dp/B0H9F6SCBM](<https://www.amazon.com/dp/B0H9F6SCBM>) | Amazon Merch on Demand | t\-shirt | nurse | None |
+| Vader Trooper Lack Cheer Christmas Graphic T\-Shirt T\-Shirt | STAR WARS | 16\.99 | [https://www\.amazon\.com/dp/B07JHDHH5G](<https://www.amazon.com/dp/B07JHDHH5G>) | Amazon Merch on Demand | t\-shirt | christmas | 4\.8 |
+| Christmas Gift for Dad, I Wonder if My Grass is Thinking About Me Too, Gifts for Him, Funny Coffee Mug, Step Bonus Dad, Husband Birthday | PrintsThatWePromised | 17\.5 | [https://www\.etsy\.com/listing/1729739841/dad\-christmas\-gift\-i\-wonder\-if\-my\-grass](<https://www.etsy.com/listing/1729739841/dad-christmas-gift-i-wonder-if-my-grass>) | Etsy | mug | gardening | 4\.9 |
+| Grinch and Max \| Whoville Grinchmas Christmas T\-Shirt | Dr\. Seuss | 16\.99 | [https://www\.amazon\.com/dp/B07KW25YKL](<https://www.amazon.com/dp/B07KW25YKL>) | Amazon Merch on Demand | t\-shirt | christmas | 4\.6 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,26 +37,26 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| bestseller\_badge\_flags | text |
-| collected\_at | text |
-| marketplace | text |
-| niche\_keyword | text |
-| pod\_verification | text |
-| price\_notes | text |
+| title | text |
+| shop\_brand | text |
 | price\_usd | double precision |
+| url | text |
+| marketplace | text |
 | product\_type | text |
-| rank\_notes | text |
+| niche\_keyword | text |
 | rating | double precision |
+| review\_count\_display | text |
 | review\_count | integer |
 | review\_count\_approximate | boolean |
-| review\_count\_display | text |
 | review\_scope | text |
+| bestseller\_badge\_flags | text |
 | search\_rank\_position | integer |
+| rank\_notes | text |
 | search\_url | text |
-| shop\_brand | text |
+| pod\_verification | text |
+| price\_notes | text |
+| collected\_at | text |
 | source\_id | text |
-| title | text |
-| url | text |
 
 ## How the pipeline works
 

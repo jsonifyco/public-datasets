@@ -4,27 +4,11 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "description_original",
-    "type": "text"
-  },
-  {
-    "name": "event_key",
-    "type": "text"
-  },
-  {
     "name": "event_text",
     "type": "text"
   },
   {
-    "name": "is_substantive_renovation",
-    "type": "boolean"
-  },
-  {
-    "name": "listing_key",
+    "name": "year_text",
     "type": "text"
   },
   {
@@ -36,19 +20,7 @@
     "type": "text"
   },
   {
-    "name": "planning_basis",
-    "type": "text"
-  },
-  {
-    "name": "portal",
-    "type": "text"
-  },
-  {
-    "name": "qa_reason",
-    "type": "text"
-  },
-  {
-    "name": "qa_status",
+    "name": "status",
     "type": "text"
   },
   {
@@ -60,7 +32,31 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "portal",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "description_original",
+    "type": "text"
+  },
+  {
+    "name": "is_substantive_renovation",
+    "type": "boolean"
+  },
+  {
+    "name": "planning_basis",
+    "type": "text"
+  },
+  {
+    "name": "qa_reason",
+    "type": "text"
+  },
+  {
+    "name": "qa_status",
     "type": "text"
   },
   {
@@ -76,7 +72,11 @@
     "type": "bigint"
   },
   {
-    "name": "year_text",
+    "name": "listing_key",
+    "type": "text"
+  },
+  {
+    "name": "event_key",
     "type": "text"
   }
 ]

@@ -8,6 +8,74 @@
     "type": "double precision"
   },
   {
+    "name": "debt_free_price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "image_url",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
+    "name": "municipality",
+    "type": "text"
+  },
+  {
+    "name": "postal_code",
+    "type": "text"
+  },
+  {
+    "name": "rooms_text",
+    "type": "text"
+  },
+  {
+    "name": "living_area_m2",
+    "type": "double precision"
+  },
+  {
+    "name": "property_type_original",
+    "type": "text"
+  },
+  {
+    "name": "construction_year",
+    "type": "text"
+  },
+  {
+    "name": "housing_company",
+    "type": "text"
+  },
+  {
+    "name": "completed_renovations_text",
+    "type": "text"
+  },
+  {
+    "name": "planned_renovations_text",
+    "type": "text"
+  },
+  {
+    "name": "renovation_event_count",
+    "type": "bigint"
+  },
+  {
+    "name": "renovation_information_status",
+    "type": "text"
+  },
+  {
+    "name": "description",
+    "type": "text"
+  },
+  {
+    "name": "portal",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
     "name": "asking_price_eur_status",
     "type": "text"
   },
@@ -20,19 +88,7 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
-  },
-  {
-    "name": "completed_renovations_text",
-    "type": "text"
-  },
-  {
     "name": "condition_rating",
-    "type": "text"
-  },
-  {
-    "name": "construction_year",
     "type": "text"
   },
   {
@@ -44,15 +100,7 @@
     "type": "text"
   },
   {
-    "name": "debt_free_price_eur",
-    "type": "double precision"
-  },
-  {
     "name": "debt_free_price_eur_status",
-    "type": "text"
-  },
-  {
-    "name": "description",
     "type": "text"
   },
   {
@@ -65,14 +113,6 @@
   },
   {
     "name": "heating_type",
-    "type": "text"
-  },
-  {
-    "name": "housing_company",
-    "type": "text"
-  },
-  {
-    "name": "image_url",
     "type": "text"
   },
   {
@@ -96,20 +136,8 @@
     "type": "boolean"
   },
   {
-    "name": "listing_key",
-    "type": "text"
-  },
-  {
-    "name": "listing_url",
-    "type": "text"
-  },
-  {
     "name": "listing_urls",
     "type": "jsonb"
-  },
-  {
-    "name": "living_area_m2",
-    "type": "double precision"
   },
   {
     "name": "living_area_m2_status",
@@ -118,10 +146,6 @@
   {
     "name": "longitude",
     "type": "double precision"
-  },
-  {
-    "name": "municipality",
-    "type": "text"
   },
   {
     "name": "number_of_floors",
@@ -164,19 +188,7 @@
     "type": "bigint"
   },
   {
-    "name": "planned_renovations_text",
-    "type": "text"
-  },
-  {
     "name": "plot_ownership",
-    "type": "text"
-  },
-  {
-    "name": "portal",
-    "type": "text"
-  },
-  {
-    "name": "portal_listing_id",
     "type": "text"
   },
   {
@@ -184,15 +196,7 @@
     "type": "jsonb"
   },
   {
-    "name": "postal_code",
-    "type": "text"
-  },
-  {
     "name": "postal_code_status",
-    "type": "text"
-  },
-  {
-    "name": "property_type_original",
     "type": "text"
   },
   {
@@ -204,23 +208,19 @@
     "type": "text"
   },
   {
-    "name": "renovation_event_count",
-    "type": "bigint"
-  },
-  {
-    "name": "renovation_information_status",
-    "type": "text"
-  },
-  {
     "name": "renovations",
     "type": "jsonb"
   },
   {
-    "name": "rooms_text",
+    "name": "source_listing_count",
+    "type": "bigint"
+  },
+  {
+    "name": "listing_key",
     "type": "text"
   },
   {
-    "name": "source_listing_count",
-    "type": "bigint"
+    "name": "portal_listing_id",
+    "type": "text"
   }
 ]

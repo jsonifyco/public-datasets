@@ -23,13 +23,13 @@ Published: 2026-11-19T22:19:22.544305Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/ea9d0e6fad28/listings-5009238dba6b/sample.csv) · [JSON sample](outputs/ea9d0e6fad28/listings-5009238dba6b/sample.json) · [Schema](outputs/ea9d0e6fad28/listings-5009238dba6b/schema.json)
 
-| address | asking\_price\_eur | asking\_price\_eur\_status | building\_construction\_year | building\_type | collected\_at | completed\_renovations\_text | condition\_rating |
+| address | asking\_price\_eur | debt\_free\_price\_eur | image\_url | listing\_url | municipality | postal\_code | rooms\_text |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rudolfintie 21 B | 121637\.62 | provided\_from\_price\_section | 1969 | Kerrostalo | 2026\-11\-19T14:16:35\.438801\+00:00 | keittiö ja lattiapinnat 2019  1994 Vesikattojen uusim\.  2002 Piha\-alueiden asfaltointi ja jätekatosten rakentaminen  2004 Lämmönvaihtimen uusim\.  2006 Ikkunasaneeraus  2007 2\- ja 4\-talojen julkisivumuurauksen osittainen uusiminen  2009 Grillipaikan rakentaminen  2013 Tonttijohtojen uusiminen \(sadevesi\- ja viemärijohdot\)  2016 Parvekesaneeraus lasituksineen ja liikuntasaumojen uudistus 2020 Laaja LVIS\-peruskorjaus, saunojen kunnostus, 1\- ja 3\- talojen lukosto 2021 Katon kiirelliset korjaukset, paineenkorotusaseman asennus, pihan istutuksia  2022 2\- ja 4\-talojen lukitusuudistus 2026 "\-talon hissien peruskorjaus  1994 Vesikattojen uusim\.  2002 Piha\-alueiden asfaltointi ja jätekatosten rakentaminen  2004 Lämmönvaihtimen uusim\.  2006 Ikkunasaneeraus  2007 2\- ja 4\-talojen julkisivumuurauksen osittainen uusiminen  2009 Grillipaikan rakentaminen  2013 Tonttijohtojen uusiminen \(sadevesi\- ja viemärijohdot\)  2016 Parvekesaneeraus lasituksineen ja liikuntasaumojen uudistus 2020 Laaja LVIS\-peruskorjaus, saunojen kunnostus, 1\- ja 3\- talojen lukosto 2021 Katon kiirelliset korjaukset, paineenkorotusaseman asennus, pihan istutuksia  2022 2\- ja 4\-talojen lukitusuudistus 2026 "\-talon hissien peruskorjaus | Hyvä |
-| Wavulinintie 5 B | 329000 | provided\_from\_price\_section | 1972 | Kerrostalo | 2026\-11\-19T14:16:54\.937445\+00:00 | 2026: täydellinen huoneistoremontti\. TALOYHTIÖSSÄ: 2025 Uima\-allasosaston lämmitysputket uusittiin 2025 Uima\-altaan pinnoite uusittiin 2025 Pihalle istutettiin kolme koristeomenapuuta 2024 Parvekkeet ja julkisivut hankkeelle saatiin rakennuslupa 2024 Toteutettiin linjasaneeraus 2024 Märkätilat peruskorjattiin 2024 Vesikalusteet uusittiin 2024 Sähköjohdotukset, kapeloinnit ja valaistus uusittiin 2024 Antennijärjestelmä uusittiin 2024 Pattereiden perussäätö 2024 Porraskäytävät maalattiin 2024 Ilmanvaihtokoneet uusittiin 2023 ATK\-kaapelointi 2023 Aurinkopaneelit 2023 Sähköpääkeskus 2023 IV\-koneet 2023 Poistoilmalämmöntalteenotto 2023 Maalämpö 2022 Vesikatto uusittiin 2021 A 19 märkätilan vesivahinkokorjaus 2021 IV\-koneita uusittiin 2021 Saunan lauteet uusittiin 2021 Ikkunaylityksien muurauksia korjattiin 2020 Julkisivujen ja parvekkeiden kuntotutkimus 2020 Peruskorjauksen hankesuunnitelma 2020 Peruskorjuksen esiselvityksiä ja tutkimuksia 2019 Kuntoarvio 2019 B 33 ja B 45 märkätilojen 2018 Hissien kunnostus vesivahinkokorjaus 2018 IV selvitys 2018 Lipputanko uusittiin 2018 Vesikaton kuntotarkistus 2017 Kylmäkellarin käyttötarkoituksen muutos 2017 Saunaosaston saneeraus 2016 Kylmäkellarin käyttötarkoituksen suunnittelu 2016 Saunaosaston kunnostuksen suunnittelu 2015 Vaakaviemärin kunnostus pommisuoja/asunto B 25 2015 Pihan kunnostus 2014 Pohjaviemäreiden huuhtelu 2014 Porraskäytävien valaistuksen parantaminen 2014 Putkiston kuntokartoitus 2014 Vesikaton tarvittavat korjaukset 2014 Pihan suunnittelu 2013 Vesikaton kuntokartoitus 2013 Parkkipaikkojen maalaus 2012 Patteriverkoston perussäätö 2012 Parvekkeiden kuntokartoitus 2012 Saunaosaston kuntokartoitus 2011 Aulan maalaus, ovien huoltomaalauksia 2011 Parvekkeiden huoltokorjauksia 2010 Ilmastointilaitteiden huoltoa 2010 Pystyviemärien \(3 kpl\) painehuuhtelu 2010 Putkimiehen huoneistokierros 2009 Takkojen hormit nuohottu 2009 Lämmönsiirrin uusittu 2008 Jätekatoksen laajennus 2008 Asfaltoinnin korjaus 2008 Lukkojen sarjoitus 2008 Huippuimuri 2008 Hissien korjaukset 2008 Katon reunapeltien tukevoittaminen 2008 Kiertovesipumppu 2008 Laattojen kunnostus 2005 Julkisivu korjattu 2005 Taloyhtiössä on tehty palotarkastus 2001 Ilmastointi, perusparannus 1999 Parvekeovet ja \-ikkunat uusittu 1998 Vesikaton pinnoite 1997 Pohjoispuolen ikkunat uusittu 1993 Lämmönvaihdin ja asbestisaneeraus | Hyvä |
-| Munkkiluodonkuja 2 | 369623\.61 | provided\_from\_price\_section | 1975 | Kerrostalo | 2026\-11\-19T14:16:47\.691556\+00:00 | 2023 Keittiöremontti, wc:n seinien laatoitus sekä lattialämmitys linjasaneerauksen yhteydessä\.  2015 Parvekkeen maalaus  2012 Parketti on hiottu ja lakattu, sisäovet on vaihdettu ja seinät on maalattu  2009 Kodinhoitohuone  2025 Palovaroitinjärjestelmän päivitys \(etävalvonta, 10v akut\)  2024 LVIS\-hankkeen 1v korjaustyöt  2022\-2023 LVIS\-hankkeen toteutus \(lisää kohdassa 3\.\)  2023 Autolatausselvitys\. Vesikaton kuntotarkastus\. Katon kriittisten kohtien korjaus  2022 Haitta\-ainekartoitus ja rakenneselvitykset sekä viemärikuvaukset\. Aurinkosähköselvitys  2021 Kellaritilojen asbestikartoitus LVIS\-saneerausta varten  2020\-2021 Piha\-alueiden siistimistä ja nurmen uusintaa   2020 Autokatoksen rännien uusiminen\. Kellarikäytävien valaistuksen parantaminen\. Energiansäästökartoitus\. LVIS toteutussuunnitelma  2018\-2020 Ilmanvaihtokoneiden korjausta ja uusintaa  2019 Piha\-asfaltin sekä maannousujen ja \-painumien korjaus\. Sähköauton latausmahdollisuuden asennus  2018 Parvekkeiden uusiminen ja lasitus\. Katon läpivientien korjaus\. Kellarikäytävien maalaus  2016 LVIS hankesuunnitelma  2015 Sokkelin korjaus ja maalaus  2014 Ulkoiluvälinevaraston \(G\) ja puuvaraston \(F\) rakentaminen | Hyvä |
-| Piispanpiha 4 C | 250000 | provided\_from\_price\_section | 2011 | Kerrostalo | 2026\-11\-19T14:16:46\.367144\+00:00 | YHTIÖSSÄ SUORITETUT SUURIMMAT KORJAUKSET JA PERUSPARANNUKSET: \- Hisseihin uusittu varavoima\-akut v\. 2025 \- Putkilukon asennus v\. 2025 \- lv\- tuloilmakoneen puhaltimen uusinta v\. 2025 \- Kylpyhuoneiden lattialämmitystermostaattien tark, säätö ja viallisten vaihto v\. 2025 \- Elementtisaumojen puutteiden korjaus v\.2025 \- Kaikkien huoneistojen palovaroittimet tarkistettu v\.2024 \- Ljh uuden paisunta\-astian asennus v\. 2024 \- IV\-koneen tuloilmapuhaltimen laakeri korjattu v\.2024 \- Vesikaton läpivientien tiivistykset v\. 2024 \- Sulanapitokaapelit uusittu v\. 2024 \- VAK automaatio järjestelmän korjaus ja palomuurin asennus v\. 2024 \- D\-portaan koodilaite uusittu v\. 2024 \- Viheralueiden ja yhteispihan kalusteiden ja leikkipaikan kunnostukset v\. 2024 \- Parvekelasi uusittiin C17 huoneistossa ja C22, D35 ja D53 huoneistojen parvekelaseja huollettiin v\. 2024 \- YIT:n 10\-vuotisvastuukorjaukset: sadevesikaivojen painumien ja sadevesiviemäreiden liitosten korjaukset v\. 2023 \(kaivovälit TK l \- TK 3 ja SVTK l ja SVTK 3\) \- YIT:n salaojakorjaustyöt v\. 2023 \- Nurmialueen kunnostus / YIT osana 10\-vuotiskorjauksia v\. 2023 \- Pergoloiden huoltoja maalaus v\. 2023 \- YIT vaihtoi haljenneet käsienpesualtaat ilmoitetuissa huoneistoissa v\. 2023 \- Vesikaton kaasupussien ja läpivientien korjaus YIT:n toimesta v\. 2023 \- Porraskäytävien valaisimien uusinta ledvalaisimiksi v\.2023 \- Pumppukaivon korjaus v\. 2022 \- Väestönsuojan tarkistus ja tiiveyskoe tehty 19\.10\.2022 \- Huoneistojen palovaroittimien vaihto v\. 2021 \- IV\- kanavien puhdistus, ilmamäärien säätö v\. 2019 \- Piha\-alueen muurien liuskekivien korjaus YIT:n suorittamana v\. 2019 \- IV kanavien puhdistus v\.2019 | Tyydyttävä |
-| Hepokuja 6 A | 99000 | provided\_from\_price\_section | 1971 | Kerrostalo | 2026\-11\-19T14:16:49\.876873\+00:00 | 2025: Jätealueen asfaltointi\. 2025: AB\-talon Hepokujan puolen sisäänkäyntien portaiden kunnostus\. 2025: Yleinen kuntoarvio\. 2025: Julkisivun rappauskorjausten jatkaminen\. 2024: Katon kuntotutkimus ja huoltotyöt\. 2024: Julkisivun rappauskorjauksia: CDE\-talon takasivu ja eteläsivu sekä AB\-talon eteläsivu ja itä\- ja länsisivut\. 2024: AB\-talon Hepokujan puoleisten ulko\-ovien uusiminen\. 2023: Julkisivujen kuntotutkimus\. 2023: Jätepisteen uusiminen Molok\-jätesäiliöillä yhteisesti Hepokuja 4:n kanssa\. 2023: Kiertovesipumpun uusiminen\. 2022: Pihatason liiketilojen puisten ulko\-ovien uusiminen\. 2021: A–E\-rappujen metalliulko\-ovien uusiminen\. 2021: C\-rapun ilmanvaihtokoneiden uusiminen\. 2021: Mankelin uusiminen\. 2020: Julkisivujen pesu ja suojakäsittely\. 2020: Porraskäytävien yläpuolisten lumiesteiden asennus\. 2020: Parvekekaiteiden huoltomaalaus\. 2019: AB\-talon parvekkeiden pielielementtien elastisten elementtisaumojen uusiminen\. 2019: D\-rapun poistoilmanvaihtokoneen uusiminen\. 2019: Lämmityksen perussäätö\. 2018: Porraskäytävien savunpoiston asentaminen\. 2018: Porraskäytävien sisäänkäyntitasojen ja sisäänkäyntien saneeraus\. 2018: LVIS\-saneeraus: kylpyhuoneiden peruskorjaus, viemärien uusiminen aiemmille paikoilleen ja käyttövesiputkien uusiminen porraskäytävien kautta\. Keittiöiden viemärilinjat sukitettu ja pohjaviemärit saneerattu sisäpuolisesti\. Sähkö\- ja käyttöveden tonttiliittymät uusittu\. Urakoitsija VRJ Etelä\-Suomi Oy\. 2018: Asuntojen ja yleisten tilojen lukituksen uusiminen iLOQ\-lukituksella\. 2018: Hissien saneeraus\. 2016: E\-rapun poistoilmakoneen uusiminen\. 2016: Kanavapaineanturien ja taajuusmuuntimien asentaminen kaikkiin poistoilmakoneisiin\. 2016: CE\-talon katon kaatokorjaukset\. 2015: Kiinteistöautomatiikan uusiminen ja etäyhteyden asentaminen valvontaa ja säätöä varten\. 2013: AB\-talon huippuimurin uusiminen\. 2009: Talopesulan rakentaminen\. 2007: Pihan ja pysäköintialueen asfaltointi\. 2006: Julkisivujen kunnostustyö, parvekkeiden kunnostus ja maalaus sekä huoneistoparvekkeiden ikkunoiden ja parvekeovien uusiminen\. 2002: Porraskäytävien maalaus\. 2001: Leikkialueen peruskunnostus\. 1997: Ikkunoiden uusiminen\. 1997: Vesikattojen korjaus\.  Tehdyt remontit 2025: Jätealueen asfaltointi\. 2025: AB\-talon Hepokujan puolen sisäänkäyntien portaiden kunnostus\. 2025: Yleinen kuntoarvio\. 2025: Julkisivun rappauskorjausten jatkaminen\. 2024: Katon kuntotutkimus ja huoltotyöt\. 2024: Julkisivun rappauskorjauksia: CDE\-talon takasivu ja eteläsivu sekä AB\-talon eteläsivu ja itä\- ja länsisivut\. 2024: AB\-talon Hepokujan puoleisten ulko\-ovien uusiminen\. 2023: Julkisivujen kuntotutkimus\. 2023: Jätepisteen uusiminen Molok\-jätesäiliöillä yhteisesti Hepokuja 4:n kanssa\. 2023: Kiertovesipumpun uusiminen\. 2022: Pihatason liiketilojen puisten ulko\-ovien uusiminen\. 2021: A–E\-rappujen metalliulko\-ovien uusiminen\. 2021: C\-rapun ilmanvaihtokoneiden uusiminen\. 2021: Mankelin uusiminen\. 2020: Julkisivujen pesu ja suojakäsittely\. 2020: Porraskäytävien yläpuolisten lumiesteiden asennus\. 2020: Parvekekaiteiden huoltomaalaus\. 2019: AB\-talon parvekkeiden pielielementtien elastisten elementtisaumojen uusiminen\. 2019: D\-rapun poistoilmanvaihtokoneen uusiminen\. 2019: Lämmityksen perussäätö\. 2018: Porraskäytävien savunpoiston asentaminen\. 2018: Porraskäytävien sisäänkäyntitasojen ja sisäänkäyntien saneeraus\. 2018: LVIS\-saneeraus: kylpyhuoneiden peruskorjaus, viemärien uusiminen aiemmille paikoilleen ja käyttövesiputkien uusiminen porraskäytävien kautta\. Keittiöiden viemärilinjat sukitettu ja pohjaviemärit saneerattu sisäpuolisesti\. Sähkö\- ja käyttöveden tonttiliittymät uusittu\. Urakoitsija VRJ Etelä\-Suomi Oy\. 2018: Asuntojen ja yleisten tilojen lukituksen uusiminen iLOQ\-lukituksella\. 2018: Hissien saneeraus\. 2016: E\-rapun poistoilmakoneen uusiminen\. 2016: Kanavapaineanturien ja taajuusmuuntimien asentaminen kaikkiin poistoilmakoneisiin\. 2016: CE\-talon katon kaatokorjaukset\. 2015: Kiinteistöautomatiikan uusiminen ja etäyhteyden asentaminen valvontaa ja säätöä varten\. 2013: AB\-talon huippuimurin uusiminen\. 2009: Talopesulan rakentaminen\. 2007: Pihan ja pysäköintialueen asfaltointi\. 2006: Julkisivujen kunnostustyö, parvekkeiden kunnostus ja maalaus sekä huoneistoparvekkeiden ikkunoiden ja parvekeovien uusiminen\. 2002: Porraskäytävien maalaus\. 2001: Leikkialueen peruskunnostus\. 1997: Ikkunoiden uusiminen\. 1997: Vesikattojen korjaus\. | Tyydyttävä |
+| Rudolfintie 21 B | 121637\.62 | 169000 | [http://d3ls91xgksobn\.cloudfront\.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/770/2775770/0e76b9541118d347871c0e0e51d244c4/e11f97e2f8d8e3dd301c039672c34188/ORIGINAL\.jpeg](<http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/770/2775770/0e76b9541118d347871c0e0e51d244c4/e11f97e2f8d8e3dd301c039672c34188/ORIGINAL.jpeg>) | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | 00870 | 2h, k, wc, kh, vh, lasitettu parveke |
+| Wavulinintie 5 B | 329000 | 329000 | [https://cdn\.asunnot\.oikotie\.fi/9MtdDWDz8\-az4V0MTJz073Zln4E=/full\-fit\-in/1536x1024/filters:watermark\(https://cdn\.asunnot\.oikotie\.fi/iaTBje2arSZdB17zrOD9jfusIlo=/static\.asunnot\.oikotie\.fi/oikotie\-watermark\.png,24,\-24,0\):background\_color\(white\):format\(jpeg\)/ot\-real\-estate\-mediabank\-prod/085/521/source/235125580](<https://cdn.asunnot.oikotie.fi/9MtdDWDz8-az4V0MTJz073Zln4E=/full-fit-in/1536x1024/filters:watermark(https://cdn.asunnot.oikotie.fi/iaTBje2arSZdB17zrOD9jfusIlo=/static.asunnot.oikotie.fi/oikotie-watermark.png,24,-24,0):background_color(white):format(jpeg)/ot-real-estate-mediabank-prod/085/521/source/235125580>) | [https://asunnot\.oikotie\.fi/myytavat\-asunnot/helsinki/24784767](<https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24784767>) | Helsinki | 00210 | 2h\+kt\+kph\+vh\+parv |
+| Munkkiluodonkuja 2 | 369623\.61 | 415000 | [http://d3ls91xgksobn\.cloudfront\.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/932/2683932/0e76b9541118d347871c0e0e51d244c4/1bbd6a1b722e1834cc3fc584b2b1137a/ORIGINAL\.jpeg](<http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/932/2683932/0e76b9541118d347871c0e0e51d244c4/1bbd6a1b722e1834cc3fc584b2b1137a/ORIGINAL.jpeg>) | [https://www\.etuovi\.com/kohde/21315858](<https://www.etuovi.com/kohde/21315858>) | Espoo | 02160 | 3h, k, rt, kph, wc, vh, khh, parveke |
+| Piispanpiha 4 C | 250000 | 250000 | [https://cdn\.asunnot\.oikotie\.fi/yFROwW2pKMuuZt2kjdzkIN\_T19w=/full\-fit\-in/1536x1024/filters:watermark\(https://cdn\.asunnot\.oikotie\.fi/iaTBje2arSZdB17zrOD9jfusIlo=/static\.asunnot\.oikotie\.fi/oikotie\-watermark\.png,24,\-24,0\):background\_color\(white\):format\(jpeg\)/ot\-real\-estate\-mediabank\-prod/681/257/source/231752186](<https://cdn.asunnot.oikotie.fi/yFROwW2pKMuuZt2kjdzkIN_T19w=/full-fit-in/1536x1024/filters:watermark(https://cdn.asunnot.oikotie.fi/iaTBje2arSZdB17zrOD9jfusIlo=/static.asunnot.oikotie.fi/oikotie-watermark.png,24,-24,0):background_color(white):format(jpeg)/ot-real-estate-mediabank-prod/681/257/source/231752186>) | [https://asunnot\.oikotie\.fi/myytavat\-asunnot/espoo/24613083](<https://asunnot.oikotie.fi/myytavat-asunnot/espoo/24613083>) | Espoo | 02200 | 2h, kt, kh, s, p |
+| Hepokuja 6 A | 99000 | 99000 | [http://d3ls91xgksobn\.cloudfront\.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/772/2775772/0e76b9541118d347871c0e0e51d244c4/38ff7615cb621d31cc5f2b60fbdf9bdf/ORIGINAL\.jpeg](<http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/772/2775772/0e76b9541118d347871c0e0e51d244c4/38ff7615cb621d31cc5f2b60fbdf9bdf/ORIGINAL.jpeg>) | [https://www\.etuovi\.com/kohde/80548025](<https://www.etuovi.com/kohde/80548025>) | Vantaa | 01200 | 2h \+ k \+ vh \+ kph \+ parveke |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,35 +39,41 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | address | text |
 | asking\_price\_eur | double precision |
+| debt\_free\_price\_eur | double precision |
+| image\_url | text |
+| listing\_url | text |
+| municipality | text |
+| postal\_code | text |
+| rooms\_text | text |
+| living\_area\_m2 | double precision |
+| property\_type\_original | text |
+| construction\_year | text |
+| housing\_company | text |
+| completed\_renovations\_text | text |
+| planned\_renovations\_text | text |
+| renovation\_event\_count | bigint |
+| renovation\_information\_status | text |
+| description | text |
+| portal | text |
+| collected\_at | text |
 | asking\_price\_eur\_status | text |
 | building\_construction\_year | bigint |
 | building\_type | text |
-| collected\_at | text |
-| completed\_renovations\_text | text |
 | condition\_rating | text |
-| construction\_year | text |
 | coordinate\_accuracy | text |
 | coordinates\_status | text |
-| debt\_free\_price\_eur | double precision |
 | debt\_free\_price\_eur\_status | text |
-| description | text |
 | duplicates\_merged | bigint |
 | energy\_class | text |
 | heating\_type | text |
-| housing\_company | text |
-| image\_url | text |
 | last\_facade\_renovation\_year | bigint |
 | last\_pipe\_renovation\_year | bigint |
 | last\_roof\_renovation\_year | bigint |
 | latitude | double precision |
 | lift | boolean |
-| listing\_key | text |
-| listing\_url | text |
 | listing\_urls | jsonb |
-| living\_area\_m2 | double precision |
 | living\_area\_m2\_status | text |
 | longitude | double precision |
-| municipality | text |
 | number\_of\_floors | bigint |
 | numeric\_field\_status | jsonb |
 | ownership\_type | text |
@@ -78,21 +84,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | pipe\_renovation\_recommended | boolean |
 | pipe\_renovation\_recommended\_year\_end | bigint |
 | pipe\_renovation\_recommended\_year\_start | bigint |
-| planned\_renovations\_text | text |
 | plot\_ownership | text |
-| portal | text |
-| portal\_listing\_id | text |
 | portals | jsonb |
-| postal\_code | text |
 | postal\_code\_status | text |
-| property\_type\_original | text |
 | qa\_reason | text |
 | qa\_status | text |
-| renovation\_event\_count | bigint |
-| renovation\_information\_status | text |
 | renovations | jsonb |
-| rooms\_text | text |
 | source\_listing\_count | bigint |
+| listing\_key | text |
+| portal\_listing\_id | text |
 
 ## Finnish homes and renovation events / Renovations
 
@@ -101,13 +101,13 @@ Published: 2026-11-19T22:19:22.544305Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/ea9d0e6fad28/renovations-4a19e68119e2/sample.csv) · [JSON sample](outputs/ea9d0e6fad28/renovations-4a19e68119e2/sample.json) · [Schema](outputs/ea9d0e6fad28/renovations-4a19e68119e2/schema.json)
 
-| address | collected\_at | description\_original | event\_key | event\_text | is\_substantive\_renovation | listing\_key | listing\_url |
+| address | event\_text | year\_text | listing\_url | municipality | status | scope | source\_section |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rudolfintie 21 B | 2026\-11\-19T14:16:35\.438801\+00:00 | vuonna 2019, jolloin seinät maalattiin | home:b2dc14fc39c2667ab1501b6c:be93e89fa3e48822 | vuonna 2019, jolloin seinät maalattiin | True | home:b2dc14fc39c2667ab1501b6c | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) |
-| Rudolfintie 21 B | 2026\-11\-19T14:16:35\.438801\+00:00 | vuonna 2019, jolloin vinyylilattiat asennettiin | home:b2dc14fc39c2667ab1501b6c:0fe06655c06a704c | vuonna 2019, jolloin vinyylilattiat asennettiin | True | home:b2dc14fc39c2667ab1501b6c | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) |
-| Rudolfintie 21 B | 2026\-11\-19T14:16:35\.438801\+00:00 | vuonna 2019, jolloin keittiö uusittiin | home:b2dc14fc39c2667ab1501b6c:bb1c01be6716062c | vuonna 2019, jolloin keittiö uusittiin | True | home:b2dc14fc39c2667ab1501b6c | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) |
-| Rudolfintie 21 B | 2026\-11\-19T14:16:35\.438801\+00:00 | Ikkunallinen kylpyhuone ja erillinen wc uusittiin 2020 putkiremontin yhteydessä\. | home:b2dc14fc39c2667ab1501b6c:1c02f88da74ee50f | Ikkunallinen kylpyhuone ja erillinen wc uusittiin 2020 putkiremontin yhteydessä\. | True | home:b2dc14fc39c2667ab1501b6c | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) |
-| Rudolfintie 21 B | 2026\-11\-19T14:16:35\.438801\+00:00 | 1994 Vesikattojen uusim\. | home:b2dc14fc39c2667ab1501b6c:8ee372cd631296ac | 1994 Vesikattojen uusim\. | True | home:b2dc14fc39c2667ab1501b6c | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) |
+| Rudolfintie 21 B | vuonna 2019, jolloin seinät maalattiin | 2019 | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | completed | dwelling | Kohteen kuvaus |
+| Rudolfintie 21 B | vuonna 2019, jolloin vinyylilattiat asennettiin | 2019 | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | completed | dwelling | Kohteen kuvaus |
+| Rudolfintie 21 B | vuonna 2019, jolloin keittiö uusittiin | 2019 | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | completed | dwelling | Kohteen kuvaus |
+| Rudolfintie 21 B | Ikkunallinen kylpyhuone ja erillinen wc uusittiin 2020 putkiremontin yhteydessä\. | 2020 | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | completed | dwelling | Kohteen kuvaus |
+| Rudolfintie 21 B | 1994 Vesikattojen uusim\. | 1994 | [https://www\.etuovi\.com/kohde/80551256](<https://www.etuovi.com/kohde/80551256>) | Helsinki | completed | housing\_company | Taloyhtiö – Tehdyt remontit |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -116,25 +116,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | address | text |
-| collected\_at | text |
-| description\_original | text |
-| event\_key | text |
 | event\_text | text |
-| is\_substantive\_renovation | boolean |
-| listing\_key | text |
+| year\_text | text |
 | listing\_url | text |
 | municipality | text |
-| planning\_basis | text |
-| portal | text |
-| qa\_reason | text |
-| qa\_status | text |
+| status | text |
 | scope | text |
 | source\_section | text |
-| status | text |
+| portal | text |
+| collected\_at | text |
+| description\_original | text |
+| is\_substantive\_renovation | boolean |
+| planning\_basis | text |
+| qa\_reason | text |
+| qa\_status | text |
 | type | text |
 | year\_end | bigint |
 | year\_start | bigint |
-| year\_text | text |
+| listing\_key | text |
+| event\_key | text |
 
 ## How the pipeline works
 

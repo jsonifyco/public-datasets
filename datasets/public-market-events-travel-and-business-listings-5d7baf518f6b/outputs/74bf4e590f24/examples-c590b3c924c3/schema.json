@@ -1,0 +1,70 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "event_date",
+    "type": "text"
+  },
+  {
+    "name": "stars",
+    "type": "double precision"
+  },
+  {
+    "name": "guest_rating",
+    "type": "double precision"
+  },
+  {
+    "name": "market_count",
+    "type": "integer"
+  },
+  {
+    "name": "category_count",
+    "type": "integer"
+  },
+  {
+    "name": "has_bicycles",
+    "type": "boolean"
+  },
+  {
+    "name": "public_link_count",
+    "type": "integer"
+  },
+  {
+    "name": "amenity_count",
+    "type": "integer"
+  },
+  {
+    "name": "hours_group_count",
+    "type": "integer"
+  },
+  {
+    "name": "event_active",
+    "type": "boolean"
+  },
+  {
+    "name": "event_closed",
+    "type": "boolean"
+  },
+  {
+    "name": "mutually_exclusive",
+    "type": "boolean"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  }
+]

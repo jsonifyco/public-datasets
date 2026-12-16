@@ -23,13 +23,13 @@ Published: 2026-11-12T10:08:59.773143Z · Producing pipeline version: 1
 
 [CSV sample](outputs/d912b2e21508/images-21b2eed1e328/sample.csv) · [JSON sample](outputs/d912b2e21508/images-21b2eed1e328/sample.json) · [Schema](outputs/d912b2e21508/images-21b2eed1e328/schema.json)
 
-| accommodation\_category | checked\_date | classification\_basis | hotel | image\_category | image\_description | image\_id | image\_url |
+| hotel | image\_category | image\_url | room\_type | room\_url | image\_description | accommodation\_category | checked\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| One\-bedroom suite | 2026\-11\-12 | Official gallery caption and image filename | Six Senses The Palm, Dubai | Bathroom | A dressing area with a double vanity, built\-in wooden wardrobe, and central bench, with a doorway opening to a bedroom with ocean views\. | 99dbbeed468f84cf7b3ef387 | [https://media\.sixsenses\.com/B60H3R33/at/mwsm4528rp4j7vmzhnr6pm3w/Breeze\_Suite\_Palm\_Sea\_View\_bathroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/mwsm4528rp4j7vmzhnr6pm3w/Breeze_Suite_Palm_Sea_View_bathroom.jpg?format=webp&amp;width=585>) |
-| One\-bedroom suite | 2026\-11\-12 | Official gallery caption and image filename | Six Senses The Palm, Dubai | Living area | A hotel suite living area with a sofa and lounge chair, looking out through floor\-to\-ceiling glass doors toward a beach and city skyline\. | 6a32bfe287402ef8ed74d99c | [https://media\.sixsenses\.com/B60H3R33/at/m5nk2fwf7psn3v5hs3bmgqjm/Pearl\_Suite\_Palm\_Sea\_View\_living\_room\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/m5nk2fwf7psn3v5hs3bmgqjm/Pearl_Suite_Palm_Sea_View_living_room.jpg?format=webp&amp;width=585>) |
-| One\-bedroom suite | 2026\-11\-12 | Official gallery caption and image filename | Six Senses The Palm, Dubai | Bathroom | Marble double vanity featuring dark green vessel sinks and two round mirrors, complemented by a white freestanding bathtub\. | cbea89115e9094b7b5cdb384 | [https://media\.sixsenses\.com/B60H3R33/at/4vfjnf3jjnnvgkvrwvb6gf66/Pearl\_Suite\_Sea\_View\_bathroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/4vfjnf3jjnnvgkvrwvb6gf66/Pearl_Suite_Sea_View_bathroom.jpg?format=webp&amp;width=585>) |
-| One\-bedroom suite | 2026\-11\-12 | Official gallery caption and image filename | Six Senses The Palm, Dubai | Bedroom | King bed in a guest room featuring floor\-to\-ceiling windows, a glass\-railed balcony, and a sea view\. | e00b8320384f221905216781 | [https://media\.sixsenses\.com/B60H3R33/at/pwcwr8rhtfvj5pspg9gc4s/Horizon\_Suite\_with\_Hydrotherapy\_Pool\_bedroom\_with\_vie\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/pwcwr8rhtfvj5pspg9gc4s/Horizon_Suite_with_Hydrotherapy_Pool_bedroom_with_vie.jpg?format=webp&amp;width=585>) |
-| Three\-bedroom suite | 2026\-11\-12 | Official gallery caption and image filename | Six Senses The Palm, Dubai | Bedroom | Two twin beds with bedside lamps and foot\-of\-bed benches, set before floor\-to\-ceiling windows with a view of palm trees\. | df3be4712c597d9ebae34f21 | [https://media\.sixsenses\.com/B60H3R33/at/9nv4gxjwtn4t88fvth3vwpqp/Three\_Bedroom\_Pool\_Retreat\_twin\_bedroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/9nv4gxjwtn4t88fvth3vwpqp/Three_Bedroom_Pool_Retreat_twin_bedroom.jpg?format=webp&amp;width=585>) |
+| Six Senses The Palm, Dubai | Bathroom | [https://media\.sixsenses\.com/B60H3R33/at/mwsm4528rp4j7vmzhnr6pm3w/Breeze\_Suite\_Palm\_Sea\_View\_bathroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/mwsm4528rp4j7vmzhnr6pm3w/Breeze_Suite_Palm_Sea_View_bathroom.jpg?format=webp&amp;width=585>) | Breeze Suite Palm Sea View | [https://www\.sixsenses\.com/en/hotels\-resorts/middle\-east\-africa/united\-arab\-emirates/the\-palm\-dubai/accommodation/breeze\-suite\-palm\-sea\-view/](<https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/accommodation/breeze-suite-palm-sea-view/>) | A dressing area with a double vanity, built\-in wooden wardrobe, and central bench, with a doorway opening to a bedroom with ocean views\. | One\-bedroom suite | 2026\-11\-12 |
+| Six Senses The Palm, Dubai | Living area | [https://media\.sixsenses\.com/B60H3R33/at/m5nk2fwf7psn3v5hs3bmgqjm/Pearl\_Suite\_Palm\_Sea\_View\_living\_room\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/m5nk2fwf7psn3v5hs3bmgqjm/Pearl_Suite_Palm_Sea_View_living_room.jpg?format=webp&amp;width=585>) | Pearl Suite Palm Sea View | [https://www\.sixsenses\.com/en/hotels\-resorts/middle\-east\-africa/united\-arab\-emirates/the\-palm\-dubai/accommodation/pearl\-suite\-palm\-sea\-view/](<https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/accommodation/pearl-suite-palm-sea-view/>) | A hotel suite living area with a sofa and lounge chair, looking out through floor\-to\-ceiling glass doors toward a beach and city skyline\. | One\-bedroom suite | 2026\-11\-12 |
+| Six Senses The Palm, Dubai | Bathroom | [https://media\.sixsenses\.com/B60H3R33/at/4vfjnf3jjnnvgkvrwvb6gf66/Pearl\_Suite\_Sea\_View\_bathroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/4vfjnf3jjnnvgkvrwvb6gf66/Pearl_Suite_Sea_View_bathroom.jpg?format=webp&amp;width=585>) | Pearl Suite Sea View | [https://www\.sixsenses\.com/en/hotels\-resorts/middle\-east\-africa/united\-arab\-emirates/the\-palm\-dubai/accommodation/pearl\-suite\-sea\-view/](<https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/accommodation/pearl-suite-sea-view/>) | Marble double vanity featuring dark green vessel sinks and two round mirrors, complemented by a white freestanding bathtub\. | One\-bedroom suite | 2026\-11\-12 |
+| Six Senses The Palm, Dubai | Bedroom | [https://media\.sixsenses\.com/B60H3R33/at/pwcwr8rhtfvj5pspg9gc4s/Horizon\_Suite\_with\_Hydrotherapy\_Pool\_bedroom\_with\_vie\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/pwcwr8rhtfvj5pspg9gc4s/Horizon_Suite_with_Hydrotherapy_Pool_bedroom_with_vie.jpg?format=webp&amp;width=585>) | Horizon Suite with Hydrotherapy Pool | [https://www\.sixsenses\.com/en/hotels\-resorts/middle\-east\-africa/united\-arab\-emirates/the\-palm\-dubai/accommodation/horizon\-suite\-with\-hydrotherapy\-pool/](<https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/accommodation/horizon-suite-with-hydrotherapy-pool/>) | King bed in a guest room featuring floor\-to\-ceiling windows, a glass\-railed balcony, and a sea view\. | One\-bedroom suite | 2026\-11\-12 |
+| Six Senses The Palm, Dubai | Bedroom | [https://media\.sixsenses\.com/B60H3R33/at/9nv4gxjwtn4t88fvth3vwpqp/Three\_Bedroom\_Pool\_Retreat\_twin\_bedroom\.jpg?format=webp&amp;width=585](<https://media.sixsenses.com/B60H3R33/at/9nv4gxjwtn4t88fvth3vwpqp/Three_Bedroom_Pool_Retreat_twin_bedroom.jpg?format=webp&amp;width=585>) | Three Bedroom Pool Retreat | [https://www\.sixsenses\.com/en/hotels\-resorts/middle\-east\-africa/united\-arab\-emirates/the\-palm\-dubai/accommodation/three\-bedroom\-pool\-retreat/](<https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/accommodation/three-bedroom-pool-retreat/>) | Two twin beds with bedside lamps and foot\-of\-bed benches, set before floor\-to\-ceiling windows with a view of palm trees\. | Three\-bedroom suite | 2026\-11\-12 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,16 +37,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| accommodation\_category | text |
-| checked\_date | text |
-| classification\_basis | text |
 | hotel | text |
 | image\_category | text |
-| image\_description | text |
-| image\_id | text |
 | image\_url | text |
 | room\_type | text |
 | room\_url | text |
+| image\_description | text |
+| accommodation\_category | text |
+| checked\_date | text |
+| classification\_basis | text |
+| image\_id | text |
 
 ## How the pipeline works
 

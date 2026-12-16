@@ -1,5 +1,13 @@
 [
   {
+    "name": "trade",
+    "type": "text"
+  },
+  {
+    "name": "classification",
+    "type": "text"
+  },
+  {
     "name": "state",
     "type": "text"
   },
@@ -8,12 +16,8 @@
     "type": "text"
   },
   {
-    "name": "trade",
-    "type": "text"
-  },
-  {
-    "name": "classification",
-    "type": "text"
+    "name": "total_hourly_rate_usd",
+    "type": "double precision"
   },
   {
     "name": "basic_hourly_rate_usd",
@@ -24,12 +28,16 @@
     "type": "double precision"
   },
   {
-    "name": "total_hourly_rate_usd",
+    "name": "overtime_hourly_rate_usd",
     "type": "double precision"
   },
   {
-    "name": "overtime_hourly_rate_usd",
-    "type": "double precision"
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_name",
+    "type": "text"
   },
   {
     "name": "effective_date",
@@ -40,19 +48,11 @@
     "type": "text"
   },
   {
-    "name": "determination_id",
-    "type": "text"
-  },
-  {
-    "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "determination_id",
     "type": "text"
   }
 ]

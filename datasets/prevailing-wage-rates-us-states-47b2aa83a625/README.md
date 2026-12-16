@@ -8,7 +8,7 @@ Published prevailing wage rates for public works in California, Washington, Miss
 
 - Refresh: weekly
 - Active pipeline version: 2
-- Last published: 2026-12-08T06:50:36.582412Z
+- Last published: 2026-12-15T06:49:54.530533Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Prevailing wage rates \(US states\) / rates
 
-63,569 total rows · 50 sampled · Output revision 9
-Published: 2026-12-08T06:50:36.582412Z · Producing pipeline version: 2
+69,142 total rows · 50 sampled · Output revision 10
+Published: 2026-12-15T06:49:54.530533Z · Producing pipeline version: 2
 
 [CSV sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.csv) · [JSON sample](outputs/209ff3a0d0d7/rates-ff24aad2c015/sample.json) · [Schema](outputs/209ff3a0d0d7/rates-ff24aad2c015/schema.json)
 
-| state | county\_or\_area | trade | classification | basic\_hourly\_rate\_usd | fringe\_benefits\_hourly\_usd | total\_hourly\_rate\_usd | overtime\_hourly\_rate\_usd |
+| trade | classification | state | county\_or\_area | total\_hourly\_rate\_usd | basic\_hourly\_rate\_usd | fringe\_benefits\_hourly\_usd | overtime\_hourly\_rate\_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| NY | Chautauqua | Sheetmetal Worker | Sheet Metal Worker — $1\.00 per hour additional for work at 50 feet or more on boatswains chair, swing \(of any type\), picks and plank\. When shift work is mandated in the job specification or by the contracting agency: 15% premium if the majority of hours are worked between 3:30 PM and 1:00 AM; 20% premium if the majority of hours are worked between 11:00 PM and 9:00 AM\. | 35\.18 | 26\.85 | None | None |
-| MO | Bollinger | Operating Engineer | Building Construction: Operating Engineer \- Group II | None | None | 24\.59 | None |
-| CA | San Joaquin | Tree Trimmer \(High Voltage Line Clearance\) | Tree Trimmer \(High Voltage Line Clearance\) | 44\.05 | None | 65\.6 | 110\.97 |
-| NY | Delaware | Lineman Electrician | Group A — Crane, Crawler Backhoe; railroad catenary installation and maintenance, third rail installation, bonding of rails, pipe type cable and fiber optic cable installation | 65\.81 | 32\.91 | None | None |
-| NY | Putnam, Westchester; southern part of Dutchess County as defined in the source | Operating Engineer \- Building | Group VI\-B \- Utility Man | 49\.3 | 34\.42 | None | None |
+| Ironworker | Government Mandated Irregular Workdays or Shift Work — 1st Shift; Structural, Ornamental, Chain Link Fence | NY | Dutchess | None | 53\.63 | 48\.58 | None |
+| Power Equipment Operators | Grade Engineer: using blue prints, cut sheets, etc\. | WA | Franklin | 68\.01 | 42\.59 | 25\.42 | None |
+| Power Equipment Operators\- Underground Sewer &amp; Water | Concrete, Pumpcrete Operator \(any Type\)\(group 5\) | WA | Wahkiakum | 71\.91 | 54\.36 | 17\.55 | None |
+| Electrical Utility Lineman | Pole Restoration and Treatment Technician, after 6 years | CA | All localities within the State of California, except Del Norte, Imperial, Inyo, Kern, Kings, Los Angeles, Modoc, Mono, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Siskiyou, Tulare, and Ventura Counties | 33\.64 | 20\.82 | None | 44\.71 |
+| Residential Terrazzo Workers | Journey Level | WA | Wahkiakum | 17\.13 | 14\.86 | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| state | text |
-| county\_or\_area | text |
 | trade | text |
 | classification | text |
+| state | text |
+| county\_or\_area | text |
+| total\_hourly\_rate\_usd | double precision |
 | basic\_hourly\_rate\_usd | double precision |
 | fringe\_benefits\_hourly\_usd | double precision |
-| total\_hourly\_rate\_usd | double precision |
 | overtime\_hourly\_rate\_usd | double precision |
+| source\_url | text |
+| source\_name | text |
 | effective\_date | text |
 | expiration\_date | text |
-| determination\_id | text |
-| source\_name | text |
-| source\_url | text |
 | first\_seen\_date | text |
+| determination\_id | text |
 
 ## How the pipeline works
 

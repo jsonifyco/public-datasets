@@ -23,13 +23,13 @@ Published: 2026-12-14T08:08:40.587053Z · Producing pipeline version: 1
 
 [CSV sample](outputs/2a3d98f94699/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/2a3d98f94699/main-0d6e4079e367/sample.json) · [Schema](outputs/2a3d98f94699/main-0d6e4079e367/schema.json)
 
-| accession\_number | cik | company | filed\_date | filing\_url | form | item\_descriptions | items |
+| company | ticker | form | filed\_date | item\_descriptions | report\_date | filing\_url | accession\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0001628280\-26\-065936 | 0000713676 | PNC Financial Services | 2026\-10\-15 | [https://www\.sec\.gov/Archives/edgar/data/713676/000162828026065936/0001628280\-26\-065936\-index\.html](<https://www.sec.gov/Archives/edgar/data/713676/000162828026065936/0001628280-26-065936-index.html>) | 8\-K | Results of Operations and Financial Condition; Financial Statements and Exhibits | 2\.02, 9\.01 |
-| 0001104659\-26\-130589 | 0001037868 | Ametek | 2026\-11\-20 | [https://www\.sec\.gov/Archives/edgar/data/1037868/000110465926130589/0001104659\-26\-130589\-index\.html](<https://www.sec.gov/Archives/edgar/data/1037868/000110465926130589/0001104659-26-130589-index.html>) | 8\-K | Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits | 1\.01, 8\.01, 9\.01 |
-| 0000004962\-26\-000411 | 0000004962 | American Express | 2026\-10\-30 | [https://www\.sec\.gov/Archives/edgar/data/4962/000000496226000411/0000004962\-26\-000411\-index\.html](<https://www.sec.gov/Archives/edgar/data/4962/000000496226000411/0000004962-26-000411-index.html>) | 8\-K | Other Events; Financial Statements and Exhibits | 8\.01, 9\.01 |
-| 0001564708\-26\-000215 | 0001564708 | News Corp \(Class A\) | 2026\-10\-05 | [https://www\.sec\.gov/Archives/edgar/data/1564708/000156470826000215/0001564708\-26\-000215\-index\.html](<https://www.sec.gov/Archives/edgar/data/1564708/000156470826000215/0001564708-26-000215-index.html>) | 8\-K | Other Events; Financial Statements and Exhibits | 8\.01, 9\.01 |
-| 0001104659\-26\-117587 | 0000001800 | Abbott Laboratories | 2026\-10\-21 | [https://www\.sec\.gov/Archives/edgar/data/1800/000110465926117587/0001104659\-26\-117587\-index\.html](<https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/0001104659-26-117587-index.html>) | 8\-K | Other Events; Financial Statements and Exhibits | 8\.01, 9\.01 |
+| PNC Financial Services | PNC | 8\-K | 2026\-10\-15 | Results of Operations and Financial Condition; Financial Statements and Exhibits | 2026\-10\-15 | [https://www\.sec\.gov/Archives/edgar/data/713676/000162828026065936/0001628280\-26\-065936\-index\.html](<https://www.sec.gov/Archives/edgar/data/713676/000162828026065936/0001628280-26-065936-index.html>) | 0001628280\-26\-065936 |
+| Ametek | AME | 8\-K | 2026\-11\-20 | Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits | 2026\-11\-20 | [https://www\.sec\.gov/Archives/edgar/data/1037868/000110465926130589/0001104659\-26\-130589\-index\.html](<https://www.sec.gov/Archives/edgar/data/1037868/000110465926130589/0001104659-26-130589-index.html>) | 0001104659\-26\-130589 |
+| American Express | AXP | 8\-K | 2026\-10\-30 | Other Events; Financial Statements and Exhibits | 2026\-10\-30 | [https://www\.sec\.gov/Archives/edgar/data/4962/000000496226000411/0000004962\-26\-000411\-index\.html](<https://www.sec.gov/Archives/edgar/data/4962/000000496226000411/0000004962-26-000411-index.html>) | 0000004962\-26\-000411 |
+| News Corp \(Class A\) | NWSA, NWS | 8\-K | 2026\-10\-05 | Other Events; Financial Statements and Exhibits | 2026\-10\-02 | [https://www\.sec\.gov/Archives/edgar/data/1564708/000156470826000215/0001564708\-26\-000215\-index\.html](<https://www.sec.gov/Archives/edgar/data/1564708/000156470826000215/0001564708-26-000215-index.html>) | 0001564708\-26\-000215 |
+| Abbott Laboratories | ABT | 8\-K | 2026\-10\-21 | Other Events; Financial Statements and Exhibits | 2026\-10\-21 | [https://www\.sec\.gov/Archives/edgar/data/1800/000110465926117587/0001104659\-26\-117587\-index\.html](<https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/0001104659-26-117587-index.html>) | 0001104659\-26\-117587 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,16 +37,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| company | text |
+| ticker | text |
+| form | text |
+| filed\_date | text |
+| item\_descriptions | text |
+| report\_date | text |
+| filing\_url | text |
 | accession\_number | text |
 | cik | text |
-| company | text |
-| filed\_date | text |
-| filing\_url | text |
-| form | text |
-| item\_descriptions | text |
 | items | text |
-| report\_date | text |
-| ticker | text |
 
 ## How the pipeline works
 

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "market",
+    "type": "text"
+  },
+  {
+    "name": "price_basis",
+    "type": "text"
+  },
+  {
+    "name": "available",
+    "type": "boolean"
+  },
+  {
+    "name": "color",
+    "type": "text"
+  },
+  {
+    "name": "size_count",
+    "type": "text"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "product_id",
+    "type": "text"
+  },
+  {
+    "name": "variant_id",
+    "type": "text"
+  }
+]

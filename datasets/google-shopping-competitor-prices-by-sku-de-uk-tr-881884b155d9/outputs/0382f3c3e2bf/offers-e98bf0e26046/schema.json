@@ -1,42 +1,6 @@
 [
   {
-    "name": "Availability",
-    "type": "text"
-  },
-  {
-    "name": "Condition",
-    "type": "text"
-  },
-  {
-    "name": "Country",
-    "type": "text"
-  },
-  {
-    "name": "Currency",
-    "type": "text"
-  },
-  {
-    "name": "List price",
-    "type": "double precision"
-  },
-  {
-    "name": "Marketplace seller",
-    "type": "boolean"
-  },
-  {
-    "name": "Match confidence",
-    "type": "double precision"
-  },
-  {
-    "name": "Match method",
-    "type": "text"
-  },
-  {
-    "name": "Observed at",
-    "type": "text"
-  },
-  {
-    "name": "Offer URL",
+    "name": "Product",
     "type": "text"
   },
   {
@@ -44,15 +8,27 @@
     "type": "double precision"
   },
   {
-    "name": "Product",
+    "name": "Currency",
     "type": "text"
   },
   {
-    "name": "Promotion",
+    "name": "Country",
     "type": "text"
   },
   {
-    "name": "SKU",
+    "name": "List price",
+    "type": "double precision"
+  },
+  {
+    "name": "Total price",
+    "type": "double precision"
+  },
+  {
+    "name": "Shipping",
+    "type": "double precision"
+  },
+  {
+    "name": "Offer URL",
     "type": "text"
   },
   {
@@ -64,19 +40,43 @@
     "type": "text"
   },
   {
-    "name": "Shipping",
-    "type": "double precision"
-  },
-  {
-    "name": "Status",
+    "name": "SKU",
     "type": "text"
   },
   {
-    "name": "Total price",
-    "type": "double precision"
+    "name": "Availability",
+    "type": "text"
+  },
+  {
+    "name": "Condition",
+    "type": "text"
+  },
+  {
+    "name": "Promotion",
+    "type": "text"
   },
   {
     "name": "VAT included",
+    "type": "text"
+  },
+  {
+    "name": "Observed at",
+    "type": "text"
+  },
+  {
+    "name": "Match confidence",
+    "type": "double precision"
+  },
+  {
+    "name": "Match method",
+    "type": "text"
+  },
+  {
+    "name": "Marketplace seller",
+    "type": "boolean"
+  },
+  {
+    "name": "Status",
     "type": "text"
   }
 ]

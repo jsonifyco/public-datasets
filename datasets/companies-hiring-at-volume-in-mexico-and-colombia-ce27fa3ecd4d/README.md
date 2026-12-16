@@ -23,13 +23,13 @@ Published: 2026-11-17T20:04:35.911297Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/8930587ca13b/postings-e7e8cb43f7e2/sample.csv) · [JSON sample](outputs/8930587ca13b/postings-e7e8cb43f7e2/sample.json) · [Schema](outputs/8930587ca13b/postings-e7e8cb43f7e2/schema.json)
 
-| city | company\_key | company\_name | company\_name\_normalized | contract\_type | country | date\_basis | job\_title |
+| job\_title | company\_name | city | country | salary | salary\_currency | source\_url | posted\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Caldas | d0b9ef620b7edf75385a | T\.H SOLUCIONES GROUP S\.A\.S\. | t\.h soluciones group s\.a\.s\. | Contrato de Obra o labor | Colombia | Source JobPosting datePosted | Operario de producción \- Caldas |
-| Zapopan | 788c2b0c016cd130d9d9 | TALINK | talink | Contrato por tiempo indeterminado | Mexico | Source JobPosting datePosted | Asesor de ventas |
-| Duitama | 88b2ccd1099746993ef1 | OPL CARGA | opl carga | Tiempo completo; Indefinido | Colombia | Indeed pubDate | Auxiliar de Operaciones IH\-Duitama |
-| Iztapalapa | 143efe94d3c089f33dad | COLLECTION MANAGEMENT GROUP | collection management group | Medio tiempo | Mexico | Indeed pubDate | URGE TRABAJADOR PARA ATENDER LLAMADAS TELEFONICAS |
-| Nextlalpan | a638b46dc8226e4ceae4 | Adecco | adecco | Tiempo completo | Mexico | Source JobPosting datePosted | Gerente de inventarios |
+| Operario de producción \- Caldas | T\.H SOLUCIONES GROUP S\.A\.S\. | Caldas | Colombia | $ 1\.750\.000,00 \(Mensual\) | COP | [https://co\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-operario\-de\-produccion\-caldas\-en\-caldas\-426AB6D2892EC13761373E686DCF3405](<https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operario-de-produccion-caldas-en-caldas-426AB6D2892EC13761373E686DCF3405>) | 2026\-10\-21 |
+| Asesor de ventas | TALINK | Zapopan | Mexico | $ 15,000\.00 \(Mensual\) | MXN | [https://mx\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-asesor\-de\-ventas\-en\-zapopan\-93B15469508B11A361373E686DCF3405](<https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-ventas-en-zapopan-93B15469508B11A361373E686DCF3405>) | 2026\-11\-02 |
+| Auxiliar de Operaciones IH\-Duitama | OPL CARGA | Duitama | Colombia | $1\.776\.813 por mes | COP | [https://co\.indeed\.com/viewjob?jk=3e702fba50873974](<https://co.indeed.com/viewjob?jk=3e702fba50873974>) | 2026\-11\-06 |
+| URGE TRABAJADOR PARA ATENDER LLAMADAS TELEFONICAS | COLLECTION MANAGEMENT GROUP | Iztapalapa | Mexico | $13,364 a $13,365 por mes | MXN | [https://mx\.indeed\.com/viewjob?jk=5fdab0fd1cdec8c5](<https://mx.indeed.com/viewjob?jk=5fdab0fd1cdec8c5>) | 2026\-10\-29 |
+| Gerente de inventarios | Adecco | Nextlalpan | Mexico | $80,000 \- $85,000 Mensual | MXN | [https://www\.occ\.com\.mx/empleo/oferta/21405644\-gerente\-de\-inventarios](<https://www.occ.com.mx/empleo/oferta/21405644-gerente-de-inventarios>) | 2026\-11\-09 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,25 +37,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| city | text |
-| company\_key | text |
-| company\_name | text |
-| company\_name\_normalized | text |
-| contract\_type | text |
-| country | text |
-| date\_basis | text |
 | job\_title | text |
-| possible\_cross\_board\_duplicate | boolean |
-| posted\_date | text |
-| region | text |
-| retrieved\_at | text |
+| company\_name | text |
+| city | text |
+| country | text |
 | salary | text |
 | salary\_currency | text |
-| search\_url | text |
-| source | text |
-| source\_job\_id | text |
 | source\_url | text |
+| posted\_date | text |
+| region | text |
+| contract\_type | text |
+| source | text |
+| date\_basis | text |
+| search\_url | text |
+| retrieved\_at | text |
+| possible\_cross\_board\_duplicate | boolean |
+| company\_name\_normalized | text |
 | is\_staffing\_agency | boolean |
+| company\_key | text |
+| source\_job\_id | text |
 
 ## Companies Hiring at Volume in Mexico and Colombia / Companies
 
@@ -64,13 +64,13 @@ Published: 2026-11-17T20:04:35.911297Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/8930587ca13b/companies-4923413b40d7/sample.csv) · [JSON sample](outputs/8930587ca13b/companies-4923413b40d7/sample.json) · [Schema](outputs/8930587ca13b/companies-4923413b40d7/schema.json)
 
-| cities\_count | company\_key | company\_name | country | earliest\_posted\_date | example\_posting\_url | latest\_posted\_date | postings\_count |
+| company\_name | country | cities\_count | example\_posting\_url | sources | postings\_count | sources\_count | postings\_with\_salary |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | d0b9ef620b7edf75385a | T\.H SOLUCIONES GROUP S\.A\.S\. | Colombia | 2026\-10\-14 | [https://co\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-auxiliar\-administrativoa\-bello\-en\-bello\-8B85D4CC38ED8E2A61373E686DCF3405](<https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-bello-en-bello-8B85D4CC38ED8E2A61373E686DCF3405>) | 2026\-11\-05 | 8 |
-| 2 | 788c2b0c016cd130d9d9 | TALINK | Mexico | 2026\-10\-30 | [https://mx\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-asesor\-de\-ventas\-en\-zapopan\-93B15469508B11A361373E686DCF3405](<https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-ventas-en-zapopan-93B15469508B11A361373E686DCF3405>) | 2026\-11\-02 | 2 |
-| 1 | 88b2ccd1099746993ef1 | OPL CARGA | Colombia | 2026\-11\-06 | [https://co\.indeed\.com/viewjob?jk=3e702fba50873974](<https://co.indeed.com/viewjob?jk=3e702fba50873974>) | 2026\-11\-06 | 1 |
-| 2 | 143efe94d3c089f33dad | COLLECTION MANAGEMENT GROUP | Mexico | 2026\-10\-29 | [https://mx\.indeed\.com/viewjob?jk=31dd08cf03df0b1e](<https://mx.indeed.com/viewjob?jk=31dd08cf03df0b1e>) | 2026\-10\-29 | 2 |
-| 16 | a638b46dc8226e4ceae4 | Adecco | Mexico | 2026\-10\-20 | [https://mx\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-almacenista\-auxiliar\-de\-almacen\-no\-rolas\-horario\-en\-coacalco\-de\-berriozabal\-4D07186812E9F98261373E686DCF3405](<https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-almacenista-auxiliar-de-almacen-no-rolas-horario-en-coacalco-de-berriozabal-4D07186812E9F98261373E686DCF3405>) | 2026\-11\-10 | 21 |
+| T\.H SOLUCIONES GROUP S\.A\.S\. | Colombia | 4 | [https://co\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-auxiliar\-administrativoa\-bello\-en\-bello\-8B85D4CC38ED8E2A61373E686DCF3405](<https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativoa-bello-en-bello-8B85D4CC38ED8E2A61373E686DCF3405>) | Computrabajo | 8 | 1 | 8 |
+| TALINK | Mexico | 2 | [https://mx\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-asesor\-de\-ventas\-en\-zapopan\-93B15469508B11A361373E686DCF3405](<https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-ventas-en-zapopan-93B15469508B11A361373E686DCF3405>) | Computrabajo | 2 | 1 | 2 |
+| OPL CARGA | Colombia | 1 | [https://co\.indeed\.com/viewjob?jk=3e702fba50873974](<https://co.indeed.com/viewjob?jk=3e702fba50873974>) | Indeed | 1 | 1 | 1 |
+| COLLECTION MANAGEMENT GROUP | Mexico | 2 | [https://mx\.indeed\.com/viewjob?jk=31dd08cf03df0b1e](<https://mx.indeed.com/viewjob?jk=31dd08cf03df0b1e>) | Indeed | 2 | 1 | 2 |
+| Adecco | Mexico | 16 | [https://mx\.computrabajo\.com/ofertas\-de\-trabajo/oferta\-de\-trabajo\-de\-almacenista\-auxiliar\-de\-almacen\-no\-rolas\-horario\-en\-coacalco\-de\-berriozabal\-4D07186812E9F98261373E686DCF3405](<https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-almacenista-auxiliar-de-almacen-no-rolas-horario-en-coacalco-de-berriozabal-4D07186812E9F98261373E686DCF3405>) | Computrabajo; OCC Mundial | 21 | 2 | 21 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -78,19 +78,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| cities\_count | bigint |
-| company\_key | text |
 | company\_name | text |
 | country | text |
-| earliest\_posted\_date | text |
+| cities\_count | bigint |
 | example\_posting\_url | text |
-| latest\_posted\_date | text |
-| postings\_count | bigint |
-| postings\_with\_contract\_type | bigint |
-| postings\_with\_salary | bigint |
 | sources | text |
+| postings\_count | bigint |
 | sources\_count | bigint |
+| postings\_with\_salary | bigint |
+| postings\_with\_contract\_type | bigint |
+| earliest\_posted\_date | text |
+| latest\_posted\_date | text |
 | is\_staffing\_agency | boolean |
+| company\_key | text |
 
 ## How the pipeline works
 

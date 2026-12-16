@@ -1,13 +1,5 @@
 [
   {
-    "name": "cities_count",
-    "type": "bigint"
-  },
-  {
-    "name": "company_key",
-    "type": "text"
-  },
-  {
     "name": "company_name",
     "type": "text"
   },
@@ -16,15 +8,15 @@
     "type": "text"
   },
   {
-    "name": "earliest_posted_date",
-    "type": "text"
+    "name": "cities_count",
+    "type": "bigint"
   },
   {
     "name": "example_posting_url",
     "type": "text"
   },
   {
-    "name": "latest_posted_date",
+    "name": "sources",
     "type": "text"
   },
   {
@@ -32,7 +24,7 @@
     "type": "bigint"
   },
   {
-    "name": "postings_with_contract_type",
+    "name": "sources_count",
     "type": "bigint"
   },
   {
@@ -40,15 +32,23 @@
     "type": "bigint"
   },
   {
-    "name": "sources",
+    "name": "postings_with_contract_type",
+    "type": "bigint"
+  },
+  {
+    "name": "earliest_posted_date",
     "type": "text"
   },
   {
-    "name": "sources_count",
-    "type": "bigint"
+    "name": "latest_posted_date",
+    "type": "text"
   },
   {
     "name": "is_staffing_agency",
     "type": "boolean"
+  },
+  {
+    "name": "company_key",
+    "type": "text"
   }
 ]

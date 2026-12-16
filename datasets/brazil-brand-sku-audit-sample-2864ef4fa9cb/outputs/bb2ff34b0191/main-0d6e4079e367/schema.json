@@ -1,6 +1,6 @@
 [
   {
-    "name": "availability",
+    "name": "listing_title",
     "type": "text"
   },
   {
@@ -8,35 +8,23 @@
     "type": "text"
   },
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "detail_captured_at",
-    "type": "text"
-  },
-  {
-    "name": "evidence_url",
-    "type": "text"
+    "name": "price_brl",
+    "type": "double precision"
   },
   {
     "name": "image_url",
     "type": "text"
   },
   {
-    "name": "key_attributes",
-    "type": "jsonb"
+    "name": "source_brand",
+    "type": "text"
   },
   {
     "name": "list_was_price_brl",
     "type": "double precision"
   },
   {
-    "name": "listing_id",
-    "type": "text"
-  },
-  {
-    "name": "listing_title",
+    "name": "price_terms",
     "type": "text"
   },
   {
@@ -44,11 +32,15 @@
     "type": "text"
   },
   {
+    "name": "evidence_url",
+    "type": "text"
+  },
+  {
     "name": "marketplace",
     "type": "text"
   },
   {
-    "name": "observed_at",
+    "name": "seller_name",
     "type": "text"
   },
   {
@@ -56,12 +48,8 @@
     "type": "boolean"
   },
   {
-    "name": "price_brl",
-    "type": "double precision"
-  },
-  {
-    "name": "price_terms",
-    "type": "text"
+    "name": "key_attributes",
+    "type": "jsonb"
   },
   {
     "name": "rating",
@@ -76,19 +64,31 @@
     "type": "text"
   },
   {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "detail_captured_at",
+    "type": "text"
+  },
+  {
     "name": "search_captured_at",
     "type": "text"
   },
   {
+    "name": "availability",
+    "type": "text"
+  },
+  {
+    "name": "observed_at",
+    "type": "text"
+  },
+  {
+    "name": "listing_id",
+    "type": "text"
+  },
+  {
     "name": "seller_id",
-    "type": "text"
-  },
-  {
-    "name": "seller_name",
-    "type": "text"
-  },
-  {
-    "name": "source_brand",
     "type": "text"
   }
 ]

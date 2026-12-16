@@ -23,13 +23,13 @@ Published: 2026-11-16T13:29:06.915165Z · Producing pipeline version: 5
 
 [CSV sample](outputs/bb2ff34b0191/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/bb2ff34b0191/main-0d6e4079e367/sample.json) · [Schema](outputs/bb2ff34b0191/main-0d6e4079e367/schema.json)
 
-| availability | brand | captured\_at | detail\_captured\_at | evidence\_url | image\_url | key\_attributes | list\_was\_price\_brl |
+| listing\_title | brand | price\_brl | image\_url | source\_brand | list\_was\_price\_brl | price\_terms | listing\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| InStock; local delivery unverified | L’Oréal | 2026\-11\-16T13:08:11\.753560\+00:00 | 2026\-11\-16T13:08:11\.753560\+00:00 | [https://www\.casasbahia\.com\.br/leave\-in\-loreal\-serie\-expert\-nutrioil\-150ml/p/1571868596](<https://www.casasbahia.com.br/leave-in-loreal-serie-expert-nutrioil-150ml/p/1571868596>) | [https://imgs\.casasbahia\.com\.br/1571868596/1xg\.jpg](<https://imgs.casasbahia.com.br/1571868596/1xg.jpg>) | \{"audit\_note": "Exact public storefront product and primary offer joined by product ID and SKU; seller matched to primary offer ID\. No sign\-in\.", "categories": \[\{"id": "1886", "name": "Perfumaria e Cosméticos", "parents": \[782, 3142\], "subCategory": \[\{"id": "782", "name": "Cabelos"}, \{"id": "3142", "name": "Óleo e Tônico Capilar"}\]}\], "product\_id": "83087453", "regular\_offer\_price\_brl": 220} | 220 |
-| Em estoque; local delivery unverified | L’Oréal | 2026\-11\-16T11:09:27\.515820\+00:00 | 2026\-11\-16T11:51:39\.713639\+00:00 | [https://www\.amazon\.com\.br/s?k=Loreal](<https://www.amazon.com.br/s?k=Loreal>) | [https://m\.media\-amazon\.com/images/I/61wfwHNv\-NL\.\_AC\_UL320\_\.jpg](<https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_UL320_.jpg>) | \{"audit\_note": "Public search\-card observation; seller not established on card\.", "detail\_status": "Exact public detail verified"} | 247\.9 |
-| InStock; local delivery unverified | Samsung | 2026\-11\-16T11:10:08\.410279\+00:00 | 2026\-11\-16T11:52:12\.982620\+00:00 | [https://www\.leroymerlin\.com\.br/search?term=samsung&amp;refinementList%5Battributes\.Marca%5D=Samsung](<https://www.leroymerlin.com.br/search?term=samsung&amp;refinementList%5Battributes.Marca%5D=Samsung>) | [https://cdn\.leroymerlin\.com\.br/products/toner\_samsung\_clt\_c603l\_c\_603l\_ciano\_\|\_c4010\_c4060\_1572723354\_9ca7\_600x600\.jpg](<https://cdn.leroymerlin.com.br/products/toner_samsung_clt_c603l_c_603l_ciano_%7C_c4010_c4060_1572723354_9ca7_600x600.jpg>) | \{"ean": \["191628452224"\], "attributes": \{"Cor": "Ciano", "Marca": \["Samsung"\], "Altura": 15, "Largura": 15, "Produto": "Toners", "Peso do Produto": 250, "Garantia do Fabricante": 3}, "audit\_note": "Public site search response for brand Samsung, region outros\. Seller requires detail confirmation\.", "detail\_status": "Exact public detail verified", "associated\_seller\_ids": \["698a19f376b0dae92a0effc2"\]} | None |
-| Orderable on public page; local delivery unverified | Samsung | 2026\-11\-09T13:06:57\.796264\+00:00 | 2026\-11\-16T13:23:16\.382046\+00:00 | [https://www\.magazineluiza\.com\.br/smartphone\-samsung\-galaxy\-a15\-5g\-128gb\-tela\-6\-5\-4gb\-ram\-camera\-tripla\-selfie\-13mp/p/dh003a8bg2/te/ga15/](<https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a15-5g-128gb-tela-6-5-4gb-ram-camera-tripla-selfie-13mp/p/dh003a8bg2/te/ga15/>) | [https://a\-static\.mlcdn\.com\.br/800x800/smartphone\-samsung\-galaxy\-a15\-5g\-128gb\-tela\-6\-5\-4gb\-ram\-camera\-tripla\-selfie\-13mp/oficialamericanas/888607/d1cd0f6cd265733bdeec804458bb1076\.jpg](<https://a-static.mlcdn.com.br/800x800/smartphone-samsung-galaxy-a15-5g-128gb-tela-6-5-4gb-ram-camera-tripla-selfie-13mp/oficialamericanas/888607/d1cd0f6cd265733bdeec804458bb1076.jpg>) | \{"Cor": "Azul Escuro", "size": \["128GB", "4GB"\], "model": \["Galaxy A15"\], "audit\_note": "Exact anonymous public Magalu product page rechecked; primary offer fields refreshed, payment conditions retained\. Local delivery unverified\.", "detail\_status": "Exact public product and primary offer verified", "Armazenamento interno": "128GB"} | None |
-| InStock; local delivery unverified | Samsung | 2026\-11\-16T11:10:26\.234321\+00:00 | 2026\-11\-16T11:52:21\.771140\+00:00 | [https://www\.leroymerlin\.com\.br/search?term=samsung&amp;refinementList%5Battributes\.Marca%5D=Samsung](<https://www.leroymerlin.com.br/search?term=samsung&amp;refinementList%5Battributes.Marca%5D=Samsung>) | [https://cdn\.leroymerlin\.com\.br/products/smart\_tv\_samsung\_32\_polegadas\_hd\_h5000f\_2025\_\_som\_em\_movimen\_1572498775\_8e00\_600x600\.jpg](<https://cdn.leroymerlin.com.br/products/smart_tv_samsung_32_polegadas_hd_h5000f_2025__som_em_movimen_1572498775_8e00_600x600.jpg>) | \{"ean": \["7892509138291"\], "attributes": \{"Cor": "Preto", "Marca": \["Samsung"\], "ANATEL": "Sim", "Altura": 50, "Modelo": "UN32H5000FGXZD", "Largura": 80, "Smart TV": \["Com Função Smart TV"\], "Comprimento": 11, "Resolução": \["HD"\], "Tipo da Tela": \["LED"\], "Peso do Produto": 5\.4, "Tamanho da Tela": 32, "Tensão Elétrica": \["Bivolt"\], "Garantia do Fabricante": 12}, "audit\_note": "Public site search response for brand Samsung, region outros\. Seller requires detail confirmation\.", "detail\_status": "Exact public detail verified", "associated\_seller\_ids": \["5efd14beb8190b0e2b4640a0", "63459cbb3542e076e3270652", "5db89829b9c1da103b2e7add", "60116858351a855614642fc2"\]} | 1389\.9 |
+| Leave\-in Loreal Serie Expert Nutrioil 150ml | L’Oréal | 187 | [https://imgs\.casasbahia\.com\.br/1571868596/1xg\.jpg](<https://imgs.casasbahia.com.br/1571868596/1xg.jpg>) | L'Oréal | 220 | Public storefront primary offer\. no PIX; BRL 187; regular offer BRL 220\. Local delivery and checkout eligibility unverified\. | [https://www\.casasbahia\.com\.br/leave\-in\-loreal\-serie\-expert\-nutrioil\-150ml/p/1571868596](<https://www.casasbahia.com.br/leave-in-loreal-serie-expert-nutrioil-150ml/p/1571868596>) |
+| L'Oréal Professionnel Óleo 10 em 1 Absolut Repair \| Multi\-benefícios para cabelos secos e danificados \| Repara e Promove Brilho \| Com Gold Quinoa e Proteínas | L’Oréal | 169\.9 | [https://m\.media\-amazon\.com/images/I/61wfwHNv\-NL\.\_AC\_UL320\_\.jpg](<https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_UL320_.jpg>) | None | 247\.9 | Public displayed primary product offer; local delivery and checkout eligibility unverified\. R$169,90 R$ 169 , 90 | [https://www\.amazon\.com\.br/dp/B0918FHY6P](<https://www.amazon.com.br/dp/B0918FHY6P>) |
+| Toner Samsung Clt\-c603l C\-603l Ciano \| C4010 C4060 | Samsung | 2719\.75 | [https://cdn\.leroymerlin\.com\.br/products/toner\_samsung\_clt\_c603l\_c\_603l\_ciano\_\|\_c4010\_c4060\_1572723354\_9ca7\_600x600\.jpg](<https://cdn.leroymerlin.com.br/products/toner_samsung_clt_c603l_c_603l_ciano_%7C_c4010_c4060_1572723354_9ca7_600x600.jpg>) | Samsung | None | \{"amount": 8, "totalPrice": "2\.719,75", "value": "339,97"} | [https://www\.leroymerlin\.com\.br/toner\-samsung\-clt\-c603l\-c\-603l\-ciano\-\|\-c4010\-c4060\_1572723354](<https://www.leroymerlin.com.br/toner-samsung-clt-c603l-c-603l-ciano-%7C-c4010-c4060_1572723354>) |
+| Smartphone Samsung Galaxy A15 5G 128GB Tela 6\.5 4GB RAM Câmera Tripla \+ Selfie 13MP | Samsung | 1149\.98 | [https://a\-static\.mlcdn\.com\.br/800x800/smartphone\-samsung\-galaxy\-a15\-5g\-128gb\-tela\-6\-5\-4gb\-ram\-camera\-tripla\-selfie\-13mp/oficialamericanas/888607/d1cd0f6cd265733bdeec804458bb1076\.jpg](<https://a-static.mlcdn.com.br/800x800/smartphone-samsung-galaxy-a15-5g-128gb-tela-6-5-4gb-ram-camera-tripla-selfie-13mp/oficialamericanas/888607/d1cd0f6cd265733bdeec804458bb1076.jpg>) | Samsung | None | Public primary offer; local delivery and checkout eligibility unverified\. Preço R$ 1\.149,98 R$ 1\.149,98 Ou 9x de R$ 127,78 sem juros ou 9x de R$ 127,78 sem juros button: Adicionar à sacola button: Adicionar à sacola button: Comprar agora | [https://www\.magazineluiza\.com\.br/smartphone\-samsung\-galaxy\-a15\-5g\-128gb\-tela\-6\-5\-4gb\-ram\-camera\-tripla\-selfie\-13mp/p/dh003a8bg2/te/ga15/](<https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a15-5g-128gb-tela-6-5-4gb-ram-camera-tripla-selfie-13mp/p/dh003a8bg2/te/ga15/>) |
+| Smart Tv Samsung 32" Polegadas Hd H5000f 2025  Som Em Movimento Virtual E Ai Energy Mode | Samsung | 1195\.31 | [https://cdn\.leroymerlin\.com\.br/products/smart\_tv\_samsung\_32\_polegadas\_hd\_h5000f\_2025\_\_som\_em\_movimen\_1572498775\_8e00\_600x600\.jpg](<https://cdn.leroymerlin.com.br/products/smart_tv_samsung_32_polegadas_hd_h5000f_2025__som_em_movimen_1572498775_8e00_600x600.jpg>) | Samsung | 1389\.9 | \{"amount": 8, "value": "173,74", "totalPrice": "1\.389,90"} | [https://www\.leroymerlin\.com\.br/smart\-tv\-samsung\-32\-polegadas\-hd\-h5000f\-2025\-\-som\-em\-movimento\-virtual\-e\-ai\-energy\-mode\_1572498775](<https://www.leroymerlin.com.br/smart-tv-samsung-32-polegadas-hd-h5000f-2025--som-em-movimento-virtual-e-ai-energy-mode_1572498775>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| availability | text |
-| brand | text |
-| captured\_at | text |
-| detail\_captured\_at | text |
-| evidence\_url | text |
-| image\_url | text |
-| key\_attributes | jsonb |
-| list\_was\_price\_brl | double precision |
-| listing\_id | text |
 | listing\_title | text |
-| listing\_url | text |
-| marketplace | text |
-| observed\_at | text |
-| official\_store\_flag | boolean |
+| brand | text |
 | price\_brl | double precision |
+| image\_url | text |
+| source\_brand | text |
+| list\_was\_price\_brl | double precision |
 | price\_terms | text |
+| listing\_url | text |
+| evidence\_url | text |
+| marketplace | text |
+| seller\_name | text |
+| official\_store\_flag | boolean |
+| key\_attributes | jsonb |
 | rating | double precision |
 | review\_count | integer |
 | review\_count\_basis | text |
+| captured\_at | text |
+| detail\_captured\_at | text |
 | search\_captured\_at | text |
+| availability | text |
+| observed\_at | text |
+| listing\_id | text |
 | seller\_id | text |
-| seller\_name | text |
-| source\_brand | text |
 
 ## How the pipeline works
 

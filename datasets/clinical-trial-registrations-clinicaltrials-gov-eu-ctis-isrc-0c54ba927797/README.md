@@ -23,13 +23,13 @@ Published: 2026-12-11T08:13:45.773958Z · Producing pipeline version: 3
 
 [CSV sample](outputs/eae9c06c6298/trials-959a9132f6c7/sample.csv) · [JSON sample](outputs/eae9c06c6298/trials-959a9132f6c7/sample.json) · [Schema](outputs/eae9c06c6298/trials-959a9132f6c7/schema.json)
 
-| conditions | countries | first\_seen\_at | last\_seen\_at | phase | registered\_date | registry | row\_key |
+| title | conditions | phase | status | sponsor | countries | target\_enrollment | start\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stroke; Ischemic Stroke; Intracerebral Hemorrhage; Transient Ischemic Attack; Atrial Fibrillation | Belgium; Germany; Italy; Netherlands; Spain; Switzerland | 2026\-12\-07T13:56:12\.888744\+00:00 | 2026\-12\-07T14:18:39\.040375\+00:00 | None | 2026\-11\-09 | ClinicalTrials\.gov | 743ddf14c31784b06ea3681f7ffcc36a7bd5798499609571ed252617f2cc76c7 |
-| Clinical Stage I HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Clinical Stage II HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Clinical Stage III HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Head and Neck Squamous Cell Carcinoma; Hypopharyngeal Squamous Cell Carcinoma; Laryngeal Squamous Cell Carcinoma; Oropharyngeal Squamous Cell Carcinoma; Stage 0 Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage I Hypopharyngeal Carcinoma AJCC v8; Stage I Laryngeal Cancer AJCC v8; Stage I Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage II Hypopharyngeal Carcinoma AJCC v8; Stage II Laryngeal Cancer AJCC v8; Stage II Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage III Hypopharyngeal Carcinoma AJCC v8; Stage III Laryngeal Cancer AJCC v8; Stage III Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage IVA Hypopharyngeal Carcinoma AJCC v8; Stage IVA Laryngeal Cancer AJCC v8; Stage IVA Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage IVB Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8 | United States | 2026\-12\-07T13:56:12\.888744\+00:00 | 2026\-12\-07T14:18:39\.040375\+00:00 | NA | 2026\-11\-09 | ClinicalTrials\.gov | f60ebb90ceb3d5c6b3e298c99ca903c8e5fda86c4feb5094c0821bff9a927cb0 |
-| Type 2 Diabetes; Hypercortisolism | United States | 2026\-12\-07T13:56:12\.888744\+00:00 | 2026\-12\-07T14:18:39\.040375\+00:00 | PHASE1; PHASE2 | 2026\-11\-09 | ClinicalTrials\.gov | dd4c4644a6736d66bdbb6a537fd730bed3cd336ad9fe96e25a7f140879cbf9c8 |
-| Postoperative Pain; Inguinal Hernias; Undescended Testis; Hydrocele | Egypt | 2026\-12\-07T13:56:12\.888744\+00:00 | 2026\-12\-07T14:18:39\.040375\+00:00 | NA | 2026\-11\-09 | ClinicalTrials\.gov | 8a766d6b2c15df13752393955514fcf30b62eafc6b51c8a27588e030dbe4ad84 |
-| Dental Trauma; Traumatic Dental Injury; Parent Education / Emergency Decision\-Making |  | 2026\-12\-07T13:56:12\.888744\+00:00 | 2026\-12\-07T14:18:39\.040375\+00:00 | NA | 2026\-11\-09 | ClinicalTrials\.gov | 044651c72b8ebc609f31f5f45c382bda3c7a88865ed90046ab0e4c12833bfe04 |
+| AI\-Based Tools for Stroke Diagnosis, Treatment and Outcome Prediction: a Multicentre Prospective Observational Study | Stroke; Ischemic Stroke; Intracerebral Hemorrhage; Transient Ischemic Attack; Atrial Fibrillation | None | RECRUITING | Hospital Universitari Vall d'Hebron Research Institute | Belgium; Germany; Italy; Netherlands; Spain; Switzerland | 10000 | 2026\-09\-28 |
+| Removing the Planning Tumor Volume From Radiation Therapy for the Treatment of Head and Neck Squamous Cell Carcinoma | Clinical Stage I HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Clinical Stage II HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Clinical Stage III HPV\-Mediated \(p16\-Positive\) Oropharyngeal Carcinoma AJCC v8; Head and Neck Squamous Cell Carcinoma; Hypopharyngeal Squamous Cell Carcinoma; Laryngeal Squamous Cell Carcinoma; Oropharyngeal Squamous Cell Carcinoma; Stage 0 Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage I Hypopharyngeal Carcinoma AJCC v8; Stage I Laryngeal Cancer AJCC v8; Stage I Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage II Hypopharyngeal Carcinoma AJCC v8; Stage II Laryngeal Cancer AJCC v8; Stage II Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage III Hypopharyngeal Carcinoma AJCC v8; Stage III Laryngeal Cancer AJCC v8; Stage III Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage IVA Hypopharyngeal Carcinoma AJCC v8; Stage IVA Laryngeal Cancer AJCC v8; Stage IVA Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8; Stage IVB Oropharyngeal \(p16\-Negative\) Carcinoma AJCC v8 | NA | NOT\_YET\_RECRUITING | City of Hope Medical Center | United States | 30 | 2027\-06\-22 |
+| Relacorilant in Patients With Poorly Controlled Type 2 Diabetes and Autonomous Cortisol Secretion | Type 2 Diabetes; Hypercortisolism | PHASE1; PHASE2 | NOT\_YET\_RECRUITING | The University of Texas Health Science Center at San Antonio | United States | 34 | 2026\-12\-01 |
+| Posterior Versus Transmuscular Quadratus Lumborum Block in Children Undergoing Lower Abdominal Surgery | Postoperative Pain; Inguinal Hernias; Undescended Testis; Hydrocele | NA | NOT\_YET\_RECRUITING | Beni\-Suef University | Egypt | 70 | None |
+| Comparing a Mobile App, AI Chatbot, and Printed Materials to Improve Parents' Dental Trauma Knowledge and Emergency Decisions | Dental Trauma; Traumatic Dental Injury; Parent Education / Emergency Decision\-Making | NA | NOT\_YET\_RECRUITING | Lincoln University College |  | 220 | 2026\-12\-15 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,24 +37,24 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
 | conditions | text |
+| phase | text |
+| status | text |
+| sponsor | text |
 | countries | text |
+| target\_enrollment | double precision |
+| start\_date | text |
+| trial\_id | text |
+| source\_url | text |
 | first\_seen\_at | text |
 | last\_seen\_at | text |
-| phase | text |
 | registered\_date | text |
 | registry | text |
-| row\_key | text |
-| secondary\_ids | text |
-| source\_url | text |
-| sponsor | text |
 | sponsor\_type | text |
-| start\_date | text |
-| status | text |
 | study\_type | text |
-| target\_enrollment | double precision |
-| title | text |
-| trial\_id | text |
+| secondary\_ids | text |
+| row\_key | text |
 
 ## How the pipeline works
 

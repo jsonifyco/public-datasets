@@ -1,10 +1,42 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
     "name": "conditions",
     "type": "text"
   },
   {
+    "name": "phase",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "sponsor",
+    "type": "text"
+  },
+  {
     "name": "countries",
+    "type": "text"
+  },
+  {
+    "name": "target_enrollment",
+    "type": "double precision"
+  },
+  {
+    "name": "start_date",
+    "type": "text"
+  },
+  {
+    "name": "trial_id",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
     "type": "text"
   },
   {
@@ -16,10 +48,6 @@
     "type": "text"
   },
   {
-    "name": "phase",
-    "type": "text"
-  },
-  {
     "name": "registered_date",
     "type": "text"
   },
@@ -28,31 +56,7 @@
     "type": "text"
   },
   {
-    "name": "row_key",
-    "type": "text"
-  },
-  {
-    "name": "secondary_ids",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "sponsor",
-    "type": "text"
-  },
-  {
     "name": "sponsor_type",
-    "type": "text"
-  },
-  {
-    "name": "start_date",
-    "type": "text"
-  },
-  {
-    "name": "status",
     "type": "text"
   },
   {
@@ -60,15 +64,11 @@
     "type": "text"
   },
   {
-    "name": "target_enrollment",
-    "type": "double precision"
-  },
-  {
-    "name": "title",
+    "name": "secondary_ids",
     "type": "text"
   },
   {
-    "name": "trial_id",
+    "name": "row_key",
     "type": "text"
   }
 ]

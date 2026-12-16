@@ -23,13 +23,13 @@ Published: 2026-11-09T13:20:39.971583Z · Producing pipeline version: 1
 
 [CSV sample](outputs/68b15c6d11d1/events-862417b9e7c3/sample.csv) · [JSON sample](outputs/68b15c6d11d1/events-862417b9e7c3/sample.json) · [Schema](outputs/68b15c6d11d1/events-862417b9e7c3/schema.json)
 
-| source | event\_id | event\_url | artist/headliner | event\_name | venue | city | county |
+| event\_name | artist/headliner | venue | date | city | price\_min\_eur | price\_max\_eur | event\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Entertainment\.ie | ceolx\_8f90afad2f5ba0196428 | [https://entertainment\.ie/events/event/show\-cork/coughlans\-live\-bar\-cork/woah\-mama/music\-44957](<https://entertainment.ie/events/event/show-cork/coughlans-live-bar-cork/woah-mama/music-44957>) | Woah\! Mama\! | Woah\! Mama\! | Coughlan's Live Bar Cork | Cork | Cork |
-| Dolans | ceolx\_7b652937a274c37e98cc | [https://www\.dolans\.ie/gigs\-events\-live\-music\-listings/2026/11/27/pa\-sheehy](<https://www.dolans.ie/gigs-events-live-music-listings/2026/11/27/pa-sheehy>) | Pa Sheehy | Pa Sheehy | Dolans Warehouse | Limerick | Limerick |
-| Róisín Dubh | ceolx\_a2a9b5823d16bd459e25 | [https://roisindubh\.net/listings/bounce\-2026\-11\-09\-200000\-81587](<https://roisindubh.net/listings/bounce-2026-11-09-200000-81587>) | Bounce | Bounce | Róisín Dubh | Galway | Galway |
-| Cyprus Avenue \| Entertainment\.ie | ceolx\_7c2529b9d344d52bdc58 | [https://www\.cyprusavenue\.ie/gigs/highstool\-prophets\-11195881](<https://www.cyprusavenue.ie/gigs/highstool-prophets-11195881>) | Highstool Prophets | Highstool Prophets | Cyprus Avenue | Cork | Cork |
-| Cyprus Avenue | ceolx\_711c166a8448fb643ae9 | [https://www\.cyprusavenue\.ie/gigs/dj\-jean\-11195791](<https://www.cyprusavenue.ie/gigs/dj-jean-11195791>) | DJ Jean | DJ Jean | Cyprus Avenue | Cork | Cork |
+| Woah\! Mama\! | Woah\! Mama\! | Coughlan's Live Bar Cork | 2026\-11\-21 | Cork | 0 | 0 | [https://entertainment\.ie/events/event/show\-cork/coughlans\-live\-bar\-cork/woah\-mama/music\-44957](<https://entertainment.ie/events/event/show-cork/coughlans-live-bar-cork/woah-mama/music-44957>) |
+| Pa Sheehy | Pa Sheehy | Dolans Warehouse | 2026\-11\-27 | Limerick | None | None | [https://www\.dolans\.ie/gigs\-events\-live\-music\-listings/2026/11/27/pa\-sheehy](<https://www.dolans.ie/gigs-events-live-music-listings/2026/11/27/pa-sheehy>) |
+| Bounce | Bounce | Róisín Dubh | 2026\-11\-09 | Galway | None | None | [https://roisindubh\.net/listings/bounce\-2026\-11\-09\-200000\-81587](<https://roisindubh.net/listings/bounce-2026-11-09-200000-81587>) |
+| Highstool Prophets | Highstool Prophets | Cyprus Avenue | 2026\-11\-20 | Cork | 30 | 30 | [https://www\.cyprusavenue\.ie/gigs/highstool\-prophets\-11195881](<https://www.cyprusavenue.ie/gigs/highstool-prophets-11195881>) |
+| DJ Jean | DJ Jean | Cyprus Avenue | 2026\-11\-14 | Cork | 20 | 20 | [https://www\.cyprusavenue\.ie/gigs/dj\-jean\-11195791](<https://www.cyprusavenue.ie/gigs/dj-jean-11195791>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,31 +37,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| source | text |
-| event\_id | text |
-| event\_url | text |
-| artist/headliner | text |
 | event\_name | text |
+| artist/headliner | text |
 | venue | text |
-| city | text |
-| county | text |
 | date | text |
+| city | text |
+| price\_min\_eur | double precision |
+| price\_max\_eur | double precision |
+| event\_url | text |
+| source\_urls | jsonb |
+| county | text |
+| genre | text |
+| ticket\_status | text |
+| support\_acts | jsonb |
 | doors\_time | text |
 | start\_time | text |
-| ticket\_status | text |
-| genre | text |
-| collected\_at | text |
 | listed\_time | text |
 | time\_note | text |
 | price\_note | text |
 | detail\_status | text |
-| price\_min\_eur | double precision |
-| price\_max\_eur | double precision |
-| support\_acts | jsonb |
+| source | text |
 | source\_count | integer |
-| source\_urls | jsonb |
-| source\_observations | jsonb |
 | conflicts | jsonb |
+| collected\_at | text |
+| source\_observations | jsonb |
+| event\_id | text |
 
 ## How the pipeline works
 

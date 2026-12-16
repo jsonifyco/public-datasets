@@ -1,14 +1,6 @@
 [
   {
-    "name": "source",
-    "type": "text"
-  },
-  {
-    "name": "event_id",
-    "type": "text"
-  },
-  {
-    "name": "event_url",
+    "name": "event_name",
     "type": "text"
   },
   {
@@ -16,19 +8,7 @@
     "type": "text"
   },
   {
-    "name": "event_name",
-    "type": "text"
-  },
-  {
     "name": "venue",
-    "type": "text"
-  },
-  {
-    "name": "city",
-    "type": "text"
-  },
-  {
-    "name": "county",
     "type": "text"
   },
   {
@@ -36,15 +16,27 @@
     "type": "text"
   },
   {
-    "name": "doors_time",
+    "name": "city",
     "type": "text"
   },
   {
-    "name": "start_time",
+    "name": "price_min_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "price_max_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "event_url",
     "type": "text"
   },
   {
-    "name": "ticket_status",
+    "name": "source_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "county",
     "type": "text"
   },
   {
@@ -52,7 +44,19 @@
     "type": "text"
   },
   {
-    "name": "collected_at",
+    "name": "ticket_status",
+    "type": "text"
+  },
+  {
+    "name": "support_acts",
+    "type": "jsonb"
+  },
+  {
+    "name": "doors_time",
+    "type": "text"
+  },
+  {
+    "name": "start_time",
     "type": "text"
   },
   {
@@ -72,31 +76,27 @@
     "type": "text"
   },
   {
-    "name": "price_min_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "price_max_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "support_acts",
-    "type": "jsonb"
+    "name": "source",
+    "type": "text"
   },
   {
     "name": "source_count",
     "type": "integer"
   },
   {
-    "name": "source_urls",
+    "name": "conflicts",
     "type": "jsonb"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
   },
   {
     "name": "source_observations",
     "type": "jsonb"
   },
   {
-    "name": "conflicts",
-    "type": "jsonb"
+    "name": "event_id",
+    "type": "text"
   }
 ]

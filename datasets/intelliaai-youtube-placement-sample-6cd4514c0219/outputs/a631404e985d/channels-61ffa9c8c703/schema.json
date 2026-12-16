@@ -1,10 +1,38 @@
 [
   {
-    "name": "channel_created_at",
+    "name": "title",
     "type": "text"
   },
   {
-    "name": "channel_id",
+    "name": "handle",
+    "type": "text"
+  },
+  {
+    "name": "description",
+    "type": "text"
+  },
+  {
+    "name": "subscriber_count",
+    "type": "integer"
+  },
+  {
+    "name": "total_views",
+    "type": "bigint"
+  },
+  {
+    "name": "video_count",
+    "type": "integer"
+  },
+  {
+    "name": "videos_discovered",
+    "type": "integer"
+  },
+  {
+    "name": "links",
+    "type": "jsonb"
+  },
+  {
+    "name": "vertical",
     "type": "text"
   },
   {
@@ -12,11 +40,27 @@
     "type": "text"
   },
   {
-    "name": "coverage",
+    "name": "language",
+    "type": "text"
+  },
+  {
+    "name": "channel_created_at",
+    "type": "text"
+  },
+  {
+    "name": "keywords_topics",
     "type": "jsonb"
   },
   {
-    "name": "description",
+    "name": "verified",
+    "type": "boolean"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "uploads_status",
     "type": "text"
   },
   {
@@ -28,24 +72,8 @@
     "type": "jsonb"
   },
   {
-    "name": "handle",
-    "type": "text"
-  },
-  {
-    "name": "keywords_topics",
+    "name": "coverage",
     "type": "jsonb"
-  },
-  {
-    "name": "language",
-    "type": "text"
-  },
-  {
-    "name": "links",
-    "type": "jsonb"
-  },
-  {
-    "name": "observation_id",
-    "type": "text"
   },
   {
     "name": "observed_at",
@@ -56,39 +84,11 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "channel_id",
     "type": "text"
   },
   {
-    "name": "subscriber_count",
-    "type": "integer"
-  },
-  {
-    "name": "title",
+    "name": "observation_id",
     "type": "text"
-  },
-  {
-    "name": "total_views",
-    "type": "bigint"
-  },
-  {
-    "name": "uploads_status",
-    "type": "text"
-  },
-  {
-    "name": "verified",
-    "type": "boolean"
-  },
-  {
-    "name": "vertical",
-    "type": "text"
-  },
-  {
-    "name": "video_count",
-    "type": "integer"
-  },
-  {
-    "name": "videos_discovered",
-    "type": "integer"
   }
 ]

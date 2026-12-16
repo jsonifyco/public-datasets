@@ -1,5 +1,5 @@
-crawled_at,description,section,text,title,url,word_count
-2026-10-14T09:05:19.433147+00:00,,loading,"Data Connectors
+title,section,description,crawled_at,text,url,word_count
+Data Connectors,loading,,2026-10-14T09:05:19.433147+00:00,"Data Connectors
 
 Concept
 
@@ -38,8 +38,8 @@ Discord (DiscordReader)
 Apify Actors (ApifyActor). Can crawl the web, scrape webpages, extract text content, download files including .pdf, .jpg, .png, .docx, etc.
 
  
-See the modules guide for more details.",Data Connectors,https://developers.llamaindex.ai/python/framework/module_guides/loading/connector/,148
-2026-10-14T09:05:33.468152+00:00,,querying,"Retriever Modules
+See the modules guide for more details.",https://developers.llamaindex.ai/python/framework/module_guides/loading/connector/,148
+Retriever Modules,querying,,2026-10-14T09:05:33.468152+00:00,"Retriever Modules
 
 We are actively adding more tailored retrieval guides. In the meanwhile, please take a look at the API References.
 
@@ -147,8 +147,8 @@ Text-to-SQL
 
 DeepMemory (Activeloop)
 
-Pathway",Retriever Modules,https://developers.llamaindex.ai/python/framework/module_guides/querying/retriever/retrievers/,239
-2026-10-14T09:05:30.011980+00:00,,deploying,"Module Guides
+Pathway",https://developers.llamaindex.ai/python/framework/module_guides/querying/retriever/retrievers/,239
+Module Guides,deploying,,2026-10-14T09:05:30.011980+00:00,"Module Guides
 
 We provide a few simple implementations to start, with more sophisticated modes coming soon!
 
@@ -161,8 +161,8 @@ Context Chat Engine
 
 Context Plus Condense Chat Engine
 
-Simple Chat Engine",Module Guides,https://developers.llamaindex.ai/python/framework/module_guides/deploying/chat_engines/modules/,55
-2026-10-14T09:05:21.332895+00:00,,models,"Embeddings
+Simple Chat Engine",https://developers.llamaindex.ai/python/framework/module_guides/deploying/chat_engines/modules/,55
+Embeddings,models,,2026-10-14T09:05:21.332895+00:00,"Embeddings
 
 Concept
 
@@ -570,8 +570,8 @@ TogetherAI
 
 Upstage
 
-VoyageAI",Embeddings,https://developers.llamaindex.ai/python/framework/module_guides/models/embeddings/,1857
-2026-10-14T09:05:18.517308+00:00,,storing,"Storing
+VoyageAI",https://developers.llamaindex.ai/python/framework/module_guides/models/embeddings/,1857
+Storing,storing,,2026-10-14T09:05:18.517308+00:00,"Storing
 
 Concept
 
@@ -663,8 +663,8 @@ Key-Val Stores
 
 Property Graph Stores
 
-ChatStores",Storing,https://developers.llamaindex.ai/python/framework/module_guides/storing/,319
-2026-10-14T09:05:30.071771+00:00,,querying,"Response Synthesis Modules
+ChatStores",https://developers.llamaindex.ai/python/framework/module_guides/storing/,319
+Response Synthesis Modules,querying,,2026-10-14T09:05:30.071771+00:00,"Response Synthesis Modules
 
 Detailed inputs/outputs for each response synthesizer are found below.
 
@@ -736,8 +736,8 @@ Structured Refine
 
 Tree Summarize
 
-Custom Prompting",Response Synthesis Modules,https://developers.llamaindex.ai/python/framework/module_guides/querying/response_synthesizers/response_synthesizers/,199
-2026-10-14T09:05:27.850176+00:00,,models,"Available LLM integrations
+Custom Prompting",https://developers.llamaindex.ai/python/framework/module_guides/querying/response_synthesizers/response_synthesizers/,199
+Available LLM integrations,models,,2026-10-14T09:05:27.850176+00:00,"Available LLM integrations
 
 We support integrations with OpenAI, Anthropic, Google, Hugging Face, and more.
 
@@ -862,8 +862,8 @@ vLLM
 
 Xorbits Inference
 
-Yi",Available LLM integrations,https://developers.llamaindex.ai/python/framework/module_guides/models/llms/modules/,99
-2026-10-14T09:05:34.518628+00:00,,querying,"Routers
+Yi",https://developers.llamaindex.ai/python/framework/module_guides/models/llms/modules/,99
+Routers,querying,,2026-10-14T09:05:34.518628+00:00,"Routers
 
 Concept
 
@@ -1049,8 +1049,8 @@ Retriever Router Query Engine
 
 SQL Router Query Engine
 
-Router Retriever",Routers,https://developers.llamaindex.ai/python/framework/module_guides/querying/router/,716
-2026-10-14T09:05:36.011790+00:00,,deploying,"Streaming
+Router Retriever",https://developers.llamaindex.ai/python/framework/module_guides/querying/router/,716
+Streaming,deploying,,2026-10-14T09:05:36.011790+00:00,"Streaming
 
 LlamaIndex supports streaming the response as it’s being generated. This allows you to start printing or processing the beginning of the response before the full response is finished. This can drastically reduce the perceived latency of queries.
 
@@ -1097,8 +1097,8 @@ Alternatively, if you just want to print the text as they arrive:
 
 streaming_response.print_response_stream()
 
-See an end-to-end example",Streaming,https://developers.llamaindex.ai/python/framework/module_guides/deploying/query_engine/streaming/,260
-2026-10-14T09:05:20.715805+00:00,,observability,"Callbacks
+See an end-to-end example",https://developers.llamaindex.ai/python/framework/module_guides/deploying/query_engine/streaming/,260
+Callbacks,observability,,2026-10-14T09:05:20.715805+00:00,"Callbacks
 
 Concept
 
@@ -1147,4 +1147,4 @@ AimCallback -> Tracking of LLM inputs and outputs. Example usage can be found in
 
 OpenInferenceCallbackHandler -> Tracking of AI model inferences. Example usage can be found in the notebook below.
 
-OpenAIFineTuningHandler -> Records all LLM inputs and outputs. Then, provides a function save_finetuning_events() to save inputs and outputs in a format suitable for fine-tuning with OpenAI.",Callbacks,https://developers.llamaindex.ai/python/framework/module_guides/observability/callbacks/,338
+OpenAIFineTuningHandler -> Records all LLM inputs and outputs. Then, provides a function save_finetuning_events() to save inputs and outputs in a format suitable for fine-tuning with OpenAI.",https://developers.llamaindex.ai/python/framework/module_guides/observability/callbacks/,338

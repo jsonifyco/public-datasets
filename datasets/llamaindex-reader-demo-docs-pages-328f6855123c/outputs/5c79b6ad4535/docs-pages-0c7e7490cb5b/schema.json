@@ -1,10 +1,6 @@
 [
   {
-    "name": "crawled_at",
-    "type": "text"
-  },
-  {
-    "name": "description",
+    "name": "title",
     "type": "text"
   },
   {
@@ -12,11 +8,15 @@
     "type": "text"
   },
   {
-    "name": "text",
+    "name": "description",
     "type": "text"
   },
   {
-    "name": "title",
+    "name": "crawled_at",
+    "type": "text"
+  },
+  {
+    "name": "text",
     "type": "text"
   },
   {

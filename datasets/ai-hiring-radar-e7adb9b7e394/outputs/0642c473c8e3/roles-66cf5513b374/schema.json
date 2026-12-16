@@ -1,10 +1,22 @@
 [
   {
-    "name": "application_url",
+    "name": "job_title",
     "type": "text"
   },
   {
     "name": "company",
+    "type": "text"
+  },
+  {
+    "name": "location",
+    "type": "text"
+  },
+  {
+    "name": "work_type",
+    "type": "text"
+  },
+  {
+    "name": "application_url",
     "type": "text"
   },
   {
@@ -13,18 +25,6 @@
   },
   {
     "name": "first_published_at",
-    "type": "text"
-  },
-  {
-    "name": "job_key",
-    "type": "text"
-  },
-  {
-    "name": "job_title",
-    "type": "text"
-  },
-  {
-    "name": "location",
     "type": "text"
   },
   {
@@ -40,7 +40,7 @@
     "type": "text"
   },
   {
-    "name": "work_type",
+    "name": "job_key",
     "type": "text"
   }
 ]

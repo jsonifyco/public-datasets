@@ -23,13 +23,13 @@ Published: 2026-11-09T09:05:18.599120Z · Producing pipeline version: 1
 
 [CSV sample](outputs/0642c473c8e3/roles-66cf5513b374/sample.csv) · [JSON sample](outputs/0642c473c8e3/roles-66cf5513b374/sample.json) · [Schema](outputs/0642c473c8e3/roles-66cf5513b374/schema.json)
 
-| application\_url | company | company\_open\_roles | first\_published\_at | job\_key | job\_title | location | observed\_at |
+| job\_title | company | location | work\_type | application\_url | company\_open\_roles | first\_published\_at | observed\_at |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [https://job\-boards\.greenhouse\.io/togetherai/jobs/5238633007](<https://job-boards.greenhouse.io/togetherai/jobs/5238633007>) | Together AI | 78 | 2026\-09\-15T23:55:21\+00:00 | togetherai:5238633007 | Technical Marketing Engineer | San Francisco | 2026\-11\-09T09:05:13\.860946\+00:00 |
-| [https://job\-boards\.greenhouse\.io/figureai/jobs/4713838006](<https://job-boards.greenhouse.io/figureai/jobs/4713838006>) | Figure | 103 | 2026\-09\-16T15:20:31\+00:00 | figureai:4713838006 | Software Engineer, Service &amp; Operations | San Jose, CA | 2026\-11\-09T09:05:13\.830518\+00:00 |
-| [https://job\-boards\.greenhouse\.io/figureai/jobs/4714381006](<https://job-boards.greenhouse.io/figureai/jobs/4714381006>) | Figure | 103 | 2026\-09\-17T22:54:03\+00:00 | figureai:4714381006 | Security Engineer, Infrastructure Security | San Jose, CA | 2026\-11\-09T09:05:13\.830518\+00:00 |
-| [https://job\-boards\.greenhouse\.io/figureai/jobs/4714390006](<https://job-boards.greenhouse.io/figureai/jobs/4714390006>) | Figure | 103 | 2026\-09\-17T23:22:11\+00:00 | figureai:4714390006 | Security Engineer, Enterprise Security | San Jose, CA | 2026\-11\-09T09:05:13\.830518\+00:00 |
-| [https://job\-boards\.greenhouse\.io/togetherai/jobs/5238462007](<https://job-boards.greenhouse.io/togetherai/jobs/5238462007>) | Together AI | 78 | 2026\-09\-18T15:44:40\+00:00 | togetherai:5238462007 | Research Intern, Inference \(Summer 2027\) | San Francisco | 2026\-11\-09T09:05:13\.860946\+00:00 |
+| Technical Marketing Engineer | Together AI | San Francisco | None | [https://job\-boards\.greenhouse\.io/togetherai/jobs/5238633007](<https://job-boards.greenhouse.io/togetherai/jobs/5238633007>) | 78 | 2026\-09\-15T23:55:21\+00:00 | 2026\-11\-09T09:05:13\.860946\+00:00 |
+| Software Engineer, Service &amp; Operations | Figure | San Jose, CA | None | [https://job\-boards\.greenhouse\.io/figureai/jobs/4713838006](<https://job-boards.greenhouse.io/figureai/jobs/4713838006>) | 103 | 2026\-09\-16T15:20:31\+00:00 | 2026\-11\-09T09:05:13\.830518\+00:00 |
+| Security Engineer, Infrastructure Security | Figure | San Jose, CA | None | [https://job\-boards\.greenhouse\.io/figureai/jobs/4714381006](<https://job-boards.greenhouse.io/figureai/jobs/4714381006>) | 103 | 2026\-09\-17T22:54:03\+00:00 | 2026\-11\-09T09:05:13\.830518\+00:00 |
+| Security Engineer, Enterprise Security | Figure | San Jose, CA | None | [https://job\-boards\.greenhouse\.io/figureai/jobs/4714390006](<https://job-boards.greenhouse.io/figureai/jobs/4714390006>) | 103 | 2026\-09\-17T23:22:11\+00:00 | 2026\-11\-09T09:05:13\.830518\+00:00 |
+| Research Intern, Inference \(Summer 2027\) | Together AI | San Francisco | None | [https://job\-boards\.greenhouse\.io/togetherai/jobs/5238462007](<https://job-boards.greenhouse.io/togetherai/jobs/5238462007>) | 78 | 2026\-09\-18T15:44:40\+00:00 | 2026\-11\-09T09:05:13\.860946\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,17 +37,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| application\_url | text |
+| job\_title | text |
 | company | text |
+| location | text |
+| work\_type | text |
+| application\_url | text |
 | company\_open\_roles | integer |
 | first\_published\_at | text |
-| job\_key | text |
-| job\_title | text |
-| location | text |
 | observed\_at | text |
 | source\_updated\_at | text |
 | source\_url | text |
-| work\_type | text |
+| job\_key | text |
 
 ## How the pipeline works
 

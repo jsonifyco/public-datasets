@@ -23,13 +23,13 @@ Published: 2026-12-13T19:20:26.866480Z · Producing pipeline version: 1
 
 [CSV sample](outputs/2718590d241b/stories-ccc5ed3d0215/sample.csv) · [JSON sample](outputs/2718590d241b/stories-ccc5ed3d0215/sample.json) · [Schema](outputs/2718590d241b/stories-ccc5ed3d0215/schema.json)
 
-| headline | publisher | published\_at | url |
+| headline | publisher | url | published\_at |
 | --- | --- | --- | --- |
-| Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 2026\-12\-13T15:34:23\+00:00 | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) |
-| Researchers derailed AI cyberattacks with video games | The Verge | 2026\-12\-12T19:13:02\+00:00 | [https://www\.theverge\.com/ai\-artificial\-intelligence/1055420/researchers\-derailed\-ai\-cyberattacks\-with\-video\-games](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>) |
-| OpenAI’s new water and power numbers are missing the big picture | The Verge | 2026\-12\-12T17:24:57\+00:00 | [https://www\.theverge\.com/report/1055225/openai\-chatgpt\-water\-electricity\-disclosures](<https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures>) |
-| Ledger tells Taproot users to move funds | The Verge | 2026\-12\-12T17:20:14\+00:00 | [https://www\.theverge\.com/tech/1055404/ledger\-tells\-taproot\-users\-to\-move\-funds](<https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds>) |
-| Sega wants players to vote on what franchise to bring back in 2027 | The Verge | 2026\-12\-13T15:28:44\+00:00 | [https://www\.theverge\.com/games/1055481/sega\-wants\-players\-to\-vote\-on\-what\-franchise\-to\-bring\-back\-in\-2027](<https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027>) |
+| Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) | 2026\-12\-13T15:34:23\+00:00 |
+| Researchers derailed AI cyberattacks with video games | The Verge | [https://www\.theverge\.com/ai\-artificial\-intelligence/1055420/researchers\-derailed\-ai\-cyberattacks\-with\-video\-games](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>) | 2026\-12\-12T19:13:02\+00:00 |
+| OpenAI’s new water and power numbers are missing the big picture | The Verge | [https://www\.theverge\.com/report/1055225/openai\-chatgpt\-water\-electricity\-disclosures](<https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures>) | 2026\-12\-12T17:24:57\+00:00 |
+| Ledger tells Taproot users to move funds | The Verge | [https://www\.theverge\.com/tech/1055404/ledger\-tells\-taproot\-users\-to\-move\-funds](<https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds>) | 2026\-12\-12T17:20:14\+00:00 |
+| Sega wants players to vote on what franchise to bring back in 2027 | The Verge | [https://www\.theverge\.com/games/1055481/sega\-wants\-players\-to\-vote\-on\-what\-franchise\-to\-bring\-back\-in\-2027](<https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027>) | 2026\-12\-13T15:28:44\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,8 +39,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | headline | text |
 | publisher | text |
-| published\_at | text |
 | url | text |
+| published\_at | text |
 
 ## How the pipeline works
 

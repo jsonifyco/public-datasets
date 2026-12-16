@@ -8,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "published_at",
+    "name": "url",
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "published_at",
     "type": "text"
   }
 ]

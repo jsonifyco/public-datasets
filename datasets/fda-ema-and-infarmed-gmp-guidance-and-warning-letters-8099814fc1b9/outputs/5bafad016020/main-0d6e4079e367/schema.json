@@ -1,22 +1,6 @@
 [
   {
-    "name": "agency",
-    "type": "text"
-  },
-  {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "captured_date",
-    "type": "text"
-  },
-  {
-    "name": "change_basis",
-    "type": "text"
-  },
-  {
-    "name": "change_type",
+    "name": "title",
     "type": "text"
   },
   {
@@ -24,11 +8,11 @@
     "type": "text"
   },
   {
-    "name": "content_hash",
+    "name": "agency",
     "type": "text"
   },
   {
-    "name": "content_hash_basis",
+    "name": "change_type",
     "type": "text"
   },
   {
@@ -40,27 +24,7 @@
     "type": "text"
   },
   {
-    "name": "document_id",
-    "type": "text"
-  },
-  {
-    "name": "document_key",
-    "type": "text"
-  },
-  {
-    "name": "document_pdf_url",
-    "type": "text"
-  },
-  {
-    "name": "document_type",
-    "type": "text"
-  },
-  {
-    "name": "first_seen_at",
-    "type": "text"
-  },
-  {
-    "name": "issuing_office",
+    "name": "publication_date",
     "type": "text"
   },
   {
@@ -68,23 +32,7 @@
     "type": "text"
   },
   {
-    "name": "listing_url",
-    "type": "text"
-  },
-  {
-    "name": "product_area",
-    "type": "text"
-  },
-  {
-    "name": "publication_date",
-    "type": "text"
-  },
-  {
-    "name": "revision_number",
-    "type": "text"
-  },
-  {
-    "name": "source_date_notes",
+    "name": "document_pdf_url",
     "type": "text"
   },
   {
@@ -92,11 +40,31 @@
     "type": "text"
   },
   {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
+    "name": "document_type",
+    "type": "text"
+  },
+  {
+    "name": "product_area",
+    "type": "text"
+  },
+  {
     "name": "summary_or_violation_category",
     "type": "text"
   },
   {
-    "name": "title",
+    "name": "issuing_office",
+    "type": "text"
+  },
+  {
+    "name": "revision_number",
     "type": "text"
   },
   {
@@ -104,7 +72,39 @@
     "type": "boolean"
   },
   {
-    "name": "url",
+    "name": "source_date_notes",
+    "type": "text"
+  },
+  {
+    "name": "captured_date",
+    "type": "text"
+  },
+  {
+    "name": "captured_at",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "change_basis",
+    "type": "text"
+  },
+  {
+    "name": "document_id",
+    "type": "text"
+  },
+  {
+    "name": "content_hash_basis",
+    "type": "text"
+  },
+  {
+    "name": "document_key",
+    "type": "text"
+  },
+  {
+    "name": "content_hash",
     "type": "text"
   }
 ]

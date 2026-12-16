@@ -1,14 +1,18 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "company",
+    "type": "text"
+  },
+  {
     "name": "change_type",
     "type": "text"
   },
   {
     "name": "agency",
-    "type": "text"
-  },
-  {
-    "name": "title",
     "type": "text"
   },
   {
@@ -24,7 +28,11 @@
     "type": "text"
   },
   {
-    "name": "company",
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "change_basis",
     "type": "text"
   },
   {
@@ -32,15 +40,7 @@
     "type": "text"
   },
   {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
     "name": "content_hash",
-    "type": "text"
-  },
-  {
-    "name": "change_basis",
     "type": "text"
   }
 ]

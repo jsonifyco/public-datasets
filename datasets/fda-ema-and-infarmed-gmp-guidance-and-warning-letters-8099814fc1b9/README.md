@@ -23,13 +23,13 @@ Published: 2026-11-30T12:55:15.076223Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/5bafad016020/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/5bafad016020/main-0d6e4079e367/sample.json) · [Schema](outputs/5bafad016020/main-0d6e4079e367/schema.json)
 
-| agency | captured\_at | captured\_date | change\_basis | change\_type | company | content\_hash | content\_hash\_basis |
+| title | company | agency | change\_type | date | date\_basis | publication\_date | last\_modified\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Infarmed | 2026\-11\-30T11:36:49\.232808\+00:00 | 2026\-11\-30 | First observation of this document | new |  | f8543dcd831145292c626b60632a97bf593a95172d1f26489fa381da42f72d76 | SHA\-256 of complete PDF bytes |
-| FDA | 2026\-11\-30T11:36:49\.232808\+00:00 | 2026\-11\-30 | First observation of this document | new | Alkem Laboratories Limited | d5e75cf56ea253ffc4837e758cdeacb47eef6eb62fa2797cdb839734de11bc85 | SHA\-256 of complete normalized document text, excluding website navigation and footer |
-| Infarmed | 2026\-11\-30T11:36:49\.232808\+00:00 | 2026\-11\-30 | Compared with the previous successfully published document hash | unchanged |  | 843e736f04c01e13064d92fb00eda3246a9e59cbea4c4289ffa768c79232d2fb | SHA\-256 of complete PDF bytes |
-| FDA | 2026\-11\-30T11:36:49\.232808\+00:00 | 2026\-11\-30 | Compared with the previous successfully published document hash | unchanged | Natural Essentials, Inc\. | d22492342afddfbc8e0e0a6ff3ab6287f7ea70d3133f8cd2d37e88a90ca9bb3d | SHA\-256 of complete normalized document text, excluding website navigation and footer |
-| FDA | 2026\-11\-30T11:36:49\.232808\+00:00 | 2026\-11\-30 | Compared with the previous successfully published document hash | unchanged | Umicore Argentina S\.A\. | be7ed044ef54dfaab2e685c70c2c2d1d55d3cb684572d227ce45c34c8c9d6fd1 | SHA\-256 of complete normalized document text, excluding website navigation and footer |
+| Recolha dos medicamentos Entecavir Viatris 0,5 mg Comprimido revestido por película e Entecavir Viatris 1 mg Comprimido revestido por película |  | Infarmed | new | 2026\-11\-19 | Circular issue date | 2026\-11\-19 | None |
+| Alkem Laboratories Limited \- GMP warning letter | Alkem Laboratories Limited | FDA | new | 2026\-11\-18 | Letter issue date | 2026\-11\-24 | 2026\-11\-24 |
+| Limeciclina Atral 408 mg Capsula Levantamento de Suspensao da AIM |  | Infarmed | unchanged | 2026\-11\-13 | Circular issue date | 2026\-11\-18 | None |
+| Natural Essentials, Inc\. \- GMP warning letter | Natural Essentials, Inc\. | FDA | unchanged | 2026\-11\-10 | Letter issue date | 2026\-11\-17 | 2026\-11\-17 |
+| Umicore Argentina S\.A\. \- GMP warning letter | Umicore Argentina S\.A\. | FDA | unchanged | 2026\-11\-06 | Letter issue date | 2026\-11\-17 | 2026\-11\-17 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,33 +37,33 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| agency | text |
-| captured\_at | text |
-| captured\_date | text |
-| change\_basis | text |
-| change\_type | text |
+| title | text |
 | company | text |
-| content\_hash | text |
-| content\_hash\_basis | text |
+| agency | text |
+| change\_type | text |
 | date | text |
 | date\_basis | text |
-| document\_id | text |
-| document\_key | text |
-| document\_pdf\_url | text |
-| document\_type | text |
-| first\_seen\_at | text |
-| issuing\_office | text |
-| last\_modified\_date | text |
-| listing\_url | text |
-| product\_area | text |
 | publication\_date | text |
-| revision\_number | text |
-| source\_date\_notes | text |
+| last\_modified\_date | text |
+| document\_pdf\_url | text |
 | source\_url | text |
-| summary\_or\_violation\_category | text |
-| title | text |
-| unavailable\_document | boolean |
 | url | text |
+| listing\_url | text |
+| document\_type | text |
+| product\_area | text |
+| summary\_or\_violation\_category | text |
+| issuing\_office | text |
+| revision\_number | text |
+| unavailable\_document | boolean |
+| source\_date\_notes | text |
+| captured\_date | text |
+| captured\_at | text |
+| first\_seen\_at | text |
+| change\_basis | text |
+| document\_id | text |
+| content\_hash\_basis | text |
+| document\_key | text |
+| content\_hash | text |
 
 ## FDA, EMA and Infarmed GMP Guidance and Warning Letters / Changes since 19 Nov
 
@@ -72,10 +72,10 @@ Published: 2026-11-30T12:55:15.076223Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/5bafad016020/changes-since-19-nov-95a82c018b35/sample.csv) · [JSON sample](outputs/5bafad016020/changes-since-19-nov-95a82c018b35/sample.json) · [Schema](outputs/5bafad016020/changes-since-19-nov-95a82c018b35/schema.json)
 
-| change\_type | agency | title | document\_type | publication\_date | date | company | document\_id |
+| title | company | change\_type | agency | document\_type | publication\_date | date | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| new | FDA | Alkem Laboratories Limited \- GMP warning letter | Warning letter | 2026\-11\-24 | 2026\-11\-18 | Alkem Laboratories Limited | MARCS\-CMS 736113; 320\-27\-25 |
-| new | Infarmed | Recolha dos medicamentos Entecavir Viatris 0,5 mg Comprimido revestido por película e Entecavir Viatris 1 mg Comprimido revestido por película | Recall circular | 2026\-11\-19 | 2026\-11\-19 |  | 108/CD/550\.20\.001 |
+| Alkem Laboratories Limited \- GMP warning letter | Alkem Laboratories Limited | new | FDA | Warning letter | 2026\-11\-24 | 2026\-11\-18 | [https://www\.fda\.gov/inspections\-compliance\-enforcement\-and\-criminal\-investigations/warning\-letters/alkem\-laboratories\-limited\-736113\-11182026](<https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alkem-laboratories-limited-736113-11182026>) |
+| Recolha dos medicamentos Entecavir Viatris 0,5 mg Comprimido revestido por película e Entecavir Viatris 1 mg Comprimido revestido por película |  | new | Infarmed | Recall circular | 2026\-11\-19 | 2026\-11\-19 | [https://www\.infarmed\.pt/documents/15786/12277901/Recolha\+dos\+medicamentos\+Entecavir\+Viatris\+0%2C5\+mg\+Comprimido\+revestido\+por\+pel%C3%ADcula\+e\+Entecavir\+Viatris\+1\+mg\+Comprimido\+revestido\+por\+pel%C3%ADcula/5c0549b5\-5639\-a240\-a5fa\-141a4d373625](<https://www.infarmed.pt/documents/15786/12277901/Recolha+dos+medicamentos+Entecavir+Viatris+0%2C5+mg+Comprimido+revestido+por+pel%C3%ADcula+e+Entecavir+Viatris+1+mg+Comprimido+revestido+por+pel%C3%ADcula/5c0549b5-5639-a240-a5fa-141a4d373625>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -83,17 +83,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
+| company | text |
 | change\_type | text |
 | agency | text |
-| title | text |
 | document\_type | text |
 | publication\_date | text |
 | date | text |
-| company | text |
-| document\_id | text |
 | source\_url | text |
-| content\_hash | text |
 | change\_basis | text |
+| document\_id | text |
+| content\_hash | text |
 
 ## How the pipeline works
 

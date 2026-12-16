@@ -1,0 +1,11 @@
+title,source_url,example_type,facts,source_slug
+Paid AI plan 2,https://qsse.ir/pages/price.php,Subscription plan,"{""billing_period_months"": 12, ""feature_count"": 4, ""price_as_displayed"": ""۱۰.۰۰۰"", ""price_unit"": ""میلیون تومان"", ""pricing_note"": ""Source amount only; no unit conversion""}",qsse
+Google Books Ngrams 2020,https://console.cloud.google.com/marketplace/product/bigquery-public-data/google-books-ngrams-2020,Marketplace dataset,"{""metadata_entry_count"": 6, ""public_plan_count"": 0}",google_cloud_marketplace
+Vercel Board announcement,https://vercel.com/blog/introducing-vercel-board,Product article,"{""publication_date"": ""2026-11-18"", ""section"": ""Blog""}",vercel_blog
+Chat input,https://21st.dev/,Community component,"{""catalogue_tag"": ""chat-input"", ""demo_number"": 9171, ""link_scope"": ""Catalog (individual links contain handles)"", ""tag_count"": 5}",twentyfirst
+Fluid compute announcement,https://vercel.com/blog/introducing-fluid-compute,Product article,"{""publication_date"": ""2025-02-04"", ""section"": ""Blog""}",vercel_blog
+Product analytics,https://posthog.com/pricing,Usage pricing,"{""billing_period"": ""monthly"", ""currency"": ""USD"", ""first_paid_tier_from_exclusive"": 1000000, ""first_paid_tier_up_to"": 2000000, ""first_paid_unit_amount_usd"": 5e-05, ""tier_count"": 7}",posthog_pricing
+Input,https://21st.dev/,Community component,"{""catalogue_tag"": ""input"", ""demo_number"": 1442, ""link_scope"": ""Catalog (individual links contain handles)"", ""tag_count"": 6}",twentyfirst
+Activity,https://lucide.dev/icons/activity,Icon,"{""category_count"": 3, ""tag_count"": 27}",lucide
+Rust,https://github.com/trending/rust,Programming language,"{""menu_position"": 670, ""trending_filter"": ""rust""}",github_trending
+Devin Bots announcement,https://devin.ai/blog/introducing-devin-bots,Product article,"{""publication_date"": ""2026-11-17"", ""section"": ""Blog""}",windsurf_blog

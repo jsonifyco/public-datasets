@@ -1,0 +1,113 @@
+[
+  {
+    "example_type": "Subscription plan",
+    "facts": {
+      "billing_period_months": 12,
+      "feature_count": 4,
+      "price_as_displayed": "۱۰.۰۰۰",
+      "price_unit": "میلیون تومان",
+      "pricing_note": "Source amount only; no unit conversion"
+    },
+    "source_slug": "qsse",
+    "source_url": "https://qsse.ir/pages/price.php",
+    "title": "Paid AI plan 2"
+  },
+  {
+    "example_type": "Marketplace dataset",
+    "facts": {
+      "metadata_entry_count": 6,
+      "public_plan_count": 0
+    },
+    "source_slug": "google_cloud_marketplace",
+    "source_url": "https://console.cloud.google.com/marketplace/product/bigquery-public-data/google-books-ngrams-2020",
+    "title": "Google Books Ngrams 2020"
+  },
+  {
+    "example_type": "Product article",
+    "facts": {
+      "publication_date": "2026-11-18",
+      "section": "Blog"
+    },
+    "source_slug": "vercel_blog",
+    "source_url": "https://vercel.com/blog/introducing-vercel-board",
+    "title": "Vercel Board announcement"
+  },
+  {
+    "example_type": "Community component",
+    "facts": {
+      "catalogue_tag": "chat-input",
+      "demo_number": 9171,
+      "link_scope": "Catalog (individual links contain handles)",
+      "tag_count": 5
+    },
+    "source_slug": "twentyfirst",
+    "source_url": "https://21st.dev/",
+    "title": "Chat input"
+  },
+  {
+    "example_type": "Product article",
+    "facts": {
+      "publication_date": "2025-02-04",
+      "section": "Blog"
+    },
+    "source_slug": "vercel_blog",
+    "source_url": "https://vercel.com/blog/introducing-fluid-compute",
+    "title": "Fluid compute announcement"
+  },
+  {
+    "example_type": "Usage pricing",
+    "facts": {
+      "billing_period": "monthly",
+      "currency": "USD",
+      "first_paid_tier_from_exclusive": 1000000,
+      "first_paid_tier_up_to": 2000000,
+      "first_paid_unit_amount_usd": 5e-05,
+      "tier_count": 7
+    },
+    "source_slug": "posthog_pricing",
+    "source_url": "https://posthog.com/pricing",
+    "title": "Product analytics"
+  },
+  {
+    "example_type": "Community component",
+    "facts": {
+      "catalogue_tag": "input",
+      "demo_number": 1442,
+      "link_scope": "Catalog (individual links contain handles)",
+      "tag_count": 6
+    },
+    "source_slug": "twentyfirst",
+    "source_url": "https://21st.dev/",
+    "title": "Input"
+  },
+  {
+    "example_type": "Icon",
+    "facts": {
+      "category_count": 3,
+      "tag_count": 27
+    },
+    "source_slug": "lucide",
+    "source_url": "https://lucide.dev/icons/activity",
+    "title": "Activity"
+  },
+  {
+    "example_type": "Programming language",
+    "facts": {
+      "menu_position": 670,
+      "trending_filter": "rust"
+    },
+    "source_slug": "github_trending",
+    "source_url": "https://github.com/trending/rust",
+    "title": "Rust"
+  },
+  {
+    "example_type": "Product article",
+    "facts": {
+      "publication_date": "2026-11-17",
+      "section": "Blog"
+    },
+    "source_slug": "windsurf_blog",
+    "source_url": "https://devin.ai/blog/introducing-devin-bots",
+    "title": "Devin Bots announcement"
+  }
+]

@@ -1,11 +1,11 @@
-billing_unit,checked,currency,included_units,plan,price_monthly,source_url,tool
-monthly,2026-10-14,USD,200 message credits,Sandbox,0,https://dify.ai/pricing,Dify
-monthly,2026-10-14,EUR,40K workflow executions,Business,800,https://n8n.io/pricing/,n8n
-per seat / month,2026-10-14,USD,10k base traces / mo,Plus,39,https://www.langchain.com/pricing,LangSmith
-monthly,2026-10-14,EUR,2.5K workflow executions,Starter,24,https://n8n.io/pricing/,n8n
-monthly,2026-10-14,EUR,10K workflow executions,Pro,60,https://n8n.io/pricing/,n8n
-,2026-10-14,EUR,self-hosted; no price published on this pricing page,Community Edition,,https://n8n.io/pricing/,n8n
-,2026-10-14,EUR,no standalone price published on this pricing page; 50% off Business for qualifying start-ups,Start-up Plan,,https://n8n.io/pricing/,n8n
-per seat / month,2026-10-14,USD,5k base traces / mo,Developer,0,https://www.langchain.com/pricing,LangSmith
-monthly,2026-10-14,USD,100 Predictions / month,Free,0,https://flowiseai.com/,Flowise
-monthly,2026-10-14,USD,500 runs per month,Free plan,0,https://www.stackai.com/pricing,Stack AI
+tool,plan,price_monthly,currency,billing_unit,checked,included_units,source_url
+Dify,Sandbox,0,USD,monthly,2026-10-14,200 message credits,https://dify.ai/pricing
+n8n,Business,800,EUR,monthly,2026-10-14,40K workflow executions,https://n8n.io/pricing/
+LangSmith,Plus,39,USD,per seat / month,2026-10-14,10k base traces / mo,https://www.langchain.com/pricing
+n8n,Starter,24,EUR,monthly,2026-10-14,2.5K workflow executions,https://n8n.io/pricing/
+n8n,Pro,60,EUR,monthly,2026-10-14,10K workflow executions,https://n8n.io/pricing/
+n8n,Community Edition,,EUR,,2026-10-14,self-hosted; no price published on this pricing page,https://n8n.io/pricing/
+n8n,Start-up Plan,,EUR,,2026-10-14,no standalone price published on this pricing page; 50% off Business for qualifying start-ups,https://n8n.io/pricing/
+LangSmith,Developer,0,USD,per seat / month,2026-10-14,5k base traces / mo,https://www.langchain.com/pricing
+Flowise,Free,0,USD,monthly,2026-10-14,100 Predictions / month,https://flowiseai.com/
+Stack AI,Free plan,0,USD,monthly,2026-10-14,500 runs per month,https://www.stackai.com/pricing

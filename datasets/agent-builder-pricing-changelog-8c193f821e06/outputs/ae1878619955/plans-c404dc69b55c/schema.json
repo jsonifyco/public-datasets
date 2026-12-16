@@ -1,18 +1,6 @@
 [
   {
-    "name": "billing_unit",
-    "type": "text"
-  },
-  {
-    "name": "checked",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "included_units",
+    "name": "tool",
     "type": "text"
   },
   {
@@ -24,11 +12,23 @@
     "type": "integer"
   },
   {
-    "name": "source_url",
+    "name": "currency",
     "type": "text"
   },
   {
-    "name": "tool",
+    "name": "billing_unit",
+    "type": "text"
+  },
+  {
+    "name": "checked",
+    "type": "text"
+  },
+  {
+    "name": "included_units",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
     "type": "text"
   }
 ]

@@ -23,13 +23,13 @@ Published: 2026-10-14T12:03:01.728482Z · Producing pipeline version: 3
 
 [CSV sample](outputs/ae1878619955/plans-c404dc69b55c/sample.csv) · [JSON sample](outputs/ae1878619955/plans-c404dc69b55c/sample.json) · [Schema](outputs/ae1878619955/plans-c404dc69b55c/schema.json)
 
-| billing\_unit | checked | currency | included\_units | plan | price\_monthly | source\_url | tool |
+| tool | plan | price\_monthly | currency | billing\_unit | checked | included\_units | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| monthly | 2026\-10\-14 | USD | 200 message credits | Sandbox | 0 | [https://dify\.ai/pricing](<https://dify.ai/pricing>) | Dify |
-| monthly | 2026\-10\-14 | EUR | 40K workflow executions | Business | 800 | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) | n8n |
-| per seat / month | 2026\-10\-14 | USD | 10k base traces / mo | Plus | 39 | [https://www\.langchain\.com/pricing](<https://www.langchain.com/pricing>) | LangSmith |
-| monthly | 2026\-10\-14 | EUR | 2\.5K workflow executions | Starter | 24 | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) | n8n |
-| monthly | 2026\-10\-14 | EUR | 10K workflow executions | Pro | 60 | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) | n8n |
+| Dify | Sandbox | 0 | USD | monthly | 2026\-10\-14 | 200 message credits | [https://dify\.ai/pricing](<https://dify.ai/pricing>) |
+| n8n | Business | 800 | EUR | monthly | 2026\-10\-14 | 40K workflow executions | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) |
+| LangSmith | Plus | 39 | USD | per seat / month | 2026\-10\-14 | 10k base traces / mo | [https://www\.langchain\.com/pricing](<https://www.langchain.com/pricing>) |
+| n8n | Starter | 24 | EUR | monthly | 2026\-10\-14 | 2\.5K workflow executions | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) |
+| n8n | Pro | 60 | EUR | monthly | 2026\-10\-14 | 10K workflow executions | [https://n8n\.io/pricing/](<https://n8n.io/pricing/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| billing\_unit | text |
-| checked | text |
-| currency | text |
-| included\_units | text |
+| tool | text |
 | plan | text |
 | price\_monthly | integer |
+| currency | text |
+| billing\_unit | text |
+| checked | text |
+| included\_units | text |
 | source\_url | text |
-| tool | text |
 
 ## Agent builder pricing &amp; changelog / changelog
 
@@ -53,13 +53,13 @@ Published: 2026-10-14T12:03:01.728482Z · Producing pipeline version: 3
 
 [CSV sample](outputs/ae1878619955/changelog-6665bc2f57c4/sample.csv) · [JSON sample](outputs/ae1878619955/changelog-6665bc2f57c4/sample.json) · [Schema](outputs/ae1878619955/changelog-6665bc2f57c4/schema.json)
 
-| checked | date | summary | title | tool | url |
+| title | tool | date | summary | checked | url |
 | --- | --- | --- | --- | --- | --- |
-| 2026\-10\-14 | 2026\-05\-01 | Introduced Confluence Knowledge Sync, allowing users to connect a Confluence workspace and automatically sync page changes to knowledge tables\. This keeps AI agents up to date without manual documentation updates\. | Confluence Knowledge Sync: Keep your AI agents updated with real\-time documentation | Relevance AI | [https://relevanceai\.com/docs/changelog](<https://relevanceai.com/docs/changelog>) |
-| 2026\-10\-14 | 2026\-07\-16 | StackAI introduced Knowledge Base API v2 and new integrations and actions for billing, e\-signatures, support, and other services\. The update also added quality\-of\-life improvements and fixed issues with scheduled runs, bulk invites, editors, integrations, and workflow publishing\. | Mid\-July Product Update | Stack AI | [https://www\.stackai\.com/changelog/mid\-july\-product\-update](<https://www.stackai.com/changelog/mid-july-product-update>) |
-| 2026\-10\-14 | 2026\-09\-10 | This release adds dataset\-scoped knowledge\-base API keys, keyboard movement for workflow nodes and comments, marketplace creator profiles and a redesigned homepage, and configurable Markdown field\-name limits\. It also fixes numerous knowledge\-base extraction and storage bugs, model\-provider upgrade and credential issues, and workflow and Human Input behavior; self\-hosted deployments using bundled Weaviate must complete a staged manual upgrade before starting 1\.17\.1\. | v1\.17\.1 \- Bug Fixes and Improvements | Dify | [https://github\.com/langgenius/dify/releases/tag/1\.17\.1](<https://github.com/langgenius/dify/releases/tag/1.17.1>) |
-| 2026\-10\-14 | 2025\-10\-08 | This release adds Gemini built\-in tools, a Teradata MCP server, Loop Agentflow updates, OpenAPI spec loading and tool selection, HTTP URL variables, text\-to\-speech, and other node and core enhancements\. It also includes fixes for Gemini content handling, JSON parsing, URL paths, Google Calendar parameters, and migrations\. | flowise@3\.0\.8 | Flowise | [https://github\.com/FlowiseAI/Flowise/releases/tag/flowise%403\.0\.8](<https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.0.8>) |
-| 2026\-10\-14 | 2026\-07\-29 | Flowise 3\.1\.4 includes fixes for session ID type validation, workspace authorization and tenant validation, MCP command allowlisting, deny\-list checks, and other security and workflow issues, along with package version updates\. | flowise@3\.1\.4 | Flowise | [https://github\.com/FlowiseAI/Flowise/releases/tag/flowise%403\.1\.4](<https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4>) |
+| Confluence Knowledge Sync: Keep your AI agents updated with real\-time documentation | Relevance AI | 2026\-05\-01 | Introduced Confluence Knowledge Sync, allowing users to connect a Confluence workspace and automatically sync page changes to knowledge tables\. This keeps AI agents up to date without manual documentation updates\. | 2026\-10\-14 | [https://relevanceai\.com/docs/changelog](<https://relevanceai.com/docs/changelog>) |
+| Mid\-July Product Update | Stack AI | 2026\-07\-16 | StackAI introduced Knowledge Base API v2 and new integrations and actions for billing, e\-signatures, support, and other services\. The update also added quality\-of\-life improvements and fixed issues with scheduled runs, bulk invites, editors, integrations, and workflow publishing\. | 2026\-10\-14 | [https://www\.stackai\.com/changelog/mid\-july\-product\-update](<https://www.stackai.com/changelog/mid-july-product-update>) |
+| v1\.17\.1 \- Bug Fixes and Improvements | Dify | 2026\-09\-10 | This release adds dataset\-scoped knowledge\-base API keys, keyboard movement for workflow nodes and comments, marketplace creator profiles and a redesigned homepage, and configurable Markdown field\-name limits\. It also fixes numerous knowledge\-base extraction and storage bugs, model\-provider upgrade and credential issues, and workflow and Human Input behavior; self\-hosted deployments using bundled Weaviate must complete a staged manual upgrade before starting 1\.17\.1\. | 2026\-10\-14 | [https://github\.com/langgenius/dify/releases/tag/1\.17\.1](<https://github.com/langgenius/dify/releases/tag/1.17.1>) |
+| flowise@3\.0\.8 | Flowise | 2025\-10\-08 | This release adds Gemini built\-in tools, a Teradata MCP server, Loop Agentflow updates, OpenAPI spec loading and tool selection, HTTP URL variables, text\-to\-speech, and other node and core enhancements\. It also includes fixes for Gemini content handling, JSON parsing, URL paths, Google Calendar parameters, and migrations\. | 2026\-10\-14 | [https://github\.com/FlowiseAI/Flowise/releases/tag/flowise%403\.0\.8](<https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.0.8>) |
+| flowise@3\.1\.4 | Flowise | 2026\-07\-29 | Flowise 3\.1\.4 includes fixes for session ID type validation, workspace authorization and tenant validation, MCP command allowlisting, deny\-list checks, and other security and workflow issues, along with package version updates\. | 2026\-10\-14 | [https://github\.com/FlowiseAI/Flowise/releases/tag/flowise%403\.1\.4](<https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -67,11 +67,11 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| checked | text |
-| date | text |
-| summary | text |
 | title | text |
 | tool | text |
+| date | text |
+| summary | text |
+| checked | text |
 | url | text |
 
 ## How the pipeline works

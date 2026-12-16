@@ -1,6 +1,10 @@
 [
   {
-    "name": "checked",
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "tool",
     "type": "text"
   },
   {
@@ -12,11 +16,7 @@
     "type": "text"
   },
   {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "tool",
+    "name": "checked",
     "type": "text"
   },
   {

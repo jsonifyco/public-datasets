@@ -7,7 +7,7 @@ Product catalogue for Portuguese supermarkets with product identifiers, prices a
 [Get the full dataset for free](https://www.jsonify.com/datasets/supermarket-products-in-portugal-cdef0bbe501d?action=get) — CSV or JSON · Email required
 
 - Refresh: weekly
-- Active pipeline version: 11
+- Active pipeline version: 13
 - Last published: 2026-12-10T00:40:35.201560Z
 
 ## The brief
@@ -23,13 +23,13 @@ Published: 2026-12-10T00:40:35.201560Z · Producing pipeline version: 10
 
 [CSV sample](outputs/df13a84e611f/products-4edc8bfafc6b/sample.csv) · [JSON sample](outputs/df13a84e611f/products-4edc8bfafc6b/sample.json) · [Schema](outputs/df13a84e611f/products-4edc8bfafc6b/schema.json)
 
-| image\_url | name | product\_url | retailer | ean | brand | is\_private\_label | category\_path |
+| name | brand | price\_eur | image\_url | promo\_price\_eur | unit\_price\_eur | unit\_price\_basis | product\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw1c22da1a/images/col/769/7695856\-frente\-online\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw1c22da1a/images/col/769/7695856-frente-online.jpg?sw=2000&amp;sh=2000>) | 1000 Curvas Chardonnay Alvarinho Branco Vinho Verde | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-branco\-vinho\-verde\-7695856\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-branco-vinho-verde-7695856.html>) | Continente | 5600730432123 | 1000 Curvas | False | Bebidas e Garrafeira &gt; Vinhos &gt; Vinho Branco |
-| [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw67693399/images/col/769/7695861\-frente\-online\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw67693399/images/col/769/7695861-frente-online.jpg?sw=2000&amp;sh=2000>) | 1000 Curvas Chardonnay Alvarinho Oak Branco Vinho Verde | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-oak\-branco\-vinho\-verde\-7695861\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-oak-branco-vinho-verde-7695861.html>) | Continente | 5600730432130 | 1000 Curvas | False | Bebidas e Garrafeira &gt; Vinhos &gt; Vinho Branco |
-| [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw31504bc7/images/col/745/7454285\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw31504bc7/images/col/745/7454285-hero.jpg?sw=2000&amp;sh=2000>) | 1000 Curvas Chardonnay Alvarinho Vinho Branco | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-vinho\-branco\-7454285\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-vinho-branco-7454285.html>) | Continente | 5600730432024 | 1000 Curvas | False | Bebidas e Garrafeira &gt; Vinhos &gt; Vinho Branco |
-| [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw39c5e4e8/images/col/745/7454286\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw39c5e4e8/images/col/745/7454286-hero.jpg?sw=2000&amp;sh=2000>) | 1000 Curvas Oak Chardonnay Alvarinho Vinho Branco | [https://www\.continente\.pt/produto/1000\-curvas\-oak\-chardonnay\-alvarinho\-vinho\-branco\-7454286\.html](<https://www.continente.pt/produto/1000-curvas-oak-chardonnay-alvarinho-vinho-branco-7454286.html>) | Continente | 5600730432048 | 1000 Curvas | False | Bebidas e Garrafeira &gt; Vinhos &gt; Vinho Branco |
-| [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw54adb8d1/images/col/745/7454490\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw54adb8d1/images/col/745/7454490-hero.jpg?sw=2000&amp;sh=2000>) | 1000 Curvas Touriga Nacional &amp; Avesso Vinho Tinto | [https://www\.continente\.pt/produto/1000\-curvas\-touriga\-nacional\-avesso\-vinho\-tinto\-7454490\.html](<https://www.continente.pt/produto/1000-curvas-touriga-nacional-avesso-vinho-tinto-7454490.html>) | Continente | 5600730432055 | 1000 Curvas | False | Bebidas e Garrafeira &gt; Vinhos &gt; Vinho Tinto |
+| 1000 Curvas Chardonnay Alvarinho Branco Vinho Verde | 1000 Curvas | 15\.89 | [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw1c22da1a/images/col/769/7695856\-frente\-online\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw1c22da1a/images/col/769/7695856-frente-online.jpg?sw=2000&amp;sh=2000>) | None | 21\.19 | per l | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-branco\-vinho\-verde\-7695856\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-branco-vinho-verde-7695856.html>) |
+| 1000 Curvas Chardonnay Alvarinho Oak Branco Vinho Verde | 1000 Curvas | 18\.49 | [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw67693399/images/col/769/7695861\-frente\-online\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw67693399/images/col/769/7695861-frente-online.jpg?sw=2000&amp;sh=2000>) | None | 24\.65 | per l | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-oak\-branco\-vinho\-verde\-7695861\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-oak-branco-vinho-verde-7695861.html>) |
+| 1000 Curvas Chardonnay Alvarinho Vinho Branco | 1000 Curvas | 11\.99 | [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw31504bc7/images/col/745/7454285\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw31504bc7/images/col/745/7454285-hero.jpg?sw=2000&amp;sh=2000>) | None | 15\.99 | per l | [https://www\.continente\.pt/produto/1000\-curvas\-chardonnay\-alvarinho\-vinho\-branco\-7454285\.html](<https://www.continente.pt/produto/1000-curvas-chardonnay-alvarinho-vinho-branco-7454285.html>) |
+| 1000 Curvas Oak Chardonnay Alvarinho Vinho Branco | 1000 Curvas | 14\.99 | [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw39c5e4e8/images/col/745/7454286\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw39c5e4e8/images/col/745/7454286-hero.jpg?sw=2000&amp;sh=2000>) | None | 19\.99 | per l | [https://www\.continente\.pt/produto/1000\-curvas\-oak\-chardonnay\-alvarinho\-vinho\-branco\-7454286\.html](<https://www.continente.pt/produto/1000-curvas-oak-chardonnay-alvarinho-vinho-branco-7454286.html>) |
+| 1000 Curvas Touriga Nacional &amp; Avesso Vinho Tinto | 1000 Curvas | 26\.7 | [https://www\.continente\.pt/dw/image/v2/BDVS\_PRD/on/demandware\.static/\-/Sites\-col\-master\-catalog/default/dw54adb8d1/images/col/745/7454490\-hero\.jpg?sw=2000&amp;sh=2000](<https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw54adb8d1/images/col/745/7454490-hero.jpg?sw=2000&amp;sh=2000>) | None | 35\.6 | per l | [https://www\.continente\.pt/produto/1000\-curvas\-touriga\-nacional\-avesso\-vinho\-tinto\-7454490\.html](<https://www.continente.pt/produto/1000-curvas-touriga-nacional-avesso-vinho-tinto-7454490.html>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,25 +37,25 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| image\_url | text |
 | name | text |
+| brand | text |
+| price\_eur | double precision |
+| image\_url | text |
+| promo\_price\_eur | double precision |
+| unit\_price\_eur | double precision |
+| unit\_price\_basis | text |
 | product\_url | text |
 | retailer | text |
 | ean | text |
-| brand | text |
-| is\_private\_label | boolean |
+| additional\_eans | jsonb |
 | category\_path | text |
 | pack\_size\_text | text |
 | pack\_size\_value | double precision |
 | pack\_size\_unit | text |
-| price\_eur | double precision |
-| unit\_price\_eur | double precision |
-| unit\_price\_basis | text |
 | promo\_text | text |
-| promo\_price\_eur | double precision |
-| ingredients | text |
-| nutri\_score | text |
+| is\_private\_label | boolean |
 | observed\_date | text |
+| nutri\_score | text |
 | energy\_kcal | double precision |
 | fat\_g | double precision |
 | saturated\_fat\_g | double precision |
@@ -64,7 +64,7 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | fibre\_g | double precision |
 | protein\_g | double precision |
 | salt\_g | double precision |
-| additional\_eans | jsonb |
+| ingredients | text |
 | loyalty\_price\_eur | double precision |
 | regular\_price\_eur | double precision |
 | evidence\_source | text |
@@ -171,6 +171,8 @@ flowchart LR
 - 2026-12-09T16:52:16.897147Z: v9: Auchan promotion fields now use the visible reference price and verified discount\. The Auchan\-only update preserves shelf prices and the other eight retailers\.
 - 2026-12-10T00:37:51.190277Z: v10: The expanded Lidl catalogue separates ordinary, promotional and member prices\. Advance offers use their advertised numeric prices and show their applicable dates\.
 - 2026-12-14T08:29:55.160452Z: v11: Continente products can now be read from their matching shelf cards when their individual product links lead to a shelf instead\. Earlier observations keep their original dates if a matching card is missing\.
+- 2026-12-15T08:09:25.613600Z: v12: Keep earlier dated observations when a Continente product link returns to the homepage without showing the requested item\.
+- 2026-12-15T08:17:56.019753Z: v13: Keep earlier dated observations when a Continente product page returns not found\. Access and server errors still stop the update\.
 
 ## Recorded repairs
 
@@ -195,6 +197,12 @@ flowchart LR
 - 2026-12-14T13:44:34.865676Z: no change
 - 2026-12-14T13:46:34.979611Z: no change
 - 2026-12-15T00:35:49.101156Z: no change
+- 2026-12-15T08:06:54.946355Z: no change
+- 2026-12-15T08:09:41.191384Z: repaired
+- 2026-12-15T08:15:38.262958Z: no change
+- 2026-12-15T08:18:03.378170Z: repaired
+- 2026-12-15T09:49:42.052397Z: no change
+- 2026-12-15T09:51:11.833465Z: repair failed
 
 [Get the full dataset for free](https://www.jsonify.com/datasets/supermarket-products-in-portugal-cdef0bbe501d?action=get) — CSV or JSON · Email required
 

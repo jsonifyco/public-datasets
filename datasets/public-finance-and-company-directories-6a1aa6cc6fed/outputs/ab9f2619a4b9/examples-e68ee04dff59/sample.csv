@@ -1,0 +1,11 @@
+title,source_url,facts,source_slug,source_dataset_version,source_dataset_id
+500 Global portfolio company,https://500.co/portfolio,"{""company"": ""Talkdesk""}",fivehundred_global,1,79aa49d3bfd7
+ERA portfolio company,https://www.eranyc.com/portfolio/,"{""company"": ""TripleLift"", ""portfolio_milestone"": ""Unicorn""}",eranyc,1,79aa49d3bfd7
+Australian dollar to US dollar exchange rate,https://www.rba.gov.au/statistics/frequency/exchange-rates.html,"{""base_currency"": ""AUD"", ""exchange_rate"": 0.6445, ""quote_currency"": ""USD"", ""rate_date"": ""2026-12-15T00:00:00"", ""rate_type"": ""RBA published rate"", ""record_type"": ""Exchange rate""}",rba,1,c96261bee6c1
+Bitcoin to US dollar ticker snapshot,https://api.kraken.com/0/public/Ticker?pair=XBTUSD,"{""ask_price"": 44933.7, ""base_asset"": ""XBT"", ""bid_price"": 44933.6, ""currency"": ""USD"", ""last_price"": 44933.7}",kraken,1,79aa49d3bfd7
+ADX listing of the Grayscale Bitcoin Trust ETF,https://adx.ae/english/market-data/market-summary,"{""instrument_type"": ""ETF"", ""organization"": ""Grayscale Bitcoin Trust ETF"", ""symbol"": ""GBTC""}",adx,1,4ef26fa71164
+US gross domestic product,https://fred.stlouisfed.org/series/GDP,"{""annualized"": true, ""frequency"": ""Quarterly"", ""observation_period"": ""2026 Q3"", ""observation_unit"": ""Billions of USD"", ""observation_value"": 33056.203, ""seasonally_adjusted"": true, ""series_id"": ""GDP""}",fred,1,79aa49d3bfd7
+Accel Atoms portfolio company,https://atoms.accel.com/portfolio,"{""cohort_year"": 2023, ""organization"": ""Anko"", ""sector"": ""AI""}",accel_atoms,1,4ef26fa71164
+Casablanca Stock Exchange listed issuer,https://www.casablanca-bourse.com/en/emetteurs/liste-emetteurs,"{""listed_instrument_count"": 1, ""organization"": ""Attijariwafa Bank"", ""sector"": ""Banks""}",casablanca,1,4ef26fa71164
+LAUNCH Accelerator cohort 37,https://launchaccelerator.co/companies,"{""cohort_number"": 37, ""company_count"": 8, ""record_type"": ""Accelerator cohort""}",launchaccelerator,1,c96261bee6c1
+Accel portfolio company,https://www.accel.com/companies/1password,"{""investment_stage"": ""Series A"", ""investment_year"": 2019, ""organization"": ""1Password""}",accel,1,4ef26fa71164

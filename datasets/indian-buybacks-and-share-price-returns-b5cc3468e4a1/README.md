@@ -23,13 +23,13 @@ Published: 2026-12-14T08:24:37.330096Z · Producing pipeline version: 4
 
 [CSV sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.csv) · [JSON sample](outputs/9c4054b2382e/buybacks-fa1bd4b88902/sample.json) · [Schema](outputs/9c4054b2382e/buybacks-fa1bd4b88902/schema.json)
 
-| notice\_key | company\_name | nse\_symbol | isin | intimation\_date | meeting\_date | intimation\_filing\_url | notice\_description |
+| company\_name | nse\_symbol | buyback\_price\_inr | buyback\_size\_inr\_cr | close\_pre\_intimation | close\_approval | close\_30d | close\_60d |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RESPONIND\|2026\-08\-14 | Responsive Industries Limited | RESPONIND | INE688D01026 | 2026\-08\-08 | 2026\-08\-14 | [https://nsearchives\.nseindia\.in/corporate/RESPONIND\_08082026162925\_SE\_BMupdate\_07082026\_RIL\.pdf](<https://nsearchives.nseindia.in/corporate/RESPONIND_08082026162925_SE_BMupdate_07082026_RIL.pdf>) | To consider buyback for equity shares and other business matters |
-| SUKHJITS\|2026\-11\-20 | Sukhjit Starch &amp; Chemicals Limited | SUKHJITS | INE450E01011 | 2026\-11\-12 | 2026\-11\-20 | [https://nsearchives\.nseindia\.in/corporate/SUKHJIT1944\_12112026121157\_INTIMATION\_OF\_BOARD\_MEETING\_FOR\_BUYBACK\.pdf](<https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12112026121157_INTIMATION_OF_BOARD_MEETING_FOR_BUYBACK.pdf>) | Sukhjit Starch &amp; Chemicals Ltd\- has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 20/11/2026, inter alia, to consider and approve the proposal for Buyback of the equity shares of the Company having face value of Rs\. 5 each\. |
-| MEDPLUS\|2026\-11\-06 | Medplus Health Services Limited | MEDPLUS | INE804L01022 | 2026\-10\-30 | 2026\-11\-06 | [https://nsearchives\.nseindia\.in/corporate/MEDPLUS\_30102026172842\_BM\_Intimation\.pdf](<https://nsearchives.nseindia.in/corporate/MEDPLUS_30102026172842_BM_Intimation.pdf>) | Intimation of Board Meeting to consider buyback for equity shares |
-| WELSPUNLIV\|2026\-05\-15 | Welspun Living Limited | WELSPUNLIV | INE192B01031 | 2026\-05\-11 | 2026\-05\-15 | [https://nsearchives\.nseindia\.in/corporate/WELSPUNIND\_11052026223657\_NoticeofBMfinalsigned\.pdf](<https://nsearchives.nseindia.in/corporate/WELSPUNIND_11052026223657_NoticeofBMfinalsigned.pdf>) | To consider and approve the financial results for the period ended March 31, 2026, recommendation of dividend, if any and proposal for Buyback of fully paid Equity Shares of the Company\. |
-| GARFIBRES\|2026\-05\-08 | Garware Technical Fibres Limited | GARFIBRES | INE276A01018 | 2026\-05\-05 | 2026\-05\-08 | [https://nsearchives\.nseindia\.in/corporate/GARFIBRES\_05052026165337\_PriorIntimationOfBoardMeeting05052026\.pdf](<https://nsearchives.nseindia.in/corporate/GARFIBRES_05052026165337_PriorIntimationOfBoardMeeting05052026.pdf>) | The meeting of the Board of Directors of the Company is scheduled to be held on Friday, 08th May, 2026, inter alia, to consider and approve a proposal for buyback of the equity shares of the Company, having a face value of INR 10/\- each, and matters incidental and ancillary thereto\. |
+| Responsive Industries Limited | RESPONIND | None | None | 169\.440002 | None | None | None |
+| Sukhjit Starch &amp; Chemicals Limited | SUKHJITS | 250 | 45 | 138\.050003 | 178\.940002 | None | None |
+| Medplus Health Services Limited | MEDPLUS | 750 | 130 | 598\.049988 | 604\.599976 | 603\.799988 | None |
+| Welspun Living Limited | WELSPUNLIV | 175 | 252 | 133\.800003 | 141\.020004 | 138\.539993 | 164\.539993 |
+| Garware Technical Fibres Limited | GARFIBRES | 680 | 110 | 634\.650024 | 641\.150024 | 665\.5 | 725\.299988 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,40 +37,40 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| notice\_key | text |
 | company\_name | text |
 | nse\_symbol | text |
-| isin | text |
-| intimation\_date | text |
-| meeting\_date | text |
-| intimation\_filing\_url | text |
-| notice\_description | text |
-| approval\_date | text |
 | buyback\_price\_inr | double precision |
 | buyback\_size\_inr\_cr | double precision |
-| method | text |
-| source\_filing\_url | text |
-| approval\_evidence | text |
-| status | text |
-| checked\_on | text |
-| event\_id | text |
-| price\_source\_url | text |
-| price\_basis | text |
 | close\_pre\_intimation | double precision |
-| price\_date\_pre\_intimation | text |
 | close\_approval | double precision |
-| price\_date\_approval | text |
 | close\_30d | double precision |
-| price\_date\_30d | text |
 | close\_60d | double precision |
-| price\_date\_60d | text |
 | close\_90d | double precision |
-| price\_date\_90d | text |
 | pct\_pre\_intimation\_to\_approval | double precision |
 | pct\_approval\_to\_30d | double precision |
 | pct\_approval\_to\_60d | double precision |
 | pct\_approval\_to\_90d | double precision |
+| intimation\_filing\_url | text |
+| source\_filing\_url | text |
+| price\_source\_url | text |
+| intimation\_date | text |
+| meeting\_date | text |
+| approval\_date | text |
+| price\_date\_pre\_intimation | text |
+| price\_date\_approval | text |
+| price\_date\_30d | text |
+| price\_date\_60d | text |
+| price\_date\_90d | text |
+| method | text |
+| status | text |
+| notice\_description | text |
+| approval\_evidence | text |
+| price\_basis | text |
 | price\_notes | text |
+| isin | text |
+| checked\_on | text |
+| notice\_key | text |
+| event\_id | text |
 
 ## How the pipeline works
 

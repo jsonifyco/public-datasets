@@ -23,13 +23,13 @@ Published: 2026-11-10T23:01:24.664973Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/2bc6358e576d/jobs-2f17a0f8d518/sample.csv) · [JSON sample](outputs/2bc6358e576d/jobs-2f17a0f8d518/sample.json) · [Schema](outputs/2bc6358e576d/jobs-2f17a0f8d518/schema.json)
 
-| annualisation\_basis | annualised\_salary\_max | annualised\_salary\_min | canonical\_job\_id | collected\_at | company | compensation\_notes | country |
+| title | company | country | annualised\_salary\_min | annualised\_salary\_max | salary\_min | currency | salary\_max |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stated annual salary | 85000 | 60000 | e58f5d28d9b3c13f90a6477b | 2026\-11\-10T18:59:51\.064566\+00:00 | Orizon GmbH | The page also displays an estimated net salary of €37,561 to €50,675 net/year · Tax class I; this is an estimate based on the advertised gross salary\. | DE |
-| Stated annual salary | 70000 | 45000 | 78c11e242946953d9d38fc3c | 2026\-11\-10T18:59:57\.529872\+00:00 | Vereinigte Hagelversicherung VVaG | Direct employer posting; salary fields displayed by the board\. Posting date unavailable; activation and creation dates are not substituted\. | DE |
-| Stated annual salary | 90000 | 70000 | a66b24da14281e296cea4ed8 | 2026\-11\-10T19:01:51\.619330\+00:00 | ING Deutschland | Direct employer posting; salary fields displayed by the board\. Posting date unavailable; activation and creation dates are not substituted\. | DE |
-| Stated annual salary | 68000 | 50000 | a324d64027691c7394adfcd0 | 2026\-11\-10T19:00:26\.900428\+00:00 | KontextWork | None | DE |
-| Stated annual salary | 100000 | 70000 | b2179ed42c14431246ee67a3 | 2026\-11\-10T19:18:25\.662401\+00:00 | GermanTechJobs Talents | Direct employer posting; salary fields displayed by the board\. Posting date unavailable; activation and creation dates are not substituted\. | DE |
+| Data Analyst | Orizon GmbH | DE | 60000 | 85000 | 60000 | EUR | 85000 |
+| Senior Data Analyst \(m/w/d\) | Vereinigte Hagelversicherung VVaG | DE | 45000 | 70000 | 45000 | EUR | 70000 |
+| Senior Frontend Engineering Expert \(w/m/d\) | ING Deutschland | DE | 70000 | 90000 | 70000 | EUR | 90000 |
+| Senior Marketing Manager:in B2B\-Software \(m/w/d\) | KontextWork | DE | 50000 | 68000 | 50000 | EUR | 68000 |
+| Full‑Stack Product Engineer \(m/w/d\) | GermanTechJobs Talents | DE | 70000 | 100000 | 70000 | EUR | 100000 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,36 +37,36 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| annualisation\_basis | text |
-| annualised\_salary\_max | double precision |
-| annualised\_salary\_min | double precision |
-| canonical\_job\_id | text |
-| collected\_at | text |
+| title | text |
 | company | text |
-| compensation\_notes | text |
 | country | text |
+| annualised\_salary\_min | double precision |
+| annualised\_salary\_max | double precision |
+| salary\_min | double precision |
 | currency | text |
-| employer\_job\_url | text |
-| job\_id | text |
-| location | text |
-| period | text |
+| salary\_max | double precision |
+| seniority | text |
+| work\_arrangement | text |
 | posted\_date | text |
-| requisition\_id | text |
-| role\_family | text |
+| source | text |
 | salary\_basis | text |
 | salary\_evidence | text |
+| annualisation\_basis | text |
+| collected\_at | text |
+| compensation\_notes | text |
+| employer\_job\_url | text |
+| location | text |
+| period | text |
+| role\_family | text |
 | salary\_evidence\_url | text |
-| salary\_max | double precision |
-| salary\_min | double precision |
 | salary\_payments\_per\_year | numeric |
 | salary\_period\_evidence | text |
-| seniority | text |
 | skills | jsonb |
-| source | text |
 | source\_urls | jsonb |
-| title | text |
 | url | text |
-| work\_arrangement | text |
+| canonical\_job\_id | text |
+| job\_id | text |
+| requisition\_id | text |
 
 ## How the pipeline works
 

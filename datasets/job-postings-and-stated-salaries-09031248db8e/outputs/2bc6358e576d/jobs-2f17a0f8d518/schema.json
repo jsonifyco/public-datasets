@@ -1,22 +1,6 @@
 [
   {
-    "name": "annualisation_basis",
-    "type": "text"
-  },
-  {
-    "name": "annualised_salary_max",
-    "type": "double precision"
-  },
-  {
-    "name": "annualised_salary_min",
-    "type": "double precision"
-  },
-  {
-    "name": "canonical_job_id",
-    "type": "text"
-  },
-  {
-    "name": "collected_at",
+    "name": "title",
     "type": "text"
   },
   {
@@ -24,31 +8,35 @@
     "type": "text"
   },
   {
-    "name": "compensation_notes",
+    "name": "country",
     "type": "text"
   },
   {
-    "name": "country",
-    "type": "text"
+    "name": "annualised_salary_min",
+    "type": "double precision"
+  },
+  {
+    "name": "annualised_salary_max",
+    "type": "double precision"
+  },
+  {
+    "name": "salary_min",
+    "type": "double precision"
   },
   {
     "name": "currency",
     "type": "text"
   },
   {
-    "name": "employer_job_url",
+    "name": "salary_max",
+    "type": "double precision"
+  },
+  {
+    "name": "seniority",
     "type": "text"
   },
   {
-    "name": "job_id",
-    "type": "text"
-  },
-  {
-    "name": "location",
-    "type": "text"
-  },
-  {
-    "name": "period",
+    "name": "work_arrangement",
     "type": "text"
   },
   {
@@ -56,11 +44,7 @@
     "type": "text"
   },
   {
-    "name": "requisition_id",
-    "type": "text"
-  },
-  {
-    "name": "role_family",
+    "name": "source",
     "type": "text"
   },
   {
@@ -72,16 +56,36 @@
     "type": "text"
   },
   {
-    "name": "salary_evidence_url",
+    "name": "annualisation_basis",
     "type": "text"
   },
   {
-    "name": "salary_max",
-    "type": "double precision"
+    "name": "collected_at",
+    "type": "text"
   },
   {
-    "name": "salary_min",
-    "type": "double precision"
+    "name": "compensation_notes",
+    "type": "text"
+  },
+  {
+    "name": "employer_job_url",
+    "type": "text"
+  },
+  {
+    "name": "location",
+    "type": "text"
+  },
+  {
+    "name": "period",
+    "type": "text"
+  },
+  {
+    "name": "role_family",
+    "type": "text"
+  },
+  {
+    "name": "salary_evidence_url",
+    "type": "text"
   },
   {
     "name": "salary_payments_per_year",
@@ -92,31 +96,27 @@
     "type": "text"
   },
   {
-    "name": "seniority",
-    "type": "text"
-  },
-  {
     "name": "skills",
     "type": "jsonb"
-  },
-  {
-    "name": "source",
-    "type": "text"
   },
   {
     "name": "source_urls",
     "type": "jsonb"
   },
   {
-    "name": "title",
-    "type": "text"
-  },
-  {
     "name": "url",
     "type": "text"
   },
   {
-    "name": "work_arrangement",
+    "name": "canonical_job_id",
+    "type": "text"
+  },
+  {
+    "name": "job_id",
+    "type": "text"
+  },
+  {
+    "name": "requisition_id",
     "type": "text"
   }
 ]

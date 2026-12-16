@@ -1,14 +1,18 @@
 [
   {
+    "name": "description",
+    "type": "text"
+  },
+  {
+    "name": "applicant",
+    "type": "text"
+  },
+  {
     "name": "change_since_19_nov",
     "type": "text"
   },
   {
     "name": "previous_status",
-    "type": "text"
-  },
-  {
-    "name": "applicant",
     "type": "text"
   },
   {
@@ -41,10 +45,6 @@
   },
   {
     "name": "decision_due_date",
-    "type": "text"
-  },
-  {
-    "name": "description",
     "type": "text"
   },
   {

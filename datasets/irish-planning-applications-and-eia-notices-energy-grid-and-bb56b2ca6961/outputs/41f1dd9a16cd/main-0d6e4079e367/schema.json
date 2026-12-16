@@ -1,18 +1,22 @@
 [
   {
+    "name": "description",
+    "type": "text"
+  },
+  {
     "name": "applicant",
     "type": "text"
   },
   {
-    "name": "applicant_licence_note",
+    "name": "location",
     "type": "text"
   },
   {
-    "name": "applicant_source",
+    "name": "status",
     "type": "text"
   },
   {
-    "name": "authority",
+    "name": "reference",
     "type": "text"
   },
   {
@@ -20,11 +24,23 @@
     "type": "text"
   },
   {
-    "name": "captured_date",
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "type": "text"
+  },
+  {
+    "name": "sector",
     "type": "text"
   },
   {
     "name": "decision",
+    "type": "text"
+  },
+  {
+    "name": "received_date",
     "type": "text"
   },
   {
@@ -36,47 +52,7 @@
     "type": "text"
   },
   {
-    "name": "description",
-    "type": "text"
-  },
-  {
     "name": "grant_date",
-    "type": "text"
-  },
-  {
-    "name": "location",
-    "type": "text"
-  },
-  {
-    "name": "notes",
-    "type": "text"
-  },
-  {
-    "name": "received_date",
-    "type": "text"
-  },
-  {
-    "name": "record_type",
-    "type": "text"
-  },
-  {
-    "name": "reference",
-    "type": "text"
-  },
-  {
-    "name": "sector",
-    "type": "text"
-  },
-  {
-    "name": "source",
-    "type": "text"
-  },
-  {
-    "name": "source_updated_date",
-    "type": "text"
-  },
-  {
-    "name": "status",
     "type": "text"
   },
   {
@@ -84,7 +60,31 @@
     "type": "text"
   },
   {
-    "name": "url",
+    "name": "source_updated_date",
+    "type": "text"
+  },
+  {
+    "name": "captured_date",
+    "type": "text"
+  },
+  {
+    "name": "authority",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "applicant_source",
+    "type": "text"
+  },
+  {
+    "name": "notes",
+    "type": "text"
+  },
+  {
+    "name": "applicant_licence_note",
     "type": "text"
   }
 ]

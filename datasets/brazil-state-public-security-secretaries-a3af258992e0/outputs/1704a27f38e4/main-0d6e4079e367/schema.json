@@ -1,10 +1,14 @@
 [
   {
-    "name": "checked_date",
+    "name": "secretary_name",
     "type": "text"
   },
   {
-    "name": "contact_source_url",
+    "name": "department",
+    "type": "text"
+  },
+  {
+    "name": "title",
     "type": "text"
   },
   {
@@ -12,7 +16,23 @@
     "type": "text"
   },
   {
-    "name": "department",
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "uf",
+    "type": "text"
+  },
+  {
+    "name": "office_phone",
+    "type": "text"
+  },
+  {
+    "name": "office_email",
+    "type": "text"
+  },
+  {
+    "name": "office_address",
     "type": "text"
   },
   {
@@ -24,31 +44,11 @@
     "type": "text"
   },
   {
-    "name": "office_address",
+    "name": "contact_source_url",
     "type": "text"
   },
   {
-    "name": "office_email",
-    "type": "text"
-  },
-  {
-    "name": "office_phone",
-    "type": "text"
-  },
-  {
-    "name": "secretary_name",
-    "type": "text"
-  },
-  {
-    "name": "state",
-    "type": "text"
-  },
-  {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "uf",
+    "name": "checked_date",
     "type": "text"
   },
   {

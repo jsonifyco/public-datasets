@@ -23,13 +23,13 @@ Published: 2026-11-13T16:00:08.719539Z · Producing pipeline version: 1
 
 [CSV sample](outputs/1704a27f38e4/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/1704a27f38e4/main-0d6e4079e367/sample.json) · [Schema](outputs/1704a27f38e4/main-0d6e4079e367/schema.json)
 
-| checked\_date | contact\_source\_url | country | department | department\_website | leadership\_source\_url | office\_address | office\_email |
+| secretary\_name | department | title | country | state | uf | office\_phone | office\_email |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-12 | [https://rondonia\.ro\.gov\.br/sesdec/contato/](<https://rondonia.ro.gov.br/sesdec/contato/>) | Brazil | Secretaria de Estado da Segurança, Defesa e Cidadania \(SESDEC\) | [https://rondonia\.ro\.gov\.br/sesdec/](<https://rondonia.ro.gov.br/sesdec/>) | [https://rondonia\.ro\.gov\.br/sesdec/sobre/quem\-e\-quem/](<https://rondonia.ro.gov.br/sesdec/sobre/quem-e-quem/>) | Av\. Farquar, 2986, Palácio Rio Madeira, Edifício Rio Cautário, Curvo 2, 3º andar, Pedrinhas, Porto Velho/RO, CEP 76801\-470 | gabinete@sesdec\.ro\.gov\.br |
-| 2026\-11\-12 | [https://www\.segup\.pa\.gov\.br/](<https://www.segup.pa.gov.br/>) | Brazil | Secretaria de Estado de Segurança Pública e Defesa Social \(SEGUP\) | [https://www\.segup\.pa\.gov\.br/](<https://www.segup.pa.gov.br/>) | [https://www\.pa\.gov\.br/orgao?id\_orgao=25](<https://www.pa.gov.br/orgao?id_orgao=25>) | Avenida Almirante Barroso, 735, Marco, Belém\-PA | segup\.ascom@gmail\.com |
-| 2026\-11\-12 | [https://www\.pge\.mt\.gov\.br/en/web/sesp/sesp\-mt](<https://www.pge.mt.gov.br/en/web/sesp/sesp-mt>) | Brazil | Secretaria de Estado de Segurança Pública \(SESP\-MT\) | [https://www\.pge\.mt\.gov\.br/en/web/sesp/sesp\-mt](<https://www.pge.mt.gov.br/en/web/sesp/sesp-mt>) | [https://www\.pge\.mt\.gov\.br/en/web/sesp/sesp\-mt](<https://www.pge.mt.gov.br/en/web/sesp/sesp-mt>) | Centro Político Administrativo, Cuiabá, MT, CEP 78050\-970 | chefiadegabinete@sesp\.mt\.gov\.br |
-| 2026\-11\-12 | [https://www\.ssp\.am\.gov\.br/fale\-conosco/](<https://www.ssp.am.gov.br/fale-conosco/>) | Brazil | Secretaria de Estado de Segurança Pública do Amazonas \(SSP\-AM\) | [https://www\.ssp\.am\.gov\.br/](<https://www.ssp.am.gov.br/>) | [https://www\.ssp\.am\.gov\.br/wp\-content/uploads/2026/03/Revista\-Institucional\-Seguranca\-Publica\-do\-Amazonas\-2026\.pdf](<https://www.ssp.am.gov.br/wp-content/uploads/2026/03/Revista-Institucional-Seguranca-Publica-do-Amazonas-2026.pdf>) | Rua Olegário Mariano, nº 99, Santo Agostinho, Manaus\-AM, CEP 69036\-735 | assessoriasspam@gmail\.com |
-| 2026\-11\-12 | [https://ssp\.se\.gov\.br/FaleConosco](<https://ssp.se.gov.br/FaleConosco>) | Brazil | Secretaria de Estado da Segurança Pública de Sergipe \(SSP/SE\) | [https://ssp\.se\.gov\.br/](<https://ssp.se.gov.br/>) | [https://redatorchefe\.com\.br/entrevista\-especial\-planejamento\-e\-inteligencia\-garantem\-menor\-taxa\-de\-mortes\-violentas\-em\-se/](<https://redatorchefe.com.br/entrevista-especial-planejamento-e-inteligencia-garantem-menor-taxa-de-mortes-violentas-em-se/>) | Praça Tobias Barreto, n\.º 20, Bairro São José, CEP 49015\-130, Aracaju, Sergipe, Brazil | ouvidoria@ssp\.se\.gov\.br |
+| José Hélio Cysneiros Pachá | Secretaria de Estado da Segurança, Defesa e Cidadania \(SESDEC\) | Secretário de Estado da Segurança, Defesa e Cidadania | Brazil | Rondônia | RO | \(69\) 98484\-0685 | gabinete@sesdec\.ro\.gov\.br |
+| Ed\-lin Anselmo de Lima | Secretaria de Estado de Segurança Pública e Defesa Social \(SEGUP\) | Secretário de Estado de Segurança Pública e Defesa Social | Brazil | Pará | PA | \(91\) 3265\-6000 / \(91\) 3265\-6067 | segup\.ascom@gmail\.com |
+| Susane Tamanho | Secretaria de Estado de Segurança Pública \(SESP\-MT\) | Secretária de Estado de Segurança Pública | Brazil | Mato Grosso | MT | \(65\) 3613\-5542 | chefiadegabinete@sesp\.mt\.gov\.br |
+| Marcus Vinícius Oliveira de Almeida | Secretaria de Estado de Segurança Pública do Amazonas \(SSP\-AM\) | Secretário de Estado de Segurança Pública | Brazil | Amazonas | AM | \(92\) 3612\-3139 | assessoriasspam@gmail\.com |
+| João Eloy de Menezes | Secretaria de Estado da Segurança Pública de Sergipe \(SSP/SE\) | Secretário de Estado da Segurança Pública | Brazil | Sergipe | SE | \(79\) 3216\-9014 | ouvidoria@ssp\.se\.gov\.br |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| checked\_date | text |
-| contact\_source\_url | text |
-| country | text |
+| secretary\_name | text |
 | department | text |
+| title | text |
+| country | text |
+| state | text |
+| uf | text |
+| office\_phone | text |
+| office\_email | text |
+| office\_address | text |
 | department\_website | text |
 | leadership\_source\_url | text |
-| office\_address | text |
-| office\_email | text |
-| office\_phone | text |
-| secretary\_name | text |
-| state | text |
-| title | text |
-| uf | text |
+| contact\_source\_url | text |
+| checked\_date | text |
 | verification\_note | text |
 
 ## How the pipeline works

@@ -23,13 +23,13 @@ Published: 2026-12-14T08:28:45.913552Z · Producing pipeline version: 3
 
 [CSV sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.csv) · [JSON sample](outputs/d03bd13018e8/receiverships-dec6f28e2698/sample.json) · [Schema](outputs/d03bd13018e8/receiverships-dec6f28e2698/schema.json)
 
-| company\_name | date\_closed | date\_placed | line\_of\_business | raw\_status | receivership\_type | source | source\_url |
+| company\_name | status | receivership\_type | date\_placed | date\_closed | domicile\_state | line\_of\_business | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Members Insurance Co\. | 2002\-08\-15 | 1992\-07\-21 | P&amp;C | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=9](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=9>) |
-| Shelby Insurance Company, The | 2023\-12\-05 | 2006\-06\-28 | P&amp;C | CLOSED: December 5, 2023 | liquidation | TDI current | [https://www\.tdi\.texas\.gov/receiverships/receiverships\-texas\.html\#closed](<https://www.tdi.texas.gov/receiverships/receiverships-texas.html#closed>) |
-| Commercial Life Ins\. Co\. | 1942\-12\-30 | 1940\-06\-01 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=3](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=3>) |
-| Administrative Services of Texas, Inc\. | 1999\-06\-10 | 1999\-04\-22 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) |
-| Family Savings Life Ins\. | 1975\-04\-23 | 1973\-05\-18 | LAH | None | None | TDI historic | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=5](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=5>) |
+| Members Insurance Co\. | closed | None | 1992\-07\-21 | 2002\-08\-15 | TX | P&amp;C | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=9](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=9>) |
+| Shelby Insurance Company, The | closed | liquidation | 2006\-06\-28 | 2023\-12\-05 | None | P&amp;C | [https://www\.tdi\.texas\.gov/receiverships/receiverships\-texas\.html\#closed](<https://www.tdi.texas.gov/receiverships/receiverships-texas.html#closed>) |
+| Commercial Life Ins\. Co\. | closed | None | 1940\-06\-01 | 1942\-12\-30 | TX | LAH | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=3](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=3>) |
+| Administrative Services of Texas, Inc\. | closed | None | 1999\-04\-22 | 1999\-06\-10 | AL | LAH | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=1](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=1>) |
+| Family Savings Life Ins\. | closed | None | 1973\-05\-18 | 1975\-04\-23 | TX | LAH | [https://www\.tdi\.texas\.gov/receiverships/documents/historicrcvrshp\.pdf\#page=5](<https://www.tdi.texas.gov/receiverships/documents/historicrcvrshp.pdf#page=5>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,22 +38,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | company\_name | text |
-| date\_closed | text |
-| date\_placed | text |
-| line\_of\_business | text |
-| raw\_status | text |
-| receivership\_type | text |
-| source | text |
-| source\_url | text |
 | status | text |
+| receivership\_type | text |
+| date\_placed | text |
+| date\_closed | text |
+| domicile\_state | text |
+| line\_of\_business | text |
+| source\_url | text |
+| source | text |
+| raw\_status | text |
 | date\_placed\_source\_url | text |
 | directory\_date | text |
-| domicile\_state | text |
 | liquidation\_date | text |
 | liquidation\_date\_source\_url | text |
+| tdi\_match\_status | text |
 | matched\_tdi\_case\_key | text |
 | tdi\_case\_key | text |
-| tdi\_match\_status | text |
 
 ## How the pipeline works
 

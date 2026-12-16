@@ -4,19 +4,7 @@
     "type": "text"
   },
   {
-    "name": "date_closed",
-    "type": "text"
-  },
-  {
-    "name": "date_placed",
-    "type": "text"
-  },
-  {
-    "name": "line_of_business",
-    "type": "text"
-  },
-  {
-    "name": "raw_status",
+    "name": "status",
     "type": "text"
   },
   {
@@ -24,7 +12,19 @@
     "type": "text"
   },
   {
-    "name": "source",
+    "name": "date_placed",
+    "type": "text"
+  },
+  {
+    "name": "date_closed",
+    "type": "text"
+  },
+  {
+    "name": "domicile_state",
+    "type": "text"
+  },
+  {
+    "name": "line_of_business",
     "type": "text"
   },
   {
@@ -32,7 +32,11 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "raw_status",
     "type": "text"
   },
   {
@@ -44,10 +48,6 @@
     "type": "text"
   },
   {
-    "name": "domicile_state",
-    "type": "text"
-  },
-  {
     "name": "liquidation_date",
     "type": "text"
   },
@@ -56,15 +56,15 @@
     "type": "text"
   },
   {
+    "name": "tdi_match_status",
+    "type": "text"
+  },
+  {
     "name": "matched_tdi_case_key",
     "type": "text"
   },
   {
     "name": "tdi_case_key",
-    "type": "text"
-  },
-  {
-    "name": "tdi_match_status",
     "type": "text"
   }
 ]

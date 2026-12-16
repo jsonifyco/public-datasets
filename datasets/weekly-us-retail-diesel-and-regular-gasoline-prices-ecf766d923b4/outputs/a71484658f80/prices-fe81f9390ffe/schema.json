@@ -1,14 +1,14 @@
 [
   {
+    "name": "product",
+    "type": "text"
+  },
+  {
     "name": "area",
     "type": "text"
   },
   {
-    "name": "area_type",
-    "type": "text"
-  },
-  {
-    "name": "eia_series_id",
+    "name": "week_date",
     "type": "text"
   },
   {
@@ -16,7 +16,7 @@
     "type": "double precision"
   },
   {
-    "name": "product",
+    "name": "area_type",
     "type": "text"
   },
   {
@@ -24,7 +24,7 @@
     "type": "text"
   },
   {
-    "name": "week_date",
+    "name": "eia_series_id",
     "type": "text"
   }
 ]

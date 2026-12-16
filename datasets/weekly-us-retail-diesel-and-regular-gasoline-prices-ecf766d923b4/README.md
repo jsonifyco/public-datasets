@@ -23,13 +23,13 @@ Published: 2026-12-09T06:01:01.550310Z · Producing pipeline version: 1
 
 [CSV sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/a71484658f80/prices-fe81f9390ffe/sample.json) · [Schema](outputs/a71484658f80/prices-fe81f9390ffe/schema.json)
 
-| area | area\_type | eia\_series\_id | price\_usd\_per\_gallon | product | source\_url | week\_date |
+| product | area | week\_date | price\_usd\_per\_gallon | area\_type | source\_url | eia\_series\_id |
 | --- | --- | --- | --- | --- | --- | --- |
-| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 3\.613 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-01\-12 |
-| Central Atlantic \(PADD 1B\) | PADD region | EMM\_EPMR\_PTE\_R1Y\_DPG | 2\.967 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R1Y\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls>) | 2026\-02\-16 |
-| San Francisco | city | EMM\_EPMR\_PTE\_Y05SF\_DPG | 5\.235 | regular gasoline | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y05SF\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls>) | 2026\-03\-09 |
-| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 6\.268 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-09\-21 |
-| East Coast \(PADD 1\) | PADD region | EMD\_EPD2D\_PTE\_R10\_DPG | 5\.394 | diesel | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | 2026\-05\-25 |
+| diesel | East Coast \(PADD 1\) | 2026\-01\-12 | 3\.613 | PADD region | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | EMD\_EPD2D\_PTE\_R10\_DPG |
+| regular gasoline | Central Atlantic \(PADD 1B\) | 2026\-02\-16 | 2\.967 | PADD region | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R1Y\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R1Y_W.xls>) | EMM\_EPMR\_PTE\_R1Y\_DPG |
+| regular gasoline | San Francisco | 2026\-03\-09 | 5\.235 | city | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_Y05SF\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_Y05SF_W.xls>) | EMM\_EPMR\_PTE\_Y05SF\_DPG |
+| diesel | East Coast \(PADD 1\) | 2026\-09\-21 | 6\.268 | PADD region | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | EMD\_EPD2D\_PTE\_R10\_DPG |
+| diesel | East Coast \(PADD 1\) | 2026\-05\-25 | 5\.394 | PADD region | [https://www\.eia\.gov/dnav/pet/xls/PET\_PRI\_GND\_DCUS\_R10\_W\.xls](<https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls>) | EMD\_EPD2D\_PTE\_R10\_DPG |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,13 +37,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| area | text |
-| area\_type | text |
-| eia\_series\_id | text |
-| price\_usd\_per\_gallon | double precision |
 | product | text |
-| source\_url | text |
+| area | text |
 | week\_date | text |
+| price\_usd\_per\_gallon | double precision |
+| area\_type | text |
+| source\_url | text |
+| eia\_series\_id | text |
 
 ## How the pipeline works
 

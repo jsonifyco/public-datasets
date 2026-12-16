@@ -23,13 +23,13 @@ Published: 2026-11-09T13:21:36.157670Z · Producing pipeline version: 3
 
 [CSV sample](outputs/eb5416d66779/odds-1fd5faa9b5cf/sample.csv) · [JSON sample](outputs/eb5416d66779/odds-1fd5faa9b5cf/sample.json) · [Schema](outputs/eb5416d66779/odds-1fd5faa9b5cf/schema.json)
 
-| bookmaker | collected\_at | country | course | each\_way\_terms | jockey | phase\_basis | price\_phase |
+| runner\_name | race\_name | course | race\_date | bookmaker | win\_odds\_decimal | win\_odds\_fractional | race\_time |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Coral | 2026\-11\-07T09:19:44\.451221\+00:00 | UK | Southwell | 1/5 odds, 3 places | H Crouch | before\_scheduled\_start; no\_source\_result\_or\_in\_play\_marker | pre\_race |
-| Sky Bet | 2026\-11\-07T17:20:48\.536105\+00:00 | UK | Kelso | 1/5 odds, 4 places | Jack Power \(5\) | source\_result\_present | post\_race |
-| Bet365 | 2026\-11\-08T14:01:00\.695909\+00:00 | UK | Sandown | 1/5 odds, 3 places | C Gethings | before\_scheduled\_start; no\_source\_result\_or\_in\_play\_marker | pre\_race |
-| Bet365 | 2026\-11\-07T09:19:53\.802730\+00:00 | UK | Southwell | 1/5 odds, 4 places | Daniel Muscutt | before\_scheduled\_start; no\_source\_result\_or\_in\_play\_marker | pre\_race |
-| William Hill | 2026\-11\-07T09:19:08\.537108\+00:00 | UK | Doncaster | 1/5 odds, 5 places | Rossa Ryan | before\_scheduled\_start; no\_source\_result\_or\_in\_play\_marker | pre\_race |
+| Ceinture DOrion | All\-Weather Championship Is Back Handicap | Southwell | 2026\-11\-07 | Coral | 9\.5 | 17/2 | 14:05 |
+| Tigress Lilly | Graeme Todd Memorial Handicap Hurdle \(Div 1\) | Kelso | 2026\-11\-07 | Sky Bet | 5 | 4/1 | 12:55 |
+| Jaminska | Oddschecker Free Bets Handicap Hurdle | Sandown | 2026\-11\-08 | Bet365 | 3\.75 | 11/4 | 14:15 |
+| Sahm Naif | Midnite Built Different\. Handicap | Southwell | 2026\-11\-07 | Bet365 | 8 | 7/1 | 18:00 |
+| Flash Harry | Virgin Bet Daily Extra Places Handicap | Doncaster | 2026\-11\-07 | William Hill | 6\.5 | 11/2 | 15:55 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| bookmaker | text |
-| collected\_at | text |
-| country | text |
-| course | text |
-| each\_way\_terms | text |
-| jockey | text |
-| phase\_basis | text |
-| price\_phase | text |
-| race\_date | text |
-| race\_name | text |
-| race\_time | text |
 | runner\_name | text |
-| runner\_number | text |
-| trainer | text |
+| race\_name | text |
+| course | text |
+| race\_date | text |
+| bookmaker | text |
 | win\_odds\_decimal | text |
 | win\_odds\_fractional | text |
+| race\_time | text |
+| country | text |
+| runner\_number | text |
+| each\_way\_terms | text |
+| jockey | text |
+| trainer | text |
+| collected\_at | text |
+| phase\_basis | text |
+| price\_phase | text |
 
 ## How the pipeline works
 

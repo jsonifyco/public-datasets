@@ -8,7 +8,7 @@ Explore job postings from public employer careers boards\. Export to CSV, Excel 
 
 - Refresh: daily
 - Active pipeline version: 5
-- Last published: 2026-12-14T09:40:24.279769Z
+- Last published: 2026-12-15T09:04:40.244677Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## Tech &amp; AI Job History / postings
 
-179,509 total rows · 50 sampled · Output revision 27
-Published: 2026-12-14T09:40:24.279769Z · Producing pipeline version: 5
+186,153 total rows · 50 sampled · Output revision 28
+Published: 2026-12-15T09:04:40.244677Z · Producing pipeline version: 5
 
 [CSV sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.csv) · [JSON sample](outputs/1ee398128fc6/postings-4d6282602ee9/sample.json) · [Schema](outputs/1ee398128fc6/postings-4d6282602ee9/schema.json)
 
-| capture\_date | company | department | employment\_type | employment\_type\_source | first\_seen\_date | job\_id | job\_title |
+| job\_title | company | locations | workplace\_type | employment\_type | posted\_date | job\_url | department |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-27T09:01:11\.903526\+00:00 | Databricks | \["Professional Services Operations"\] | None | None | 2026\-11\-27 | 8960958002 | Deployment Strategist |
-| 2026\-11\-30T09:07:07\.438615\+00:00 | OpenAI | \["People"\] | \["Full\-time"\] | FullTime | 2026\-11\-30 | 10a7b54a\-4309\-4e01\-a20b\-e35a03b5462f | Recruiting Coordinator, Tokyo |
-| 2026\-11\-24T09:00:37\.017012\+00:00 | Databricks | \["Engineering \- Pipeline"\] | None | None | 2026\-11\-19 | 7642799002 | Staff Software Engineer \- Backend   |
-| 2026\-12\-01T15:18:28\.114862\+00:00 | Anthropic | \["Technical Program Management"\] | None | None | 2026\-11\-19 | 5380327008 | Technical Program Manager, RL Research |
-| 2026\-12\-06T09:04:45\.542899\+00:00 | Reddit | \["Data Science"\] | None | None | 2026\-11\-19 | 8072076 | Staff Data Scientist \- Ads Measurement, Signals, Privacy |
+| Deployment Strategist | Databricks | \["London, United Kingdom"\] | None | None | 2026\-11\-26T06:57:02\-05:00 | [https://databricks\.com/company/careers/open\-positions/job?gh\_jid=8960958002](<https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002>) | \["Professional Services Operations"\] |
+| Recruiting Coordinator, Tokyo | OpenAI | \["Tokyo, Japan"\] | Hybrid | \["Full\-time"\] | 2026\-11\-24T18:33:15\.061\+00:00 | [https://jobs\.ashbyhq\.com/openai/10a7b54a\-4309\-4e01\-a20b\-e35a03b5462f](<https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f>) | \["People"\] |
+| Staff Software Engineer \- Backend   | Databricks | \["Aarhus, Denmark"\] | None | None | 2024\-09\-17T14:46:03\-04:00 | [https://databricks\.com/company/careers/open\-positions/job?gh\_jid=7642799002](<https://databricks.com/company/careers/open-positions/job?gh_jid=7642799002>) | \["Engineering \- Pipeline"\] |
+| Technical Program Manager, RL Research | Anthropic | \["San Francisco, CA", "New York City, NY"\] | On\-Site | None | 2026\-08\-05T17:06:57\-04:00 | [https://job\-boards\.greenhouse\.io/anthropic/jobs/5380327008](<https://job-boards.greenhouse.io/anthropic/jobs/5380327008>) | \["Technical Program Management"\] |
+| Staff Data Scientist \- Ads Measurement, Signals, Privacy | Reddit | \["Remote \- United States"\] | Remote | None | 2026\-07\-17T12:15:48\-04:00 | [https://job\-boards\.greenhouse\.io/reddit/jobs/8072076](<https://job-boards.greenhouse.io/reddit/jobs/8072076>) | \["Data Science"\] |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,37 +37,37 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| company | text |
-| department | jsonb |
-| employment\_type | jsonb |
-| employment\_type\_source | text |
-| first\_seen\_date | text |
-| job\_id | text |
 | job\_title | text |
-| job\_url | text |
-| last\_updated\_date | text |
+| company | text |
 | locations | jsonb |
-| locations\_source | jsonb |
-| posted\_date | text |
-| remote\_flag | boolean |
-| team | text |
 | workplace\_type | text |
+| employment\_type | jsonb |
+| posted\_date | text |
+| job\_url | text |
+| department | jsonb |
+| team | text |
+| remote\_flag | boolean |
+| first\_seen\_date | text |
+| last\_updated\_date | text |
+| capture\_date | text |
+| locations\_source | jsonb |
+| employment\_type\_source | text |
+| job\_id | text |
 
 ## Tech &amp; AI Job History / captures
 
-675 total rows · 50 sampled · Output revision 27
-Published: 2026-12-14T09:40:24.279769Z · Producing pipeline version: 5
+700 total rows · 50 sampled · Output revision 28
+Published: 2026-12-15T09:04:40.244677Z · Producing pipeline version: 5
 
 [CSV sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.csv) · [JSON sample](outputs/1ee398128fc6/captures-2d9457560f11/sample.json) · [Schema](outputs/1ee398128fc6/captures-2d9457560f11/schema.json)
 
-| board\_url | capture\_date | company | complete | note | platform | posting\_count |
+| company | posting\_count | platform | capture\_date | board\_url | complete | note |
 | --- | --- | --- | --- | --- | --- | --- |
-| [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Figma | True | None | Greenhouse | 143 |
-| [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | 2026\-11\-23T09:10:07\.650156\+00:00 | Discord | True | None | Greenhouse | 29 |
-| [https://jobs\.ashbyhq\.com/cohere](<https://jobs.ashbyhq.com/cohere>) | 2026\-12\-07T09:01:22\.512846\+00:00 | Cohere | True | None | Ashby | 112 |
-| [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | 2026\-11\-19T16:31:15\.157852\+00:00 | Vercel | True | None | Greenhouse | 86 |
-| [https://job\-boards\.greenhouse\.io/brex](<https://job-boards.greenhouse.io/brex>) | 2026\-12\-09T09:00:36\.916668\+00:00 | Brex | True | None | Greenhouse | 264 |
+| Figma | 143 | Greenhouse | 2026\-11\-19T16:31:15\.157852\+00:00 | [https://job\-boards\.greenhouse\.io/figma](<https://job-boards.greenhouse.io/figma>) | True | None |
+| Discord | 29 | Greenhouse | 2026\-11\-23T09:10:07\.650156\+00:00 | [https://job\-boards\.greenhouse\.io/discord](<https://job-boards.greenhouse.io/discord>) | True | None |
+| Cohere | 112 | Ashby | 2026\-12\-07T09:01:22\.512846\+00:00 | [https://jobs\.ashbyhq\.com/cohere](<https://jobs.ashbyhq.com/cohere>) | True | None |
+| Vercel | 86 | Greenhouse | 2026\-11\-19T16:31:15\.157852\+00:00 | [https://job\-boards\.greenhouse\.io/vercel](<https://job-boards.greenhouse.io/vercel>) | True | None |
+| Brex | 264 | Greenhouse | 2026\-12\-09T09:00:36\.916668\+00:00 | [https://job\-boards\.greenhouse\.io/brex](<https://job-boards.greenhouse.io/brex>) | True | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -75,13 +75,13 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| board\_url | text |
-| capture\_date | text |
 | company | text |
+| posting\_count | integer |
+| platform | text |
+| capture\_date | text |
+| board\_url | text |
 | complete | boolean |
 | note | text |
-| platform | text |
-| posting\_count | integer |
 
 ## How the pipeline works
 

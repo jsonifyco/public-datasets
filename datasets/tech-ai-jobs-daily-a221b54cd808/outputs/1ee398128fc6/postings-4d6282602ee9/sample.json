@@ -1249,29 +1249,29 @@
     "workplace_type": "Remote"
   },
   {
-    "capture_date": "2026-11-23T09:10:07.650156+00:00",
+    "capture_date": "2026-12-15T09:02:32.778688+00:00",
     "company": "OpenAI",
     "department": [
-      "OpenAI for Gov"
+      "Forward Deployed Engineering"
     ],
     "employment_type": [
       "Full-time"
     ],
     "employment_type_source": "FullTime",
     "first_seen_date": "2026-11-19",
-    "job_id": "44a25d94-eea2-45e0-945c-386a6f6753ec",
-    "job_title": "Enablement Lead, Government",
-    "job_url": "https://jobs.ashbyhq.com/openai/44a25d94-eea2-45e0-945c-386a6f6753ec",
+    "job_id": "218c0b55-53bd-4df6-805d-321a8c2e7db7",
+    "job_title": "Forward Deployed Engineer (FDE), Life Sciences - SF",
+    "job_url": "https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7",
     "last_updated_date": null,
     "locations": [
-      "London, UK"
+      "San Francisco"
     ],
     "locations_source": [
-      "London, UK"
+      "San Francisco"
     ],
-    "posted_date": "2026-11-19T13:11:03.988+00:00",
-    "remote_flag": true,
-    "team": "OpenAI for Gov",
-    "workplace_type": "Hybrid"
+    "posted_date": "2026-11-06T19:30:26.079+00:00",
+    "remote_flag": null,
+    "team": "Forward Deployed Engineering",
+    "workplace_type": null
   }
 ]

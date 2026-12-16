@@ -1,6 +1,6 @@
 [
   {
-    "name": "capture_date",
+    "name": "job_title",
     "type": "text"
   },
   {
@@ -8,43 +8,15 @@
     "type": "text"
   },
   {
-    "name": "department",
-    "type": "jsonb"
-  },
-  {
-    "name": "employment_type",
-    "type": "jsonb"
-  },
-  {
-    "name": "employment_type_source",
-    "type": "text"
-  },
-  {
-    "name": "first_seen_date",
-    "type": "text"
-  },
-  {
-    "name": "job_id",
-    "type": "text"
-  },
-  {
-    "name": "job_title",
-    "type": "text"
-  },
-  {
-    "name": "job_url",
-    "type": "text"
-  },
-  {
-    "name": "last_updated_date",
-    "type": "text"
-  },
-  {
     "name": "locations",
     "type": "jsonb"
   },
   {
-    "name": "locations_source",
+    "name": "workplace_type",
+    "type": "text"
+  },
+  {
+    "name": "employment_type",
     "type": "jsonb"
   },
   {
@@ -52,15 +24,43 @@
     "type": "text"
   },
   {
-    "name": "remote_flag",
-    "type": "boolean"
+    "name": "job_url",
+    "type": "text"
+  },
+  {
+    "name": "department",
+    "type": "jsonb"
   },
   {
     "name": "team",
     "type": "text"
   },
   {
-    "name": "workplace_type",
+    "name": "remote_flag",
+    "type": "boolean"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
+    "name": "last_updated_date",
+    "type": "text"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "locations_source",
+    "type": "jsonb"
+  },
+  {
+    "name": "employment_type_source",
+    "type": "text"
+  },
+  {
+    "name": "job_id",
     "type": "text"
   }
 ]

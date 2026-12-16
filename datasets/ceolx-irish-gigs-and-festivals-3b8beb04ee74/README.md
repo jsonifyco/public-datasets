@@ -23,13 +23,13 @@ Published: 2026-11-09T07:20:45.484198Z · Producing pipeline version: 5
 
 [CSV sample](outputs/61376401fa9c/events-862417b9e7c3/sample.csv) · [JSON sample](outputs/61376401fa9c/events-862417b9e7c3/sample.json) · [Schema](outputs/61376401fa9c/events-862417b9e7c3/schema.json)
 
-| source | event\_id | event\_url | artist/headliner | event\_name | venue | city | county |
+| event\_name | artist/headliner | venue | date | city | price\_min\_eur | price\_max\_eur | event\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dolans | ceolx\_ff703103a98000283a11 | [https://www\.dolans\.ie/gigs\-events\-live\-music\-listings/2026/12/19/qween\-its\-a\-kinda\-queen](<https://www.dolans.ie/gigs-events-live-music-listings/2026/12/19/qween-its-a-kinda-queen>) | Qween | Qween, It's a Kinda Queen | Dolans Warehouse | Limerick | Limerick |
-| Whelan's | ceolx\_fd2364189a71b4cfdec2 | [https://www\.whelanslive\.com/event/bryan\-murphy](<https://www.whelanslive.com/event/bryan-murphy>) | BRYAN MURPHY | BRYAN MURPHY | Little Whelan's | Dublin | Dublin |
-| 3Olympia | ceolx\_a38c8267992776fea3d4 | [https://www\.3olympia\.ie/whats\-on/brian\-fallon\-the\-painkillers](<https://www.3olympia.ie/whats-on/brian-fallon-the-painkillers>) | Brian Fallon &amp; The Painkillers | Brian Fallon &amp; The Painkillers | 3Olympia Theatre | Dublin | Dublin |
-| Button Factory | ceolx\_a561c8eb842d91e081a1 | [https://www\.buttonfactory\.ie/shows/2027/2/5/annie\-mac](<https://www.buttonfactory.ie/shows/2027/2/5/annie-mac>) | Annie Mac | Annie Mac | Button Factory Centre Point | Dublin | Dublin |
-| 3Olympia | ceolx\_417435de5a6cd8bef915 | [https://www\.3olympia\.ie/whats\-on/shinedown](<https://www.3olympia.ie/whats-on/shinedown>) | Shinedown | Shinedown | 3Olympia Theatre | Dublin | Dublin |
+| Qween, It's a Kinda Queen | Qween | Dolans Warehouse | 2026\-12\-19 | Limerick | None | None | [https://www\.dolans\.ie/gigs\-events\-live\-music\-listings/2026/12/19/qween\-its\-a\-kinda\-queen](<https://www.dolans.ie/gigs-events-live-music-listings/2026/12/19/qween-its-a-kinda-queen>) |
+| BRYAN MURPHY | BRYAN MURPHY | Little Whelan's | 2026\-11\-11 | Dublin | 21\.5 | 21\.5 | [https://www\.whelanslive\.com/event/bryan\-murphy](<https://www.whelanslive.com/event/bryan-murphy>) |
+| Brian Fallon &amp; The Painkillers | Brian Fallon &amp; The Painkillers | 3Olympia Theatre | 2026\-11\-13 | Dublin | 36\.8 | None | [https://www\.3olympia\.ie/whats\-on/brian\-fallon\-the\-painkillers](<https://www.3olympia.ie/whats-on/brian-fallon-the-painkillers>) |
+| Annie Mac | Annie Mac | Button Factory Centre Point | 2027\-02\-05 | Dublin | None | None | [https://www\.buttonfactory\.ie/shows/2027/2/5/annie\-mac](<https://www.buttonfactory.ie/shows/2027/2/5/annie-mac>) |
+| Shinedown | Shinedown | 3Olympia Theatre | 2026\-11\-22 | Dublin | 53 | None | [https://www\.3olympia\.ie/whats\-on/shinedown](<https://www.3olympia.ie/whats-on/shinedown>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,31 +37,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| source | text |
-| event\_id | text |
-| event\_url | text |
-| artist/headliner | text |
 | event\_name | text |
+| artist/headliner | text |
 | venue | text |
-| city | text |
-| county | text |
 | date | text |
-| doors\_time | text |
-| start\_time | text |
+| city | text |
+| price\_min\_eur | double precision |
+| price\_max\_eur | double precision |
+| event\_url | text |
+| source\_urls | jsonb |
+| county | text |
 | ticket\_status | text |
 | genre | text |
-| collected\_at | text |
+| support\_acts | jsonb |
+| doors\_time | text |
+| start\_time | text |
 | listed\_time | text |
 | time\_note | text |
 | price\_note | text |
 | detail\_status | text |
-| price\_min\_eur | double precision |
-| price\_max\_eur | double precision |
-| support\_acts | jsonb |
+| source | text |
 | source\_count | integer |
-| source\_urls | jsonb |
+| collected\_at | text |
 | source\_observations | jsonb |
 | conflicts | jsonb |
+| event\_id | text |
 
 ## How the pipeline works
 

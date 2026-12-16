@@ -1,0 +1,202 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "price_amount",
+    "type": "integer"
+  },
+  {
+    "name": "advertised_from_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "price_basis",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "example_type",
+    "type": "text"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "brand",
+    "type": "text"
+  },
+  {
+    "name": "model_year",
+    "type": "integer"
+  },
+  {
+    "name": "vehicle_model",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "country_code",
+    "type": "text"
+  },
+  {
+    "name": "airport_code",
+    "type": "text"
+  },
+  {
+    "name": "origin_city",
+    "type": "text"
+  },
+  {
+    "name": "destination_city",
+    "type": "text"
+  },
+  {
+    "name": "origin_airport",
+    "type": "text"
+  },
+  {
+    "name": "destination_airport",
+    "type": "text"
+  },
+  {
+    "name": "trip_type",
+    "type": "text"
+  },
+  {
+    "name": "cabin",
+    "type": "text"
+  },
+  {
+    "name": "departure_date",
+    "type": "text"
+  },
+  {
+    "name": "return_date",
+    "type": "text"
+  },
+  {
+    "name": "start_date",
+    "type": "text"
+  },
+  {
+    "name": "end_date",
+    "type": "text"
+  },
+  {
+    "name": "travel_month",
+    "type": "text"
+  },
+  {
+    "name": "effective_date",
+    "type": "text"
+  },
+  {
+    "name": "observed_date",
+    "type": "text"
+  },
+  {
+    "name": "departure_local",
+    "type": "text"
+  },
+  {
+    "name": "arrival_local",
+    "type": "text"
+  },
+  {
+    "name": "flight_number",
+    "type": "text"
+  },
+  {
+    "name": "duration_minutes",
+    "type": "integer"
+  },
+  {
+    "name": "average_delay_minutes",
+    "type": "integer"
+  },
+  {
+    "name": "announced_weekly_flights",
+    "type": "integer"
+  },
+  {
+    "name": "hotel_stars",
+    "type": "integer"
+  },
+  {
+    "name": "guest_rating",
+    "type": "double precision"
+  },
+  {
+    "name": "guest_rating_scale",
+    "type": "integer"
+  },
+  {
+    "name": "supplier_rating",
+    "type": "integer"
+  },
+  {
+    "name": "room_count",
+    "type": "integer"
+  },
+  {
+    "name": "bedrooms",
+    "type": "integer"
+  },
+  {
+    "name": "max_guests",
+    "type": "integer"
+  },
+  {
+    "name": "wifi",
+    "type": "boolean"
+  },
+  {
+    "name": "pool",
+    "type": "boolean"
+  },
+  {
+    "name": "indoor_pool",
+    "type": "boolean"
+  },
+  {
+    "name": "airport_shuttle",
+    "type": "boolean"
+  },
+  {
+    "name": "ride_hailing",
+    "type": "boolean"
+  },
+  {
+    "name": "sleeper_available",
+    "type": "boolean"
+  },
+  {
+    "name": "hourly_booking",
+    "type": "boolean"
+  },
+  {
+    "name": "original_dataset_id",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_version",
+    "type": "integer"
+  }
+]

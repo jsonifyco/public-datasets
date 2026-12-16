@@ -1,0 +1,46 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "employment_type",
+    "type": "text"
+  },
+  {
+    "name": "contract_type",
+    "type": "text"
+  },
+  {
+    "name": "work_arrangement",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "api_style",
+    "type": "text"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "original_dataset_version",
+    "type": "integer"
+  },
+  {
+    "name": "original_dataset_id",
+    "type": "text"
+  }
+]

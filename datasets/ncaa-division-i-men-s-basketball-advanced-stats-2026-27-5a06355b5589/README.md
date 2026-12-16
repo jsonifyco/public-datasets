@@ -8,7 +8,7 @@ NCAA Division I men's basketball team stats from Bart Torvik, including T\-Rank 
 
 - Refresh: daily
 - Active pipeline version: 1
-- Last published: 2026-12-14T10:10:14.432783Z
+- Last published: 2026-12-15T10:00:46.721877Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## NCAA Division I Men's Basketball Advanced Stats 2026–27 / team\_captures
 
-10,950 total rows · 50 sampled · Output revision 30
-Published: 2026-12-14T10:10:14.432783Z · Producing pipeline version: 1
+11,315 total rows · 50 sampled · Output revision 31
+Published: 2026-12-15T10:00:46.721877Z · Producing pipeline version: 1
 
 [CSV sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.csv) · [JSON sample](outputs/3c02706620bf/team-captures-b62e049933b3/sample.json) · [Schema](outputs/3c02706620bf/team-captures-b62e049933b3/schema.json)
 
-| capture\_date | captured\_at | team | conference | record | source\_url | statistics\_status | games\_played |
+| team | rank | record | conference | capture\_date | adjusted\_offensive\_efficiency | adjusted\_defensive\_efficiency | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-07 | 2026\-12\-07T10:00:58\.757539\+00:00 | Syracuse | ACC | 6\-2 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) | Available | 8 |
-| 2026\-11\-21 | 2026\-11\-21T10:00:11\.249744\+00:00 | Central Arkansas | UAC | 2\-3 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) | Available | 5 |
-| 2026\-11\-27 | 2026\-11\-27T10:01:02\.627765\+00:00 | Albany | AE | 4\-5 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) | Available | 9 |
-| 2026\-12\-09 | 2026\-12\-09T10:00:31\.854753\+00:00 | Miami FL | ACC | 9\-2 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) | Available | 11 |
-| 2026\-11\-30 | 2026\-11\-30T10:01:07\.520637\+00:00 | Mississippi | SEC | 6\-1 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) | Available | 7 |
+| Syracuse | 79 | 6\-2 | ACC | 2026\-12\-07 | 112\.68228199473694 | 101\.10515683966443 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) |
+| Central Arkansas | 175 | 2\-3 | UAC | 2026\-11\-21 | 106\.2474821220303 | 107\.98036752839172 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) |
+| Albany | 334 | 4\-5 | AE | 2026\-11\-27 | 98\.77963065652322 | 114\.49907015604342 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) |
+| Miami FL | 7 | 9\-2 | ACC | 2026\-12\-09 | 120\.25131757986486 | 93\.23587995557884 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) |
+| Mississippi | 17 | 6\-1 | SEC | 2026\-11\-30 | 115\.80079203651329 | 93\.90354429267866 | [https://barttorvik\.com/2027\_team\_results\.csv](<https://barttorvik.com/2027_team_results.csv>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,31 +37,31 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| captured\_at | text |
 | team | text |
-| conference | text |
-| record | text |
-| source\_url | text |
-| statistics\_status | text |
-| games\_played | integer |
 | rank | integer |
+| record | text |
+| conference | text |
+| capture\_date | text |
 | adjusted\_offensive\_efficiency | double precision |
 | adjusted\_defensive\_efficiency | double precision |
+| source\_url | text |
+| games\_played | integer |
 | adjusted\_tempo | double precision |
 | barthag | double precision |
 | efg\_pct | double precision |
-| def\_efg\_pct | double precision |
-| turnover\_pct | double precision |
-| def\_turnover\_pct | double precision |
-| offensive\_rebound\_pct | double precision |
-| def\_offensive\_rebound\_pct | double precision |
 | free\_throw\_rate | double precision |
-| def\_free\_throw\_rate | double precision |
-| three\_point\_rate | double precision |
-| def\_three\_point\_rate | double precision |
 | three\_point\_pct | double precision |
+| three\_point\_rate | double precision |
+| offensive\_rebound\_pct | double precision |
+| turnover\_pct | double precision |
+| def\_efg\_pct | double precision |
+| def\_free\_throw\_rate | double precision |
 | def\_three\_point\_pct | double precision |
+| def\_three\_point\_rate | double precision |
+| def\_offensive\_rebound\_pct | double precision |
+| def\_turnover\_pct | double precision |
+| statistics\_status | text |
+| captured\_at | text |
 
 ## How the pipeline works
 

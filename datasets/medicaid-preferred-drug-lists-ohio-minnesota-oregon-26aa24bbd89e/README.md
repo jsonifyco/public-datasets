@@ -23,13 +23,13 @@ Published: 2026-12-14T11:02:31.694168Z · Producing pipeline version: 3
 
 [CSV sample](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/sample.csv) · [JSON sample](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/sample.json) · [Schema](outputs/1b0784af4d96/pdl-drugs-dca99f55233f/schema.json)
 
-| row\_key | state | state\_name | program | drug\_class | drug\_name | route | pdl\_status |
+| drug\_name | drug\_class | pdl\_status | pa\_required | state\_name | program | route | effective\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| c4f68c8fd7c2d7be45a5bfb1c2c16a521161c8313efbef9be122683603bb55f4 | MN | Minnesota | Minnesota Medicaid Uniform PDL | HAE TREATMENTS | EKTERLY \(ORAL\) | ORAL | non\_preferred |
-| 916af6100f7b1400c255c97432b136920641bfc5cbe248fe486c805af118e4da | OR | Oregon | Oregon Medicaid FFS | Ophthalmic Medications for Allergies | REDNESS RELIEF |  | non\_preferred |
-| 5366596895577326f4701e0ab2952c309ae24c73785b96f44907f5ac66dabc71 | OR | Oregon | Oregon Medicaid FFS | Opioids, Short\-Acting | BELLADONNA\-OPIUM |  | non\_preferred |
-| 3ddfe51d4aa96d123bf15127ee272ff51ecbb8d76d7cbd0d80dbf0c5d2da5fdd | MN | Minnesota | Minnesota Medicaid Uniform PDL | ANTICONVULSANTS | ETHOSUXIMIDE CAPSULE \(ORAL\) | ORAL | preferred |
-| c3d83f7fab9506837701714808d56cd04f8911a62509d66f5b21d5111e4e5326 | OR | Oregon | Oregon Medicaid FFS | Diabetes, Insulins | BASAGLAR KWIKPEN U\-100 |  | non\_preferred |
+| EKTERLY \(ORAL\) | HAE TREATMENTS | non\_preferred | True | Minnesota | Minnesota Medicaid Uniform PDL | ORAL | 2026\-08\-04 |
+| REDNESS RELIEF | Ophthalmic Medications for Allergies | non\_preferred | True | Oregon | Oregon Medicaid FFS |  |  |
+| BELLADONNA\-OPIUM | Opioids, Short\-Acting | non\_preferred | True | Oregon | Oregon Medicaid FFS |  |  |
+| ETHOSUXIMIDE CAPSULE \(ORAL\) | ANTICONVULSANTS | preferred | None | Minnesota | Minnesota Medicaid Uniform PDL | ORAL | 2026\-08\-04 |
+| BASAGLAR KWIKPEN U\-100 | Diabetes, Insulins | non\_preferred | True | Oregon | Oregon Medicaid FFS |  |  |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| row\_key | text |
-| state | text |
+| drug\_name | text |
+| drug\_class | text |
+| pdl\_status | text |
+| pa\_required | boolean |
 | state\_name | text |
 | program | text |
-| drug\_class | text |
-| drug\_name | text |
 | route | text |
-| pdl\_status | text |
-| status\_raw | text |
-| pa\_required | boolean |
-| criteria\_note | text |
 | effective\_date | text |
+| state | text |
+| status\_raw | text |
+| criteria\_note | text |
 | source\_url | text |
 | first\_seen\_at | text |
 | last\_seen\_at | text |
+| row\_key | text |
 
 ## How the pipeline works
 

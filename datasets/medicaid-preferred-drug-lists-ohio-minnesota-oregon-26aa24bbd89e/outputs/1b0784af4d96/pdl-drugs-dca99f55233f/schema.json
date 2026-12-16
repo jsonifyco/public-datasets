@@ -1,11 +1,19 @@
 [
   {
-    "name": "row_key",
+    "name": "drug_name",
     "type": "text"
   },
   {
-    "name": "state",
+    "name": "drug_class",
     "type": "text"
+  },
+  {
+    "name": "pdl_status",
+    "type": "text"
+  },
+  {
+    "name": "pa_required",
+    "type": "boolean"
   },
   {
     "name": "state_name",
@@ -16,19 +24,15 @@
     "type": "text"
   },
   {
-    "name": "drug_class",
-    "type": "text"
-  },
-  {
-    "name": "drug_name",
-    "type": "text"
-  },
-  {
     "name": "route",
     "type": "text"
   },
   {
-    "name": "pdl_status",
+    "name": "effective_date",
+    "type": "text"
+  },
+  {
+    "name": "state",
     "type": "text"
   },
   {
@@ -36,15 +40,7 @@
     "type": "text"
   },
   {
-    "name": "pa_required",
-    "type": "boolean"
-  },
-  {
     "name": "criteria_note",
-    "type": "text"
-  },
-  {
-    "name": "effective_date",
     "type": "text"
   },
   {
@@ -57,6 +53,10 @@
   },
   {
     "name": "last_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
     "type": "text"
   }
 ]

@@ -1,29 +1,5 @@
 [
   {
-    "name": "snapshot_key",
-    "type": "text"
-  },
-  {
-    "name": "capture_date",
-    "type": "text"
-  },
-  {
-    "name": "capture_at",
-    "type": "text"
-  },
-  {
-    "name": "season",
-    "type": "integer"
-  },
-  {
-    "name": "season_type",
-    "type": "text"
-  },
-  {
-    "name": "player_id",
-    "type": "text"
-  },
-  {
     "name": "player",
     "type": "text"
   },
@@ -36,8 +12,20 @@
     "type": "text"
   },
   {
+    "name": "season",
+    "type": "integer"
+  },
+  {
+    "name": "season_type",
+    "type": "text"
+  },
+  {
     "name": "games",
     "type": "integer"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
   },
   {
     "name": "completions",
@@ -60,19 +48,7 @@
     "type": "double precision"
   },
   {
-    "name": "sacks_suffered",
-    "type": "double precision"
-  },
-  {
-    "name": "sack_yards_lost",
-    "type": "double precision"
-  },
-  {
-    "name": "sack_fumbles",
-    "type": "double precision"
-  },
-  {
-    "name": "sack_fumbles_lost",
+    "name": "passing_first_downs",
     "type": "double precision"
   },
   {
@@ -81,10 +57,6 @@
   },
   {
     "name": "passing_yards_after_catch",
-    "type": "double precision"
-  },
-  {
-    "name": "passing_first_downs",
     "type": "double precision"
   },
   {
@@ -120,6 +92,22 @@
     "type": "double precision"
   },
   {
+    "name": "sacks_suffered",
+    "type": "double precision"
+  },
+  {
+    "name": "sack_yards_lost",
+    "type": "double precision"
+  },
+  {
+    "name": "sack_fumbles",
+    "type": "double precision"
+  },
+  {
+    "name": "sack_fumbles_lost",
+    "type": "double precision"
+  },
+  {
     "name": "carries",
     "type": "double precision"
   },
@@ -132,15 +120,15 @@
     "type": "double precision"
   },
   {
+    "name": "rushing_first_downs",
+    "type": "double precision"
+  },
+  {
     "name": "rushing_fumbles",
     "type": "double precision"
   },
   {
     "name": "rushing_fumbles_lost",
-    "type": "double precision"
-  },
-  {
-    "name": "rushing_first_downs",
     "type": "double precision"
   },
   {
@@ -184,11 +172,7 @@
     "type": "double precision"
   },
   {
-    "name": "receiving_fumbles",
-    "type": "double precision"
-  },
-  {
-    "name": "receiving_fumbles_lost",
+    "name": "receiving_first_downs",
     "type": "double precision"
   },
   {
@@ -200,31 +184,11 @@
     "type": "double precision"
   },
   {
-    "name": "receiving_first_downs",
-    "type": "double precision"
-  },
-  {
     "name": "receiving_epa",
     "type": "double precision"
   },
   {
     "name": "receiving_2pt_conversions",
-    "type": "double precision"
-  },
-  {
-    "name": "receiving_10",
-    "type": "double precision"
-  },
-  {
-    "name": "receiving_16",
-    "type": "double precision"
-  },
-  {
-    "name": "receiving_20",
-    "type": "double precision"
-  },
-  {
-    "name": "receiving_40",
     "type": "double precision"
   },
   {
@@ -244,7 +208,35 @@
     "type": "double precision"
   },
   {
-    "name": "source_url",
+    "name": "receiving_fumbles",
+    "type": "double precision"
+  },
+  {
+    "name": "receiving_fumbles_lost",
+    "type": "double precision"
+  },
+  {
+    "name": "receiving_10",
+    "type": "double precision"
+  },
+  {
+    "name": "receiving_16",
+    "type": "double precision"
+  },
+  {
+    "name": "receiving_20",
+    "type": "double precision"
+  },
+  {
+    "name": "receiving_40",
+    "type": "double precision"
+  },
+  {
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "capture_at",
     "type": "text"
   },
   {
@@ -252,11 +244,19 @@
     "type": "text"
   },
   {
-    "name": "source_sha256",
+    "name": "licence_note",
     "type": "text"
   },
   {
-    "name": "licence_note",
+    "name": "player_id",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_key",
+    "type": "text"
+  },
+  {
+    "name": "source_sha256",
     "type": "text"
   }
 ]

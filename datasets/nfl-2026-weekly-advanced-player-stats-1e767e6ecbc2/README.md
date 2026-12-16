@@ -8,7 +8,7 @@ NFL 2026 regular\-season player stats, including passing, rushing and receiving 
 
 - Refresh: weekly
 - Active pipeline version: 1
-- Last published: 2026-12-08T10:01:24.820725Z
+- Last published: 2026-12-15T10:00:58.248035Z
 
 ## The brief
 
@@ -18,18 +18,18 @@ Summary from the public dataset description.
 
 ## NFL 2026 Advanced Player Stats History / player\_stats
 
-2,265 total rows · 50 sampled · Output revision 4
-Published: 2026-12-08T10:01:24.820725Z · Producing pipeline version: 1
+2,853 total rows · 50 sampled · Output revision 5
+Published: 2026-12-15T10:00:58.248035Z · Producing pipeline version: 1
 
 [CSV sample](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/sample.csv) · [JSON sample](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/sample.json) · [Schema](outputs/d6fc2b3224fd/player-stats-daac3ba5b816/schema.json)
 
-| snapshot\_key | capture\_date | capture\_at | season | season\_type | player\_id | player | team |
+| player | team | position | season | season\_type | games | source\_url | completions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-01T10:01:05\.544008\+00:00:00\-0041547 | 2026\-12\-01 | 2026\-12\-01T10:01:05\.544008\+00:00 | 2026 | REG | 00\-0041547 | KC Concepcion | CLE |
-| 2026\-11\-24T10:00:26\.731522\+00:00:00\-0040583 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.731522\+00:00 | 2026 | REG | 00\-0040583 | Woody Marks | HOU |
-| 2026\-11\-24T10:00:26\.731522\+00:00:00\-0034351 | 2026\-11\-24 | 2026\-11\-24T10:00:26\.731522\+00:00 | 2026 | REG | 00\-0034351 | Dallas Goedert | PHI |
-| 2026\-12\-08T10:01:10\.108769\+00:00:00\-0036550 | 2026\-12\-08 | 2026\-12\-08T10:01:10\.108769\+00:00 | 2026 | REG | 00\-0036550 | Rashod Bateman | BAL |
-| 2026\-12\-01T10:01:05\.544008\+00:00:00\-0033873 | 2026\-12\-01 | 2026\-12\-01T10:01:05\.544008\+00:00 | 2026 | REG | 00\-0033873 | Patrick Mahomes | KC |
+| KC Concepcion | CLE | WR | 2026 | REG | 11 | [https://github\.com/nflverse/nflverse\-data/releases/download/stats\_player/stats\_player\_reg\_2026\.csv](<https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2026.csv>) | 0 |
+| Travis Homer | PIT | RB | 2026 | REG | 6 | [https://github\.com/nflverse/nflverse\-data/releases/download/stats\_player/stats\_player\_reg\_2026\.csv](<https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2026.csv>) | 0 |
+| Woody Marks | HOU | RB | 2026 | REG | 9 | [https://github\.com/nflverse/nflverse\-data/releases/download/stats\_player/stats\_player\_reg\_2026\.csv](<https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2026.csv>) | 0 |
+| Dallas Goedert | PHI | TE | 2026 | REG | 8 | [https://github\.com/nflverse/nflverse\-data/releases/download/stats\_player/stats\_player\_reg\_2026\.csv](<https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2026.csv>) | 0 |
+| Chris Rodriguez Jr\. | JAX | RB | 2026 | REG | 12 | [https://github\.com/nflverse/nflverse\-data/releases/download/stats\_player/stats\_player\_reg\_2026\.csv](<https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2026.csv>) | 0 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,28 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| snapshot\_key | text |
-| capture\_date | text |
-| capture\_at | text |
-| season | integer |
-| season\_type | text |
-| player\_id | text |
 | player | text |
 | team | text |
 | position | text |
+| season | integer |
+| season\_type | text |
 | games | integer |
+| source\_url | text |
 | completions | double precision |
 | attempts | double precision |
 | passing\_yards | double precision |
 | passing\_tds | double precision |
 | passing\_interceptions | double precision |
-| sacks\_suffered | double precision |
-| sack\_yards\_lost | double precision |
-| sack\_fumbles | double precision |
-| sack\_fumbles\_lost | double precision |
+| passing\_first\_downs | double precision |
 | passing\_air\_yards | double precision |
 | passing\_yards\_after\_catch | double precision |
-| passing\_first\_downs | double precision |
 | passing\_epa | double precision |
 | passing\_cpoe | double precision |
 | passing\_2pt\_conversions | double precision |
@@ -67,12 +60,16 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | passing\_16 | double precision |
 | passing\_20 | double precision |
 | passing\_40 | double precision |
+| sacks\_suffered | double precision |
+| sack\_yards\_lost | double precision |
+| sack\_fumbles | double precision |
+| sack\_fumbles\_lost | double precision |
 | carries | double precision |
 | rushing\_yards | double precision |
 | rushing\_tds | double precision |
+| rushing\_first\_downs | double precision |
 | rushing\_fumbles | double precision |
 | rushing\_fumbles\_lost | double precision |
-| rushing\_first\_downs | double precision |
 | rushing\_epa | double precision |
 | rushing\_2pt\_conversions | double precision |
 | rushing\_10 | double precision |
@@ -83,25 +80,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | targets | double precision |
 | receiving\_yards | double precision |
 | receiving\_tds | double precision |
-| receiving\_fumbles | double precision |
-| receiving\_fumbles\_lost | double precision |
+| receiving\_first\_downs | double precision |
 | receiving\_air\_yards | double precision |
 | receiving\_yards\_after\_catch | double precision |
-| receiving\_first\_downs | double precision |
 | receiving\_epa | double precision |
 | receiving\_2pt\_conversions | double precision |
-| receiving\_10 | double precision |
-| receiving\_16 | double precision |
-| receiving\_20 | double precision |
-| receiving\_40 | double precision |
 | racr | double precision |
 | target\_share | double precision |
 | air\_yards\_share | double precision |
 | wopr | double precision |
-| source\_url | text |
+| receiving\_fumbles | double precision |
+| receiving\_fumbles\_lost | double precision |
+| receiving\_10 | double precision |
+| receiving\_16 | double precision |
+| receiving\_20 | double precision |
+| receiving\_40 | double precision |
+| capture\_date | text |
+| capture\_at | text |
 | source\_last\_modified | text |
-| source\_sha256 | text |
 | licence\_note | text |
+| player\_id | text |
+| snapshot\_key | text |
+| source\_sha256 | text |
 
 ## How the pipeline works
 

@@ -1,5 +1,17 @@
 [
   {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "channel_title",
+    "type": "text"
+  },
+  {
+    "name": "keyword",
+    "type": "text"
+  },
+  {
     "name": "ad_label",
     "type": "text"
   },
@@ -8,47 +20,11 @@
     "type": "text"
   },
   {
-    "name": "channel_id",
+    "name": "video_url",
     "type": "text"
   },
   {
-    "name": "channel_title",
-    "type": "text"
-  },
-  {
-    "name": "coverage_pct",
-    "type": "double precision"
-  },
-  {
-    "name": "duration",
-    "type": "text"
-  },
-  {
-    "name": "duration_seconds",
-    "type": "integer"
-  },
-  {
-    "name": "failure_note",
-    "type": "text"
-  },
-  {
-    "name": "is_live",
-    "type": "boolean"
-  },
-  {
-    "name": "is_promoted",
-    "type": "boolean"
-  },
-  {
-    "name": "is_short",
-    "type": "boolean"
-  },
-  {
-    "name": "keyword",
-    "type": "text"
-  },
-  {
-    "name": "language",
+    "name": "search_url",
     "type": "text"
   },
   {
@@ -56,23 +32,7 @@
     "type": "text"
   },
   {
-    "name": "metadata_complete_pct",
-    "type": "double precision"
-  },
-  {
-    "name": "metadata_observed_at",
-    "type": "text"
-  },
-  {
-    "name": "observation_id",
-    "type": "text"
-  },
-  {
-    "name": "observed_at",
-    "type": "text"
-  },
-  {
-    "name": "observed_language",
+    "name": "language",
     "type": "text"
   },
   {
@@ -80,12 +40,56 @@
     "type": "text"
   },
   {
+    "name": "observed_language",
+    "type": "text"
+  },
+  {
+    "name": "rank",
+    "type": "integer"
+  },
+  {
     "name": "page_position",
     "type": "integer"
   },
   {
+    "name": "is_promoted",
+    "type": "boolean"
+  },
+  {
     "name": "promoted_slots",
     "type": "integer"
+  },
+  {
+    "name": "result_type",
+    "type": "text"
+  },
+  {
+    "name": "record_type",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "coverage_pct",
+    "type": "double precision"
+  },
+  {
+    "name": "video_results",
+    "type": "integer"
+  },
+  {
+    "name": "target_results",
+    "type": "integer"
+  },
+  {
+    "name": "view_count",
+    "type": "integer"
+  },
+  {
+    "name": "view_count_text",
+    "type": "text"
   },
   {
     "name": "published_at",
@@ -96,19 +100,27 @@
     "type": "text"
   },
   {
-    "name": "rank",
+    "name": "observed_at",
+    "type": "text"
+  },
+  {
+    "name": "duration",
+    "type": "text"
+  },
+  {
+    "name": "duration_seconds",
     "type": "integer"
   },
   {
-    "name": "record_type",
-    "type": "text"
+    "name": "is_short",
+    "type": "boolean"
   },
   {
-    "name": "result_type",
-    "type": "text"
+    "name": "is_live",
+    "type": "boolean"
   },
   {
-    "name": "search_url",
+    "name": "failure_note",
     "type": "text"
   },
   {
@@ -116,15 +128,15 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "metadata_observed_at",
     "type": "text"
   },
   {
-    "name": "target_results",
-    "type": "integer"
+    "name": "metadata_complete_pct",
+    "type": "double precision"
   },
   {
-    "name": "title",
+    "name": "channel_id",
     "type": "text"
   },
   {
@@ -132,19 +144,7 @@
     "type": "text"
   },
   {
-    "name": "video_results",
-    "type": "integer"
-  },
-  {
-    "name": "video_url",
-    "type": "text"
-  },
-  {
-    "name": "view_count",
-    "type": "integer"
-  },
-  {
-    "name": "view_count_text",
+    "name": "observation_id",
     "type": "text"
   }
 ]

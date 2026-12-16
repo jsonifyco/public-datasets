@@ -23,13 +23,13 @@ Published: 2026-11-07T20:17:07.106600Z · Producing pipeline version: 1
 
 [CSV sample](outputs/d913ae856656/observations-bfc5a6b45b6a/sample.csv) · [JSON sample](outputs/d913ae856656/observations-bfc5a6b45b6a/sample.json) · [Schema](outputs/d913ae856656/observations-bfc5a6b45b6a/schema.json)
 
-| ad\_label | ad\_text | channel\_id | channel\_title | coverage\_pct | duration | duration\_seconds | failure\_note |
+| title | channel\_title | keyword | ad\_label | ad\_text | video\_url | search\_url | market |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | UC\_m9zfnibxweZ5V7FazlzJA | Financial Skills | 100 | 0:50 | 50 | None |
-| None | None | UCZPqG0yh\_xPm2AyLjffbDvw | Ben Parkes | 100 | 20:25 | 1225 | None |
-| None | None | UCV\_zy48AlwwGpdJEka1ay7w | Garage Gym Reviews | 100 | 24:36 | 1476 | None |
-| None | None | UC5uNAOlUDVpI3GjaVtK68hw | airportzo | 100 | 0:24 | 24 | None |
-| None | None | UCA74O63k6i2TZdUvPgFdtLg | Christine's Notebook | 100 | 42:52 | 2572 | None |
+| Index Funds vs Stocks | Financial Skills | index funds explained | None | None | [https://www\.youtube\.com/watch?v=upKtWnAoqbY](<https://www.youtube.com/watch?v=upKtWnAoqbY>) | [https://www\.youtube\.com/results?search\_query=index\+funds\+explained&amp;gl=US&amp;hl=en&amp;persist\_hl=1&amp;persist\_gl=1](<https://www.youtube.com/results?search_query=index+funds+explained&amp;gl=US&amp;hl=en&amp;persist_hl=1&amp;persist_gl=1>) | US |
+| My Complete Guide To Running Shoes\! \(Everything You Need To Know\) | Ben Parkes | running shoes review | None | None | [https://www\.youtube\.com/watch?v=GDL5GVlpuko](<https://www.youtube.com/watch?v=GDL5GVlpuko>) | [https://www\.youtube\.com/results?search\_query=running\+shoes\+review&amp;gl=PT&amp;hl=en&amp;persist\_hl=1&amp;persist\_gl=1](<https://www.youtube.com/results?search_query=running+shoes+review&amp;gl=PT&amp;hl=en&amp;persist_hl=1&amp;persist_gl=1>) | PT |
+| The Best Home Gym Equipment for 2025 According to Coop\! | Garage Gym Reviews | home gym equipment | None | None | [https://www\.youtube\.com/watch?v=V0rAMlsAeQI](<https://www.youtube.com/watch?v=V0rAMlsAeQI>) | [https://www\.youtube\.com/results?search\_query=home\+gym\+equipment&amp;gl=US&amp;hl=en&amp;persist\_hl=1&amp;persist\_gl=1](<https://www.youtube.com/results?search_query=home+gym+equipment&amp;gl=US&amp;hl=en&amp;persist_hl=1&amp;persist_gl=1>) | US |
+| What Does Travel Insurance Actually Cover? ✈️ Complete International Travel Insurance Guide | airportzo | travel insurance explained | None | None | [https://www\.youtube\.com/watch?v=H1c8ZYc1LpQ](<https://www.youtube.com/watch?v=H1c8ZYc1LpQ>) | [https://www\.youtube\.com/results?search\_query=travel\+insurance\+explained&amp;gl=US&amp;hl=en&amp;persist\_hl=1&amp;persist\_gl=1](<https://www.youtube.com/results?search_query=travel+insurance+explained&amp;gl=US&amp;hl=en&amp;persist_hl=1&amp;persist_gl=1>) | US |
+| Meal Prep for Kids &amp; Teens \| Easy Breakfasts &amp; Lunches for the Week | Christine's Notebook | meal prep | None | None | [https://www\.youtube\.com/watch?v=VegTVfu8pbE](<https://www.youtube.com/watch?v=VegTVfu8pbE>) | [https://www\.youtube\.com/results?search\_query=meal\+prep&amp;gl=US&amp;hl=en&amp;persist\_hl=1&amp;persist\_gl=1](<https://www.youtube.com/results?search_query=meal+prep&amp;gl=US&amp;hl=en&amp;persist_hl=1&amp;persist_gl=1>) | US |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,43 +37,43 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| title | text |
+| channel\_title | text |
+| keyword | text |
 | ad\_label | text |
 | ad\_text | text |
-| channel\_id | text |
-| channel\_title | text |
-| coverage\_pct | double precision |
-| duration | text |
-| duration\_seconds | integer |
-| failure\_note | text |
-| is\_live | boolean |
-| is\_promoted | boolean |
-| is\_short | boolean |
-| keyword | text |
-| language | text |
-| market | text |
-| metadata\_complete\_pct | double precision |
-| metadata\_observed\_at | text |
-| observation\_id | text |
-| observed\_at | text |
-| observed\_language | text |
-| observed\_market | text |
-| page\_position | integer |
-| promoted\_slots | integer |
-| published\_at | text |
-| published\_text | text |
-| rank | integer |
-| record\_type | text |
-| result\_type | text |
-| search\_url | text |
-| session\_conditions | text |
-| status | text |
-| target\_results | integer |
-| title | text |
-| video\_id | text |
-| video\_results | integer |
 | video\_url | text |
+| search\_url | text |
+| market | text |
+| language | text |
+| observed\_market | text |
+| observed\_language | text |
+| rank | integer |
+| page\_position | integer |
+| is\_promoted | boolean |
+| promoted\_slots | integer |
+| result\_type | text |
+| record\_type | text |
+| status | text |
+| coverage\_pct | double precision |
+| video\_results | integer |
+| target\_results | integer |
 | view\_count | integer |
 | view\_count\_text | text |
+| published\_at | text |
+| published\_text | text |
+| observed\_at | text |
+| duration | text |
+| duration\_seconds | integer |
+| is\_short | boolean |
+| is\_live | boolean |
+| failure\_note | text |
+| session\_conditions | text |
+| metadata\_observed\_at | text |
+| metadata\_complete\_pct | double precision |
+| channel\_id | text |
+| video\_id | text |
+| observation\_id | text |
 
 ## How the pipeline works
 

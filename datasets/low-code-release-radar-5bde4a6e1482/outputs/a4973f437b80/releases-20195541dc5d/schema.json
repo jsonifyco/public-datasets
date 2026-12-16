@@ -1,6 +1,6 @@
 [
   {
-    "name": "checked_at",
+    "name": "release_name",
     "type": "text"
   },
   {
@@ -10,14 +10,6 @@
   {
     "name": "release_age_days",
     "type": "integer"
-  },
-  {
-    "name": "release_id",
-    "type": "text"
-  },
-  {
-    "name": "release_name",
-    "type": "text"
   },
   {
     "name": "release_notes",
@@ -49,6 +41,14 @@
   },
   {
     "name": "version",
+    "type": "text"
+  },
+  {
+    "name": "checked_at",
+    "type": "text"
+  },
+  {
+    "name": "release_id",
     "type": "text"
   }
 ]

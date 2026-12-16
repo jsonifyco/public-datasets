@@ -8,15 +8,15 @@
     "type": "text"
   },
   {
+    "name": "rank",
+    "type": "integer"
+  },
+  {
     "name": "published_at",
     "type": "text"
   },
   {
     "name": "url",
     "type": "text"
-  },
-  {
-    "name": "rank",
-    "type": "integer"
   }
 ]

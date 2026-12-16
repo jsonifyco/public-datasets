@@ -23,13 +23,13 @@ Published: 2026-12-13T19:51:27.375659Z · Producing pipeline version: 1
 
 [CSV sample](outputs/ac5bf3a14b0c/stories-ccc5ed3d0215/sample.csv) · [JSON sample](outputs/ac5bf3a14b0c/stories-ccc5ed3d0215/sample.json) · [Schema](outputs/ac5bf3a14b0c/stories-ccc5ed3d0215/schema.json)
 
-| title | publisher | published\_at | url | rank |
+| title | publisher | rank | published\_at | url |
 | --- | --- | --- | --- | --- |
-| Justice made more music for GTA VI than the rest of their albums combined | The Verge | 2026\-12\-13T19:43:13Z | [https://www\.theverge\.com/entertainment/1055558/justice\-gta\-vi\-bbc\-interview](<https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview>) | 1 |
-| Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 2026\-12\-13T15:34:23Z | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) | 2 |
-| My favorite albums of 2026 | The Verge | 2026\-12\-13T15:30:00Z | [https://www\.theverge\.com/entertainment/1055235/best\-albums\-of\-2026](<https://www.theverge.com/entertainment/1055235/best-albums-of-2026>) | 3 |
-| Sega wants players to vote on what franchise to bring back in 2027 | The Verge | 2026\-12\-13T15:28:44Z | [https://www\.theverge\.com/games/1055481/sega\-wants\-players\-to\-vote\-on\-what\-franchise\-to\-bring\-back\-in\-2027](<https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027>) | 4 |
-| Boox’s Picco takes the tiny e\-reader crown | The Verge | 2026\-12\-13T15:00:00Z | [https://www\.theverge\.com/tech/1051683/boox\-picco\-e\-ink\-reader\-crosspoint\-reader\-epub\-ebook\-hands\-on](<https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on>) | 5 |
+| Justice made more music for GTA VI than the rest of their albums combined | The Verge | 1 | 2026\-12\-13T19:43:13Z | [https://www\.theverge\.com/entertainment/1055558/justice\-gta\-vi\-bbc\-interview](<https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview>) |
+| Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 2 | 2026\-12\-13T15:34:23Z | [https://www\.theverge\.com/gadgets/1051710/nintendo\-switch\-2\-sports\-resort\-bundle\-holiday\-game\-sale\-2026](<https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026>) |
+| My favorite albums of 2026 | The Verge | 3 | 2026\-12\-13T15:30:00Z | [https://www\.theverge\.com/entertainment/1055235/best\-albums\-of\-2026](<https://www.theverge.com/entertainment/1055235/best-albums-of-2026>) |
+| Sega wants players to vote on what franchise to bring back in 2027 | The Verge | 4 | 2026\-12\-13T15:28:44Z | [https://www\.theverge\.com/games/1055481/sega\-wants\-players\-to\-vote\-on\-what\-franchise\-to\-bring\-back\-in\-2027](<https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027>) |
+| Boox’s Picco takes the tiny e\-reader crown | The Verge | 5 | 2026\-12\-13T15:00:00Z | [https://www\.theverge\.com/tech/1051683/boox\-picco\-e\-ink\-reader\-crosspoint\-reader\-epub\-ebook\-hands\-on](<https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,9 +39,9 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | title | text |
 | publisher | text |
+| rank | integer |
 | published\_at | text |
 | url | text |
-| rank | integer |
 
 ## How the pipeline works
 

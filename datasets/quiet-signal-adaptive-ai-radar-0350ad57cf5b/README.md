@@ -23,13 +23,13 @@ Published: 2026-11-09T09:16:44.334767Z · Producing pipeline version: 1
 
 [CSV sample](outputs/50c345b0be12/signals-c1d2c1df9eab/sample.csv) · [JSON sample](outputs/50c345b0be12/signals-c1d2c1df9eab/sample.json) · [Schema](outputs/50c345b0be12/signals-c1d2c1df9eab/schema.json)
 
-| article\_url | comments | discussion\_url | evidence\_scope | hn\_rank | matched\_term | observed\_at | points |
+| title | points | comments | article\_url | discussion\_url | evidence\_scope | hn\_rank | matched\_term |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [https://github\.com/anthropics/claude\-code/issues/107757](<https://github.com/anthropics/claude-code/issues/107757>) | 533 | [https://news\.ycombinator\.com/item?id=50385272](<https://news.ycombinator.com/item?id=50385272>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 93 | Claude | 2026\-11\-09T09:16:19\.455604\+00:00 | 1606 |
-| [https://sergeykuhne\.com/blog/fighting\-ai\-brain\-fry](<https://sergeykuhne.com/blog/fighting-ai-brain-fry>) | 170 | [https://news\.ycombinator\.com/item?id=50416363](<https://news.ycombinator.com/item?id=50416363>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 25 | AI | 2026\-11\-09T09:08:59\.576000\+00:00 | 242 |
-| [https://www\.thestateofai\.com/news/goldman\-sachs\-claude\-code\-traders\-bankers](<https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers>) | 405 | [https://news\.ycombinator\.com/item?id=50415628](<https://news.ycombinator.com/item?id=50415628>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 18 | Claude | 2026\-11\-09T09:08:08\.997221\+00:00 | 758 |
-| [https://matteoraso\.github\.io/im\-not\-convinced\-the\-ai\-bubble\-exists\.html\#im\-not\-convinced\-the\-ai\-bubble\-exists](<https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists>) | 393 | [https://news\.ycombinator\.com/item?id=50418975](<https://news.ycombinator.com/item?id=50418975>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 4 | AI | 2026\-11\-09T09:05:59\.550399\+00:00 | 252 |
-| [https://www\.anthropic\.com/research/components\-of\-agent\-memory](<https://www.anthropic.com/research/components-of-agent-memory>) | 99 | [https://news\.ycombinator\.com/item?id=50402212](<https://news.ycombinator.com/item?id=50402212>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 75 | Agent | 2026\-11\-09T09:14:23\.949734\+00:00 | 181 |
+| Claude Code sends your email address to websites | 1606 | 533 | [https://github\.com/anthropics/claude\-code/issues/107757](<https://github.com/anthropics/claude-code/issues/107757>) | [https://news\.ycombinator\.com/item?id=50385272](<https://news.ycombinator.com/item?id=50385272>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 93 | Claude |
+| How I Fight AI Brain Fry | 242 | 170 | [https://sergeykuhne\.com/blog/fighting\-ai\-brain\-fry](<https://sergeykuhne.com/blog/fighting-ai-brain-fry>) | [https://news\.ycombinator\.com/item?id=50416363](<https://news.ycombinator.com/item?id=50416363>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 25 | AI |
+| Goldman Sachs is pulling Claude Code from its bankers and traders | 758 | 405 | [https://www\.thestateofai\.com/news/goldman\-sachs\-claude\-code\-traders\-bankers](<https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers>) | [https://news\.ycombinator\.com/item?id=50415628](<https://news.ycombinator.com/item?id=50415628>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 18 | Claude |
+| I'm not convinced the AI bubble exists | 252 | 393 | [https://matteoraso\.github\.io/im\-not\-convinced\-the\-ai\-bubble\-exists\.html\#im\-not\-convinced\-the\-ai\-bubble\-exists](<https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists>) | [https://news\.ycombinator\.com/item?id=50418975](<https://news.ycombinator.com/item?id=50418975>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 4 | AI |
+| The Components of Agent Memory | 181 | 99 | [https://www\.anthropic\.com/research/components\-of\-agent\-memory](<https://www.anthropic.com/research/components-of-agent-memory>) | [https://news\.ycombinator\.com/item?id=50402212](<https://news.ycombinator.com/item?id=50402212>) | Keyword match in HN title/submission only; research prompt is a hypothesis, not a validated user need | 75 | Agent |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,20 +37,20 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| article\_url | text |
+| title | text |
+| points | integer |
 | comments | integer |
+| article\_url | text |
 | discussion\_url | text |
 | evidence\_scope | text |
 | hn\_rank | integer |
 | matched\_term | text |
 | observed\_at | text |
-| points | integer |
 | published\_at | text |
 | research\_prompt | text |
-| story\_id | text |
 | submission\_excerpt | text |
 | theme | text |
-| title | text |
+| story\_id | text |
 
 ## How the pipeline works
 

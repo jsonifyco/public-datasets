@@ -23,13 +23,13 @@ Published: 2026-11-09T06:36:42.884357Z · Producing pipeline version: 10
 
 [CSV sample](outputs/65fddbdd3067/subscriptions-9cac91c1f544/sample.csv) · [JSON sample](outputs/65fddbdd3067/subscriptions-9cac91c1f544/sample.json) · [Schema](outputs/65fddbdd3067/subscriptions-9cac91c1f544/schema.json)
 
-| provider | country | country\_name | local\_currency | plan | price | currency | billing\_unit |
+| provider | plan | price | currency | country\_name | country | local\_currency | billing\_unit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Copilot | NO | Norway | NOK | Microsoft 365 Premium | 259 | NOK | month |
-| Copilot | PH | Philippines | PHP | Microsoft 365 Personal | 489 | PHP | month |
-| ChatGPT | MY | Malaysia | MYR | Free | 0 | MYR | month |
-| ChatGPT | MX | Mexico | MXN | Go | 110 | MXN | month |
-| Claude | VN | Vietnam | VND | Max 20x | 200 | USD | month |
+| Copilot | Microsoft 365 Premium | 259 | NOK | Norway | NO | NOK | month |
+| Copilot | Microsoft 365 Personal | 489 | PHP | Philippines | PH | PHP | month |
+| ChatGPT | Free | 0 | MYR | Malaysia | MY | MYR | month |
+| ChatGPT | Go | 110 | MXN | Mexico | MX | MXN | month |
+| Claude | Max 20x | 200 | USD | Vietnam | VN | VND | month |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,12 +38,12 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | provider | text |
-| country | text |
-| country\_name | text |
-| local\_currency | text |
 | plan | text |
 | price | double precision |
 | currency | text |
+| country\_name | text |
+| country | text |
+| local\_currency | text |
 | billing\_unit | text |
 | billing\_term | text |
 | price\_kind | text |

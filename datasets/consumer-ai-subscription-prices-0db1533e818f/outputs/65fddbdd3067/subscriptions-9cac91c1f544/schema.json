@@ -4,18 +4,6 @@
     "type": "text"
   },
   {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "country_name",
-    "type": "text"
-  },
-  {
-    "name": "local_currency",
-    "type": "text"
-  },
-  {
     "name": "plan",
     "type": "text"
   },
@@ -25,6 +13,18 @@
   },
   {
     "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "country_name",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "local_currency",
     "type": "text"
   },
   {

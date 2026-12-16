@@ -17,13 +17,13 @@ Published: 2026-12-10T20:02:39.963307Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/9c4a72945393/companies-1701cfb023a1/sample.csv) · [JSON sample](outputs/9c4a72945393/companies-1701cfb023a1/sample.json) · [Schema](outputs/9c4a72945393/companies-1701cfb023a1/schema.json)
 
-| legal\_form | team\_size\_named | managing\_directors | managing\_directors\_count | open\_jobs\_count | b2b\_evidence | firm\_score | employee\_count\_range |
+| company\_name | website | country | source\_url | city | target\_clients | coaching\_focus | digital\_ai\_signal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| GmbH | 32 | Frieder Barth, Svea Bielert | 2 | None | Unsere glücklichen Kunden Erfahre, wie wir maßgeschneiderte Konzepte entwickeln – individuell abgestimmt auf die Herausforderungen und Anliegen deines Unternehmens\. | 5 | None |
-| AG | 28 | None | None | None | Sie möchten Ihren Mitarbeitenden neue Entwicklungsimpulse geben? | 5 | None |
-| AG | 20 | Markus Renevey | 1 | None | Wir stärken die Resilienz von Mitarbeitenden, Führungskräften, Jugendlichen, Bürgern – schweizweit und online in 4 Sprachen für KMUs, Grossunternehmen, Behörden\. | 5 | None |
-| GmbH | 9 | None | None | None | Wir buchen regelmäßig Laganda mit Michael und seinem Team, um unsere Offsite\-Meetings zu einem unvergesslichen Erlebnis zu machen\. | 5 | None |
-| GmbH | 6 | Ulrike Jänicke, Claudia Pfeifer | 2 | None | Gründe für Auftragscoaching Begleitung neuer Führungpositionen Weiterentwicklung ausersehener Potenzialträger Coaching als Bestandteil eines Programms für Führungskräfteentwicklung | 5 | None |
+| FRIEDERBARTH GmbH | [https://friederbarth\.de/](<https://friederbarth.de/>) | DE | [https://friederbarth\.de/coaching](<https://friederbarth.de/coaching>) | Hamburg | Both | \["Individual coaching", "Role transition coaching", "Conflict coaching", "Change coaching", "Leadership development"\] | Online coaching |
+| mpw Beratungsteam AG | [http://mpw\.ch/](<http://mpw.ch/>) | CH | [http://mpw\.ch/files/318r\_mpw\_Produkteblatt\_DE\_Management\_Development\_Trainings\.pdf](<http://mpw.ch/files/318r_mpw_Produkteblatt_DE_Management_Development_Trainings.pdf>) | Zürich | Corporate/B2B | \["Career coaching", "Leadership development"\] | Not found on checked pages |
+| Swiss Resilience Hub AG | [https://sr\-hub\.ch/](<https://sr-hub.ch/>) | CH | [https://sr\-hub\.ch/wp\-content/uploads/2025/12/SRH\_staerkende\_Angebote\_2026\.pdf](<https://sr-hub.ch/wp-content/uploads/2025/12/SRH_staerkende_Angebote_2026.pdf>) | Zürich | Both | \["Leadership coaching", "Individual coaching", "Resilience coaching", "Team resilience development"\] | Digital programme |
+| Laganda GmbH | [https://laganda\.de/](<https://laganda.de/>) | DE | [https://laganda\.de/leistungen/sport/](<https://laganda.de/leistungen/sport/>) | Stuttgart | Both | \["Team development", "Leadership development", "Mental performance coaching", "Sports performance coaching"\] | Online coaching |
+| ABIS Consulting | [https://www\.abis\-consulting\.de/](<https://www.abis-consulting.de/>) | DE | [https://www\.abis\-consulting\.de/fileadmin/user\_upload/Flyer/Flyer\_ABIS\_Fuehrungskraefteentwicklung\.pdf](<https://www.abis-consulting.de/fileadmin/user_upload/Flyer/Flyer_ABIS_Fuehrungskraefteentwicklung.pdf>) | Leipzig | Both | \["Business coaching", "Executive coaching", "Leadership development", "Career coaching"\] | Not found on checked pages |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -31,6 +31,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| company\_name | text |
+| website | text |
+| country | text |
+| source\_url | text |
+| city | text |
+| target\_clients | text |
+| coaching\_focus | jsonb |
+| digital\_ai\_signal | text |
+| digital\_ai\_evidence\_quote | text |
+| digital\_ai\_evidence\_url | text |
+| size\_signal | text |
+| size\_source\_url | text |
 | legal\_form | text |
 | team\_size\_named | integer |
 | managing\_directors | text |
@@ -59,18 +71,6 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | plural\_quote | text |
 | band\_source\_url | text |
 | band\_quote | text |
-| company\_name | text |
-| website | text |
-| country | text |
-| city | text |
-| size\_signal | text |
-| size\_source\_url | text |
-| coaching\_focus | jsonb |
-| target\_clients | text |
-| digital\_ai\_signal | text |
-| digital\_ai\_evidence\_quote | text |
-| digital\_ai\_evidence\_url | text |
-| source\_url | text |
 
 ## How the pipeline works
 

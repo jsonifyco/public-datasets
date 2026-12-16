@@ -1,5 +1,53 @@
 [
   {
+    "name": "company_name",
+    "type": "text"
+  },
+  {
+    "name": "website",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "target_clients",
+    "type": "text"
+  },
+  {
+    "name": "coaching_focus",
+    "type": "jsonb"
+  },
+  {
+    "name": "digital_ai_signal",
+    "type": "text"
+  },
+  {
+    "name": "digital_ai_evidence_quote",
+    "type": "text"
+  },
+  {
+    "name": "digital_ai_evidence_url",
+    "type": "text"
+  },
+  {
+    "name": "size_signal",
+    "type": "text"
+  },
+  {
+    "name": "size_source_url",
+    "type": "text"
+  },
+  {
     "name": "legal_form",
     "type": "text"
   },
@@ -109,54 +157,6 @@
   },
   {
     "name": "band_quote",
-    "type": "text"
-  },
-  {
-    "name": "company_name",
-    "type": "text"
-  },
-  {
-    "name": "website",
-    "type": "text"
-  },
-  {
-    "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "city",
-    "type": "text"
-  },
-  {
-    "name": "size_signal",
-    "type": "text"
-  },
-  {
-    "name": "size_source_url",
-    "type": "text"
-  },
-  {
-    "name": "coaching_focus",
-    "type": "jsonb"
-  },
-  {
-    "name": "target_clients",
-    "type": "text"
-  },
-  {
-    "name": "digital_ai_signal",
-    "type": "text"
-  },
-  {
-    "name": "digital_ai_evidence_quote",
-    "type": "text"
-  },
-  {
-    "name": "digital_ai_evidence_url",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
     "type": "text"
   }
 ]

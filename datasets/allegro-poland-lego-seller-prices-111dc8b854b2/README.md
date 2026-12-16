@@ -23,13 +23,13 @@ Published: 2026-11-12T11:38:22.240043Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/cb80154e1305/offers-92ab364e8f43/sample.csv) · [JSON sample](outputs/cb80154e1305/offers-92ab364e8f43/sample.json) · [Schema](outputs/cb80154e1305/offers-92ab364e8f43/schema.json)
 
-| condition | currency | listed\_total\_with\_delivery\_pln | observed\_at\_utc | offer\_id | offer\_title | offer\_url | price\_pln |
+| offer\_title | price\_pln | set\_name | currency | listed\_total\_with\_delivery\_pln | offer\_url | source\_page | set\_number |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| New | PLN | 88\.34 | 2026\-11\-12T11:15:21\.485558\+00:00 | 18064455445 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=18064455445](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=18064455445>) | 77\.85 |
-| New | PLN | 88\.38 | 2026\-11\-12T11:15:21\.485558\+00:00 | 12339099726 | LEGO KLOCKI CREATOR 31146 \- LAWETA CIĘŻARÓWKA TIR Z HELIKOPTEREM 3w1 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=12339099726](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=12339099726>) | 77\.89 |
-| New | PLN | 89\.48 | 2026\-11\-12T11:15:21\.485558\+00:00 | 15030775303 | LEGO Creator 3w1 Samochód Ciężarówka helikopter Cysterna Samolot Auto | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=15030775303](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=15030775303>) | 78\.99 |
-| New | PLN | 90\.39 | 2026\-11\-12T11:15:21\.485558\+00:00 | 15050443848 | LEGO CREATOR 3w1 31146 CIĘŻARÓWKA Z PLATFORMĄ I HELIKOPTEREM zestaw \+7 lat | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=15050443848](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=15050443848>) | 79\.9 |
-| New | PLN | 90\.39 | 2026\-11\-12T11:15:21\.485558\+00:00 | 19110744588 | LEGO 31146 Creator 3w1 Pojazdy Ciężarówka Helikopter Samolot Na Prezent | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=19110744588](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=19110744588>) | 79\.9 |
+| LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | 77\.85 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | PLN | 88\.34 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=18064455445](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=18064455445>) | [https://allegro\.pl/oferty\-produktu/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77](<https://allegro.pl/oferty-produktu/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77>) | 31146 |
+| LEGO KLOCKI CREATOR 31146 \- LAWETA CIĘŻARÓWKA TIR Z HELIKOPTEREM 3w1 | 77\.89 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | PLN | 88\.38 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=12339099726](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=12339099726>) | [https://allegro\.pl/oferty\-produktu/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77](<https://allegro.pl/oferty-produktu/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77>) | 31146 |
+| LEGO Creator 3w1 Samochód Ciężarówka helikopter Cysterna Samolot Auto | 78\.99 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | PLN | 89\.48 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=15030775303](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=15030775303>) | [https://allegro\.pl/oferty\-produktu/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77](<https://allegro.pl/oferty-produktu/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77>) | 31146 |
+| LEGO CREATOR 3w1 31146 CIĘŻARÓWKA Z PLATFORMĄ I HELIKOPTEREM zestaw \+7 lat | 79\.9 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | PLN | 90\.39 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=15050443848](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=15050443848>) | [https://allegro\.pl/oferty\-produktu/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77](<https://allegro.pl/oferty-produktu/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77>) | 31146 |
+| LEGO 31146 Creator 3w1 Pojazdy Ciężarówka Helikopter Samolot Na Prezent | 79\.9 | LEGO Creator 3 w 1 31146 Ciężarówka z platformą i helikopterem | PLN | 90\.39 | [https://allegro\.pl/produkt/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77?offerId=19110744588](<https://allegro.pl/produkt/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77?offerId=19110744588>) | [https://allegro\.pl/oferty\-produktu/lego\-creator\-3\-w\-1\-31146\-ciezarowka\-z\-platforma\-i\-helikopterem\-c94f4167\-e391\-44cb\-85dc\-0ad7bf04ac77](<https://allegro.pl/oferty-produktu/lego-creator-3-w-1-31146-ciezarowka-z-platforma-i-helikopterem-c94f4167-e391-44cb-85dc-0ad7bf04ac77>) | 31146 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,19 +37,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| condition | text |
+| offer\_title | text |
+| price\_pln | double precision |
+| set\_name | text |
 | currency | text |
 | listed\_total\_with\_delivery\_pln | double precision |
+| offer\_url | text |
+| source\_page | text |
+| set\_number | text |
+| seller | text |
+| condition | text |
+| third\_party\_seller | boolean |
 | observed\_at\_utc | text |
 | offer\_id | text |
-| offer\_title | text |
-| offer\_url | text |
-| price\_pln | double precision |
-| seller | text |
-| set\_name | text |
-| set\_number | text |
-| source\_page | text |
-| third\_party\_seller | boolean |
 
 ## How the pipeline works
 

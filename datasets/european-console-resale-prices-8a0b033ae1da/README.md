@@ -23,13 +23,13 @@ Published: 2026-12-14T10:43:47.454725Z · Producing pipeline version: 9
 
 [CSV sample](outputs/100624b69213/prices-fe81f9390ffe/sample.csv) · [JSON sample](outputs/100624b69213/prices-fe81f9390ffe/sample.json) · [Schema](outputs/100624b69213/prices-fe81f9390ffe/schema.json)
 
-| observation\_id | model | match\_key | match\_status | title | condition | condition\_original | price |
+| image\_url | title | model | price | currency | price\_eur | condition | sale\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| c8a10b1a471b941e5042a59362a6ac6362441e1f67a6e6cccac318058c0cfe12 | ps5 825 disc | None | unresolved | Sony PS5 Blu\-Ray Edition Console | used | Come nuovo \- perfetto o ricondizionato | 580 |
-| 083d7dfe4eeb70d9b536696073d2fe40560bad6f202922b94088846409ab4149 | ps5 slim | None | unresolved | Ps5 slim,controller ps5 | used | Very good | 3000 |
-| 5a51493080d73f90c53d2feb31eabb670b22d7a7327b4711b6a61a385b376469 | PS5 | None | unavailable | Back Market Germany: no verified PS5 offer | unknown | None | None |
-| a15945341bbe3ff007f294c9d901be637a5a6e15221fe42a561508605ba2802e | PS5 | None | unavailable | Back Market Italy: no verified PS5 offer | unknown | None | None |
-| e6e10860fd5216f6ffaf4c2c99c65632385877afd876c2c9d6834cbd6a8afb15 | ps5 original 825 disc | ps5\|original\|825\|disc | matched | Sony Playstation PS5 console disc version CFI\-1215A low firmware sealed new\! | new | Neu, mit Etikett | 371 |
+| [https://images\.sbito\.it/api/v1/sbt\-ads\-images\-pro/images/3a/3a8a29c7\-fa85\-44ba\-bc9f\-86691a748b9d?rule=fullscreen\-1x\-auto](<https://images.sbito.it/api/v1/sbt-ads-images-pro/images/3a/3a8a29c7-fa85-44ba-bc9f-86691a748b9d?rule=fullscreen-1x-auto>) | Sony PS5 Blu\-Ray Edition Console | ps5 825 disc | 580 | EUR | 580 | used | asking |
+| [https://images1\.vinted\.net/t/02\_003d1\_3V7JCjMTXWGvRkQ9rDLGgaRp/f800/67078532\.webp?s=e308fa2bea644896e49743255fae64de14e5fdbe](<https://images1.vinted.net/t/02_003d1_3V7JCjMTXWGvRkQ9rDLGgaRp/f800/67078532.webp?s=e308fa2bea644896e49743255fae64de14e5fdbe>) | Ps5 slim,controller ps5 | ps5 slim | 3000 | RON | 560\.84 | used | asking |
+| None | Back Market Germany: no verified PS5 offer | PS5 | None | EUR | None | unknown | unavailable |
+| None | Back Market Italy: no verified PS5 offer | PS5 | None | EUR | None | unknown | unavailable |
+| [https://images1\.vinted\.net/t/02\_01b6a\_gXNHbsdecgPYNvv4GXcjTcQf/f800/7ded4980\.webp?s=55a3fa0b7a479f4fe5c60d7211335b86aaedbc39](<https://images1.vinted.net/t/02_01b6a_gXNHbsdecgPYNvv4GXcjTcQf/f800/7ded4980.webp?s=55a3fa0b7a479f4fe5c60d7211335b86aaedbc39>) | Sony Playstation PS5 console disc version CFI\-1215A low firmware sealed new\! | ps5 original 825 disc | 371 | EUR | 371 | new | asking |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,37 +37,37 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| observation\_id | text |
-| model | text |
-| match\_key | text |
-| match\_status | text |
+| image\_url | text |
 | title | text |
-| condition | text |
-| condition\_original | text |
+| model | text |
 | price | double precision |
 | currency | text |
 | price\_eur | double precision |
-| listed\_date | text |
-| listed\_date\_text | text |
-| sold\_or\_removed\_date | text |
+| condition | text |
 | sale\_status | text |
 | source | text |
+| source\_url | text |
 | country | text |
 | market\_country | text |
-| source\_url | text |
-| source\_model\_number | text |
+| listed\_date | text |
+| sold\_or\_removed\_date | text |
+| condition\_original | text |
 | is\_bundle | boolean |
 | best\_offer\_accepted | boolean |
 | comparison\_eligible | boolean |
+| match\_status | text |
+| source\_model\_number | text |
 | identity\_evidence | text |
-| price\_evidence | text |
 | date\_note | text |
-| observed\_at | text |
-| fx\_date | text |
-| fx\_units\_per\_eur | double precision |
-| image\_url | text |
-| image\_urls | jsonb |
+| listed\_date\_text | text |
 | image\_status | text |
+| image\_urls | jsonb |
+| price\_evidence | text |
+| fx\_date | text |
+| observed\_at | text |
+| fx\_units\_per\_eur | double precision |
+| match\_key | text |
+| observation\_id | text |
 
 ## How the pipeline works
 

@@ -1,18 +1,6 @@
 [
   {
-    "name": "observation_id",
-    "type": "text"
-  },
-  {
-    "name": "model",
-    "type": "text"
-  },
-  {
-    "name": "match_key",
-    "type": "text"
-  },
-  {
-    "name": "match_status",
+    "name": "image_url",
     "type": "text"
   },
   {
@@ -20,11 +8,7 @@
     "type": "text"
   },
   {
-    "name": "condition",
-    "type": "text"
-  },
-  {
-    "name": "condition_original",
+    "name": "model",
     "type": "text"
   },
   {
@@ -40,15 +24,7 @@
     "type": "double precision"
   },
   {
-    "name": "listed_date",
-    "type": "text"
-  },
-  {
-    "name": "listed_date_text",
-    "type": "text"
-  },
-  {
-    "name": "sold_or_removed_date",
+    "name": "condition",
     "type": "text"
   },
   {
@@ -60,6 +36,10 @@
     "type": "text"
   },
   {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
     "name": "country",
     "type": "text"
   },
@@ -68,11 +48,15 @@
     "type": "text"
   },
   {
-    "name": "source_url",
+    "name": "listed_date",
     "type": "text"
   },
   {
-    "name": "source_model_number",
+    "name": "sold_or_removed_date",
+    "type": "text"
+  },
+  {
+    "name": "condition_original",
     "type": "text"
   },
   {
@@ -88,11 +72,15 @@
     "type": "boolean"
   },
   {
-    "name": "identity_evidence",
+    "name": "match_status",
     "type": "text"
   },
   {
-    "name": "price_evidence",
+    "name": "source_model_number",
+    "type": "text"
+  },
+  {
+    "name": "identity_evidence",
     "type": "text"
   },
   {
@@ -100,19 +88,11 @@
     "type": "text"
   },
   {
-    "name": "observed_at",
+    "name": "listed_date_text",
     "type": "text"
   },
   {
-    "name": "fx_date",
-    "type": "text"
-  },
-  {
-    "name": "fx_units_per_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "image_url",
+    "name": "image_status",
     "type": "text"
   },
   {
@@ -120,7 +100,27 @@
     "type": "jsonb"
   },
   {
-    "name": "image_status",
+    "name": "price_evidence",
+    "type": "text"
+  },
+  {
+    "name": "fx_date",
+    "type": "text"
+  },
+  {
+    "name": "observed_at",
+    "type": "text"
+  },
+  {
+    "name": "fx_units_per_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "match_key",
+    "type": "text"
+  },
+  {
+    "name": "observation_id",
     "type": "text"
   }
 ]

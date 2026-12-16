@@ -4,11 +4,11 @@
     "type": "text"
   },
   {
-    "name": "cpu_seconds",
+    "name": "elapsed_seconds",
     "type": "double precision"
   },
   {
-    "name": "elapsed_seconds",
+    "name": "cpu_seconds",
     "type": "double precision"
   },
   {

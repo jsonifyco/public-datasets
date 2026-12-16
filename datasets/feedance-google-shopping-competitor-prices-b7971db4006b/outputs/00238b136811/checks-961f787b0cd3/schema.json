@@ -1,38 +1,6 @@
 [
   {
-    "name": "browser_pagination_requests",
-    "type": "jsonb"
-  },
-  {
-    "name": "catalog_id",
-    "type": "text"
-  },
-  {
-    "name": "comparison_summaries_excluded",
-    "type": "integer"
-  },
-  {
-    "name": "complete",
-    "type": "boolean"
-  },
-  {
     "name": "country",
-    "type": "text"
-  },
-  {
-    "name": "discovery_required",
-    "type": "boolean"
-  },
-  {
-    "name": "empty_source_placeholders",
-    "type": "integer"
-  },
-  {
-    "name": "live_more_control",
-    "type": "boolean"
-  },
-  {
-    "name": "mapping_status",
     "type": "text"
   },
   {
@@ -40,11 +8,15 @@
     "type": "integer"
   },
   {
-    "name": "pagination_terminal",
+    "name": "complete",
+    "type": "boolean"
+  },
+  {
+    "name": "status",
     "type": "text"
   },
   {
-    "name": "product_id",
+    "name": "mapping_status",
     "type": "text"
   },
   {
@@ -52,15 +24,43 @@
     "type": "text"
   },
   {
-    "name": "requests",
-    "type": "jsonb"
-  },
-  {
     "name": "scanned_at",
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "discovery_required",
+    "type": "boolean"
+  },
+  {
+    "name": "pagination_terminal",
+    "type": "text"
+  },
+  {
+    "name": "live_more_control",
+    "type": "boolean"
+  },
+  {
+    "name": "empty_source_placeholders",
+    "type": "integer"
+  },
+  {
+    "name": "comparison_summaries_excluded",
+    "type": "integer"
+  },
+  {
+    "name": "requests",
+    "type": "jsonb"
+  },
+  {
+    "name": "browser_pagination_requests",
+    "type": "jsonb"
+  },
+  {
+    "name": "product_id",
+    "type": "text"
+  },
+  {
+    "name": "catalog_id",
     "type": "text"
   }
 ]

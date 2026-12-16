@@ -23,13 +23,13 @@ Published: 2026-11-09T11:05:24.629643Z · Producing pipeline version: 2
 
 [CSV sample](outputs/15a77f8665eb/signals-c1d2c1df9eab/sample.csv) · [JSON sample](outputs/15a77f8665eb/signals-c1d2c1df9eab/sample.json) · [Schema](outputs/15a77f8665eb/signals-c1d2c1df9eab/schema.json)
 
-| alert\_status | area\_polygons | coordinate\_note | dedupe\_evidence | event\_date | incident\_id | incident\_type | kind |
+| title | incident\_type | event\_date | locations | url | source | severity | alert\_status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| None | None | Source coordinate; for a road segment this is an endpoint, not the entire affected area\. | Exact source identity; no cross\-source match asserted\. | None | DGT:29822198 | traffic | signal |
-| None | None | Source coordinate; for a road segment this is an endpoint, not the entire affected area\. | Exact source identity; no cross\-source match asserted\. | None | DGT:29820375 | traffic | signal |
-| None | None | Source coordinate; for a road segment this is an endpoint, not the entire affected area\. | Exact source identity; no cross\-source match asserted\. | None | DGT:29816841 | traffic | signal |
-| Actual | \["36\.37,\-5\.58 36\.37,\-5\.45 36\.33,\-5\.39 36\.33,\-5\.32 36\.34,\-5\.27 36\.31,\-5\.25 36\.25,\-5\.29 36\.23,\-5\.31 36\.15,\-5\.34 36\.18,\-5\.38 36\.18,\-5\.43 36\.14,\-5\.45 36\.08,\-5\.42 36\.05,\-5\.46 36\.06,\-5\.48 36\.02,\-5\.57 36\.01,\-5\.61 36\.05,\-5\.65 36\.06,\-5\.71 36\.09,\-5\.77 36\.08,\-5\.8 36\.13,\-5\.84 36\.17,\-5\.82 36\.22,\-5\.78 36\.25,\-5\.79 36\.27,\-5\.76 36\.22,\-5\.69 36\.25,\-5\.68 36\.32,\-5\.61 36\.34,\-5\.57 36\.37,\-5\.58"\] | Warning polygons supplied by source; no single incident point\. | Exact source identity; no cross\-source match asserted\. | None | AEMET:fe8261a2c981c6af2827ba97 | weather alert | signal |
-| None | None | Source coordinate; for a road segment this is an endpoint, not the entire affected area\. | Exact source identity; no cross\-source match asserted\. | None | DGT:29857278 | traffic | signal |
+| vehicleObstruction · DP\-7001 · As Pontes de García Rodríguez · A Coruña | traffic | None | None | [https://nap\.dgt\.es/datex2/v3/dgt/SituationPublication/datex2\_v37\.xml\#29822198](<https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml#29822198>) | DGT | None | None |
+| vehicleObstruction · N\-330 · Zaragoza · Zaragoza | traffic | None | None | [https://nap\.dgt\.es/datex2/v3/dgt/SituationPublication/datex2\_v37\.xml\#29820375](<https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml#29820375>) | DGT | None | None |
+| abnormalTraffic · A\-5 · Navalcarnero · Madrid | traffic | None | None | [https://nap\.dgt\.es/datex2/v3/dgt/SituationPublication/datex2\_v37\.xml\#29816841](<https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml#29816841>) | DGT | medium | None |
+| Aviso de lluvias de nivel amarillo\. Estrecho | weather alert | None | \["Estrecho"\] | [https://www\.aemet\.es/documentos\_d/eltiempo/prediccion/avisos/cap/Z\_CAP\_C\_LEMM\_20261109104951\_AFAZ611104PRP21123\.xml](<https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261109104951_AFAZ611104PRP21123.xml>) | AEMET | amarillo | Actual |
+| vehicleObstruction · LU\-P\-2601 · Xove · Lugo | traffic | None | None | [https://nap\.dgt\.es/datex2/v3/dgt/SituationPublication/datex2\_v37\.xml\#29857278](<https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml#29857278>) | DGT | None | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,41 +37,41 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| alert\_status | text |
-| area\_polygons | jsonb |
-| coordinate\_note | text |
-| dedupe\_evidence | text |
-| event\_date | text |
-| incident\_id | text |
-| incident\_type | text |
-| kind | text |
-| last\_observed\_at | text |
-| latitude | double precision |
-| locations | jsonb |
-| longitude | double precision |
-| message\_type | text |
-| municipality | text |
-| observed\_at | text |
-| province | text |
-| publication\_precision | text |
-| published\_at | text |
-| record\_id | text |
-| reports | jsonb |
-| severity | text |
-| source | text |
-| source\_count | integer |
-| source\_created\_at | text |
-| source\_id | text |
-| source\_references | text |
-| source\_type | text |
-| source\_url | text |
-| source\_version | text |
-| sources | jsonb |
-| summary\_body | text |
 | title | text |
+| incident\_type | text |
+| event\_date | text |
+| locations | jsonb |
 | url | text |
+| source | text |
+| severity | text |
+| alert\_status | text |
+| message\_type | text |
+| published\_at | text |
 | valid\_from | text |
 | valid\_to | text |
+| municipality | text |
+| province | text |
+| latitude | double precision |
+| longitude | double precision |
+| coordinate\_note | text |
+| area\_polygons | jsonb |
+| summary\_body | text |
+| source\_type | text |
+| source\_count | integer |
+| observed\_at | text |
+| last\_observed\_at | text |
+| source\_created\_at | text |
+| publication\_precision | text |
+| source\_url | text |
+| source\_references | text |
+| kind | text |
+| dedupe\_evidence | text |
+| reports | jsonb |
+| sources | jsonb |
+| source\_version | text |
+| incident\_id | text |
+| source\_id | text |
+| record\_id | text |
 
 ## Spain public\-safety signals / coverage
 
@@ -80,13 +80,13 @@ Published: 2026-11-09T11:05:24.629643Z · Producing pipeline version: 2
 
 [CSV sample](outputs/15a77f8665eb/coverage-c3a3091b9d32/sample.csv) · [JSON sample](outputs/15a77f8665eb/coverage-c3a3091b9d32/sample.json) · [Schema](outputs/15a77f8665eb/coverage-c3a3091b9d32/schema.json)
 
-| checked\_at | coverage\_note | current\_signals | detail\_failure\_count | detail\_failures | duplicate\_links | excluded\_count | failure |
+| kind | current\_signals | coverage\_note | source | source\_url | source\_type | status | checked\_at |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-09T11:00:49\.306177\+00:00 | Official Ministry releases include Policía Nacional and civil\-protection notices; selective published coverage\. | 0 | 0 | \[\] | None | 10 | None |
-| 2026\-11\-09T11:00:49\.017139\+00:00 | Public communications only\. CAT112 open data aggregates monthly counts and is not a live incident feed\. | 0 | 0 | \[\] | None | 0 | None |
-| 2026\-11\-09T11:00:50\.922147\+00:00 | Public communications only\. No open incident stream verified; institutional SMS/email and private emergency tracking are excluded\. | 0 | 0 | \[\] | None | 0 | No dated article links discovered on this public index\. This is not proof that no incidents occurred\. |
-| 2026\-11\-09T11:00:49\.304542\+00:00 | Recent public notices from the press index\. | 0 | 0 | \[\] | None | 5 | None |
-| 2026\-11\-09T11:00:48\.293925\+00:00 | Current warnings and forecast horizon; removed warnings before first collection cannot be replayed\. | 224 | 0 | \[\] | None | 0 | None |
+| coverage | 0 | Official Ministry releases include Policía Nacional and civil\-protection notices; selective published coverage\. | Ministerio del Interior / Policía Nacional | [https://www\.interior\.gob\.es/opencms/es/prensa/noticias/](<https://www.interior.gob.es/opencms/es/prensa/noticias/>) | official | no\_recent\_signals | 2026\-11\-09T11:00:49\.306177\+00:00 |
+| coverage | 0 | Public communications only\. CAT112 open data aggregates monthly counts and is not a live incident feed\. | CAT112 \(Govern\.cat\) | [https://govern\.cat/salapremsa/api/v1/rss/search?objectType=1&amp;departament=401](<https://govern.cat/salapremsa/api/v1/rss/search?objectType=1&amp;departament=401>) | official | no\_recent\_signals | 2026\-11\-09T11:00:49\.017139\+00:00 |
+| coverage | 0 | Public communications only\. No open incident stream verified; institutional SMS/email and private emergency tracking are excluded\. | 112 Comunidad de Madrid | [https://www\.comunidad\.madrid/seguridad\-emergencias\-asem\-112](<https://www.comunidad.madrid/seguridad-emergencias-asem-112>) | official | coverage\_gap | 2026\-11\-09T11:00:50\.922147\+00:00 |
+| coverage | 0 | Recent public notices from the press index\. | Protección Civil España | [https://www\.proteccioncivil\.es/sala\-de\-prensa/notas\-prensa](<https://www.proteccioncivil.es/sala-de-prensa/notas-prensa>) | official | no\_recent\_signals | 2026\-11\-09T11:00:49\.304542\+00:00 |
+| coverage | 224 | Current warnings and forecast horizon; removed warnings before first collection cannot be replayed\. | AEMET | [https://www\.aemet\.es/documentos\_d/eltiempo/prediccion/avisos/rss/CAP\_AFAE\_RSS\.xml](<https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_RSS.xml>) | official | ok | 2026\-11\-09T11:00:48\.293925\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -94,23 +94,23 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| checked\_at | text |
-| coverage\_note | text |
-| current\_signals | integer |
-| detail\_failure\_count | integer |
-| detail\_failures | jsonb |
-| duplicate\_links | integer |
-| excluded\_count | integer |
-| failure | text |
-| history\_start | text |
 | kind | text |
-| observed\_count | integer |
-| oldest\_listing\_at | text |
-| retained\_signals | integer |
+| current\_signals | integer |
+| coverage\_note | text |
 | source | text |
-| source\_type | text |
 | source\_url | text |
+| source\_type | text |
 | status | text |
+| checked\_at | text |
+| history\_start | text |
+| oldest\_listing\_at | text |
+| observed\_count | integer |
+| retained\_signals | integer |
+| excluded\_count | integer |
+| duplicate\_links | integer |
+| detail\_failure\_count | integer |
+| failure | text |
+| detail\_failures | jsonb |
 
 ## How the pipeline works
 

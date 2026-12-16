@@ -1,26 +1,6 @@
 [
   {
-    "name": "alert_status",
-    "type": "text"
-  },
-  {
-    "name": "area_polygons",
-    "type": "jsonb"
-  },
-  {
-    "name": "coordinate_note",
-    "type": "text"
-  },
-  {
-    "name": "dedupe_evidence",
-    "type": "text"
-  },
-  {
-    "name": "event_date",
-    "type": "text"
-  },
-  {
-    "name": "incident_id",
+    "name": "title",
     "type": "text"
   },
   {
@@ -28,59 +8,15 @@
     "type": "text"
   },
   {
-    "name": "kind",
+    "name": "event_date",
     "type": "text"
-  },
-  {
-    "name": "last_observed_at",
-    "type": "text"
-  },
-  {
-    "name": "latitude",
-    "type": "double precision"
   },
   {
     "name": "locations",
     "type": "jsonb"
   },
   {
-    "name": "longitude",
-    "type": "double precision"
-  },
-  {
-    "name": "message_type",
-    "type": "text"
-  },
-  {
-    "name": "municipality",
-    "type": "text"
-  },
-  {
-    "name": "observed_at",
-    "type": "text"
-  },
-  {
-    "name": "province",
-    "type": "text"
-  },
-  {
-    "name": "publication_precision",
-    "type": "text"
-  },
-  {
-    "name": "published_at",
-    "type": "text"
-  },
-  {
-    "name": "record_id",
-    "type": "text"
-  },
-  {
-    "name": "reports",
-    "type": "jsonb"
-  },
-  {
-    "name": "severity",
+    "name": "url",
     "type": "text"
   },
   {
@@ -88,47 +24,19 @@
     "type": "text"
   },
   {
-    "name": "source_count",
-    "type": "integer"
-  },
-  {
-    "name": "source_created_at",
+    "name": "severity",
     "type": "text"
   },
   {
-    "name": "source_id",
+    "name": "alert_status",
     "type": "text"
   },
   {
-    "name": "source_references",
+    "name": "message_type",
     "type": "text"
   },
   {
-    "name": "source_type",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
-    "type": "text"
-  },
-  {
-    "name": "source_version",
-    "type": "text"
-  },
-  {
-    "name": "sources",
-    "type": "jsonb"
-  },
-  {
-    "name": "summary_body",
-    "type": "text"
-  },
-  {
-    "name": "title",
-    "type": "text"
-  },
-  {
-    "name": "url",
+    "name": "published_at",
     "type": "text"
   },
   {
@@ -137,6 +45,98 @@
   },
   {
     "name": "valid_to",
+    "type": "text"
+  },
+  {
+    "name": "municipality",
+    "type": "text"
+  },
+  {
+    "name": "province",
+    "type": "text"
+  },
+  {
+    "name": "latitude",
+    "type": "double precision"
+  },
+  {
+    "name": "longitude",
+    "type": "double precision"
+  },
+  {
+    "name": "coordinate_note",
+    "type": "text"
+  },
+  {
+    "name": "area_polygons",
+    "type": "jsonb"
+  },
+  {
+    "name": "summary_body",
+    "type": "text"
+  },
+  {
+    "name": "source_type",
+    "type": "text"
+  },
+  {
+    "name": "source_count",
+    "type": "integer"
+  },
+  {
+    "name": "observed_at",
+    "type": "text"
+  },
+  {
+    "name": "last_observed_at",
+    "type": "text"
+  },
+  {
+    "name": "source_created_at",
+    "type": "text"
+  },
+  {
+    "name": "publication_precision",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "source_references",
+    "type": "text"
+  },
+  {
+    "name": "kind",
+    "type": "text"
+  },
+  {
+    "name": "dedupe_evidence",
+    "type": "text"
+  },
+  {
+    "name": "reports",
+    "type": "jsonb"
+  },
+  {
+    "name": "sources",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_version",
+    "type": "text"
+  },
+  {
+    "name": "incident_id",
+    "type": "text"
+  },
+  {
+    "name": "source_id",
+    "type": "text"
+  },
+  {
+    "name": "record_id",
     "type": "text"
   }
 ]

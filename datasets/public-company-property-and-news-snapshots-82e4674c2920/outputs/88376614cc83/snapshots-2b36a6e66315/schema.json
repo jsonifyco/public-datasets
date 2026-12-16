@@ -1,0 +1,26 @@
+[
+  {
+    "name": "title",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "facts",
+    "type": "jsonb"
+  },
+  {
+    "name": "source_slug",
+    "type": "text"
+  },
+  {
+    "name": "source_dataset_version",
+    "type": "integer"
+  },
+  {
+    "name": "source_dataset_id",
+    "type": "text"
+  }
+]

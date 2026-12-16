@@ -1,23 +1,27 @@
 [
   {
+    "name": "item",
+    "type": "text"
+  },
+  {
+    "name": "price",
+    "type": "double precision"
+  },
+  {
     "name": "currency",
     "type": "text"
+  },
+  {
+    "name": "variant_qty",
+    "type": "integer"
   },
   {
     "name": "fetched_at_utc",
     "type": "text"
   },
   {
-    "name": "item",
-    "type": "text"
-  },
-  {
     "name": "notes",
     "type": "text"
-  },
-  {
-    "name": "price",
-    "type": "double precision"
   },
   {
     "name": "source",
@@ -26,9 +30,5 @@
   {
     "name": "url",
     "type": "text"
-  },
-  {
-    "name": "variant_qty",
-    "type": "integer"
   }
 ]

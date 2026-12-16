@@ -23,13 +23,13 @@ Published: 2026-11-16T10:31:45.634983Z · Producing pipeline version: 1
 
 [CSV sample](outputs/8dc04f188e90/rentals-14788a425070/sample.csv) · [JSON sample](outputs/8dc04f188e90/rentals-14788a425070/sample.json) · [Schema](outputs/8dc04f188e90/rentals-14788a425070/schema.json)
 
-| advertised\_living\_area\_m2 | available\_from | bedrooms | city | collected\_at | cost\_evidence | days\_online | energy\_label |
+| city | monthly\_rent\_eur | bedrooms | street | service\_costs\_eur | url | source\_urls | source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 79 | From 01\-01\-2027 | 2 | Utrecht | 2026\-11\-10T18:54:32\.444169\+00:00 | “Rental price €2,250 per month, excluding gas, water, electricity, TV, internet and municipal taxes\. The rental price includes service charges, laminate flooring and kitchen appliances” | 8 | A |
-| 60 | From 01\-12\-2026 | 2 | Utrecht | 2026\-11\-10T18:41:11\.240117\+00:00 | Basic rent: € 1950 \(excl\. G/W/E\) Service costs: € 40 Total rent: € 1990 \(excl\. G/W/E\) | 0 | B |
-| 22 | In consultation | None | The Hague | 2026\-11\-10T18:55:15\.569196\+00:00 | Rental price: € 810 per month\. Studio B1: approx\. 22 m² € 809\.30, 18 months\. The amounts stated are net rents\. Service charges and any additional costs are not included\. | 5 | A |
-| 25 | Immediately | None | Rotterdam | 2026\-11\-10T18:40:53\.177158\+00:00 | “Rent \(excluding bills\): € 727 per month”; “Other costs: €75”; “Rent \(all bills included\): €802”; “Monthly rent: €802\.34, including service charges, excluding utilities and internet” | 0 | None |
-| 90 | From 01\-12\-2026 | 2 | Rotterdam | 2026\-11\-10T18:47:08\.304770\+00:00 | Rent \(excluding bills\): € 1\.850 per month; Rent \(all bills included\): €2,100; Advance payment for utility: € 250,00 per month\. Service costs: € 50,00 per month\. | 0 | None |
+| Utrecht | 2250 | 2 | Hartingstraat 250 | None | [https://www\.pararius\.com/apartment\-for\-rent/utrecht/cc856d52/hartingstraat](<https://www.pararius.com/apartment-for-rent/utrecht/cc856d52/hartingstraat>) | \["[https://www\.pararius\.com/apartment\-for\-rent/utrecht/cc856d52/hartingstraat](<https://www.pararius.com/apartment-for-rent/utrecht/cc856d52/hartingstraat>)"\] | Pararius |
+| Utrecht | 1950 | 2 | Piet Heinstraat 1 A | 40 | [https://www\.pararius\.com/apartment\-for\-rent/utrecht/be7c364c/piet\-heinstraat](<https://www.pararius.com/apartment-for-rent/utrecht/be7c364c/piet-heinstraat>) | \["[https://www\.pararius\.com/apartment\-for\-rent/utrecht/be7c364c/piet\-heinstraat](<https://www.pararius.com/apartment-for-rent/utrecht/be7c364c/piet-heinstraat>)"\] | Pararius |
+| The Hague | 810 | None | Medemblikstraat | None | [https://www\.pararius\.com/studio\-for\-rent/den\-haag/40eaaf64/medemblikstraat](<https://www.pararius.com/studio-for-rent/den-haag/40eaaf64/medemblikstraat>) | \["[https://www\.pararius\.com/studio\-for\-rent/den\-haag/40eaaf64/medemblikstraat](<https://www.pararius.com/studio-for-rent/den-haag/40eaaf64/medemblikstraat>)"\] | Pararius |
+| Rotterdam | 727 | None | Berkelselaan | None | [https://www\.pararius\.com/room\-for\-rent/rotterdam/bbc44c0d/berkelselaan](<https://www.pararius.com/room-for-rent/rotterdam/bbc44c0d/berkelselaan>) | \["[https://www\.pararius\.com/room\-for\-rent/rotterdam/bbc44c0d/berkelselaan](<https://www.pararius.com/room-for-rent/rotterdam/bbc44c0d/berkelselaan>)"\] | Pararius |
+| Rotterdam | 1850 | 2 | Nieuwe Binnenweg | 50 | [https://www\.pararius\.com/apartment\-for\-rent/rotterdam/e955fe72/nieuwe\-binnenweg](<https://www.pararius.com/apartment-for-rent/rotterdam/e955fe72/nieuwe-binnenweg>) | \["[https://www\.pararius\.com/apartment\-for\-rent/rotterdam/e955fe72/nieuwe\-binnenweg](<https://www.pararius.com/apartment-for-rent/rotterdam/e955fe72/nieuwe-binnenweg>)"\] | Pararius |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,37 +37,37 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| advertised\_living\_area\_m2 | double precision |
-| available\_from | text |
-| bedrooms | integer |
 | city | text |
-| collected\_at | text |
-| cost\_evidence | text |
-| days\_online | integer |
-| energy\_label | text |
-| furnishing | text |
-| letting\_agent | text |
-| listed\_date | text |
-| listing\_id | text |
-| listing\_type | text |
-| match\_basis | text |
 | monthly\_rent\_eur | double precision |
+| bedrooms | integer |
+| street | text |
+| service\_costs\_eur | double precision |
+| url | text |
+| source\_urls | jsonb |
+| source | text |
+| sources | jsonb |
+| source\_listings | jsonb |
+| listing\_type | text |
+| advertised\_living\_area\_m2 | double precision |
+| size\_m2 | double precision |
+| size\_basis | text |
+| rooms | integer |
 | neighbourhood | text |
 | postcode | text |
-| property\_id | text |
-| rent\_basis\_unclear | boolean |
-| rent\_conflict | boolean |
+| available\_from | text |
+| furnishing | text |
+| energy\_label | text |
 | rent\_inclusions | text |
-| rooms | integer |
-| service\_costs\_eur | double precision |
-| size\_basis | text |
-| size\_m2 | double precision |
-| source | text |
-| source\_listings | jsonb |
-| source\_urls | jsonb |
-| sources | jsonb |
-| street | text |
-| url | text |
+| rent\_conflict | boolean |
+| rent\_basis\_unclear | boolean |
+| cost\_evidence | text |
+| letting\_agent | text |
+| listed\_date | text |
+| days\_online | integer |
+| match\_basis | text |
+| collected\_at | text |
+| listing\_id | text |
+| property\_id | text |
 
 ## How the pipeline works
 

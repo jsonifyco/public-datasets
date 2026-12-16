@@ -1,27 +1,11 @@
 [
   {
-    "name": "capture_date",
-    "type": "text"
-  },
-  {
-    "name": "class",
+    "name": "player",
     "type": "text"
   },
   {
     "name": "nil_valuation_usd",
     "type": "integer"
-  },
-  {
-    "name": "player",
-    "type": "text"
-  },
-  {
-    "name": "position",
-    "type": "text"
-  },
-  {
-    "name": "profile_url",
-    "type": "text"
   },
   {
     "name": "rank",
@@ -32,7 +16,19 @@
     "type": "text"
   },
   {
-    "name": "snapshot_key",
+    "name": "position",
+    "type": "text"
+  },
+  {
+    "name": "class",
+    "type": "text"
+  },
+  {
+    "name": "profile_url",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
     "type": "text"
   },
   {
@@ -40,7 +36,11 @@
     "type": "integer"
   },
   {
-    "name": "source_url",
+    "name": "capture_date",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_key",
     "type": "text"
   }
 ]

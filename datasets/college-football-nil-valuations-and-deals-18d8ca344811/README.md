@@ -23,13 +23,13 @@ Published: 2026-12-14T08:10:10.298848Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/valuations-950174dc721f/sample.csv) · [JSON sample](outputs/760e3739ff27/valuations-950174dc721f/sample.json) · [Schema](outputs/760e3739ff27/valuations-950174dc721f/schema.json)
 
-| capture\_date | class | nil\_valuation\_usd | player | position | profile\_url | rank | school |
+| player | nil\_valuation\_usd | rank | school | position | class | profile\_url | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-23 | RedShirt Junior | 2000000 | Nico Iamaleava | QB | [https://www\.on3\.com/rivals/nico\-iamaleava\-145284/nil/](<https://www.on3.com/rivals/nico-iamaleava-145284/nil/>) | 31 | UCLA |
-| 2026\-11\-30 | RedShirt Sophomore | 1000000 | Williams Nwaneri | EDGE | [https://www\.on3\.com/rivals/williams\-nwaneri\-147169/nil/](<https://www.on3.com/rivals/williams-nwaneri-147169/nil/>) | 91 | Nebraska |
-| 2026\-11\-22 | RedShirt Junior | 3000000 | Marcel Reed | QB | [https://www\.on3\.com/rivals/marcel\-reed\-82333/nil/](<https://www.on3.com/rivals/marcel-reed-82333/nil/>) | 15 | Texas A&amp;M |
-| 2026\-11\-23 | Senior | 1500000 | Trevor Goosby | OT | [https://www\.on3\.com/rivals/trevor\-goosby\-148200/nil/](<https://www.on3.com/rivals/trevor-goosby-148200/nil/>) | 62 | Texas |
-| 2026\-11\-22 | RedShirt Senior | 3000000 | Kevin Jennings | QB | [https://www\.on3\.com/rivals/kevin\-jennings\-149795/nil/](<https://www.on3.com/rivals/kevin-jennings-149795/nil/>) | 14 | SMU |
+| Nico Iamaleava | 2000000 | 31 | UCLA | QB | RedShirt Junior | [https://www\.on3\.com/rivals/nico\-iamaleava\-145284/nil/](<https://www.on3.com/rivals/nico-iamaleava-145284/nil/>) | [https://www\.on3\.com/nil/rankings/player/college/football/](<https://www.on3.com/nil/rankings/player/college/football/>) |
+| Williams Nwaneri | 1000000 | 91 | Nebraska | EDGE | RedShirt Sophomore | [https://www\.on3\.com/rivals/williams\-nwaneri\-147169/nil/](<https://www.on3.com/rivals/williams-nwaneri-147169/nil/>) | [https://www\.on3\.com/nil/rankings/player/college/football/](<https://www.on3.com/nil/rankings/player/college/football/>) |
+| Marcel Reed | 3000000 | 15 | Texas A&amp;M | QB | RedShirt Junior | [https://www\.on3\.com/rivals/marcel\-reed\-82333/nil/](<https://www.on3.com/rivals/marcel-reed-82333/nil/>) | [https://www\.on3\.com/nil/rankings/player/college/football/](<https://www.on3.com/nil/rankings/player/college/football/>) |
+| Trevor Goosby | 1500000 | 62 | Texas | OT | Senior | [https://www\.on3\.com/rivals/trevor\-goosby\-148200/nil/](<https://www.on3.com/rivals/trevor-goosby-148200/nil/>) | [https://www\.on3\.com/nil/rankings/player/college/football/](<https://www.on3.com/nil/rankings/player/college/football/>) |
+| Kevin Jennings | 3000000 | 14 | SMU | QB | RedShirt Senior | [https://www\.on3\.com/rivals/kevin\-jennings\-149795/nil/](<https://www.on3.com/rivals/kevin-jennings-149795/nil/>) | [https://www\.on3\.com/nil/rankings/player/college/football/](<https://www.on3.com/nil/rankings/player/college/football/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,17 +37,17 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| capture\_date | text |
-| class | text |
-| nil\_valuation\_usd | integer |
 | player | text |
-| position | text |
-| profile\_url | text |
+| nil\_valuation\_usd | integer |
 | rank | integer |
 | school | text |
-| snapshot\_key | text |
-| social\_followers | integer |
+| position | text |
+| class | text |
+| profile\_url | text |
 | source\_url | text |
+| social\_followers | integer |
+| capture\_date | text |
+| snapshot\_key | text |
 
 ## College Football NIL Valuations and Deals / deals
 
@@ -56,13 +56,13 @@ Published: 2026-12-14T08:10:10.298848Z · Producing pipeline version: 3
 
 [CSV sample](outputs/760e3739ff27/deals-146879387a6c/sample.csv) · [JSON sample](outputs/760e3739ff27/deals-146879387a6c/sample.json) · [Schema](outputs/760e3739ff27/deals-146879387a6c/schema.json)
 
-| brand | capture\_date | date\_basis | deal\_date | deal\_evidence | deal\_type | player | report\_date |
+| player | brand | reported\_value\_usd | reported\_value\_text | deal\_type | school | deal\_date | source\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Humann | 2026\-11\-30 | Report publication date | 2026\-10\-06 | Arch Manning and his mother, Ellen Manning \(Heidingsfelder\), starred in a new Humann commercial revealed Tuesday morning\. | Advertising campaign | Arch Manning | 2026\-10\-06 |
-| Dodge Ram Trucks | 2026\-11\-30 | Report publication date | 2026\-09\-12 | Colin Simmons signed an NIL deal with Dodge Ram Trucks, according to a release of a commercial on social media Saturday\. | Advertising campaign | Colin Simmons | 2026\-09\-12 |
-| Raising Cane's | 2026\-11\-23 | Report publication date | 2025\-06\-27 | Arch Manning and Garrett Nussmeier filmed a commercial as part of an NIL deal with Raising Cane's\. | Advertising campaign | Arch Manning | 2025\-06\-27 |
-| Collegiate Legends | 2026\-12\-14 | Report publication date | 2024\-12\-05 | Alabama cornerback Jaylen Mbakwe secured a unique NIL deal\. He is debuting a custom action figure through a partnership with Collegiate Legends\. | Merchandise and licensing | Jaylen Mbakwe | 2024\-12\-05 |
-| Starbucks | 2026\-11\-30 | Report publication date | 2025\-09\-04 | Colorado QB Julian Lewis inks NIL deal with Starbucks | Endorsement | Julian Lewis | 2025\-09\-04 |
+| Arch Manning | Humann | None | None | Advertising campaign | Texas | 2026\-10\-06 | [https://www\.on3\.com/news/texas\-qb\-arch\-manning\-mother\-star\-in\-new\-humann\-commercial/](<https://www.on3.com/news/texas-qb-arch-manning-mother-star-in-new-humann-commercial/>) |
+| Colin Simmons | Dodge Ram Trucks | None | None | Advertising campaign | Texas | 2026\-09\-12 | [https://www\.on3\.com/news/colin\-simmons\-signs\-nil\-deal\-with\-dodge\-ram\-trucks/](<https://www.on3.com/news/colin-simmons-signs-nil-deal-with-dodge-ram-trucks/>) |
+| Arch Manning | Raising Cane's | None | None | Advertising campaign | Texas | 2025\-06\-27 | [https://www\.on3\.com/nil/news/arch\-manning\-stars\-raising\-canes\-commercial\-garrett\-nussmeier\-family\-members\-archie\-cooper\-nil\-deal\-passing\-academy/](<https://www.on3.com/nil/news/arch-manning-stars-raising-canes-commercial-garrett-nussmeier-family-members-archie-cooper-nil-deal-passing-academy/>) |
+| Jaylen Mbakwe | Collegiate Legends | None | None | Merchandise and licensing | Alabama | 2024\-12\-05 | [https://www\.on3\.com/news/jaylen\-mbakwe\-alabama\-nil\-deal\-collegiate\-legends\-custom\-action\-figure/](<https://www.on3.com/news/jaylen-mbakwe-alabama-nil-deal-collegiate-legends-custom-action-figure/>) |
+| Julian Lewis | Starbucks | None | None | Endorsement | Colorado | 2025\-09\-04 | [https://www\.on3\.com/nil/news/julian\-lewis\-colorado\-qb\-inks\-nil\-deal\-starbucks\-buffaloes/](<https://www.on3.com/nil/news/julian-lewis-colorado-qb-inks-nil-deal-starbucks-buffaloes/>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -70,19 +70,19 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| brand | text |
-| capture\_date | text |
-| date\_basis | text |
-| deal\_date | text |
-| deal\_evidence | text |
-| deal\_type | text |
 | player | text |
-| report\_date | text |
-| reported\_value\_text | text |
+| brand | text |
 | reported\_value\_usd | text |
+| reported\_value\_text | text |
+| deal\_type | text |
 | school | text |
-| snapshot\_key | text |
+| deal\_date | text |
 | source\_url | text |
+| date\_basis | text |
+| report\_date | text |
+| deal\_evidence | text |
+| capture\_date | text |
+| snapshot\_key | text |
 
 ## How the pipeline works
 

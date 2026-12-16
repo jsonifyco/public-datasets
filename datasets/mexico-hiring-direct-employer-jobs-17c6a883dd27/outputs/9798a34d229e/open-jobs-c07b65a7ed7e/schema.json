@@ -4,11 +4,11 @@
     "type": "text"
   },
   {
-    "name": "city",
+    "name": "employer",
     "type": "text"
   },
   {
-    "name": "employer",
+    "name": "city",
     "type": "text"
   },
   {

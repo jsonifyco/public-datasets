@@ -23,13 +23,13 @@ Published: 2026-12-09T18:56:34.843441Z · Producing pipeline version: 3
 
 [CSV sample](outputs/9798a34d229e/open-jobs-c07b65a7ed7e/sample.csv) · [JSON sample](outputs/9798a34d229e/open-jobs-c07b65a7ed7e/sample.json) · [Schema](outputs/9798a34d229e/open-jobs-c07b65a7ed7e/schema.json)
 
-| job\_title | city | employer | job\_url | employer\_type | job\_function | posted\_date | salary\_stated |
+| job\_title | employer | city | job\_url | employer\_type | job\_function | posted\_date | salary\_stated |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ASESOR DE VENTAS | Ramos Arizpe | Coppel | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/379235](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/379235>) | retail | Sales | 2026\-12\-08 | None |
-| GERENTE DE SERVICIOS FINANCIEROS | None | Coppel | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/378304](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/378304>) | retail | Finance &amp; Accounting | 2026\-12\-04 | None |
-| LM162: Security Operations Agent | Villahermosa | FedEx | [https://fedex\.wd1\.myworkdayjobs\.com/FXE\-LAC\_External\_Career\_Site/job/FXE\-LACMXVSAAVSAA\-VILLAHERMOSA/LM162\-\-Security\-Operations\-Agent\_RC789502\-1](<https://fedex.wd1.myworkdayjobs.com/FXE-LAC_External_Career_Site/job/FXE-LACMXVSAAVSAA-VILLAHERMOSA/LM162--Security-Operations-Agent_RC789502-1>) | logistics | Operations | 2026\-11\-26 | None |
-| ASESOR DE VENTAS | General Escobedo | Coppel | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/378630](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/378630>) | retail | Sales | 2026\-12\-07 | None |
-| ASESOR DE VENTAS | Saltillo | Coppel | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/379670](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/379670>) | retail | Sales | 2026\-12\-09 | None |
+| ASESOR DE VENTAS | Coppel | Ramos Arizpe | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/379235](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/379235>) | retail | Sales | 2026\-12\-08 | None |
+| GERENTE DE SERVICIOS FINANCIEROS | Coppel | None | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/378304](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/378304>) | retail | Finance &amp; Accounting | 2026\-12\-04 | None |
+| LM162: Security Operations Agent | FedEx | Villahermosa | [https://fedex\.wd1\.myworkdayjobs\.com/FXE\-LAC\_External\_Career\_Site/job/FXE\-LACMXVSAAVSAA\-VILLAHERMOSA/LM162\-\-Security\-Operations\-Agent\_RC789502\-1](<https://fedex.wd1.myworkdayjobs.com/FXE-LAC_External_Career_Site/job/FXE-LACMXVSAAVSAA-VILLAHERMOSA/LM162--Security-Operations-Agent_RC789502-1>) | logistics | Operations | 2026\-11\-26 | None |
+| ASESOR DE VENTAS | Coppel | General Escobedo | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/378630](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/378630>) | retail | Sales | 2026\-12\-07 | None |
+| ASESOR DE VENTAS | Coppel | Saltillo | [https://fa\-eqwz\-saasfaprod1\.fa\.ocs\.oraclecloud\.com/hcmUI/CandidateExperience/es/sites/CX\_1/job/379670](<https://fa-eqwz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/379670>) | retail | Sales | 2026\-12\-09 | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -38,8 +38,8 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | Column | Type |
 | --- | --- |
 | job\_title | text |
-| city | text |
 | employer | text |
+| city | text |
 | job\_url | text |
 | employer\_type | text |
 | job\_function | text |
@@ -57,13 +57,13 @@ Published: 2026-12-09T18:56:34.843441Z · Producing pipeline version: 3
 
 [CSV sample](outputs/9798a34d229e/employer-summary-33b1dbbe6b34/sample.csv) · [JSON sample](outputs/9798a34d229e/employer-summary-33b1dbbe6b34/sample.json) · [Schema](outputs/9798a34d229e/employer-summary-33b1dbbe6b34/schema.json)
 
-| coverage\_status | employer | employer\_type | open\_roles\_count | top\_cities | top\_functions |
+| employer | open\_roles\_count | coverage\_status | employer\_type | top\_cities | top\_functions |
 | --- | --- | --- | --- | --- | --- |
-| Checked | Capgemini | IT services | 97 | Aguascalientes \(93\); Guadalajara \(4\) | IT &amp; Software \(29\); Manufacturing \(3\); Operations \(3\); Quality \(3\); Sales \(2\) |
-| Checked | Mercado Libre | retail | 73 | Ciudad de México \(56\); Guadalajara \(9\); Monterrey \(3\); Cancún \(1\); Mérida \(1\) | Shipping \(25\); Facilities &amp; Maintenance \(12\); Sales \(8\); Operations \(6\); Engineering \(4\) |
-| Checked | HSBC México | bank | 25 | Tijuana \(4\); Guadalajara \(3\); Monterrey \(3\); Reynosa \(3\); Zapopan \(3\) | Sales \(7\); Customer Service \(1\) |
-| Partial | Nestlé México | manufacturing | 47 | Ciudad de México \(19\); Silao \(9\); Cuautitlán \(7\); Toluca \(4\); Guadalajara JAL \(3\) | Sales \(5\); Facilities &amp; Maintenance \(4\); Engineering \(3\); Marketing \(3\); Administration \(1\) |
-| Partial | DHL | logistics | 116 | Ciudad de México \(21\); Cuautitlán Izcalli \(21\); Monterrey \(9\); Tlaquepaque \(8\); Guadalajara \(6\) | Operations \(53\); Logistics &amp; Supply Chain \(29\); Sales \(5\); Facilities &amp; Maintenance \(4\); Human Resources \(4\) |
+| Capgemini | 97 | Checked | IT services | Aguascalientes \(93\); Guadalajara \(4\) | IT &amp; Software \(29\); Manufacturing \(3\); Operations \(3\); Quality \(3\); Sales \(2\) |
+| Mercado Libre | 73 | Checked | retail | Ciudad de México \(56\); Guadalajara \(9\); Monterrey \(3\); Cancún \(1\); Mérida \(1\) | Shipping \(25\); Facilities &amp; Maintenance \(12\); Sales \(8\); Operations \(6\); Engineering \(4\) |
+| HSBC México | 25 | Checked | bank | Tijuana \(4\); Guadalajara \(3\); Monterrey \(3\); Reynosa \(3\); Zapopan \(3\) | Sales \(7\); Customer Service \(1\) |
+| Nestlé México | 47 | Partial | manufacturing | Ciudad de México \(19\); Silao \(9\); Cuautitlán \(7\); Toluca \(4\); Guadalajara JAL \(3\) | Sales \(5\); Facilities &amp; Maintenance \(4\); Engineering \(3\); Marketing \(3\); Administration \(1\) |
+| DHL | 116 | Partial | logistics | Ciudad de México \(21\); Cuautitlán Izcalli \(21\); Monterrey \(9\); Tlaquepaque \(8\); Guadalajara \(6\) | Operations \(53\); Logistics &amp; Supply Chain \(29\); Sales \(5\); Facilities &amp; Maintenance \(4\); Human Resources \(4\) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -71,10 +71,10 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| coverage\_status | text |
 | employer | text |
-| employer\_type | text |
 | open\_roles\_count | integer |
+| coverage\_status | text |
+| employer\_type | text |
 | top\_cities | text |
 | top\_functions | text |
 

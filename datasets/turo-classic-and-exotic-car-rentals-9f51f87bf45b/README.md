@@ -23,13 +23,13 @@ Published: 2026-11-13T15:58:41.083512Z · Producing pipeline version: 1
 
 [CSV sample](outputs/4aeb93a90938/listings-5009238dba6b/sample.csv) · [JSON sample](outputs/4aeb93a90938/listings-5009238dba6b/sample.json) · [Schema](outputs/4aeb93a90938/listings-5009238dba6b/schema.json)
 
-| captured\_at | city | currency | daily\_price | host\_name | host\_type | listing\_url | make |
+| make | model | daily\_price | currency | city | year | listing\_url | pickup\_location |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-10T18:13:34\.680730\+00:00 | Miami | USD | 368 | Thomas | Unconfirmed | [https://turo\.com/us/en/car\-rental/united\-states/miami\-fl/porsche/911/1840420](<https://turo.com/us/en/car-rental/united-states/miami-fl/porsche/911/1840420>) | Porsche |
-| 2026\-11\-10T18:13:34\.680730\+00:00 | Miami | USD | 367 | Valeria | Unconfirmed | [https://turo\.com/us/en/car\-rental/united\-states/miami\-fl/porsche/911/3258853](<https://turo.com/us/en/car-rental/united-states/miami-fl/porsche/911/3258853>) | Porsche |
-| 2026\-11\-10T18:13:49\.723114\+00:00 | New York | USD | 970 | Simran | Unconfirmed | [https://turo\.com/us/en/car\-rental/united\-states/jersey\-city\-nj/porsche/911/3710855](<https://turo.com/us/en/car-rental/united-states/jersey-city-nj/porsche/911/3710855>) | Porsche |
-| 2026\-11\-10T18:13:32\.133400\+00:00 | Los Angeles | USD | 1518 | UniqueRideLA | Unconfirmed | [https://turo\.com/us/en/car\-rental/united\-states/beverly\-hills\-ca/lamborghini/huracan\-evo/2016276](<https://turo.com/us/en/car-rental/united-states/beverly-hills-ca/lamborghini/huracan-evo/2016276>) | Lamborghini |
-| 2026\-11\-10T18:13:32\.133400\+00:00 | Los Angeles | USD | 1439 | Rent FYV Car Rental Marketplace | Unconfirmed | [https://turo\.com/us/en/car\-rental/united\-states/beverly\-hills\-ca/lamborghini/huracan\-evo/2888385](<https://turo.com/us/en/car-rental/united-states/beverly-hills-ca/lamborghini/huracan-evo/2888385>) | Lamborghini |
+| Porsche | 911 | 368 | USD | Miami | 2022 | [https://turo\.com/us/en/car\-rental/united\-states/miami\-fl/porsche/911/1840420](<https://turo.com/us/en/car-rental/united-states/miami-fl/porsche/911/1840420>) | Miami, FL |
+| Porsche | 911 | 367 | USD | Miami | 2022 | [https://turo\.com/us/en/car\-rental/united\-states/miami\-fl/porsche/911/3258853](<https://turo.com/us/en/car-rental/united-states/miami-fl/porsche/911/3258853>) | Miami, FL |
+| Porsche | 911 | 970 | USD | New York | 2022 | [https://turo\.com/us/en/car\-rental/united\-states/jersey\-city\-nj/porsche/911/3710855](<https://turo.com/us/en/car-rental/united-states/jersey-city-nj/porsche/911/3710855>) | Jersey City, NJ |
+| Lamborghini | Huracan EVO | 1518 | USD | Los Angeles | 2023 | [https://turo\.com/us/en/car\-rental/united\-states/beverly\-hills\-ca/lamborghini/huracan\-evo/2016276](<https://turo.com/us/en/car-rental/united-states/beverly-hills-ca/lamborghini/huracan-evo/2016276>) | Beverly Hills, CA |
+| Lamborghini | Huracan EVO | 1439 | USD | Los Angeles | 2021 | [https://turo\.com/us/en/car\-rental/united\-states/beverly\-hills\-ca/lamborghini/huracan\-evo/2888385](<https://turo.com/us/en/car-rental/united-states/beverly-hills-ca/lamborghini/huracan-evo/2888385>) | Beverly Hills, CA |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,22 +37,22 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| captured\_at | text |
-| city | text |
-| currency | text |
-| daily\_price | double precision |
-| host\_name | text |
-| host\_type | text |
-| listing\_url | text |
 | make | text |
 | model | text |
+| daily\_price | double precision |
+| currency | text |
+| city | text |
+| year | integer |
+| listing\_url | text |
 | pickup\_location | text |
+| trip\_start | text |
+| trip\_end | text |
 | price\_basis | text |
 | rating | double precision |
 | trip\_count | integer |
-| trip\_end | text |
-| trip\_start | text |
-| year | integer |
+| host\_name | text |
+| host\_type | text |
+| captured\_at | text |
 
 ## How the pipeline works
 

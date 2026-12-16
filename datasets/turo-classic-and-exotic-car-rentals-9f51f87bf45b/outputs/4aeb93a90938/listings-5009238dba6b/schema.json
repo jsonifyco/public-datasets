@@ -1,33 +1,5 @@
 [
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "city",
-    "type": "text"
-  },
-  {
-    "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "daily_price",
-    "type": "double precision"
-  },
-  {
-    "name": "host_name",
-    "type": "text"
-  },
-  {
-    "name": "host_type",
-    "type": "text"
-  },
-  {
-    "name": "listing_url",
-    "type": "text"
-  },
-  {
     "name": "make",
     "type": "text"
   },
@@ -36,7 +8,35 @@
     "type": "text"
   },
   {
+    "name": "daily_price",
+    "type": "double precision"
+  },
+  {
+    "name": "currency",
+    "type": "text"
+  },
+  {
+    "name": "city",
+    "type": "text"
+  },
+  {
+    "name": "year",
+    "type": "integer"
+  },
+  {
+    "name": "listing_url",
+    "type": "text"
+  },
+  {
     "name": "pickup_location",
+    "type": "text"
+  },
+  {
+    "name": "trip_start",
+    "type": "text"
+  },
+  {
+    "name": "trip_end",
     "type": "text"
   },
   {
@@ -52,15 +52,15 @@
     "type": "integer"
   },
   {
-    "name": "trip_end",
+    "name": "host_name",
     "type": "text"
   },
   {
-    "name": "trip_start",
+    "name": "host_type",
     "type": "text"
   },
   {
-    "name": "year",
-    "type": "integer"
+    "name": "captured_at",
+    "type": "text"
   }
 ]

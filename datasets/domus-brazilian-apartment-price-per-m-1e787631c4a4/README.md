@@ -23,13 +23,13 @@ Published: 2026-11-09T12:51:52.148844Z · Producing pipeline version: 3
 
 [CSV sample](outputs/e3922300bff0/observations-bfc5a6b45b6a/sample.csv) · [JSON sample](outputs/e3922300bff0/observations-bfc5a6b45b6a/sample.json) · [Schema](outputs/e3922300bff0/observations-bfc5a6b45b6a/schema.json)
 
-| neighbourhood | address\_text | latitude | longitude | area\_total\_m2 | bedrooms | bathrooms | parking\_spaces |
+| address\_text | neighbourhood | price\_brl | bedrooms | price\_per\_m2 | condo\_fee\_brl | iptu\_brl | listing\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vila das Mercês | Rua Léo de Morais, 231 \- Vila das Mercês, São Paulo \- SP | \-23\.629794 | \-46\.603132 | None | 2 | 1 | 1 |
-| Alto da Lapa | Rua Acopiara, 138 \- Alto da Lapa, São Paulo \- SP | \-23\.533924 | \-46\.71533 | None | 3 | 4 | 2 |
-| Lapa | Avenida Raimundo Pereira de Magalhães, 909 \- Lapa, São Paulo \- SP | \-23\.511689 | \-46\.714409 | None | 1 | 1 | 1 |
-| Chácara Maria Trindade | Rua Enéas Camargo, 326 \- Chácara Maria Trindade, São Paulo \- SP | \-23\.416053 | \-46\.806489 | None | 2 | 1 | 0 |
-| Jardim Camburi | Jardim Camburi, Vitória, ES, 29090580 | \-20\.249501 | \-40\.270255 | None | 3 | 2 | 2 |
+| Rua Léo de Morais, 231 \- Vila das Mercês, São Paulo \- SP | Vila das Mercês | 290000 | 2 | 6304\.35 | None | None | [https://www\.zapimoveis\.com\.br/imovel/venda\-apartamento\-2\-quartos\-com\-piscina\-vila\-das\-merces\-zona\-sul\-sao\-paulo\-sp\-46m2\-id\-2894468074/](<https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-vila-das-merces-zona-sul-sao-paulo-sp-46m2-id-2894468074/>) |
+| Rua Acopiara, 138 \- Alto da Lapa, São Paulo \- SP | Alto da Lapa | 1500000 | 3 | 14018\.69 | 1700 | 584 | [https://www\.vivareal\.com\.br/imovel/apartamento\-3\-quartos\-alto\-da\-lapa\-zona\-oeste\-sao\-paulo\-com\-garagem\-107m2\-venda\-RS1500000\-id\-2919954390/](<https://www.vivareal.com.br/imovel/apartamento-3-quartos-alto-da-lapa-zona-oeste-sao-paulo-com-garagem-107m2-venda-RS1500000-id-2919954390/>) |
+| Avenida Raimundo Pereira de Magalhães, 909 \- Lapa, São Paulo \- SP | Lapa | 830000 | 1 | 15090\.91 | 600 | 25 | [https://www\.zapimoveis\.com\.br/imovel/venda\-apartamento\-1\-quarto\-com\-varanda\-lapa\-zona\-oeste\-sao\-paulo\-sp\-55m2\-id\-2916425979/](<https://www.zapimoveis.com.br/imovel/venda-apartamento-1-quarto-com-varanda-lapa-zona-oeste-sao-paulo-sp-55m2-id-2916425979/>) |
+| Rua Enéas Camargo, 326 \- Chácara Maria Trindade, São Paulo \- SP | Chácara Maria Trindade | 200000 | 2 | 4761\.9 | 0 | 0 | [https://www\.vivareal\.com\.br/imovel/apartamento\-2\-quartos\-chacara\-maria\-trindade\-zona\-oeste\-sao\-paulo\-42m2\-venda\-RS200000\-id\-2844185518/](<https://www.vivareal.com.br/imovel/apartamento-2-quartos-chacara-maria-trindade-zona-oeste-sao-paulo-42m2-venda-RS200000-id-2844185518/>) |
+| Jardim Camburi, Vitória, ES, 29090580 | Jardim Camburi | 1581418 | 3 | 16823\.6 | 1 | 3 | [https://es\.olx\.com\.br/norte\-do\-espirito\-santo/imoveis/jardim\-camburi\-apartamento\-3\-quartos\-em\-condominio\-com\-lazer\-completo\-e\-sustentabilidade\-1551364860](<https://es.olx.com.br/norte-do-espirito-santo/imoveis/jardim-camburi-apartamento-3-quartos-em-condominio-com-lazer-completo-e-sustentabilidade-1551364860>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| neighbourhood | text |
 | address\_text | text |
-| latitude | double precision |
-| longitude | double precision |
-| area\_total\_m2 | text |
+| neighbourhood | text |
+| price\_brl | double precision |
 | bedrooms | double precision |
-| bathrooms | double precision |
-| parking\_spaces | double precision |
+| price\_per\_m2 | double precision |
 | condo\_fee\_brl | double precision |
 | iptu\_brl | double precision |
+| listing\_url | text |
+| source | text |
+| city | text |
+| property\_type | text |
+| area\_m2 | double precision |
+| area\_useful\_m2 | double precision |
+| area\_total\_m2 | text |
+| bathrooms | double precision |
+| parking\_spaces | double precision |
 | advertiser\_type | text |
 | published\_at | text |
 | updated\_at | text |
-| source | text |
-| listing\_id | text |
-| listing\_url | text |
-| city | text |
-| property\_type | text |
 | collected\_at | text |
-| price\_brl | double precision |
-| area\_m2 | double precision |
-| area\_useful\_m2 | double precision |
-| price\_per\_m2 | double precision |
+| latitude | double precision |
+| longitude | double precision |
+| listing\_id | text |
 
 ## How the pipeline works
 

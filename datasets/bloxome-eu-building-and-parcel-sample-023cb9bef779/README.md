@@ -23,13 +23,13 @@ Published: 2026-11-10T12:09:59.030747Z · Producing pipeline version: 1
 
 [CSV sample](outputs/79ea966c7c60/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/79ea966c7c60/main-0d6e4079e367/sample.json) · [Schema](outputs/79ea966c7c60/main-0d6e4079e367/schema.json)
 
-| address | city | coordinate\_basis | country | floor\_area\_basis | floor\_area\_m2 | footprint\_area\_m2 | last\_transaction\_date |
+| address | city | country | last\_transaction\_price\_eur | last\_transaction\_date | source\_url | use\_type | year\_built |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CL FELIPE III 3 | Madrid | building bounding\-box centre | Spain | grossFloorArea | 202 | None | None |
-| CL POSTAS 28 | Madrid | building bounding\-box centre | Spain | grossFloorArea | 847 | None | None |
-| 1 RUE DES PYRAMIDES 75001 | Paris | DVF geolocated parcel coordinate | France | None | None | None | 2025\-12\-01 |
-| 62 RUE DE L ARBRE SEC 75001 | Paris | DVF geolocated parcel coordinate | France | DVF built local area | 42 | None | 2025\-12\-19 |
-| 28 RUE PIERRE LESCOT 75001 | Paris | DVF geolocated parcel coordinate | France | DVF built local area | 19 | None | 2025\-11\-03 |
+| CL FELIPE III 3 | Madrid | Spain | None | None | [https://www1\.sedecatastro\.gob\.es/CYCBienInmueble/OVCListaBienes\.aspx?rc1=0143519&amp;rc2=VK4704C](<https://www1.sedecatastro.gob.es/CYCBienInmueble/OVCListaBienes.aspx?rc1=0143519&amp;rc2=VK4704C>) | residential | 1850 |
+| CL POSTAS 28 | Madrid | Spain | None | None | [https://www1\.sedecatastro\.gob\.es/CYCBienInmueble/OVCListaBienes\.aspx?rc1=0143805&amp;rc2=VK4704C](<https://www1.sedecatastro.gob.es/CYCBienInmueble/OVCListaBienes.aspx?rc1=0143805&amp;rc2=VK4704C>) | residential | 1820 |
+| 1 RUE DES PYRAMIDES 75001 | Paris | France | 28400 | 2025\-12\-01 | [https://files\.data\.gouv\.fr/geo\-dvf/latest/csv/2025/communes/75/75101\.csv](<https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/75/75101.csv>) | ancillary | None |
+| 62 RUE DE L ARBRE SEC 75001 | Paris | France | 480000 | 2025\-12\-19 | [https://files\.data\.gouv\.fr/geo\-dvf/latest/csv/2025/communes/75/75101\.csv](<https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/75/75101.csv>) | residential | None |
+| 28 RUE PIERRE LESCOT 75001 | Paris | France | 264830 | 2025\-11\-03 | [https://files\.data\.gouv\.fr/geo\-dvf/latest/csv/2025/communes/75/75101\.csv](<https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/75/75101.csv>) | residential | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -39,28 +39,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 | --- | --- |
 | address | text |
 | city | text |
-| coordinate\_basis | text |
 | country | text |
-| floor\_area\_basis | text |
+| last\_transaction\_price\_eur | double precision |
+| last\_transaction\_date | text |
+| source\_url | text |
+| use\_type | text |
+| year\_built | integer |
 | floor\_area\_m2 | double precision |
 | footprint\_area\_m2 | double precision |
-| last\_transaction\_date | text |
-| last\_transaction\_price\_eur | double precision |
+| units | integer |
+| record\_type | text |
+| source | text |
+| source\_use\_type | text |
+| floor\_area\_basis | text |
+| units\_basis | text |
+| transaction\_price\_scope | text |
+| transaction\_coverage | text |
+| coordinate\_basis | text |
 | latitude | double precision |
 | longitude | double precision |
 | notes | text |
 | parcel\_building\_id | text |
-| record\_type | text |
-| source | text |
-| source\_url | text |
-| source\_use\_type | text |
-| transaction\_coverage | text |
 | transaction\_id | text |
-| transaction\_price\_scope | text |
-| units | integer |
-| units\_basis | text |
-| use\_type | text |
-| year\_built | integer |
 
 ## How the pipeline works
 

@@ -1,10 +1,6 @@
 [
   {
-    "name": "base",
-    "type": "text"
-  },
-  {
-    "name": "frequency",
+    "name": "index_name",
     "type": "text"
   },
   {
@@ -12,27 +8,15 @@
     "type": "text"
   },
   {
-    "name": "index_name",
-    "type": "text"
-  },
-  {
     "name": "period",
     "type": "text"
   },
   {
-    "name": "publisher",
-    "type": "text"
-  },
-  {
-    "name": "quality_rating",
-    "type": "text"
+    "name": "value",
+    "type": "double precision"
   },
   {
     "name": "release_url",
-    "type": "text"
-  },
-  {
-    "name": "series_code",
     "type": "text"
   },
   {
@@ -40,11 +24,27 @@
     "type": "text"
   },
   {
+    "name": "frequency",
+    "type": "text"
+  },
+  {
+    "name": "base",
+    "type": "text"
+  },
+  {
+    "name": "publisher",
+    "type": "text"
+  },
+  {
+    "name": "series_code",
+    "type": "text"
+  },
+  {
     "name": "status",
     "type": "text"
   },
   {
-    "name": "value",
-    "type": "double precision"
+    "name": "quality_rating",
+    "type": "text"
   }
 ]

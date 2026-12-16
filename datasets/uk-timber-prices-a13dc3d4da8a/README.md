@@ -23,13 +23,13 @@ Published: 2026-12-02T12:04:31.716083Z · Producing pipeline version: 2
 
 [CSV sample](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/sample.csv) · [JSON sample](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/sample.json) · [Schema](outputs/ee2f80282e6c/timber-price-indices-15f55cb82fab/schema.json)
 
-| base | frequency | geography | index\_name | period | publisher | quality\_rating | release\_url |
+| index\_name | geography | period | value | release\_url | source\_url | frequency | base |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 1996\-09\-30 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 2015\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(nominal terms\) | 2021\-03\-31 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 6 months ending | Great Britain | Other conifers Sawlog Price Index \(real terms\) | 2024\-09\-30 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
-| Sep 2026 = 100 | 12 months ending | Great Britain | Coniferous Standing Sales Price Index \(real terms\) | 2018\-09\-30 | Forest Research | None | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) |
+| Coniferous Standing Sales Price Index \(nominal terms\) | Great Britain | 1996\-09\-30 | 68\.1 | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) | [https://cdn\.forestresearch\.gov\.uk/2026/11/TPI112026\.ods](<https://cdn.forestresearch.gov.uk/2026/11/TPI112026.ods>) | 12 months ending | Sep 2026 = 100 |
+| Coniferous Standing Sales Price Index \(nominal terms\) | Great Britain | 2015\-03\-31 | 68\.5 | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) | [https://cdn\.forestresearch\.gov\.uk/2026/11/TPI112026\.ods](<https://cdn.forestresearch.gov.uk/2026/11/TPI112026.ods>) | 12 months ending | Sep 2026 = 100 |
+| Coniferous Standing Sales Price Index \(nominal terms\) | Great Britain | 2021\-03\-31 | 109\.3 | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) | [https://cdn\.forestresearch\.gov\.uk/2026/11/TPI112026\.ods](<https://cdn.forestresearch.gov.uk/2026/11/TPI112026.ods>) | 12 months ending | Sep 2026 = 100 |
+| Other conifers Sawlog Price Index \(real terms\) | Great Britain | 2024\-09\-30 | 118\.2 | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) | [https://cdn\.forestresearch\.gov\.uk/2026/11/TPI112026\.ods](<https://cdn.forestresearch.gov.uk/2026/11/TPI112026.ods>) | 6 months ending | Sep 2026 = 100 |
+| Coniferous Standing Sales Price Index \(real terms\) | Great Britain | 2018\-09\-30 | 150\.1 | [https://www\.forestresearch\.gov\.uk/publications/timber\-price\-indices\-data\-to\-september\-2026/](<https://www.forestresearch.gov.uk/publications/timber-price-indices-data-to-september-2026/>) | [https://cdn\.forestresearch\.gov\.uk/2026/11/TPI112026\.ods](<https://cdn.forestresearch.gov.uk/2026/11/TPI112026.ods>) | 12 months ending | Sep 2026 = 100 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,18 +37,18 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| base | text |
-| frequency | text |
-| geography | text |
 | index\_name | text |
+| geography | text |
 | period | text |
-| publisher | text |
-| quality\_rating | text |
-| release\_url | text |
-| series\_code | text |
-| source\_url | text |
-| status | text |
 | value | double precision |
+| release\_url | text |
+| source\_url | text |
+| frequency | text |
+| base | text |
+| publisher | text |
+| series\_code | text |
+| status | text |
+| quality\_rating | text |
 
 ## How the pipeline works
 

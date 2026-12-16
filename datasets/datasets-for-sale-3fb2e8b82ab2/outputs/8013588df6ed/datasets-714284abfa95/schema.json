@@ -1,5 +1,17 @@
 [
   {
+    "name": "dataset_name",
+    "type": "text"
+  },
+  {
+    "name": "description",
+    "type": "text"
+  },
+  {
+    "name": "dataset_url",
+    "type": "text"
+  },
+  {
     "name": "catalog_position",
     "type": "integer"
   },
@@ -17,18 +29,6 @@
   },
   {
     "name": "coverage",
-    "type": "text"
-  },
-  {
-    "name": "dataset_name",
-    "type": "text"
-  },
-  {
-    "name": "dataset_url",
-    "type": "text"
-  },
-  {
-    "name": "description",
     "type": "text"
   },
   {
@@ -128,11 +128,11 @@
     "type": "text"
   },
   {
-    "name": "source_listing_id",
+    "name": "source_metadata",
     "type": "text"
   },
   {
-    "name": "source_metadata",
+    "name": "source_listing_id",
     "type": "text"
   }
 ]

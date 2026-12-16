@@ -23,13 +23,13 @@ Published: 2026-11-11T12:59:22.049505Z · Producing pipeline version: 10
 
 [CSV sample](outputs/9c92faad7d64/venues-bc318ecbb352/sample.csv) · [JSON sample](outputs/9c92faad7d64/venues-bc318ecbb352/sample.json) · [Schema](outputs/9c92faad7d64/venues-bc318ecbb352/schema.json)
 
-| venue\_id | venue\_name | category | area | address | website | latitude | longitude |
+| venue\_name | address | website | category | listing\_urls | area | wheelchair\_entrance | step\_free\_access |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| google:ChIJYzupcIUxGQ0RQi6E3FtfRhw | MEO Arena | Event &amp; concert venues | Parque das Nações / Web Summit area | MEO Arena, Rossio dos Olivais 2\.13\.01, 1990\-231 Lisboa | [http://arena\.meo\.pt/](<http://arena.meo.pt/>) | 38\.7685312 | \-9\.0940297 |
-| google:ChIJBe6WcoY1GQ0RBYrn\_F0o\_xc | Brazilian Concept Baixa Chiado | Restaurants &amp; cafés | City centre | Brazilian Concept Baixa Chiado, R\. do Crucifixo 126 128, 1100\-185 Lisboa | [http://brazilianconcept\.pt/](<http://brazilianconcept.pt/>) | 38\.7112039 | \-9\.139069899999999 |
-| google:ChIJ7wPpVGEzGQ0Rpt1XNNNvVrk | Casa Fernando Pessoa | Museums &amp; attractions | City centre | Casa Fernando Pessoa, R\. Coelho da Rocha 16 18, 1250\-088 Lisboa | [http://casafernandopessoa\.pt/](<http://casafernandopessoa.pt/>) | 38\.7167116 | \-9\.162497 |
-| google:ChIJbfjS9yE1GQ0RYVAg3QgzcmI | Dear Breakfast | Restaurants &amp; cafés | City centre | Dear Breakfast, Calçada de São Francisco 35, 1200\-201 Lisboa | [http://dearbreakfast\.com/](<http://dearbreakfast.com/>) | 38\.709007 | \-9\.139505999999999 |
-| google:ChIJOZ4WNN0xGQ0RRqH3VIm6J30 | Dote Parque das Nações | Restaurants &amp; cafés | Parque das Nações / Web Summit area | Dote Parque das Nações, Av\. Dom João II 43e, 1990\-083 Lisboa | [http://dote\.pt/](<http://dote.pt/>) | 38\.771864199999996 | \-9\.0977702 |
+| MEO Arena | MEO Arena, Rossio dos Olivais 2\.13\.01, 1990\-231 Lisboa | [http://arena\.meo\.pt/](<http://arena.meo.pt/>) | Event &amp; concert venues | \["[https://www\.google\.com/maps/search/?api=1&amp;query=MEO%20Arena&amp;query\_place\_id=ChIJYzupcIUxGQ0RQi6E3FtfRhw](<https://www.google.com/maps/search/?api=1&amp;query=MEO%20Arena&amp;query_place_id=ChIJYzupcIUxGQ0RQi6E3FtfRhw>)", "[https://www\.openstreetmap\.org/way/821784762](<https://www.openstreetmap.org/way/821784762>)"\] | Parque das Nações / Web Summit area | true | unknown |
+| Brazilian Concept Baixa Chiado | Brazilian Concept Baixa Chiado, R\. do Crucifixo 126 128, 1100\-185 Lisboa | [http://brazilianconcept\.pt/](<http://brazilianconcept.pt/>) | Restaurants &amp; cafés | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Brazilian%20Concept%20Baixa%20Chiado&amp;query\_place\_id=ChIJBe6WcoY1GQ0RBYrn\_F0o\_xc](<https://www.google.com/maps/search/?api=1&amp;query=Brazilian%20Concept%20Baixa%20Chiado&amp;query_place_id=ChIJBe6WcoY1GQ0RBYrn_F0o_xc>)"\] | City centre | false | unknown |
+| Casa Fernando Pessoa | Casa Fernando Pessoa, R\. Coelho da Rocha 16 18, 1250\-088 Lisboa | [http://casafernandopessoa\.pt/](<http://casafernandopessoa.pt/>) | Museums &amp; attractions | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Casa%20Fernando%20Pessoa&amp;query\_place\_id=ChIJ7wPpVGEzGQ0Rpt1XNNNvVrk](<https://www.google.com/maps/search/?api=1&amp;query=Casa%20Fernando%20Pessoa&amp;query_place_id=ChIJ7wPpVGEzGQ0Rpt1XNNNvVrk>)"\] | City centre | true | true |
+| Dear Breakfast | Dear Breakfast, Calçada de São Francisco 35, 1200\-201 Lisboa | [http://dearbreakfast\.com/](<http://dearbreakfast.com/>) | Restaurants &amp; cafés | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Dear%20Breakfast&amp;query\_place\_id=ChIJbfjS9yE1GQ0RYVAg3QgzcmI](<https://www.google.com/maps/search/?api=1&amp;query=Dear%20Breakfast&amp;query_place_id=ChIJbfjS9yE1GQ0RYVAg3QgzcmI>)", "[https://www\.openstreetmap\.org/node/6052593886](<https://www.openstreetmap.org/node/6052593886>)"\] | City centre | unknown | unknown |
+| Dote Parque das Nações | Dote Parque das Nações, Av\. Dom João II 43e, 1990\-083 Lisboa | [http://dote\.pt/](<http://dote.pt/>) | Restaurants &amp; cafés | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Dote%20Parque%20das%20Na%C3%A7%C3%B5es&amp;query\_place\_id=ChIJOZ4WNN0xGQ0RRqH3VIm6J30](<https://www.google.com/maps/search/?api=1&amp;query=Dote%20Parque%20das%20Na%C3%A7%C3%B5es&amp;query_place_id=ChIJOZ4WNN0xGQ0RRqH3VIm6J30>)"\] | Parque das Nações / Web Summit area | true | unknown |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,32 +37,32 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| venue\_id | text |
 | venue\_name | text |
-| category | text |
-| area | text |
 | address | text |
 | website | text |
-| latitude | double precision |
-| longitude | double precision |
+| category | text |
+| listing\_urls | jsonb |
+| area | text |
 | wheelchair\_entrance | text |
 | step\_free\_access | text |
 | accessible\_toilet | text |
-| accessible\_parking | text |
 | accessible\_seating | text |
+| accessible\_parking | text |
 | hearing\_loop | text |
 | accessibility\_notes | jsonb |
-| source\_ids | jsonb |
-| listing\_urls | jsonb |
+| latitude | double precision |
+| longitude | double precision |
+| has\_conflict | boolean |
+| conflicts | jsonb |
 | all\_observations | jsonb |
 | attribute\_sources | jsonb |
-| conflicts | jsonb |
-| has\_conflict | boolean |
-| collected\_at | text |
-| web\_check\_note | text |
 | source\_checks | jsonb |
-| possible\_duplicate\_ids | jsonb |
+| web\_check\_note | text |
+| collected\_at | text |
 | excluded\_unverified\_evidence\_count | integer |
+| source\_ids | jsonb |
+| possible\_duplicate\_ids | jsonb |
+| venue\_id | text |
 
 ## Accessify Lisbon venue accessibility / venues
 
@@ -71,13 +71,13 @@ Published: 2026-11-11T12:49:28.756042Z · Producing pipeline version: Unknown
 
 [CSV sample](outputs/e604aa2883c6/venues-bc318ecbb352/sample.csv) · [JSON sample](outputs/e604aa2883c6/venues-bc318ecbb352/sample.json) · [Schema](outputs/e604aa2883c6/venues-bc318ecbb352/schema.json)
 
-| venue\_id | venue\_name | category | area | address | website | latitude | longitude |
+| venue\_name | address | website | listing\_urls | category | area | accessibility\_notes | wheelchair\_entrance |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| google:ChIJf8OGrnkzGQ0RxTEqUE7P5WA | Cinemateca Portuguesa \- Museu do Cinema | Museums &amp; attractions | City centre | Cinemateca Portuguesa \- Museu do Cinema, R\. Barata Salgueiro 39, 1269\-059 Lisboa | [https://www\.cinemateca\.pt/Programacao\.aspx](<https://www.cinemateca.pt/Programacao.aspx>) | 38\.7209976 | \-9\.1487192 |
-| google:ChIJtTrLpYsxGQ0RVdOjFbnw\-nc | Marvel Art Wall | Museums &amp; attractions | Parque das Nações / Web Summit area | Marvel Art Wall, Av\. Dom João II 1, 1990\-083 Lisboa | None | 38\.7728274 | \-9\.0977103 |
-| google:ChIJbfjS9yE1GQ0RYVAg3QgzcmI | Dear Breakfast | Restaurants &amp; cafés | City centre | Dear Breakfast, Calçada de São Francisco 35, 1200\-201 Lisboa | [http://dearbreakfast\.com/](<http://dearbreakfast.com/>) | 38\.709007 | \-9\.139505999999999 |
-| google:ChIJy80eBpQxGQ0RrIXstjKHrBE | Tayybeh | Restaurants &amp; cafés | Parque das Nações / Web Summit area | Tayybeh, Estr\. Moscavide 62A, 1800\-279 Lisboa | [https://www\.tayybeh\.pt/](<https://www.tayybeh.pt/>) | 38\.7743311 | \-9\.100581199999999 |
-| google:ChIJI\_JjfoIzGQ0R2j0xI0P11XM | Tivoli | Event &amp; concert venues | City centre | Tivoli, Av\. da Liberdade 182 188, 1250\-146 Lisboa | [https://www\.teatrotivolibbva\.pt/](<https://www.teatrotivolibbva.pt/>) | 38\.7203845 | \-9\.1450896 |
+| Cinemateca Portuguesa \- Museu do Cinema | Cinemateca Portuguesa \- Museu do Cinema, R\. Barata Salgueiro 39, 1269\-059 Lisboa | [https://www\.cinemateca\.pt/Programacao\.aspx](<https://www.cinemateca.pt/Programacao.aspx>) | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Cinemateca%20Portuguesa%20\-%20Museu%20do%20Cinema&amp;query\_place\_id=ChIJf8OGrnkzGQ0RxTEqUE7P5WA](<https://www.google.com/maps/search/?api=1&amp;query=Cinemateca%20Portuguesa%20-%20Museu%20do%20Cinema&amp;query_place_id=ChIJf8OGrnkzGQ0RxTEqUE7P5WA>)"\] | Museums &amp; attractions | City centre | \[\] | true |
+| Marvel Art Wall | Marvel Art Wall, Av\. Dom João II 1, 1990\-083 Lisboa | None | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Marvel%20Art%20Wall&amp;query\_place\_id=ChIJtTrLpYsxGQ0RVdOjFbnw\-nc](<https://www.google.com/maps/search/?api=1&amp;query=Marvel%20Art%20Wall&amp;query_place_id=ChIJtTrLpYsxGQ0RVdOjFbnw-nc>)"\] | Museums &amp; attractions | Parque das Nações / Web Summit area | \[\] | true |
+| Dear Breakfast | Dear Breakfast, Calçada de São Francisco 35, 1200\-201 Lisboa | [http://dearbreakfast\.com/](<http://dearbreakfast.com/>) | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Dear%20Breakfast&amp;query\_place\_id=ChIJbfjS9yE1GQ0RYVAg3QgzcmI](<https://www.google.com/maps/search/?api=1&amp;query=Dear%20Breakfast&amp;query_place_id=ChIJbfjS9yE1GQ0RYVAg3QgzcmI>)", "[https://www\.openstreetmap\.org/node/6052593886](<https://www.openstreetmap.org/node/6052593886>)"\] | Restaurants &amp; cafés | City centre | \[\] | unknown |
+| Tayybeh | Tayybeh, Estr\. Moscavide 62A, 1800\-279 Lisboa | [https://www\.tayybeh\.pt/](<https://www.tayybeh.pt/>) | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Tayybeh&amp;query\_place\_id=ChIJy80eBpQxGQ0RrIXstjKHrBE](<https://www.google.com/maps/search/?api=1&amp;query=Tayybeh&amp;query_place_id=ChIJy80eBpQxGQ0RrIXstjKHrBE>)"\] | Restaurants &amp; cafés | Parque das Nações / Web Summit area | \[\] | true |
+| Tivoli | Tivoli, Av\. da Liberdade 182 188, 1250\-146 Lisboa | [https://www\.teatrotivolibbva\.pt/](<https://www.teatrotivolibbva.pt/>) | \["[https://www\.google\.com/maps/search/?api=1&amp;query=Tivoli&amp;query\_place\_id=ChIJI\_JjfoIzGQ0R2j0xI0P11XM](<https://www.google.com/maps/search/?api=1&amp;query=Tivoli&amp;query_place_id=ChIJI_JjfoIzGQ0R2j0xI0P11XM>)", "[https://www\.openstreetmap\.org/way/98544531](<https://www.openstreetmap.org/way/98544531>)"\] | Event &amp; concert venues | City centre | \["Venue website: O acesso deve ser feito pela entrada correspondente à porta lateral do teatro, ao lado da porta principal\. \([https://www\.teatrotivolibbva\.pt/en/plan\-visit/\#content](<https://www.teatrotivolibbva.pt/en/plan-visit/#content>)\)", "Venue website: O Tivoli BBVA dispõe de uma rampa de acesso e uma rampa elevatória\. \([https://www\.teatrotivolibbva\.pt/en/plan\-visit/\#content](<https://www.teatrotivolibbva.pt/en/plan-visit/#content>)\)", "Venue website: Dispomos de um elevador para acesso ao piso do Bar, para pessoas com mobilidade condicionada\. \([https://www\.teatrotivolibbva\.pt/en/plan\-visit/\#content](<https://www.teatrotivolibbva.pt/en/plan-visit/#content>)\)", "Venue website: Requires support from the front office team\. \([https://www\.teatrotivolibbva\.pt/en/plan\-visit/\#content](<https://www.teatrotivolibbva.pt/en/plan-visit/#content>)\)"\] | true |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -85,32 +85,32 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| venue\_id | text |
 | venue\_name | text |
-| category | text |
-| area | text |
 | address | text |
 | website | text |
-| latitude | double precision |
-| longitude | double precision |
+| listing\_urls | jsonb |
+| category | text |
+| area | text |
+| accessibility\_notes | jsonb |
 | wheelchair\_entrance | text |
 | step\_free\_access | text |
 | accessible\_toilet | text |
-| accessible\_parking | text |
 | accessible\_seating | text |
+| accessible\_parking | text |
 | hearing\_loop | text |
-| accessibility\_notes | jsonb |
-| source\_ids | jsonb |
-| listing\_urls | jsonb |
-| all\_observations | jsonb |
-| attribute\_sources | jsonb |
-| conflicts | jsonb |
 | has\_conflict | boolean |
+| latitude | double precision |
+| longitude | double precision |
 | collected\_at | text |
 | web\_check\_note | text |
+| conflicts | jsonb |
+| all\_observations | jsonb |
+| attribute\_sources | jsonb |
 | source\_checks | jsonb |
-| possible\_duplicate\_ids | jsonb |
 | excluded\_unverified\_evidence\_count | integer |
+| source\_ids | jsonb |
+| possible\_duplicate\_ids | jsonb |
+| venue\_id | text |
 
 ## How the pipeline works
 

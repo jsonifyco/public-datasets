@@ -1,18 +1,6 @@
 [
   {
-    "name": "venue_id",
-    "type": "text"
-  },
-  {
     "name": "venue_name",
-    "type": "text"
-  },
-  {
-    "name": "category",
-    "type": "text"
-  },
-  {
-    "name": "area",
     "type": "text"
   },
   {
@@ -24,12 +12,16 @@
     "type": "text"
   },
   {
-    "name": "latitude",
-    "type": "double precision"
+    "name": "category",
+    "type": "text"
   },
   {
-    "name": "longitude",
-    "type": "double precision"
+    "name": "listing_urls",
+    "type": "jsonb"
+  },
+  {
+    "name": "area",
+    "type": "text"
   },
   {
     "name": "wheelchair_entrance",
@@ -44,11 +36,11 @@
     "type": "text"
   },
   {
-    "name": "accessible_parking",
+    "name": "accessible_seating",
     "type": "text"
   },
   {
-    "name": "accessible_seating",
+    "name": "accessible_parking",
     "type": "text"
   },
   {
@@ -60,11 +52,19 @@
     "type": "jsonb"
   },
   {
-    "name": "source_ids",
-    "type": "jsonb"
+    "name": "latitude",
+    "type": "double precision"
   },
   {
-    "name": "listing_urls",
+    "name": "longitude",
+    "type": "double precision"
+  },
+  {
+    "name": "has_conflict",
+    "type": "boolean"
+  },
+  {
+    "name": "conflicts",
     "type": "jsonb"
   },
   {
@@ -76,23 +76,23 @@
     "type": "jsonb"
   },
   {
-    "name": "conflicts",
+    "name": "source_checks",
     "type": "jsonb"
-  },
-  {
-    "name": "has_conflict",
-    "type": "boolean"
-  },
-  {
-    "name": "collected_at",
-    "type": "text"
   },
   {
     "name": "web_check_note",
     "type": "text"
   },
   {
-    "name": "source_checks",
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "excluded_unverified_evidence_count",
+    "type": "integer"
+  },
+  {
+    "name": "source_ids",
     "type": "jsonb"
   },
   {
@@ -100,7 +100,7 @@
     "type": "jsonb"
   },
   {
-    "name": "excluded_unverified_evidence_count",
-    "type": "integer"
+    "name": "venue_id",
+    "type": "text"
   }
 ]

@@ -1,10 +1,6 @@
 [
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
-    "name": "directory_url",
+    "name": "show_title",
     "type": "text"
   },
   {
@@ -12,15 +8,19 @@
     "type": "integer"
   },
   {
-    "name": "episode_rows_selected",
-    "type": "integer"
+    "name": "directory_url",
+    "type": "text"
   },
   {
     "name": "rss_feed_url",
     "type": "text"
   },
   {
-    "name": "show_title",
+    "name": "episode_rows_selected",
+    "type": "integer"
+  },
+  {
+    "name": "status",
     "type": "text"
   },
   {
@@ -28,7 +28,7 @@
     "type": "text"
   },
   {
-    "name": "status",
+    "name": "captured_at",
     "type": "text"
   }
 ]

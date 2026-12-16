@@ -1,9 +1,5 @@
 [
   {
-    "name": "captured_at",
-    "type": "text"
-  },
-  {
     "name": "category",
     "type": "text"
   },
@@ -12,7 +8,15 @@
     "type": "text"
   },
   {
-    "name": "notes",
+    "name": "status",
+    "type": "text"
+  },
+  {
+    "name": "source",
+    "type": "text"
+  },
+  {
+    "name": "url",
     "type": "text"
   },
   {
@@ -20,15 +24,11 @@
     "type": "integer"
   },
   {
-    "name": "source",
+    "name": "notes",
     "type": "text"
   },
   {
-    "name": "status",
-    "type": "text"
-  },
-  {
-    "name": "url",
+    "name": "captured_at",
     "type": "text"
   }
 ]

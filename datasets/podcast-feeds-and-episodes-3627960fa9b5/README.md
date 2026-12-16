@@ -23,13 +23,13 @@ Published: 2026-11-10T11:10:10.014193Z · Producing pipeline version: 1
 
 [CSV sample](outputs/62db63a69449/episodes-83f9722d9bb2/sample.csv) · [JSON sample](outputs/62db63a69449/episodes-83f9722d9bb2/sample.json) · [Schema](outputs/62db63a69449/episodes-83f9722d9bb2/schema.json)
 
-| captured\_at | category | chart\_appearances | chart\_country | chart\_rank | directory\_show\_title | directory\_url | duration\_original |
+| episode\_title | show\_title | chart\_rank | directory\_show\_title | publisher | episode\_publish\_date | episode\_publish\_date\_original | duration\_seconds |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-10T11:07:17\+00:00 | Technology | \[\{"source": "Apple Podcasts", "country": "US", "category": "Technology", "rank": 1, "source\_url": "[https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1318/json>)"}, \{"source": "Apple Podcasts", "country": "UK", "category": "Technology", "rank": 1, "source\_url": "[https://itunes\.apple\.com/gb/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/gb/rss/toppodcasts/limit=12/genre=1318/json>)"}, \{"source": "Apple Podcasts", "country": "DE", "category": "Technologie", "rank": 10, "source\_url": "[https://itunes\.apple\.com/de/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/de/rss/toppodcasts/limit=12/genre=1318/json>)"}, \{"source": "Apple Podcasts", "country": "PT", "category": "Tecnologia", "rank": 1, "source\_url": "[https://itunes\.apple\.com/pt/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/pt/rss/toppodcasts/limit=12/genre=1318/json>)"}, \{"source": "Apple Podcasts", "country": "BR", "category": "Tecnologia", "rank": 8, "source\_url": "[https://itunes\.apple\.com/br/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/br/rss/toppodcasts/limit=12/genre=1318/json>)"}, \{"source": "Spotify Charts", "country": "US", "category": "Top Podcasts", "rank": 45, "source\_url": "[https://podcastcharts\.byspotify\.com/us/top\-podcasts](<https://podcastcharts.byspotify.com/us/top-podcasts>)", "spotify\_show\_url": "[https://open\.spotify\.com/show/2IqXAVFR4e0Bmyjsdc8QzF](<https://open.spotify.com/show/2IqXAVFR4e0Bmyjsdc8QzF>)", "identity\_match": "exact show title and publisher", "chart\_description": "Industry veterans, degenerate gamblers &amp; besties Chamath Palihapitiya, Jason Calacanis, David Sacks &amp; David Friedberg cover all things economic, tech, political, social &amp; poker\."}\] | US | 1 | All\-In with Chamath, Jason, Sacks &amp; Friedberg | [https://podcasts\.apple\.com/us/podcast/all\-in\-with\-chamath\-jason\-sacks\-friedberg/id1502871393?uo=4](<https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393?uo=4>) | 01:25:47 |
-| 2026\-11\-10T11:07:17\+00:00 | Comedy | \[\{"source": "Apple Podcasts", "country": "DE", "category": "Comedy", "rank": 1, "source\_url": "[https://itunes\.apple\.com/de/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/de/rss/toppodcasts/limit=12/genre=1303/json>)"}, \{"source": "Spotify Charts", "country": "DE", "category": "Top Podcasts", "rank": 8, "source\_url": "[https://podcastcharts\.byspotify\.com/de/top\-podcasts](<https://podcastcharts.byspotify.com/de/top-podcasts>)", "spotify\_show\_url": "[https://open\.spotify\.com/show/3jtLk2Zlutfjo91QZYXmlA](<https://open.spotify.com/show/3jtLk2Zlutfjo91QZYXmlA>)", "identity\_match": "exact show title and publisher", "chart\_description": "Das Beautiful Mind Klaas Heufer\-Umlauf probiert in diesem Podcast nach über 10 Jahren weltfremden Jet Set Spaß Kontakt zur echten Welt aufzunehmen\.  Wie einst in der Weihnachtsgeschichte wird er dabei von seinen Freunden Thomas Schmitt und Jakob Lundt an die Hand genommen und langsam wieder mit den Themen des wahren Lebens in Kontakt gebracht\. Tauchen Sie ein und seien Sie die Kugel im Flipperautomaten „Baywatch Berlin“\!  Du möchtest mehr über unsere Werbepartner erfahren? Hier findest du alle Infos &amp; Rabatte: [https://linktr\.ee/BaywatchBerlin](<https://linktr.ee/BaywatchBerlin>)"}\] | DE | 1 | Baywatch Berlin | [https://podcasts\.apple\.com/de/podcast/baywatch\-berlin/id1488376434?uo=4](<https://podcasts.apple.com/de/podcast/baywatch-berlin/id1488376434?uo=4>) | 3789 |
-| 2026\-11\-10T11:09:01\+00:00 | Comedy | \[\{"source": "Apple Podcasts", "country": "US", "category": "Comedy", "rank": 6, "source\_url": "[https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1303/json>)"}, \{"source": "Spotify Charts", "country": "US", "category": "Top Podcasts", "rank": 6, "source\_url": "[https://podcastcharts\.byspotify\.com/us/top\-podcasts](<https://podcastcharts.byspotify.com/us/top-podcasts>)", "spotify\_show\_url": "[https://open\.spotify\.com/show/1z20EiwuKoDiftKxMVLde1](<https://open.spotify.com/show/1z20EiwuKoDiftKxMVLde1>)", "identity\_match": "exact show title and publisher", "chart\_description": "Come hang with Amy Poehler\. Each week on her podcast, she'll welcome celebrities and fun people to her studio\. They'll share stories about their careers, mutual friends, shared enthusiasms, and most importantly, what's been making them laugh\. This podcast is not about trying to make you better or giving advice\. Amy just wants to have a good time\."}, \{"source": "Spotify Charts", "country": "UK", "category": "Top Podcasts", "rank": 53, "source\_url": "[https://podcastcharts\.byspotify\.com/gb/top\-podcasts](<https://podcastcharts.byspotify.com/gb/top-podcasts>)", "spotify\_show\_url": "[https://open\.spotify\.com/show/1z20EiwuKoDiftKxMVLde1](<https://open.spotify.com/show/1z20EiwuKoDiftKxMVLde1>)", "identity\_match": "exact show title and publisher", "chart\_description": "Come hang with Amy Poehler\. Each week on her podcast, she'll welcome celebrities and fun people to her studio\. They'll share stories about their careers, mutual friends, shared enthusiasms, and most importantly, what's been making them laugh\. This podcast is not about trying to make you better or giving advice\. Amy just wants to have a good time\."}\] | US | 6 | Good Hang with Amy Poehler | [https://podcasts\.apple\.com/us/podcast/good\-hang\-with\-amy\-poehler/id1795483480?uo=4](<https://podcasts.apple.com/us/podcast/good-hang-with-amy-poehler/id1795483480?uo=4>) | 4572 |
-| 2026\-11\-10T11:08:12\+00:00 | Society &amp; Culture | \[\{"source": "Apple Podcasts", "country": "PT", "category": "Sociedade e cultura", "rank": 2, "source\_url": "[https://itunes\.apple\.com/pt/rss/toppodcasts/limit=12/genre=1324/json](<https://itunes.apple.com/pt/rss/toppodcasts/limit=12/genre=1324/json>)"}\] | PT | 2 | Vamos Viajar na Maionese | [https://podcasts\.apple\.com/pt/podcast/vamos\-viajar\-na\-maionese/id1804567063?uo=4](<https://podcasts.apple.com/pt/podcast/vamos-viajar-na-maionese/id1804567063?uo=4>) | 00:54:02 |
-| 2026\-11\-10T11:08:43\+00:00 | Technology | \[\{"source": "Apple Podcasts", "country": "DE", "category": "Technologie", "rank": 4, "source\_url": "[https://itunes\.apple\.com/de/rss/toppodcasts/limit=12/genre=1318/json](<https://itunes.apple.com/de/rss/toppodcasts/limit=12/genre=1318/json>)"}\] | DE | 4 | Apfelfunk | [https://podcasts\.apple\.com/de/podcast/apfelfunk/id1081146940?uo=4](<https://podcasts.apple.com/de/podcast/apfelfunk/id1081146940?uo=4>) | 02:37:16 |
+| Anthropic S\-1 Shocker, Greatest Business Ever? Google's $500B Wipeout, Midterm Predictions | All\-In with Chamath, Jason, Sacks &amp; Friedberg | 1 | All\-In with Chamath, Jason, Sacks &amp; Friedberg | All\-In Podcast, LLC | 2026\-10\-30T21:44:00\+00:00 | Fri, 30 Oct 2026 21:44:00 \+0000 | 5147 |
+| „Don Vito, schick die Kühe\!“ | Baywatch Berlin | 1 | Baywatch Berlin | Klaas Heufer\-Umlauf, Thomas Schmitt, Jakob Lundt &amp; Studio Bummens | 2026\-10\-22T22:01:00\+00:00 | Thu, 22 Oct 2026 22:01:00 \+0000 | 3789 |
+| Noah Wyle | Good Hang with Amy Poehler | 6 | Good Hang with Amy Poehler | The Ringer | 2026\-10\-27T10:00:00\+00:00 | Tue, 27 Oct 2026 10:00:00 \-0000 | 4572 |
+| EP86 Uma máquina de turcos\. | Vamos Viajar na Maionese | 2 | Vamos Viajar na Maionese | De Hugo van der Ding com Tiago Ribeiro | 2026\-10\-24T23:00:49\+00:00 | Sat, 24 Oct 2026 23:00:49 \+0000 | 3242 |
+| 562: Herbstleuchten | Apfelfunk | 4 | Apfelfunk | Malte Kirchner &amp; Jean\-Claude Frick | 2026\-10\-31T23:05:14\+00:00 | Sat, 31 Oct 2026 23:05:14 \+0000 | 9436 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,30 +37,30 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| captured\_at | text |
-| category | text |
-| chart\_appearances | text |
-| chart\_country | text |
+| episode\_title | text |
+| show\_title | text |
 | chart\_rank | integer |
 | directory\_show\_title | text |
-| directory\_url | text |
-| duration\_original | text |
-| duration\_seconds | integer |
-| enclosure\_audio\_url | text |
-| episode\_guid | text |
-| episode\_id | text |
+| publisher | text |
 | episode\_publish\_date | text |
 | episode\_publish\_date\_original | text |
-| episode\_title | text |
+| duration\_seconds | integer |
+| duration\_original | text |
 | episode\_url | text |
-| missing\_fields | text |
-| publisher | text |
-| quality\_flags | text |
-| rss\_categories | text |
+| directory\_url | text |
 | rss\_feed\_url | text |
-| show\_id | text |
-| show\_title | text |
+| enclosure\_audio\_url | text |
+| category | text |
+| rss\_categories | text |
+| chart\_country | text |
+| chart\_appearances | text |
 | source | text |
+| captured\_at | text |
+| episode\_guid | text |
+| missing\_fields | text |
+| quality\_flags | text |
+| show\_id | text |
+| episode\_id | text |
 
 ## Podseen · podcast &amp; episode sample · one\-off / Show coverage
 
@@ -69,13 +69,13 @@ Published: 2026-11-10T11:10:10.014193Z · Producing pipeline version: 1
 
 [CSV sample](outputs/62db63a69449/show-coverage-2de3289619f3/sample.csv) · [JSON sample](outputs/62db63a69449/show-coverage-2de3289619f3/sample.json) · [Schema](outputs/62db63a69449/show-coverage-2de3289619f3/schema.json)
 
-| captured\_at | directory\_url | episode\_rows\_available | episode\_rows\_selected | rss\_feed\_url | show\_title | source | status |
+| show\_title | episode\_rows\_available | directory\_url | rss\_feed\_url | episode\_rows\_selected | status | source | captured\_at |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-10T11:07:17\+00:00 | [https://podcasts\.apple\.com/de/podcast/baywatch\-berlin/id1488376434?uo=4](<https://podcasts.apple.com/de/podcast/baywatch-berlin/id1488376434?uo=4>) | 3 | 3 | [https://baywatch\-berlin\.podigee\.io/feed/mp3](<https://baywatch-berlin.podigee.io/feed/mp3>) | Baywatch Berlin | Apple Podcasts | readable |
-| 2026\-11\-10T11:08:52\+00:00 | [https://podcasts\.apple\.com/us/podcast/on\-with\-kara\-swisher/id1643307527?uo=4](<https://podcasts.apple.com/us/podcast/on-with-kara-swisher/id1643307527?uo=4>) | 3 | 3 | [https://feeds\.megaphone\.fm/VMP1684715893](<https://feeds.megaphone.fm/VMP1684715893>) | On with Kara Swisher | Apple Podcasts | readable |
-| 2026\-11\-10T11:08:57\+00:00 | [https://podcasts\.apple\.com/pt/podcast/lex\-fridman\-podcast/id1434243584?uo=4](<https://podcasts.apple.com/pt/podcast/lex-fridman-podcast/id1434243584?uo=4>) | 3 | 3 | [https://lexfridman\.com/feed/podcast/](<https://lexfridman.com/feed/podcast/>) | Lex Fridman Podcast | Apple Podcasts | readable |
-| 2026\-11\-10T11:09:44\+00:00 | [https://podcasts\.apple\.com/us/podcast/the\-cal\-newport\-show/id1515786216?uo=4](<https://podcasts.apple.com/us/podcast/the-cal-newport-show/id1515786216?uo=4>) | 3 | 0 | [https://rss\.pdrl\.fm/2d4b16/feeds\.simplecast\.com/\_IjaDYAj](<https://rss.pdrl.fm/2d4b16/feeds.simplecast.com/_IjaDYAj>) | The Cal Newport Show | Apple Podcasts | Readable; not selected after sample target reached |
-| 2026\-11\-10T11:07:52\+00:00 | [https://podcasts\.apple\.com/de/podcast/kaulitz\-hills\-senf\-aus\-hollywood/id1694338196?uo=4](<https://podcasts.apple.com/de/podcast/kaulitz-hills-senf-aus-hollywood/id1694338196?uo=4>) | 3 | 3 | [https://feeds\.megaphone\.fm/GLT9787442816](<https://feeds.megaphone.fm/GLT9787442816>) | Kaulitz Hills \- Senf aus Hollywood | Apple Podcasts | readable |
+| Baywatch Berlin | 3 | [https://podcasts\.apple\.com/de/podcast/baywatch\-berlin/id1488376434?uo=4](<https://podcasts.apple.com/de/podcast/baywatch-berlin/id1488376434?uo=4>) | [https://baywatch\-berlin\.podigee\.io/feed/mp3](<https://baywatch-berlin.podigee.io/feed/mp3>) | 3 | readable | Apple Podcasts | 2026\-11\-10T11:07:17\+00:00 |
+| On with Kara Swisher | 3 | [https://podcasts\.apple\.com/us/podcast/on\-with\-kara\-swisher/id1643307527?uo=4](<https://podcasts.apple.com/us/podcast/on-with-kara-swisher/id1643307527?uo=4>) | [https://feeds\.megaphone\.fm/VMP1684715893](<https://feeds.megaphone.fm/VMP1684715893>) | 3 | readable | Apple Podcasts | 2026\-11\-10T11:08:52\+00:00 |
+| Lex Fridman Podcast | 3 | [https://podcasts\.apple\.com/pt/podcast/lex\-fridman\-podcast/id1434243584?uo=4](<https://podcasts.apple.com/pt/podcast/lex-fridman-podcast/id1434243584?uo=4>) | [https://lexfridman\.com/feed/podcast/](<https://lexfridman.com/feed/podcast/>) | 3 | readable | Apple Podcasts | 2026\-11\-10T11:08:57\+00:00 |
+| The Cal Newport Show | 3 | [https://podcasts\.apple\.com/us/podcast/the\-cal\-newport\-show/id1515786216?uo=4](<https://podcasts.apple.com/us/podcast/the-cal-newport-show/id1515786216?uo=4>) | [https://rss\.pdrl\.fm/2d4b16/feeds\.simplecast\.com/\_IjaDYAj](<https://rss.pdrl.fm/2d4b16/feeds.simplecast.com/_IjaDYAj>) | 0 | Readable; not selected after sample target reached | Apple Podcasts | 2026\-11\-10T11:09:44\+00:00 |
+| Kaulitz Hills \- Senf aus Hollywood | 3 | [https://podcasts\.apple\.com/de/podcast/kaulitz\-hills\-senf\-aus\-hollywood/id1694338196?uo=4](<https://podcasts.apple.com/de/podcast/kaulitz-hills-senf-aus-hollywood/id1694338196?uo=4>) | [https://feeds\.megaphone\.fm/GLT9787442816](<https://feeds.megaphone.fm/GLT9787442816>) | 3 | readable | Apple Podcasts | 2026\-11\-10T11:07:52\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -83,14 +83,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| captured\_at | text |
-| directory\_url | text |
-| episode\_rows\_available | integer |
-| episode\_rows\_selected | integer |
-| rss\_feed\_url | text |
 | show\_title | text |
-| source | text |
+| episode\_rows\_available | integer |
+| directory\_url | text |
+| rss\_feed\_url | text |
+| episode\_rows\_selected | integer |
 | status | text |
+| source | text |
+| captured\_at | text |
 
 ## Podseen · podcast &amp; episode sample · one\-off / Source coverage
 
@@ -99,13 +99,13 @@ Published: 2026-11-10T11:10:10.014193Z · Producing pipeline version: 1
 
 [CSV sample](outputs/62db63a69449/source-coverage-0b86491b4fd7/sample.csv) · [JSON sample](outputs/62db63a69449/source-coverage-0b86491b4fd7/sample.json) · [Schema](outputs/62db63a69449/source-coverage-0b86491b4fd7/schema.json)
 
-| captured\_at | category | chart\_country | notes | shows\_read | source | status | url |
+| category | chart\_country | status | source | url | shows\_read | notes | captured\_at |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-11\-10T11:07:12\+00:00 | Top Podcasts | PT | Public chart could not be read; no ranks supplied\. primitive\_http\_error | 0 | Spotify Charts | Unavailable | [https://podcastcharts\.byspotify\.com/pt/top\-podcasts](<https://podcastcharts.byspotify.com/pt/top-podcasts>) |
-| 2026\-11\-10T11:07:10\+00:00 | Comedy | US | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 12 | Apple Podcasts | Readable | [https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1303/json>) |
-| 2026\-11\-10T11:07:10\+00:00 | Society &amp; Culture | US | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 12 | Apple Podcasts | Readable | [https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1324/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1324/json>) |
-| 2026\-11\-10T11:07:11\+00:00 | Comedy | DE | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 12 | Apple Podcasts | Readable | [https://itunes\.apple\.com/de/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/de/rss/toppodcasts/limit=12/genre=1303/json>) |
-| 2026\-11\-10T11:07:11\+00:00 | Comedy | PT | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 12 | Apple Podcasts | Readable | [https://itunes\.apple\.com/pt/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/pt/rss/toppodcasts/limit=12/genre=1303/json>) |
+| Top Podcasts | PT | Unavailable | Spotify Charts | [https://podcastcharts\.byspotify\.com/pt/top\-podcasts](<https://podcastcharts.byspotify.com/pt/top-podcasts>) | 0 | Public chart could not be read; no ranks supplied\. primitive\_http\_error | 2026\-11\-10T11:07:12\+00:00 |
+| Comedy | US | Readable | Apple Podcasts | [https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1303/json>) | 12 | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 2026\-11\-10T11:07:10\+00:00 |
+| Society &amp; Culture | US | Readable | Apple Podcasts | [https://itunes\.apple\.com/us/rss/toppodcasts/limit=12/genre=1324/json](<https://itunes.apple.com/us/rss/toppodcasts/limit=12/genre=1324/json>) | 12 | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 2026\-11\-10T11:07:10\+00:00 |
+| Comedy | DE | Readable | Apple Podcasts | [https://itunes\.apple\.com/de/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/de/rss/toppodcasts/limit=12/genre=1303/json>) | 12 | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 2026\-11\-10T11:07:11\+00:00 |
+| Comedy | PT | Readable | Apple Podcasts | [https://itunes\.apple\.com/pt/rss/toppodcasts/limit=12/genre=1303/json](<https://itunes.apple.com/pt/rss/toppodcasts/limit=12/genre=1303/json>) | 12 | Category chart ranks refer to this chart snapshot, not overall chart rank\. | 2026\-11\-10T11:07:11\+00:00 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -113,14 +113,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| captured\_at | text |
 | category | text |
 | chart\_country | text |
-| notes | text |
-| shows\_read | integer |
-| source | text |
 | status | text |
+| source | text |
 | url | text |
+| shows\_read | integer |
+| notes | text |
+| captured\_at | text |
 
 ## How the pipeline works
 

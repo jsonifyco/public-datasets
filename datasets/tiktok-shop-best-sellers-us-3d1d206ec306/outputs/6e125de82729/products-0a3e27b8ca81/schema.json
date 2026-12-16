@@ -1,18 +1,14 @@
 [
   {
-    "name": "category",
+    "name": "product_title",
     "type": "text"
   },
   {
-    "name": "collected_at",
-    "type": "text"
+    "name": "price",
+    "type": "double precision"
   },
   {
     "name": "currency",
-    "type": "text"
-  },
-  {
-    "name": "listing_type",
     "type": "text"
   },
   {
@@ -24,39 +20,31 @@
     "type": "double precision"
   },
   {
-    "name": "original_list_price_source_url",
-    "type": "text"
-  },
-  {
-    "name": "price",
-    "type": "double precision"
-  },
-  {
-    "name": "price_source_url",
-    "type": "text"
-  },
-  {
-    "name": "product_id",
-    "type": "text"
-  },
-  {
-    "name": "product_page_status",
-    "type": "text"
-  },
-  {
-    "name": "product_title",
-    "type": "text"
-  },
-  {
     "name": "product_url",
     "type": "text"
   },
   {
-    "name": "ranking_basis",
+    "name": "source_url",
     "type": "text"
   },
   {
-    "name": "ranking_window_end",
+    "name": "shop_url",
+    "type": "text"
+  },
+  {
+    "name": "shop_seller_name",
+    "type": "text"
+  },
+  {
+    "name": "category",
+    "type": "text"
+  },
+  {
+    "name": "source_rank",
+    "type": "text"
+  },
+  {
+    "name": "sales_count",
     "type": "text"
   },
   {
@@ -68,7 +56,31 @@
     "type": "integer"
   },
   {
-    "name": "sales_count",
+    "name": "ranking_basis",
+    "type": "text"
+  },
+  {
+    "name": "ranking_window_end",
+    "type": "text"
+  },
+  {
+    "name": "collected_at",
+    "type": "text"
+  },
+  {
+    "name": "listing_type",
+    "type": "text"
+  },
+  {
+    "name": "original_list_price_source_url",
+    "type": "text"
+  },
+  {
+    "name": "price_source_url",
+    "type": "text"
+  },
+  {
+    "name": "product_page_status",
     "type": "text"
   },
   {
@@ -76,19 +88,7 @@
     "type": "text"
   },
   {
-    "name": "shop_seller_name",
-    "type": "text"
-  },
-  {
-    "name": "shop_url",
-    "type": "text"
-  },
-  {
-    "name": "source_rank",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
+    "name": "product_id",
     "type": "text"
   }
 ]

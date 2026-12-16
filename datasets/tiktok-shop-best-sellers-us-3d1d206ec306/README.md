@@ -23,13 +23,13 @@ Published: 2026-11-18T15:12:10.900463Z · Producing pipeline version: 4
 
 [CSV sample](outputs/6e125de82729/products-0a3e27b8ca81/sample.csv) · [JSON sample](outputs/6e125de82729/products-0a3e27b8ca81/sample.json) · [Schema](outputs/6e125de82729/products-0a3e27b8ca81/schema.json)
 
-| category | collected\_at | currency | listing\_type | market | original\_list\_price | original\_list\_price\_source\_url | price |
+| product\_title | price | currency | market | original\_list\_price | product\_url | source\_url | shop\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Food &amp; Beverages | 2026\-11\-18T15:07:53\.260962\+00:00 | USD | category | US | None | None | 12\.99 |
-| Home Improvement | 2026\-11\-18T15:08:08\.871496\+00:00 | USD | category | US | None | None | 17\.99 |
-| Sports &amp; Outdoor | 2026\-11\-18T15:08:41\.810074\+00:00 | USD | category | US | 117 | [https://shop\.tiktok\.com/us/pdp/camping\-stove\-gas\-stove\-high\-pressure\-portable/1731974562184074052](<https://shop.tiktok.com/us/pdp/camping-stove-gas-stove-high-pressure-portable/1731974562184074052>) | 70\.2 |
-| Pet Supplies | 2026\-11\-18T15:08:20\.000884\+00:00 | USD | category | US | None | None | 64\.87 |
-| Books, Magazines &amp; Audio | 2026\-11\-18T15:08:46\.950099\+00:00 | USD | category | US | None | None | 17\.98 |
+| The Strawberry Donut Hot Sauce \- Stawberry, Maple Syrup and Jalapeno flavor in 5\.5 oz bottle\. | 12\.99 | USD | US | None | [https://shop\.tiktok\.com/us/pdp/strawberry\-donut\-hot\-sauce\-by\-hungryboytm\-sweet\-spicy\-flavor/1730589346994557703](<https://shop.tiktok.com/us/pdp/strawberry-donut-hot-sauce-by-hungryboytm-sweet-spicy-flavor/1730589346994557703>) | [https://shop\.tiktok\.com/us/c/food\-beverages/700437](<https://shop.tiktok.com/us/c/food-beverages/700437>) | None |
+| CKLT 26\-40in Handmade Twisted Rope Fire Poker with Hang\-Ready Ring, Indoor/Outdoor Accessory for Fireplace, Wood Stove, Patio Fire Pit | 17\.99 | USD | US | None | [https://shop\.tiktok\.com/us/pdp/fire\-poker\-40in\-stainless\-steel\-by\-cklt\-handmade\-design\-indoor\-outdoor\-use\-perfect\-for\-campfires/1731033927744720901](<https://shop.tiktok.com/us/pdp/fire-poker-40in-stainless-steel-by-cklt-handmade-design-indoor-outdoor-use-perfect-for-campfires/1731033927744720901>) | [https://shop\.tiktok\.com/us/c/home\-improvement/604968](<https://shop.tiktok.com/us/c/home-improvement/604968>) | [https://shop\.tiktok\.com/us/store/cklt\-store/7496143577260918789](<https://shop.tiktok.com/us/store/cklt-store/7496143577260918789>) |
+| High\-Pressure Metal 1\-Burner Propane Camping Stove \- 100000 BTU Output, Independent Flame Control, Detachable Legs, PSI Regulator, Portable Kitchen, Outdoor Cooking Station, Camping Accessory for Backyard, Tailgating | 70\.2 | USD | US | 117 | [https://shop\.tiktok\.com/us/pdp/camping\-stove\-gas\-stove\-high\-pressure\-portable/1731974562184074052](<https://shop.tiktok.com/us/pdp/camping-stove-gas-stove-high-pressure-portable/1731974562184074052>) | [https://shop\.tiktok\.com/us/c/sports\-outdoor/603014](<https://shop.tiktok.com/us/c/sports-outdoor/603014>) | [https://shop\.tiktok\.com/us/store/wuudi/7496221891573287748](<https://shop.tiktok.com/us/store/wuudi/7496221891573287748>) |
+| Plant\-Based Tapioca\-Tofu Unscented Cat Litter for Kittens &amp; Automatic Litter Boxes \- 24 Months Shelf Life, Odor Control, Neutralizes Ammonia, Quick Clumping, Low Dust, Soft Texture Eases Paw Pressure | 64\.87 | USD | US | None | [https://shop\.tiktok\.com/us/pdp/cassava\-cat\-litter\-moonforest\-low\-dust\-quick\-clumping\-odor\-control/1731351197821472961](<https://shop.tiktok.com/us/pdp/cassava-cat-litter-moonforest-low-dust-quick-clumping-odor-control/1731351197821472961>) | [https://shop\.tiktok\.com/us/c/pet\-supplies/602118](<https://shop.tiktok.com/us/c/pet-supplies/602118>) | [https://shop\.tiktok\.com/us/store/moonforest/7496121185931593921](<https://shop.tiktok.com/us/store/moonforest/7496121185931593921>) |
+| Ouran High School Host Club, Vol\. 1 \-\- Bisco Hatori \- Paperback | 17\.98 | USD | US | None | [https://shop\.tiktok\.com/us/pdp/ouran\-high\-school\-host\-club\-volume\-1\-by\-bisco\-hatori\-paperback/1732203840243602200](<https://shop.tiktok.com/us/pdp/ouran-high-school-host-club-volume-1-by-bisco-hatori-paperback/1732203840243602200>) | [https://shop\.tiktok\.com/us/c/books\-magazines\-audio/801928](<https://shop.tiktok.com/us/c/books-magazines-audio/801928>) | [https://shop\.tiktok\.com/us/store/book\-mortar/7495028558075104024](<https://shop.tiktok.com/us/store/book-mortar/7495028558075104024>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,29 +37,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| category | text |
-| collected\_at | text |
+| product\_title | text |
+| price | double precision |
 | currency | text |
-| listing\_type | text |
 | market | text |
 | original\_list\_price | double precision |
-| original\_list\_price\_source\_url | text |
-| price | double precision |
-| price\_source\_url | text |
-| product\_id | text |
-| product\_page\_status | text |
-| product\_title | text |
 | product\_url | text |
-| ranking\_basis | text |
-| ranking\_window\_end | text |
+| source\_url | text |
+| shop\_url | text |
+| shop\_seller\_name | text |
+| category | text |
+| source\_rank | text |
+| sales\_count | text |
 | rating | double precision |
 | review\_count | integer |
-| sales\_count | text |
+| ranking\_basis | text |
+| ranking\_window\_end | text |
+| collected\_at | text |
+| listing\_type | text |
+| original\_list\_price\_source\_url | text |
+| price\_source\_url | text |
+| product\_page\_status | text |
 | sales\_count\_source\_url | text |
-| shop\_seller\_name | text |
-| shop\_url | text |
-| source\_rank | text |
-| source\_url | text |
+| product\_id | text |
 
 ## TikTok Shop Best\-Sellers: US / official\_rankings
 
@@ -68,13 +68,13 @@ Published: 2026-11-18T15:12:10.900463Z · Producing pipeline version: 4
 
 [CSV sample](outputs/6e125de82729/official-rankings-79032324a2f3/sample.csv) · [JSON sample](outputs/6e125de82729/official-rankings-79032324a2f3/sample.json) · [Schema](outputs/6e125de82729/official-rankings-79032324a2f3/schema.json)
 
-| category | collected\_at | currency | listing\_type | market | original\_list\_price | original\_list\_price\_source\_url | price |
+| product\_title | price | currency | market | original\_list\_price | product\_url | shop\_seller\_name | shop\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beauty &amp; Personal Care | 2026\-11\-18T15:09:25\.366045\+00:00 | USD | official | US | 354\.9 | [https://shop\.tiktok\.com/us/pdp/gifted\-collagen\-boost\-set\-for\-enhanced\-skin\-health\-routine/1731997246433955867](<https://shop.tiktok.com/us/pdp/gifted-collagen-boost-set-for-enhanced-skin-health-routine/1731997246433955867>) | 89\.7 |
-| Tools &amp; Hardware | 2026\-11\-18T15:09:26\.184184\+00:00 | USD | official | US | 59\.88 | [https://shop\.tiktok\.com/us/events/ranking\-list](<https://shop.tiktok.com/us/events/ranking-list>) | 55\.97 |
-| Shoes | 2026\-11\-18T15:09:26\.033895\+00:00 | USD | official | US | 44\.99 | [https://shop\.tiktok\.com/us/events/ranking\-list](<https://shop.tiktok.com/us/events/ranking-list>) | 58\.49 |
-| Beauty &amp; Personal Care | 2026\-11\-18T15:09:28\.535856\+00:00 | USD | official | US | 52 | [https://shop\.tiktok\.com/us/pdp/keratin\-kojic\-acid\-hair\-growth\-spray\-200ml\-dr\-melaxin/1731572915654201371](<https://shop.tiktok.com/us/pdp/keratin-kojic-acid-hair-growth-spray-200ml-dr-melaxin/1731572915654201371>) | 36\.27 |
-| Kitchenware | 2026\-11\-18T15:09:28\.582877\+00:00 | USD | official | US | 29\.99 | [https://shop\.tiktok\.com/us/events/ranking\-list](<https://shop.tiktok.com/us/events/ranking-list>) | 29\.99 |
+| \[Dr\.Melaxin Official\] Gifted Collagen Boost Set Pore Spot Skin Care Calcium Collagen Volume Firming Balm for Enhanced Skin Health routine | 89\.7 | USD | US | 354\.9 | [https://shop\.tiktok\.com/us/pdp/gifted\-collagen\-boost\-set\-for\-enhanced\-skin\-health\-routine/1731997246433955867](<https://shop.tiktok.com/us/pdp/gifted-collagen-boost-set-for-enhanced-skin-health-routine/1731997246433955867>) | Dr\.Melaxin | [https://shop\.tiktok\.com/us/store/dr\-melaxin/7495830785034323995](<https://shop.tiktok.com/us/store/dr-melaxin/7495830785034323995>) |
+| SEESE Turbo Jet Leaf Blower,Cordless Leaf Blower, Violent Turbo Fan, Pure Copper Motor,Car Drying After Wash, Handheld Snow Blower,Cordless Turbo Power Air Duster,Home Improve,Garden Mainte Holiday gifts, Halloween gifts | 55\.97 | USD | US | 59\.88 | [https://shop\.tiktok\.com/us/pdp/turbo\-jet\-blower\-by\-brand\-cordless\-leaf\-blower\-with\-brushless\-motor/1730265456935932567](<https://shop.tiktok.com/us/pdp/turbo-jet-blower-by-brand-cordless-leaf-blower-with-brushless-motor/1730265456935932567>) | SEESE OS | [https://shop\.tiktok\.com/us/store/seese\-os/7495979179047422615](<https://shop.tiktok.com/us/store/seese-os/7495979179047422615>) |
+| Crocs Women's Saturday Two\-Strap Sandals | 58\.49 | USD | US | 44\.99 | [https://shop\.tiktok\.com/us/pdp/crocs\-womens\-saturday\-two\-strap\-sandals\-adjustable\-straps/1732211811415856062](<https://shop.tiktok.com/us/pdp/crocs-womens-saturday-two-strap-sandals-adjustable-straps/1732211811415856062>) | CROCS US SHOP | [https://shop\.tiktok\.com/us/store/crocs\-us\-shop/7495832567110863806](<https://shop.tiktok.com/us/store/crocs-us-shop/7495832567110863806>) |
+| \[Dr\.Melaxin Official\] Peel Shot Keratin Care Kojic Acid Turmeric Spray 200ml Pore Clearing Exfoliating Formula Skin Repair Scrub | 36\.27 | USD | US | 52 | [https://shop\.tiktok\.com/us/pdp/keratin\-kojic\-acid\-hair\-growth\-spray\-200ml\-dr\-melaxin/1731572915654201371](<https://shop.tiktok.com/us/pdp/keratin-kojic-acid-hair-growth-spray-200ml-dr-melaxin/1731572915654201371>) | Dr\.Melaxin | [https://shop\.tiktok\.com/us/store/dr\-melaxin/7495830785034323995](<https://shop.tiktok.com/us/store/dr-melaxin/7495830785034323995>) |
+| HydroJug Traveler \| Leak\-Proof Insulated Tumbler with Flip Straw &amp; Cup Holder Fit Flasks Lid Drinkware Leakproof Tumbler Ergonomic Handle Ergonomic Handle | 29\.99 | USD | US | 29\.99 | [https://shop\.tiktok\.com/us/pdp/hydrojug\-traveler\-leak\-proof\-insulated\-tumbler\-with\-flip\-straw/1729553368065741562](<https://shop.tiktok.com/us/pdp/hydrojug-traveler-leak-proof-insulated-tumbler-with-flip-straw/1729553368065741562>) | HydroJug | [https://shop\.tiktok\.com/us/store/hydrojug/7495238469447617274](<https://shop.tiktok.com/us/store/hydrojug/7495238469447617274>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -82,29 +82,29 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| category | text |
-| collected\_at | text |
+| product\_title | text |
+| price | double precision |
 | currency | text |
-| listing\_type | text |
 | market | text |
 | original\_list\_price | double precision |
-| original\_list\_price\_source\_url | text |
-| price | double precision |
-| price\_source\_url | text |
-| product\_id | text |
-| product\_page\_status | text |
-| product\_title | text |
 | product\_url | text |
-| ranking\_basis | text |
-| ranking\_window\_end | text |
-| rating | double precision |
-| review\_count | integer |
-| sales\_count | text |
-| sales\_count\_source\_url | text |
 | shop\_seller\_name | text |
 | shop\_url | text |
-| source\_rank | integer |
 | source\_url | text |
+| category | text |
+| source\_rank | integer |
+| sales\_count | text |
+| rating | double precision |
+| review\_count | integer |
+| ranking\_basis | text |
+| ranking\_window\_end | text |
+| collected\_at | text |
+| listing\_type | text |
+| product\_page\_status | text |
+| price\_source\_url | text |
+| original\_list\_price\_source\_url | text |
+| sales\_count\_source\_url | text |
+| product\_id | text |
 
 ## How the pipeline works
 

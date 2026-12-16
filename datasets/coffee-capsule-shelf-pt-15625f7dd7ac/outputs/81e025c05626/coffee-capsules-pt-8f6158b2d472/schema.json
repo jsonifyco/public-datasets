@@ -1,7 +1,19 @@
 [
   {
+    "name": "product_name",
+    "type": "text"
+  },
+  {
     "name": "brand",
     "type": "text"
+  },
+  {
+    "name": "price_eur",
+    "type": "double precision"
+  },
+  {
+    "name": "price_per_capsule_eur",
+    "type": "double precision"
   },
   {
     "name": "compatible_system",
@@ -21,18 +33,6 @@
   },
   {
     "name": "pack_unit",
-    "type": "text"
-  },
-  {
-    "name": "price_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "price_per_capsule_eur",
-    "type": "double precision"
-  },
-  {
-    "name": "product_name",
     "type": "text"
   },
   {

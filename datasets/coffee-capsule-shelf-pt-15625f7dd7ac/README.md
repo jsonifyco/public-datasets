@@ -23,13 +23,13 @@ Published: 2026-11-09T06:33:55.941367Z · Producing pipeline version: 3
 
 [CSV sample](outputs/81e025c05626/coffee-capsules-pt-8f6158b2d472/sample.csv) · [JSON sample](outputs/81e025c05626/coffee-capsules-pt-8f6158b2d472/sample.json) · [Schema](outputs/81e025c05626/coffee-capsules-pt-8f6158b2d472/schema.json)
 
-| brand | compatible\_system | format | in\_stock | pack\_size | pack\_unit | price\_eur | price\_per\_capsule\_eur |
+| product\_name | brand | price\_eur | price\_per\_capsule\_eur | compatible\_system | format | in\_stock | pack\_size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lavazza | n/a | ground | True | 250 | g | 6\.99 | None |
-| Café D'Or | Nespresso Original | capsule | True | 20 | capsules | 3\.75 | 0\.1875 |
-| Nescafé Dolce Gusto | Dolce Gusto | capsule | True | None | capsules | 21\.99 | None |
-| Lavazza | Nespresso Original | capsule | True | 60 | capsules | 25\.49 | 0\.424833 |
-| Nescafé Dolce Gusto | Dolce Gusto | capsule | True | None | capsules | 6\.59 | None |
+| Café Moído Moagem Fina Barista Intenso Lavazza | Lavazza | 6\.99 | None | n/a | ground | True | 250 |
+| Cápsulas de Café Nespresso Ristretto | Café D'Or | 3\.75 | 0\.1875 | Nespresso Original | capsule | True | 20 |
+| Cápsulas de Café Ristretto Napoli Style Int 13 Nescafé Dolce Gusto | Nescafé Dolce Gusto | 21\.99 | None | Dolce Gusto | capsule | True | None |
+| Cápsulas de Café Crema e Gusto Int 12 Lavazza | Lavazza | 25\.49 | 0\.424833 | Nespresso Original | capsule | True | 60 |
+| Cápsulas de Café Dolce Gusto Sical Descafeinado | Nescafé Dolce Gusto | 6\.59 | None | Dolce Gusto | capsule | True | None |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,15 +37,15 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| product\_name | text |
 | brand | text |
+| price\_eur | double precision |
+| price\_per\_capsule\_eur | double precision |
 | compatible\_system | text |
 | format | text |
 | in\_stock | boolean |
 | pack\_size | double precision |
 | pack\_unit | text |
-| price\_eur | double precision |
-| price\_per\_capsule\_eur | double precision |
-| product\_name | text |
 | promo | boolean |
 | promo\_text | text |
 | retailer | text |

@@ -1,34 +1,10 @@
 [
   {
-    "name": "agency",
-    "type": "text"
-  },
-  {
-    "name": "announcement_date",
-    "type": "text"
-  },
-  {
-    "name": "city",
-    "type": "text"
-  },
-  {
     "name": "company_name",
     "type": "text"
   },
   {
-    "name": "county",
-    "type": "text"
-  },
-  {
-    "name": "first_seen_at",
-    "type": "text"
-  },
-  {
     "name": "headline",
-    "type": "text"
-  },
-  {
-    "name": "industry",
     "type": "text"
   },
   {
@@ -40,11 +16,15 @@
     "type": "double precision"
   },
   {
-    "name": "project_type",
+    "name": "city",
     "type": "text"
   },
   {
-    "name": "row_key",
+    "name": "state",
+    "type": "text"
+  },
+  {
+    "name": "announcement_date",
     "type": "text"
   },
   {
@@ -52,7 +32,27 @@
     "type": "text"
   },
   {
-    "name": "state",
+    "name": "county",
+    "type": "text"
+  },
+  {
+    "name": "industry",
+    "type": "text"
+  },
+  {
+    "name": "project_type",
+    "type": "text"
+  },
+  {
+    "name": "agency",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_at",
+    "type": "text"
+  },
+  {
+    "name": "row_key",
     "type": "text"
   }
 ]

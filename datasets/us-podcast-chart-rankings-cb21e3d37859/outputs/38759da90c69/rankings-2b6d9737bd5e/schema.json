@@ -1,26 +1,6 @@
 [
   {
-    "name": "chart_name",
-    "type": "text"
-  },
-  {
-    "name": "episode_count",
-    "type": "integer"
-  },
-  {
-    "name": "first_seen_date",
-    "type": "text"
-  },
-  {
-    "name": "latest_episode_date",
-    "type": "text"
-  },
-  {
-    "name": "platform",
-    "type": "text"
-  },
-  {
-    "name": "primary_category",
+    "name": "show_name",
     "type": "text"
   },
   {
@@ -32,6 +12,42 @@
     "type": "integer"
   },
   {
+    "name": "chart_name",
+    "type": "text"
+  },
+  {
+    "name": "platform",
+    "type": "text"
+  },
+  {
+    "name": "primary_category",
+    "type": "text"
+  },
+  {
+    "name": "snapshot_date",
+    "type": "text"
+  },
+  {
+    "name": "show_url",
+    "type": "text"
+  },
+  {
+    "name": "source_url",
+    "type": "text"
+  },
+  {
+    "name": "episode_count",
+    "type": "integer"
+  },
+  {
+    "name": "latest_episode_date",
+    "type": "text"
+  },
+  {
+    "name": "first_seen_date",
+    "type": "text"
+  },
+  {
     "name": "rss_feed_url",
     "type": "text"
   },
@@ -40,23 +56,7 @@
     "type": "text"
   },
   {
-    "name": "show_name",
-    "type": "text"
-  },
-  {
-    "name": "show_url",
-    "type": "text"
-  },
-  {
-    "name": "snapshot_date",
-    "type": "text"
-  },
-  {
     "name": "source_name",
-    "type": "text"
-  },
-  {
-    "name": "source_url",
     "type": "text"
   }
 ]

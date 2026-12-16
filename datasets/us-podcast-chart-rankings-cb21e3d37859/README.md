@@ -23,13 +23,13 @@ Published: 2026-12-14T09:24:30.142260Z · Producing pipeline version: 1
 
 [CSV sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.csv) · [JSON sample](outputs/38759da90c69/rankings-2b6d9737bd5e/sample.json) · [Schema](outputs/38759da90c69/rankings-2b6d9737bd5e/schema.json)
 
-| chart\_name | episode\_count | first\_seen\_date | latest\_episode\_date | platform | primary\_category | publisher | rank |
+| show\_name | publisher | rank | chart\_name | platform | primary\_category | snapshot\_date | show\_url |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Top Podcasts \(US\) | 170 | 2026\-11\-26 | 2026\-12\-14 | Spotify | None | None | 188 |
-| Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | None | 74 |
-| Top Podcasts \(US\) | None | 2026\-11\-26 | None | Spotify | None | None | 26 |
-| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Comedy | None | 90 |
-| Weekly Top Podcast Shows \(US\) | None | 2026\-11\-26 | None | YouTube | Society And Culture | None | 82 |
+| True Crime Stories | None | 188 | Top Podcasts \(US\) | Spotify | None | 2026\-12\-14 | [https://open\.spotify\.com/show/48GaWhr2cdtOGjF3dF9rLy](<https://open.spotify.com/show/48GaWhr2cdtOGjF3dF9rLy>) |
+| The Matt Walsh Show | None | 74 | Top Podcasts \(US\) | Spotify | None | 2026\-11\-30 | [https://open\.spotify\.com/show/1LeIhhawEPWj4uVLQV8Lkd](<https://open.spotify.com/show/1LeIhhawEPWj4uVLQV8Lkd>) |
+| Two Hot Takes | None | 26 | Top Podcasts \(US\) | Spotify | None | 2026\-12\-07 | [https://open\.spotify\.com/show/6kCMPmQxqL1gO0DNtqeyQl](<https://open.spotify.com/show/6kCMPmQxqL1gO0DNtqeyQl>) |
+| Distractible | None | 90 | Weekly Top Podcast Shows \(US\) | YouTube | Comedy | 2026\-11\-30 | [https://www\.youtube\.com/playlist?list=PL7YfWEKY1QVXBZphAEoyjJINL3PD62l1O](<https://www.youtube.com/playlist?list=PL7YfWEKY1QVXBZphAEoyjJINL3PD62l1O>) |
+| Funky Friday Podcast | None | 82 | Weekly Top Podcast Shows \(US\) | YouTube | Society And Culture | 2026\-11\-30 | [https://www\.youtube\.com/playlist?list=PLl\-wWhrpf9oZK7V\_1VmyGZUqEEq6582SJ](<https://www.youtube.com/playlist?list=PLl-wWhrpf9oZK7V_1VmyGZUqEEq6582SJ>) |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,21 +37,21 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| chart\_name | text |
-| episode\_count | integer |
-| first\_seen\_date | text |
-| latest\_episode\_date | text |
-| platform | text |
-| primary\_category | text |
+| show\_name | text |
 | publisher | text |
 | rank | integer |
+| chart\_name | text |
+| platform | text |
+| primary\_category | text |
+| snapshot\_date | text |
+| show\_url | text |
+| source\_url | text |
+| episode\_count | integer |
+| latest\_episode\_date | text |
+| first\_seen\_date | text |
 | rss\_feed\_url | text |
 | show\_id\_on\_platform | text |
-| show\_name | text |
-| show\_url | text |
-| snapshot\_date | text |
 | source\_name | text |
-| source\_url | text |
 
 ## How the pipeline works
 

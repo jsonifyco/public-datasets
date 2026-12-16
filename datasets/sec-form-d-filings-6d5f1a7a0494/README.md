@@ -23,13 +23,13 @@ Published: 2026-12-14T09:43:06.146147Z · Producing pipeline version: 4
 
 [CSV sample](outputs/c449a470b322/filings-4b3249d71f72/sample.csv) · [JSON sample](outputs/c449a470b322/filings-4b3249d71f72/sample.json) · [Schema](outputs/c449a470b322/filings-4b3249d71f72/schema.json)
 
-| accession\_number | cik | date\_of\_first\_sale | entity\_type | federal\_exemptions | filing\_date | filing\_url | first\_sale\_yet\_to\_occur |
+| issuer\_name | filing\_date | total\_offering\_amount\_usd | total\_amount\_sold\_usd | total\_remaining\_usd | industry\_group | issuer\_city | issuer\_state |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0001707127\-26\-000001 | 0001707127 | 2026\-11\-23 | Corporation | 06b | 2026\-11\-24 | [https://www\.sec\.gov/Archives/edgar/data/1707127/000170712726000001/0001707127\-26\-000001\-index\.html](<https://www.sec.gov/Archives/edgar/data/1707127/000170712726000001/0001707127-26-000001-index.html>) | None |
-| 0002157581\-26\-000001 | 0002157581 | 2026\-10\-15 | Corporation | 06b | 2026\-10\-29 | [https://www\.sec\.gov/Archives/edgar/data/2157581/000215758126000001/0002157581\-26\-000001\-index\.html](<https://www.sec.gov/Archives/edgar/data/2157581/000215758126000001/0002157581-26-000001-index.html>) | None |
-| 0002165230\-26\-000001 | 0002165230 | None | Limited Partnership | 06c, 3C, 3C\.1 | 2026\-12\-04 | [https://www\.sec\.gov/Archives/edgar/data/2165230/000216523026000001/0002165230\-26\-000001\-index\.html](<https://www.sec.gov/Archives/edgar/data/2165230/000216523026000001/0002165230-26-000001-index.html>) | True |
-| 0002160591\-26\-000001 | 0002160591 | 2026\-11\-16 | Limited Liability Company | 06b | 2026\-11\-25 | [https://www\.sec\.gov/Archives/edgar/data/2160591/000216059126000001/0002160591\-26\-000001\-index\.html](<https://www.sec.gov/Archives/edgar/data/2160591/000216059126000001/0002160591-26-000001-index.html>) | None |
-| 0001012975\-26\-001016 | 0002163955 | None | Limited Partnership | 06b, 3C, 3C\.7 | 2026\-11\-06 | [https://www\.sec\.gov/Archives/edgar/data/2163955/000101297526001016/0001012975\-26\-001016\-index\.html](<https://www.sec.gov/Archives/edgar/data/2163955/000101297526001016/0001012975-26-001016-index.html>) | True |
+| DocToMe, Inc\. | 2026\-11\-24 | 14999994 | 14999994 | 0 | Other Technology | GIG HARBOR | WA |
+| Angle Health, Inc\. | 2026\-10\-29 | 600000001 | 591524799 | 8475202 | Other | SAN FRANCISCO | CA |
+| Lucki Capital UAE Fund LP | 2026\-12\-04 | 30000000 | 0 | 30000000 | Pooled Investment Fund | CHARLOTTE | NC |
+| BEEVIVA LLC | 2026\-11\-25 | 90000 | 30000 | 60000 | Other | NAPERVILLE | IL |
+| NVP Coinvest Mottu, LP | 2026\-11\-06 | None | 0 | None | Pooled Investment Fund | NEW YORK | NY |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,28 +37,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
+| issuer\_name | text |
+| filing\_date | text |
+| total\_offering\_amount\_usd | double precision |
+| total\_amount\_sold\_usd | double precision |
+| total\_remaining\_usd | double precision |
+| industry\_group | text |
+| issuer\_city | text |
+| issuer\_state | text |
+| filing\_url | text |
 | accession\_number | text |
 | cik | text |
 | date\_of\_first\_sale | text |
 | entity\_type | text |
 | federal\_exemptions | text |
-| filing\_date | text |
-| filing\_url | text |
 | first\_sale\_yet\_to\_occur | boolean |
 | form\_type | text |
-| industry\_group | text |
 | is\_amendment | boolean |
-| issuer\_city | text |
-| issuer\_name | text |
-| issuer\_state | text |
 | jurisdiction\_of\_incorporation | text |
 | minimum\_investment\_usd | double precision |
 | offering\_amount\_indefinite | boolean |
 | revenue\_range | text |
-| total\_amount\_sold\_usd | double precision |
 | total\_number\_already\_invested | integer |
-| total\_offering\_amount\_usd | double precision |
-| total\_remaining\_usd | double precision |
 | year\_of\_incorporation | integer |
 
 ## How the pipeline works

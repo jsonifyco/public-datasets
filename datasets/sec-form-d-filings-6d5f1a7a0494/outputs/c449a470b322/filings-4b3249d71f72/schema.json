@@ -1,5 +1,41 @@
 [
   {
+    "name": "issuer_name",
+    "type": "text"
+  },
+  {
+    "name": "filing_date",
+    "type": "text"
+  },
+  {
+    "name": "total_offering_amount_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "total_amount_sold_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "total_remaining_usd",
+    "type": "double precision"
+  },
+  {
+    "name": "industry_group",
+    "type": "text"
+  },
+  {
+    "name": "issuer_city",
+    "type": "text"
+  },
+  {
+    "name": "issuer_state",
+    "type": "text"
+  },
+  {
+    "name": "filing_url",
+    "type": "text"
+  },
+  {
     "name": "accession_number",
     "type": "text"
   },
@@ -20,14 +56,6 @@
     "type": "text"
   },
   {
-    "name": "filing_date",
-    "type": "text"
-  },
-  {
-    "name": "filing_url",
-    "type": "text"
-  },
-  {
     "name": "first_sale_yet_to_occur",
     "type": "boolean"
   },
@@ -36,24 +64,8 @@
     "type": "text"
   },
   {
-    "name": "industry_group",
-    "type": "text"
-  },
-  {
     "name": "is_amendment",
     "type": "boolean"
-  },
-  {
-    "name": "issuer_city",
-    "type": "text"
-  },
-  {
-    "name": "issuer_name",
-    "type": "text"
-  },
-  {
-    "name": "issuer_state",
-    "type": "text"
   },
   {
     "name": "jurisdiction_of_incorporation",
@@ -72,20 +84,8 @@
     "type": "text"
   },
   {
-    "name": "total_amount_sold_usd",
-    "type": "double precision"
-  },
-  {
     "name": "total_number_already_invested",
     "type": "integer"
-  },
-  {
-    "name": "total_offering_amount_usd",
-    "type": "double precision"
-  },
-  {
-    "name": "total_remaining_usd",
-    "type": "double precision"
   },
   {
     "name": "year_of_incorporation",

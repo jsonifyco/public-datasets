@@ -23,13 +23,13 @@ Published: 2026-12-06T06:01:56.344900Z · Producing pipeline version: 10
 
 [CSV sample](outputs/48259f4a4570/rentals-14788a425070/sample.csv) · [JSON sample](outputs/48259f4a4570/rentals-14788a425070/sample.json) · [Schema](outputs/48259f4a4570/rentals-14788a425070/schema.json)
 
-| observation\_id | gpu\_model | variant | instance | region | country | purchase\_model | commitment |
+| gpu\_model | provider | per\_gpu\_hour | currency | region | country | gpu\_count | purchase\_model |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2e660bd7564d5b7b1193e8cb344c14cc716505230cb7bef0b794a85d2fc8619e | L40S | NVIDIA L40S with AMD CPU | NVIDIA L40S with AMD CPU | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
-| 74274107926ac7fd4aff3d76b7eb162fffd6647622f7c2d1395935f07229fda1 | L40S | NVIDIA L40S with AMD CPU | NVIDIA L40S with AMD CPU | Global list \(region unspecified\) | Global | spot | Interruptible, no fixed term |
-| b93c1b67381f654b8e5172906868f753797d3affe1890c6ae74ba16612007c1d | L40S | NVIDIA L40S with Intel CPU | NVIDIA L40S with Intel CPU | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
-| 67c98c692febb3f2ff2231a71a0caa1d5dddd342b8bf423484081f642060f11e | L40S | NVIDIA L40S with Intel CPU | NVIDIA L40S with Intel CPU | Global list \(region unspecified\) | Global | spot | Interruptible, no fixed term |
-| 61b78074f0364f85121b7ea25b4a5ffbe48f0d676f161088695d0f5e2d21b086 | H100 | NVIDIA HGX H100 | NVIDIA HGX H100 | Global list \(region unspecified\) | Global | on\_demand | No fixed term |
+| L40S | Nebius | 1\.82 | USD | Global list \(region unspecified\) | Global | None | on\_demand |
+| L40S | Nebius | 0\.9 | USD | Global list \(region unspecified\) | Global | None | spot |
+| L40S | Nebius | 1\.55 | USD | Global list \(region unspecified\) | Global | None | on\_demand |
+| L40S | Nebius | 0\.74 | USD | Global list \(region unspecified\) | Global | None | spot |
+| H100 | Nebius | 4\.5 | USD | Global list \(region unspecified\) | Global | None | on\_demand |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,28 +37,28 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| observation\_id | text |
 | gpu\_model | text |
-| variant | text |
-| instance | text |
+| provider | text |
+| per\_gpu\_hour | double precision |
+| currency | text |
 | region | text |
 | country | text |
+| gpu\_count | integer |
 | purchase\_model | text |
+| variant | text |
+| instance | text |
 | commitment | text |
-| currency | text |
 | price\_basis | text |
 | tax\_note | text |
 | offer\_note | text |
 | evidence\_quote | text |
-| provider | text |
 | source\_url | text |
 | observed\_at | text |
 | observed\_date | text |
 | price\_status | text |
 | price | double precision |
-| per\_gpu\_hour | double precision |
 | instance\_hour | double precision |
-| gpu\_count | integer |
+| observation\_id | text |
 
 ## How the pipeline works
 

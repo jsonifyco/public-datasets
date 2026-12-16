@@ -1,10 +1,6 @@
 [
   {
-    "name": "captured_date",
-    "type": "text"
-  },
-  {
-    "name": "platform",
+    "name": "model",
     "type": "text"
   },
   {
@@ -12,11 +8,7 @@
     "type": "text"
   },
   {
-    "name": "model",
-    "type": "text"
-  },
-  {
-    "name": "deployment_type",
+    "name": "platform",
     "type": "text"
   },
   {
@@ -30,6 +22,14 @@
   {
     "name": "cached_input_usd_per_1m",
     "type": "double precision"
+  },
+  {
+    "name": "deployment_type",
+    "type": "text"
+  },
+  {
+    "name": "captured_date",
+    "type": "text"
   },
   {
     "name": "batch_input_usd_per_1m",

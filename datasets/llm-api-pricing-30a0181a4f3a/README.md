@@ -23,13 +23,13 @@ Published: 2026-12-14T06:18:28.014168Z · Producing pipeline version: 12
 
 [CSV sample](outputs/65257665d6fa/main-0d6e4079e367/sample.csv) · [JSON sample](outputs/65257665d6fa/main-0d6e4079e367/sample.json) · [Schema](outputs/65257665d6fa/main-0d6e4079e367/schema.json)
 
-| captured\_date | platform | model\_maker | model | deployment\_type | input\_usd\_per\_1m | output\_usd\_per\_1m | cached\_input\_usd\_per\_1m |
+| model | model\_maker | platform | input\_usd\_per\_1m | output\_usd\_per\_1m | cached\_input\_usd\_per\_1m | deployment\_type | captured\_date |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026\-12\-14 | OpenRouter | Anthropic | anthropic/claude\-opus\-5\.5 | standard | 4 | 20 | 0\.2 |
-| 2026\-12\-14 | Azure | DeepSeek | DeepSeek\-V4\.1 Flash1017 | global | 0\.3 | 1\.2 | 0\.006 |
-| 2026\-12\-14 | OpenRouter | scaledown | scaledown/toolcall:free | standard | 0 | 0 | None |
-| 2026\-12\-14 | OpenRouter | Google | google/gemini\-3\.8\-flash:batch | standard | 0\.375 | 1\.875 | 0\.0375 |
-| 2026\-12\-14 | Amazon Bedrock | Mistral | Devstral | regional | 0\.4 | 2 | None |
+| anthropic/claude\-opus\-5\.5 | Anthropic | OpenRouter | 4 | 20 | 0\.2 | standard | 2026\-12\-14 |
+| DeepSeek\-V4\.1 Flash1017 | DeepSeek | Azure | 0\.3 | 1\.2 | 0\.006 | global | 2026\-12\-14 |
+| scaledown/toolcall:free | scaledown | OpenRouter | 0 | 0 | None | standard | 2026\-12\-14 |
+| google/gemini\-3\.8\-flash:batch | Google | OpenRouter | 0\.375 | 1\.875 | 0\.0375 | standard | 2026\-12\-14 |
+| Devstral | Mistral | Amazon Bedrock | 0\.4 | 2 | None | regional | 2026\-12\-14 |
 
 Preview shows up to 5 rows and 8 columns. Sample files contain all public columns for included rows.
 
@@ -37,14 +37,14 @@ Preview shows up to 5 rows and 8 columns. Sample files contain all public column
 
 | Column | Type |
 | --- | --- |
-| captured\_date | text |
-| platform | text |
-| model\_maker | text |
 | model | text |
-| deployment\_type | text |
+| model\_maker | text |
+| platform | text |
 | input\_usd\_per\_1m | double precision |
 | output\_usd\_per\_1m | double precision |
 | cached\_input\_usd\_per\_1m | double precision |
+| deployment\_type | text |
+| captured\_date | text |
 | batch\_input\_usd\_per\_1m | double precision |
 | batch\_output\_usd\_per\_1m | double precision |
 | long\_context\_note | text |

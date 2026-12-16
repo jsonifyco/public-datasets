@@ -1,15 +1,27 @@
 [
   {
+    "name": "username",
+    "type": "text"
+  },
+  {
     "name": "caption",
+    "type": "text"
+  },
+  {
+    "name": "likes",
+    "type": "integer"
+  },
+  {
+    "name": "comments",
+    "type": "integer"
+  },
+  {
+    "name": "post_url",
     "type": "text"
   },
   {
     "name": "collected_at",
     "type": "text"
-  },
-  {
-    "name": "comments",
-    "type": "integer"
   },
   {
     "name": "image_description",
@@ -24,19 +36,7 @@
     "type": "text"
   },
   {
-    "name": "likes",
-    "type": "integer"
-  },
-  {
     "name": "media_type",
-    "type": "text"
-  },
-  {
-    "name": "post_id",
-    "type": "text"
-  },
-  {
-    "name": "post_url",
     "type": "text"
   },
   {
@@ -52,7 +52,7 @@
     "type": "integer"
   },
   {
-    "name": "username",
+    "name": "post_id",
     "type": "text"
   }
 ]

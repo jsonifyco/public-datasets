@@ -1,0 +1,26 @@
+product,area,week_date,price_usd_per_gallon,area_type
+diesel,East Coast (PADD 1),2026-01-12,3.613,PADD region
+regular gasoline,Central Atlantic (PADD 1B),2026-02-16,2.967,PADD region
+regular gasoline,San Francisco,2026-03-09,5.235,city
+diesel,East Coast (PADD 1),2026-09-21,6.268,PADD region
+diesel,East Coast (PADD 1),2026-05-25,5.394,PADD region
+regular gasoline,San Francisco,2026-05-25,6.055,city
+regular gasoline,New York City,2026-09-21,4.407,city
+diesel,Central Atlantic (PADD 1B),2026-08-24,5.84,PADD region
+regular gasoline,Boston,2026-01-05,2.86,city
+regular gasoline,California,2026-07-13,5.2,state
+regular gasoline,Denver,2026-02-02,2.454,city
+regular gasoline,Gulf Coast (PADD 3),2026-12-07,3.003,PADD region
+regular gasoline,Massachusetts,2026-11-23,3.724,state
+regular gasoline,Seattle,2026-04-20,5.449,city
+regular gasoline,New England (PADD 1A),2026-06-22,3.952,PADD region
+regular gasoline,Massachusetts,2026-09-14,4.253,state
+diesel,East Coast (PADD 1),2025-11-17,3.856,PADD region
+diesel,Rocky Mountain (PADD 4),2026-04-06,5.412,PADD region
+regular gasoline,San Francisco,2026-11-09,5.447,city
+diesel,East Coast (PADD 1),2025-12-01,3.785,PADD region
+regular gasoline,New England (PADD 1A),2026-03-30,3.79,PADD region
+regular gasoline,California,2026-06-01,5.853,state
+regular gasoline,Minnesota,2026-05-18,4.344,state
+regular gasoline,Boston,2026-03-16,3.511,city
+diesel,West Coast less California,2026-05-11,5.905,PADD region

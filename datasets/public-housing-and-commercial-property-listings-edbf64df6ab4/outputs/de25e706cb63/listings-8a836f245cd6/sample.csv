@@ -1,8 +1,0 @@
-title,price,currency,price_basis,source_url,city,country,listing_type,bedrooms,bathrooms,area,area_unit,price_qualifier,displayed_floorplan_count,advertised_space_count,source_slug
-Home for sale,727500,GBP,asking price,https://www.zoopla.co.uk/new-homes/details/74994065/,London,GB,sale,,,,,,,,zoopla
-Home for sale,210000,GBP,asking price,https://www.rightmove.co.uk/properties/90595842,Bristol,GB,sale,1,1,,,,,,rightmove
-Home for sale,710000,,asking price,https://www.leboncoin.fr/ad/ventes_immobilieres/3311946988,Lyon,FR,sale,,,118,m²,,,,leboncoin
-Home for sale,270000,GBP,asking price,https://www.rightmove.co.uk/properties/89548434,Bristol,GB,sale,2,2,,,,,,rightmove
-Home for sale,600000,GBP,asking price,https://www.zoopla.co.uk/new-homes/details/74994022/,London,GB,sale,,,,,,,,zoopla
-Apartment for rent,2200,EUR,month,https://www.idealista.pt/imovel/35542406/,Lisbon,PT,rent,1,2,58,m²,,,,idealista
-Apartment for rent,900,EUR,month,https://www.idealista.pt/imovel/31318559/,Lisbon,PT,rent,1,1,40,m²,,,,idealista
